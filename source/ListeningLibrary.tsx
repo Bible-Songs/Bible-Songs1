@@ -20,6 +20,7 @@ import JewelsAnimation from './JewelsAnimation';
 import ExcellencyAnimation from './ExcellencyAnimation';
 import BruisedReedAnimation from './BruisedReedAnimation';
 import HolySpiritAnimation from './HolySpiritAnimation';
+import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
 import type {ComponentType,RefObject} from 'react';
 import sermonCues from './gods-jewels-cues.json';
 import PlaybackSpeed from './PlaybackSpeed';
@@ -49,6 +50,7 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map([
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
  ['bruised-reed-sibbes.m4a',BruisedReedAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
+ ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
  ['prayer-the-cure-for-care-spurgeon.m4a',PrayerAnimation],
  ['excellency-of-christ-edwards.m4a',ExcellencyAnimation],
 ]);

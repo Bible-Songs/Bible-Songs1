@@ -113,6 +113,50 @@ try{
  await page.getByRole('searchbox',{name:'Title'}).fill('Immeasurable Love');
  assert.equal(await table.locator('tbody tr').count(),1);
  assert.match(await table.locator('tbody tr').innerText(),/Immeasurable Love/);
+ await table.getByRole('button',{name:'Watch animation for Immeasurable Love',exact:true}).click();
+ const loveAnimation=page.getByRole('figure',{name:'Immeasurable Love animation'});
+ const loveCanvas=loveAnimation.locator('canvas');
+ const loveAudio=page.locator('audio').filter({visible:true}).or(page.locator('audio')).first();
+ await loveAnimation.waitFor();
+ await page.waitForFunction(audio=>audio instanceof HTMLAudioElement&&audio.duration>2400&&!audio.paused,await loveAudio.elementHandle());
+ await table.getByRole('button',{name:'Pause audio for Immeasurable Love',exact:true}).click();
+ const seekLove=async(seconds:number)=>{
+  await loveAudio.evaluate(async(audio,position)=>{
+   if(!(audio instanceof HTMLAudioElement))throw Error('Missing sermon audio');
+   await new Promise<void>(resolve=>{
+    audio.addEventListener('seeked',()=>resolve(),{once:true});
+    audio.currentTime=position;
+   });
+  },seconds);
+ };
+ const firstCaption=loveAnimation.locator('[data-caption-id="0"]');
+ await seekLove(55);
+ await firstCaption.waitFor();
+ assert.equal(await firstCaption.evaluate(caption=>getComputedStyle(caption).opacity),'1');
+ await seekLove(58.5);
+ assert.equal(await firstCaption.evaluate(caption=>getComputedStyle(caption).opacity),'1');
+ await seekLove(99.6);
+ await firstCaption.waitFor({state:'detached'});
+ assert.equal(await loveAnimation.locator('[data-caption-id]').count(),0);
+ await seekLove(101);
+ await loveAnimation.locator('[data-caption-id="1"]').waitFor();
+ const opening=await loveCanvas.screenshot();
+ await page.setViewportSize({width:390,height:844});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await seekLove(1310);
+ await loveAnimation.locator('[data-caption-id="22"]').waitFor();
+ assert(await loveAnimation.evaluate(figure=>{
+  const picture=figure.querySelector('canvas')?.getBoundingClientRect();
+  const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
+  return picture&&caption&&picture.width>0&&picture.width<=innerWidth&&caption.top>=picture.bottom-1;
+ }));
+ assert(!(await loveCanvas.screenshot()).equals(opening));
+ await seekLove(2429);
+ await loveAnimation.locator('[data-caption-id="44"]').waitFor();
+ assert.equal(await loveAudio.evaluate(audio=>audio instanceof HTMLAudioElement&&audio.paused),true);
+ await page.getByRole('button',{name:'Hide animation',exact:true}).click();
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.setViewportSize({width:1280,height:720});
  const lovePdf=table.getByRole('link',{name:'Download PDF for Immeasurable Love',exact:true});
  const [loveDownload]=await Promise.all([page.waitForEvent('download'),lovePdf.click()]);
  assert.equal(loveDownload.suggestedFilename(),'immeasurable-love-spurgeon.pdf');

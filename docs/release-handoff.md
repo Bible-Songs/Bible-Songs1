@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.145 |
+| Release | 1.0.146 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Added C. H. Spurgeon’s Immeasurable Love |
-| Previous release | 1.0.144 / `af6c7f1` (Codex) |
+| Latest change | Browser animation for Immeasurable Love |
+| Previous release | 1.0.145 / `6b7dce3` (PC Claude) |
+
+## 1.0.146 Immeasurable Love browser animation (Claude and Codex, 28 November)
+
+- Added Watch with Animation to the existing sermon. The 40:31 picture track has 64 distinct cuts and 45 verbatim narration-timed captions. Caption review includes complete holds, caption-free gaps, and phone layout.
+- Reviewed all six artwork groups and repaired the coal scene, figure and hand contacts, Calvary readability and sustained character motion. The published narration and transcript are reused unchanged.
+- Verification covers strict TypeScript, production build and local Chrome account, library, playback and animation checks.
 
 ## 1.0.145 Immeasurable Love (PC Claude, 28 November)
 
