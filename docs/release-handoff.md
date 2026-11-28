@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.146 |
+| Release | 1.0.147 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Browser animation for Immeasurable Love |
-| Previous release | 1.0.145 / `6b7dce3` (PC Claude) |
+| Latest change | Downloadable Immeasurable Love MP4 |
+| Previous release | 1.0.146 / `c50bbbb` (Codex) |
+
+## 1.0.147 Immeasurable Love MP4 (Codex)
+
+- Added the downloadable 40:31 animation at 960 x 640 and 24 fps as an immutable GitHub Release asset. The MP4 has all 64 visual cuts and 45 captions from 1.0.146.
+- Encoded with NVIDIA h264_nvenc on Windows, decoded end to end, and verified against the original published AAC stream. GitHub asset size, SHA-256 and byte-range retrieval were verified.
 
 ## 1.0.146 Immeasurable Love browser animation (Claude and Codex, 28 November)
 
