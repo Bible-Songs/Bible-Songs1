@@ -4,11 +4,20 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.144 |
+| Release | 1.0.145 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit |
-| Latest change | Replaced The Work of the Holy Spirit MP4 with the revised visuals |
-| Previous archive | `GitHub History/2026-11-27_19-51-07-839662_SGT_093afe5a` (1.0.143) |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
+| Latest change | Added C. H. Spurgeon’s Immeasurable Love |
+| Previous release | 1.0.144 / `af6c7f1` (Codex) |
+
+## 1.0.145 Immeasurable Love (PC Claude, 28 November)
+
+- Added C. H. Spurgeon’s sermon No. 1850 on John 3:16, preached on the evening of 7 June 1885 at the Metropolitan Tabernacle. Mike’s romans45.org text was compared word for word with CCEL (*Metropolitan Tabernacle Pulpit* vol. 31) and the Spurgeon Center edition. Nine scanning errors are corrected, each confirmed by the Spurgeon Center text. CCEL’s three missing sentences after “The first is the GIFT” are kept. Details are in `improved/immeasurable-love-spurgeon/corrections.md`.
+- The recording runs 40 minutes 31 seconds, with 207 timed passages from 207 Windows-rendered chunks. One narrator; the imagined father (voice3), the accusers (composite) and the Lord’s three replies (classic) use their own voices. Sections IV and V are read as Four and Five, and verb live/lives were checked by eye.
+- Rendering used a new GPU narration environment, `voice-tools/windows-sermon-gpu-venv` (onnxruntime-gpu with CUDA 13), alongside the CPU environment. `render-improved.py` accepts `KOKORO_GPU=1` and `RENDER_REVERSE=1` so a GPU run and a CPU run can share one sermon. On this GTX 1660 Super the GPU renders Kokoro more slowly than 9 CPU workers, so use both or CPU alone.
+- Audio checks: no clipping (peak 0.66), longest pause 0.9 seconds, and a GPU Whisper small.en pass matched 99% of the 7,460 words. The differences are spelling variants and archaic words (`asr-report.txt`).
+- MP3 and M4A use the dedicated audio-1.0.145 release. Ten-page PDF and Word transcripts stay on Pages.
+- Windows verification passed clean npm ci, strict checks and production build, and the full local Chrome suite with the new sermon search, PDF download and audio-1.0.145 link. `improved/check.mjs` and `excellency/check.mjs` now run on Windows and expect 56 card downloads.
 
 ## 1.0.144 The Work of the Holy Spirit revised MP4 (Codex, 27 November)
 

@@ -92,7 +92,7 @@ try{
  assert(await page.getByRole('searchbox',{name:'Title'}).evaluate(input=>input===document.activeElement));
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
- assert.equal(titles.length,13);
+ assert.equal(titles.length,14);
  assert.deepEqual(titles,[...titles].sort((a,b)=>a.localeCompare(b)));
  await page.getByLabel('Sort by').selectOption('Author');
  const authors=await table.locator('tbody tr td:nth-child(3)').allTextContents();
@@ -110,6 +110,14 @@ try{
  const holySpiritVideo=page.getByRole('article').filter({hasText:'The Work of the Holy Spirit'}).getByRole('link',{name:/Download MP4/});
  assert.match(await holySpiritVideo.getAttribute('href')??'',/video-1\.0\.144\/work-of-the-holy-spirit-spurgeon\.mp4/);
  assert.match(await holySpiritVideo.innerText(),/176\.7 MB/);
+ await page.getByRole('searchbox',{name:'Title'}).fill('Immeasurable Love');
+ assert.equal(await table.locator('tbody tr').count(),1);
+ assert.match(await table.locator('tbody tr').innerText(),/Immeasurable Love/);
+ const lovePdf=table.getByRole('link',{name:'Download PDF for Immeasurable Love',exact:true});
+ const [loveDownload]=await Promise.all([page.waitForEvent('download'),lovePdf.click()]);
+ assert.equal(loveDownload.suggestedFilename(),'immeasurable-love-spurgeon.pdf');
+ assert.equal(await loveDownload.failure(),null);
+ assert.match(await table.getByRole('link',{name:'Download MP3 for Immeasurable Love',exact:true}).getAttribute('href')??'',/audio-1\.0\.145\/immeasurable-love-spurgeon\.mp3/);
  await page.getByRole('searchbox',{name:'Title'}).fill('Jewels');
  assert.equal(await table.locator('tbody tr').count(),1);
  await table.getByRole('button',{name:'God’s Jewels',exact:true}).click();
@@ -146,7 +154,7 @@ try{
  await card.getByRole('button',{name:'Pause '+name,exact:true}).waitFor();
  page.once('dialog',dialog=>void dialog.accept());
  await table.getByRole('button',{name:'Remove '+name+' from table',exact:true}).click();
- assert.equal(await table.locator('tbody tr').count(),12);
+ assert.equal(await table.locator('tbody tr').count(),13);
  await card.waitFor({state:'detached'});
  await page.getByRole('button',{name:'Recovery centre'}).click();
  await page.getByRole('button',{name:'Restore '+name,exact:true}).click();
