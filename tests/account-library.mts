@@ -177,8 +177,59 @@ try{
  await table.scrollIntoViewIfNeeded();
  await page.screenshot({path:join(tmpdir(),'bible-library-table-desktop.png')});
  await table.getByRole('button',{name:'Watch animation for God’s Jewels',exact:true}).click();
- await page.getByRole('button',{name:'Hide animation',exact:true}).click();
+ const jewels=page.getByRole('figure',{name:'God’s Jewels animation'});
+ await jewels.waitFor();
+ const jewelsAudio=page.locator('.document-library audio');
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll<HTMLAudioElement>('.document-library audio')).some(audio=>audio.duration>1600&&!audio.paused));
  await table.getByRole('button',{name:'Pause audio for God’s Jewels',exact:true}).click();
+ const seekJewels=async(at:number)=>{
+  await jewelsAudio.evaluate(async(audio,at)=>{
+   if(!(audio instanceof HTMLAudioElement))throw Error('Missing Jewels audio');
+   await new Promise<void>(done=>{audio.addEventListener('seeked',()=>done(),{once:true});audio.currentTime=at;});
+  },at);
+ };
+ await seekJewels(16);
+ const jewelsOpening=jewels.locator('[data-caption-id="0"]:not([hidden])');
+ await jewelsOpening.waitFor();
+ assert.match(await jewelsOpening.textContent()??'',/they shall be mine/);
+ const jewelsWebGL=await page.evaluate(()=>Boolean(document.createElement('canvas').getContext('webgl2')));
+ await page.waitForFunction(webgl=>{
+  const mode=document.querySelector('.jewels-plate')?.getAttribute('data-mode');
+  return webgl?mode==='depth':mode==='canvas';
+ },jewelsWebGL);
+ console.log('Jewels plate mode: '+(jewelsWebGL?'WebGL2 depth':'Canvas fallback'));
+ await seekJewels(209);
+ await jewels.locator('[data-plate="lapidary"]').waitFor();
+ const wheelCaption=jewels.locator('[data-caption-id="4"]:not([hidden])');
+ await wheelCaption.waitFor();
+ assert.match(await wheelCaption.textContent()??'',/wheel upon which to polish/);
+ await page.setViewportSize({width:390,height:844});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await seekJewels(1635);
+ await jewels.locator('[data-plate="calvary-hill"]').waitFor();
+ await page.waitForFunction(()=>document.querySelector('.jewels-plate')?.getAttribute('data-mode')==='canvas');
+ assert(await jewels.evaluate(figure=>{
+  const art=figure.querySelector('.jewels-stage')?.getBoundingClientRect();
+  const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
+  return art&&caption&&art.width>0&&art.width<=innerWidth&&caption.top>=art.bottom-1;
+ }));
+ if(jewelsWebGL){
+  const canLose=await jewels.locator('canvas.jewels-depth').evaluate(canvas=>{
+   if(!(canvas instanceof HTMLCanvasElement))throw Error('Missing Jewels WebGL canvas');
+   const extension=canvas.getContext('webgl2')?.getExtension('WEBGL_lose_context');
+   extension?.loseContext();
+   return Boolean(extension);
+  });
+  if(canLose)await jewels.locator('canvas.jewels-depth').waitFor({state:'hidden'});
+ }
+ await seekJewels(1665.8);
+ const jewelsFinal=jewels.locator('[data-caption-id="30"]:not([hidden])');
+ await jewelsFinal.waitFor();
+ assert.match(await jewelsFinal.textContent()??'',/^salvation includes a complete change of nature/);
+ await seekJewels(0);
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.setViewportSize({width:1280,height:720});
+ await page.getByRole('button',{name:'Hide animation',exact:true}).click();
  const pdf=table.getByRole('link',{name:'Download PDF for God’s Jewels',exact:true});
  assert.match(await pdf.getAttribute('href')??'',/gods-jewels-spurgeon\.pdf/);
  const [tableDownload]=await Promise.all([page.waitForEvent('download'),pdf.click()]);

@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.151 |
+| Release | 1.0.152 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Parallel-process MP4 export (about 1.75x faster) |
-| Previous release | 1.0.150 / `05649c7` (PC Claude) |
+| Latest change | Rebuilt the God's Jewels browser animation |
+| Previous release | 1.0.151 / `9c30ca7` |
+
+## 1.0.152 God’s Jewels browser animation (1 December)
+
+- Rebuilt the browser animation with 25 reviewed ComfyUI scenery plates, shallow depth movement in WebGL2, a Canvas image fallback, and independent Canvas character and prop animation. The picture track has 42 cuts.
+- Preserved the published recording and transcript, with 31 selected, word-aligned captions.
+- Final review: centred the 3:2 picture on wide screens, put seated figures' feet on the floor beside their stools, and kept the closing hostess standing so her dress meets her feet.
+- Image plates generated with ByteDance SDXL-Lightning under OpenRAIL++. Relative depth uses Depth Anything V2 Small (Apache-2.0), via the Kijai ComfyUI extension and its CC BY 4.0 weight repack. The site includes optimized assets only. Model references: [SDXL-Lightning](https://huggingface.co/ByteDance/SDXL-Lightning), [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2), and [Kijai depth weights](https://huggingface.co/Kijai/DepthAnythingV2-safetensors).
 
 ## 1.0.151 Faster MP4 export (PC Claude, 30 November)
 
