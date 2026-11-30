@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.150 |
+| Release | 1.0.151 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Added The Excellency of Christ MP4 download; MP4 column and file sizes in the library summary table |
-| Previous release | 1.0.149 / `c06662d` (PC Claude, from Codex's work) |
+| Latest change | Parallel-process MP4 export (about 1.75x faster) |
+| Previous release | 1.0.150 / `05649c7` (PC Claude) |
+
+## 1.0.151 Faster MP4 export (PC Claude, 30 November)
+
+- `scripts/export-excellency.mts` takes an optional sixth argument for separate export processes. Full renders default to 6 processes x 2 lanes: `node --experimental-strip-types scripts/export-excellency.mts full` (or `full <lanes> 1080p jpeg <processes>`). A coordinator starts one worker per share of the 14,400-frame segments, then re-checks every segment's frame count and joins them as before. Restartable checkpoints are unchanged.
+- Why: lanes inside one process share one Chrome and one FFmpeg pipe, and stay at about 24.5 fps on the current export PC for anything from 6 to 16 lanes. Measured steady 1080p JPEG speeds by number of processes: 3 gave 39.5 fps, 4 gave 40.4, 5 gave 40.0 and 6 gave 43.4. A 91-minute sermon drops from about 88 to about 52 minutes, with the CPU ~98% busy.
+- Verification: 1 process vs 3 processes on the same 4,200 frames gave identical frame counts and order, with min PSNR 39 dB. The 4-, 5- and 6-process runs verified 9,600, 12,000 and 14,400 frames. Strict TypeScript check, build and the Chrome suite passed. The app itself is unchanged.
 
 ## 1.0.150 The Excellency of Christ MP4 (PC Claude, 30 November)
 

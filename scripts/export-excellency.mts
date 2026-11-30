@@ -13,13 +13,24 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const work=resolve(root,'../video-previews/excellency-remake');
 const audio=resolve(work,'excellency-of-christ-edwards.m4a');
 const mode=process.argv[2]??'pilot';
-const lanes=Number(process.argv[3]??Math.min(availableParallelism(),6));
+// Full renders default to 6 processes x 2 lanes, the fastest measured on this PC (30 Nov 2026).
+const lanes=Number(process.argv[3]??(mode==='full'?2:Math.min(availableParallelism(),6)));
 const profile=process.argv[4]??'1080p';
 const captureFormat=process.argv[5]??'png';
+// Optional sixth argument: separate export processes for a full render. Lanes inside one
+// process share one Chrome and one FFmpeg pipe (about 24.5 fps on the current export PC whatever
+// the lane count); separate processes scale until the CPU is full. Measured steady 1080p JPEG
+// speeds: 1 process 24.5 fps, 3 processes 39.5, 4 processes 40.4, 5 processes 40.0, 6 processes 43.4.
+const processes=Number(process.argv[6]??(mode==='full'?6:1));
+// Set only by the coordinating process: which share of the segments this worker renders.
+const workerPart=process.env['EXCELLENCY_EXPORT_PART'];
+const part=workerPart===undefined?undefined:Number(workerPart);
 const dimensions:Readonly<Record<string,readonly [number,number]>>={'1080p':[1920,1080],'4k':[3840,2160],vertical:[1080,1920]};
 const size=dimensions[profile];
-if(!size||!['png','jpeg'].includes(captureFormat)||!['pilot','full'].includes(mode)||!Number.isInteger(lanes)||lanes<1||lanes>12)
- throw Error('Usage: export-excellency.mts pilot|full [1–12 lanes] [1080p|4k|vertical] [png|jpeg]');
+if(!size||!['png','jpeg'].includes(captureFormat)||!['pilot','full'].includes(mode)||!Number.isInteger(lanes)||lanes<1||lanes>12
+ ||!Number.isInteger(processes)||processes<1||processes>8||(processes>1&&mode!=='full')
+ ||(part!==undefined&&(!Number.isInteger(part)||part<0||part>=processes)))
+ throw Error('Usage: export-excellency.mts pilot|full [1–12 lanes per process] [1080p|4k|vertical] [png|jpeg] [1–8 processes, full only; full defaults to 6 processes x 2 lanes]');
 const [width,height]=size;
 const fps=24;
 const seconds=Number(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',audio],{encoding:'utf8'}));
@@ -37,6 +48,36 @@ const segmentsDir=resolve(work,`frames-${profile}-${identity.slice(0,12)}`);
 mkdirSync(segmentsDir,{recursive:true});
 const videoOut=resolve(work,`excellency-${mode}-${profile}.mp4`);
 if(existsSync(videoOut))throw Error('Output already exists: '+videoOut);
+if(processes>1&&part===undefined){
+ // Coordinator: start one worker per share of the segments, then continue below as an
+ // ordinary single-process run, which finds every segment finished, re-checks each frame
+ // count and joins them exactly as before.
+ const workers=Array.from({length:processes},(_,index)=>{
+  const child=spawn(process.execPath,[...process.execArgv,fileURLToPath(import.meta.url),...process.argv.slice(2)],
+   {env:{...process.env,EXCELLENCY_EXPORT_PART:String(index)},stdio:['ignore','pipe','pipe']});
+  const relay=(stream:NodeJS.ReadableStream,write:(line:string)=>void)=>{
+   let rest='';
+   stream.setEncoding('utf8');
+   stream.on('data',(chunk:string)=>{
+    const lines=(rest+chunk).split(/\r?\n/);
+    rest=lines.pop()??'';
+    for(const line of lines)write(`[process ${index+1}/${processes}] ${line}`);
+   });
+  };
+  if(child.stdout)relay(child.stdout,line=>console.log(line));
+  if(child.stderr)relay(child.stderr,line=>console.error(line));
+  return {child,exit:waitForExit(child)};
+ });
+ const results=await Promise.allSettled(workers.map(async ({exit})=>{
+  const [code]=await exit;
+  if(code!==0){
+   for(const {child} of workers)child.kill();
+   throw Error('Export process exited with code '+String(code));
+  }
+ }));
+ const failure=results.find(result=>result.status==='rejected');
+ if(failure)throw failure.reason;
+}
 const route='/Bible-Songs1/excellency-export.html';
 const template=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <link rel="stylesheet" href="/Bible-Songs1/source/prayer-animation.css"><link rel="stylesheet" href="/Bible-Songs1/source/excellency-remake.css"><title>Excellency render</title>
@@ -178,14 +219,21 @@ try {
   const paths:string[]=[];
   for(let first=0;first<expected;first+=segmentSize){
    const out=resolve(segmentsDir,`part-${String(first).padStart(7,'0')}.mp4`);
-   await encode(first,Math.min(segmentSize,expected-first),out);
    paths.push(out);
+   // A worker renders every processes-th segment, so long and short scenes are shared out.
+   if(part!==undefined&&(first/segmentSize)%processes!==part)continue;
+   await encode(first,Math.min(segmentSize,expected-first),out);
   }
+  if(part!==undefined){
+   console.log(`Finished segment share ${part+1} of ${processes}.`);
+  }else{
   const manifest=resolve(segmentsDir,'concat.txt');
   writeFileSync(manifest,paths.map(path=>`file '${path.replaceAll('\\','/').replaceAll("'","'\\''")}'`).join('\n')+'\n');
   execFileSync('ffmpeg',['-v','error','-n','-f','concat','-safe','0','-i',manifest,'-i',audio,
    '-map','0:v:0','-map','1:a:0','-c','copy','-movflags','+faststart',videoOut],{stdio:'inherit'});
   if(actualFrames(videoOut)!==expected)throw Error('Joined export frame count differs');
+  console.log('Verified '+actualFrames(videoOut)+' NVENC frames. Source fingerprint '+identity);
+  }
  }
- console.log('Verified '+actualFrames(videoOut)+' NVENC frames. Source fingerprint '+identity);
+ if(mode==='pilot')console.log('Verified '+actualFrames(videoOut)+' NVENC frames. Source fingerprint '+identity);
 }finally{await browser.close();await server.close();}
