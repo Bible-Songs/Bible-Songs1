@@ -50,9 +50,9 @@ export function makeExcellencyTimeline(
    ink.className='excellency-word-ink';
    base.className='excellency-word-base';
    gold.className='excellency-word-gold';
-   base.textContent=gold.textContent=word.text;
+   base.textContent=(index?' ':'')+word.text;
+   gold.dataset['word']=word.text;
    ink.append(base,gold);token.append(ink);
-   if(index)line.append(' ');
    line.append(token);
    const at=Math.max(0,reduced?word.start:word.start-lead);
    const rise=Math.min(.10,(word.end-word.start)/2);

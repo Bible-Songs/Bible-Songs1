@@ -232,6 +232,11 @@ try{
  await seekExcellency(6);
  const excellencyOpening=animation.locator('[data-caption-id="0"]');
  await excellencyOpening.waitFor();
+ assert.match(await excellencyOpening.textContent()??'',/^And one /);
+ assert(await excellencyOpening.locator('.excellency-word-ink').evaluateAll(words=>{
+  const and=words[0]?.getBoundingClientRect(),one=words[1]?.getBoundingClientRect();
+  return and&&one&&one.left-and.right>=2;
+ }));
  const canvas=animation.locator('canvas');
  const first=await canvas.evaluate(node=>node instanceof HTMLCanvasElement?node.toDataURL():'');
  assert(first.startsWith('data:image/png'));
@@ -241,6 +246,14 @@ try{
  await seekExcellency(96);
  await excellencyOpening.waitFor({state:'hidden'});
  assert.equal(await animation.locator('[data-caption-id]:not([hidden])').count(),0);
+ await seekExcellency(97);
+ const decrees=animation.locator('[data-caption-id="1"]');
+ await decrees.waitFor();
+ assert.match(await decrees.textContent()??'',/^God.s decrees /);
+ assert(await decrees.locator('.excellency-word-ink').evaluateAll(words=>{
+  const gods=words[0]?.getBoundingClientRect(),decrees=words[1]?.getBoundingClientRect();
+  return gods&&decrees&&decrees.left-gods.right>=2;
+ }));
  await page.setViewportSize({width:390,height:844});
  await page.emulateMedia({reducedMotion:'reduce'});
  await seekExcellency(2900);

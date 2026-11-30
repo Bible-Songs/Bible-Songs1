@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.148 |
+| Release | 1.0.149 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Rebuilt The Excellency of Christ browser animation |
-| Previous release | 1.0.147 / `c5a5a23` (Codex) |
+| Latest change | Fixed Excellency caption word spacing |
+| Previous release | 1.0.148 / `d71cd24` (Codex) |
+
+## 1.0.149 The Excellency of Christ caption spacing (Codex, 30 November)
+
+- Preserved spaces within their word elements so timeline measurements cannot shift separators. A flex gap reserves room for the animated word highlights. The MP4 export uses the same corrected captions and a safer 1080p type size.
+- Audited every word in all 83 captions, at rest and during emphasis, at widths of 360, 390, 1280 and 1920 pixels. Verified the exact approved wording, no collisions, and full caption fit at 1080p.
 
 ## 1.0.148 The Excellency of Christ browser remake (Codex, 30 November)
 
