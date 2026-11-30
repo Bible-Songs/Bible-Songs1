@@ -145,14 +145,14 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
    </div>
    <div className="library-table-toolbar"><label>Sort by <select value={sort} onChange={event=>setSort(event.target.value==='Author'?'Author':'Title')}><option value="Title">Title — A to Z</option><option value="Author">Author — A to Z</option></select></label><span>{filtered.length} readings</span></div>
    <div className="library-table-scroll" role="region" aria-label="Listening Library table" tabIndex={0}>
-    <table className="library-table"><caption>Published readings — quick actions</caption><thead><tr>{['Delete','Title','Author','Audio Play','Watch with Animation','Download MP3','Download PDF'].map(heading=><th key={heading} scope="col">{heading}</th>)}</tr></thead>
+    <table className="library-table"><caption>Published readings — quick actions</caption><thead><tr>{['Delete','Title','Author','Audio Play','Watch with Animation','Download MP3','Download PDF','Download MP4'].map(heading=><th key={heading} scope="col">{heading}</th>)}</tr></thead>
      <tbody>{sorted.map(reading=><tr key={reading.filename}>
       <td><button className="library-remove" onClick={()=>remove(reading)} aria-label={`Remove ${reading.title} from table`}>×</button></td>
       <th scope="row"><button className="library-title-link" onClick={()=>jump(reading)}>{reading.title}</button></th>
       <td>{reading.author}</td>
       <td><button onClick={()=>{jump(reading);if(reading===selected&&playing)audio.current?.pause();else play(reading);}} aria-label={`${reading===selected&&playing?'Pause':'Play'} audio for ${reading.title}`}>{reading===selected&&playing?'Pause':'Play'}</button></td>
       <td>{animations.has(reading.filename)?<button onClick={()=>{watch(reading);jump(reading);}} aria-label={`Watch animation for ${reading.title}`}>Watch</button>:<span aria-label="Animation not available">—</span>}</td>
-      {(['MP3','PDF'] as const).map(format=>{const file=readingDownloads(reading.filename).find(item=>item.format===format);return <td key={format}>{file&&<a href={file.url} download={file.name} onClick={()=>jump(reading)} aria-label={`Download ${format} for ${reading.title}`}>{format}</a>}</td>;})}
+      {(['MP3','PDF','MP4'] as const).map(format=>{const file=readingDownloads(reading.filename).find(item=>item.format===format);return <td key={format}>{file?<a href={file.url} download={file.name} onClick={()=>jump(reading)} aria-label={`Download ${format} for ${reading.title}`}>{format} <span className="library-size">{file.size}</span></a>:<span aria-label={`${format} not available`}>—</span>}</td>;})}
      </tr>)}</tbody>
     </table>
    </div>

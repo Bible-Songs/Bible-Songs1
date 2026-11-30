@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.149 |
+| Release | 1.0.150 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Fixed Excellency caption word spacing |
-| Previous release | 1.0.148 / `d71cd24` (Codex) |
+| Latest change | Added The Excellency of Christ MP4 download; MP4 column and file sizes in the library summary table |
+| Previous release | 1.0.149 / `c06662d` (PC Claude, from Codex's work) |
+
+## 1.0.150 The Excellency of Christ MP4 (PC Claude, 30 November)
+
+- Added the downloadable 91:23 animation at 1920 x 1080 and 24 fps (1,483,905,793 bytes) as the immutable GitHub Release asset `video-1.0.150`. It was rendered from the 1.0.149 source (`c06662d`) with the corrected caption spacing, using Codex's export tool with six Chrome capture lanes, JPEG frames and NVIDIA h264_nvenc, in about 88 minutes.
+- Verified 131,600 frames, the source fingerprint, a full decode, the original published AAC stream, and stills at the opening, the three parts and the close. The local release-asset archive is `GitHub History/Release Assets/2026-11-30_video-1.0.150`.
+- At Mike's request, the Listening Library summary table now has a Download MP4 column and shows each file's size under MP3, PDF and MP4. Word and M4A stay in each sermon's card. Sermons without a video show a dash.
 
 ## 1.0.149 The Excellency of Christ caption spacing (Codex, 30 November)
 
