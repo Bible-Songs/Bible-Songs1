@@ -10,14 +10,13 @@ import trueVirtueCues from './nature-of-true-virtue-cues.json';
 import holySpiritCues from './work-of-the-holy-spirit-cues.json';
 import immeasurableLoveCues from './immeasurable-love-cues.json';
 import downloadSizes from './library-download-sizes.json';
-import {useEffect,useMemo,useRef,useState} from 'react';
+import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Pause,Play,Volume2} from 'lucide-react';
 import compelCues from './compel-cues.json';
 import immutabilityCues from './immutability-cues.json';
 import PublishedReading from './PublishedReading';
 import PrayerAnimation from './PrayerAnimation';
 import JewelsAnimation from './JewelsAnimation';
-import ExcellencyAnimation from './ExcellencyAnimation';
 import BruisedReedAnimation from './BruisedReedAnimation';
 import HolySpiritAnimation from './HolySpiritAnimation';
 import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
@@ -46,7 +45,8 @@ const readings=[
 export const libraryTitles=readings.map(({title,filename})=>({title,filename}));
 type AnimationProps={audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
 // Sermons with an optional Canvas animation (drawn by the browser from the audio clock and cue timings).
-const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map([
+const ExcellencyAnimation=lazy(()=>import('./ExcellencyAnimation'));
+const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<string,ComponentType<AnimationProps>>([
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
  ['bruised-reed-sibbes.m4a',BruisedReedAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
@@ -169,7 +169,7 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
        if(watching&&reading===selected){setWatching(false);return;}
        watch(reading);
       }}>{watching&&reading===selected?'Hide animation':'Watch with animation'}</button>
-     {watching&&reading===selected&&(()=>{const Animation=animations.get(reading.filename);return Animation?<Animation audio={audio} time={time} playing={playing}/>:null;})()}
+     {watching&&reading===selected&&(()=>{const Animation=animations.get(reading.filename);return Animation?<Suspense fallback={<p role="status">Loading animation…</p>}><Animation audio={audio} time={time} playing={playing}/></Suspense>:null;})()}
     </>}
    </PublishedReading></div>):<p>{readings.every(reading=>hiddenReadings.includes(reading.filename))?'Your library is empty. Restore a reading in Recovery centre.':'No readings match your search.'}</p>}
   </section>

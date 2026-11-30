@@ -216,6 +216,45 @@ try{
  ));
  assert.match(await libraryAudio.evaluate(audio=>(audio as HTMLAudioElement).currentSrc),/github\.com.*excellency-of-christ-edwards\.m4a/);
  assert.equal(await passage.getAttribute('aria-current'),'true');
+ await excellency.getByRole('button',{name:'Watch with animation',exact:true}).click();
+ const animation=excellency.getByRole('figure',{name:'The Excellency of Christ animation'});
+ await animation.waitFor();
+ await table.getByRole('button',{name:'Pause audio for The Excellency of Christ',exact:true}).click();
+ const seekExcellency=async(at:number)=>{
+  await libraryAudio.evaluate(async(audio,at)=>{
+   if(!(audio instanceof HTMLAudioElement))throw Error('Missing Excellency audio');
+   await new Promise<void>(resolve=>{
+    audio.addEventListener('seeked',()=>resolve(),{once:true});
+    audio.currentTime=at;
+   });
+  },at);
+ };
+ await seekExcellency(6);
+ const excellencyOpening=animation.locator('[data-caption-id="0"]');
+ await excellencyOpening.waitFor();
+ const canvas=animation.locator('canvas');
+ const first=await canvas.evaluate(node=>node instanceof HTMLCanvasElement?node.toDataURL():'');
+ assert(first.startsWith('data:image/png'));
+ await seekExcellency(20.5);
+ await excellencyOpening.waitFor();
+ assert(await excellencyOpening.locator('.excellency-word').evaluateAll(words=>words.every(word=>getComputedStyle(word).opacity==='1')));
+ await seekExcellency(96);
+ await excellencyOpening.waitFor({state:'hidden'});
+ assert.equal(await animation.locator('[data-caption-id]:not([hidden])').count(),0);
+ await page.setViewportSize({width:390,height:844});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await seekExcellency(2900);
+ await animation.locator('[data-caption-id="42"]').waitFor();
+ assert(await animation.evaluate(figure=>{
+  const picture=figure.querySelector('.excellency-stage')?.getBoundingClientRect();
+  const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
+  return picture&&caption&&picture.width<=innerWidth&&caption.top>=picture.bottom-1;
+ }));
+ await seekExcellency(5483);
+ await animation.locator('[data-caption-id="82"]').waitFor();
+ await excellency.getByRole('button',{name:'Hide animation',exact:true}).click();
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.setViewportSize({width:1280,height:720});
  const [sermonDownload]=await Promise.all([page.waitForEvent('download'),excellency.getByRole('link',{name:/Download MP3/}).click()]);
  assert.equal(sermonDownload.suggestedFilename(),'excellency-of-christ-edwards.mp3');
  assert.equal(await sermonDownload.failure(),null);

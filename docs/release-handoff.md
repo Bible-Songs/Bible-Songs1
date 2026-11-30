@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.147 |
+| Release | 1.0.148 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Downloadable Immeasurable Love MP4 |
-| Previous release | 1.0.146 / `c50bbbb` (Codex) |
+| Latest change | Rebuilt The Excellency of Christ browser animation |
+| Previous release | 1.0.147 / `c5a5a23` (Codex) |
+
+## 1.0.148 The Excellency of Christ browser remake (Codex, 30 November)
+
+- Rebuilt the picture track around the approved sealed-scroll to open-household proposal. The original 91:23 narration and transcript accompany 142 distinct compositions and 83 approved caption excerpts. The longest visual interval is 59.56 seconds.
+- Added a paused GSAP master timeline, restrained word-by-word spring, highlight and staggered exit, and deterministic Canvas artwork. GPU faster-whisper aligned 2,660 displayed words, including 31 local interpolations. The title's code loads when the animation opens.
+- Reviewed artist contact sheets and exercised local Chrome playback, seek, caption hold and gap, desktop and phone layout, and reduced motion. Added a local seek-per-frame NVENC tool with verifiable restartable segments for the separate MP4 release.
 
 ## 1.0.147 Immeasurable Love MP4 (Codex)
 
