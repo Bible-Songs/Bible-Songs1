@@ -4,11 +4,21 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.152 |
+| Release | 1.0.153 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Rebuilt the God's Jewels browser animation |
-| Previous release | 1.0.151 / `9c30ca7` |
+| Latest change | God's Jewels painterly AI animation: no vector figures |
+| Previous release | 1.0.152 / `52f5091` |
+
+## 1.0.153 God’s Jewels painterly AI animation (PC Claude, 1 December)
+
+- Mike asked for cohesive, lifelike artwork with no flat vector figures. All Canvas/SVG character, hand and prop overlays were removed (`jewels-remake-ab/cde/fghi.ts` deleted), and the 1.0.152 scenery plates were replaced.
+- Each of the 42 picture cuts now has its own painting with the subject painted in. 12 key people and hand scenes are AI video clips: the gathering, the remembrance book, the garden prayer, the lapidary's wheel, the stool, the preacher, the miners, the sieve, the night road, the prayer, the shore and the welcome. Each clip plays once at 0.25x (about 12 s, motion-interpolated to 24 fps), then holds its final frame. The other 30 scenes are depth-animated paintings.
+- All scenes get a per-scene camera move (zoom of about 1.06→1.18 plus a pan whose direction varies; gentler on most video scenes), WebGL2 depth parallax with a Canvas fallback, and screen-blended atmosphere (candle halos, dust, light rays, water glints, vignette). Everything follows the audio clock; reduced motion shows a still frame. The 31 captions, their word timings and the recording are unchanged.
+- New files: `source/jewels-video.json` (schedule), `source/jewels-atmosphere.ts`, `public/animation/jewels/video/` (12 H.264 clips plus posters) and `public/animation/jewels/paint/` (30 WebP paintings plus soft depth maps). Total 16 MB.
+- Free local models only: FLUX.1-schnell (Apache-2.0) for paintings, Depth Anything V2 Small (Apache-2.0, via the Kijai ComfyUI extension and its CC BY 4.0 weight repack) for depth, and Wan 2.1 Fun InP 1.3B (Apache-2.0) with UMT5-XXL and OpenCLIP ViT-H for image-to-video. The site contains optimized outputs only. Model references: [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell), [Wan2.1-Fun-1.3B-InP](https://huggingface.co/alibaba-pai/Wan2.1-Fun-1.3B-InP), [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2).
+- Checks: npm ci, strict check, build and the full Chrome suite passed. The suite now asserts the opening clip plays once and holds, that the depth painting renders in WebGL2, and that no vector overlay layer exists. A scripted pass confirmed all 12 clips load and hold, and all 30 paintings draw in WebGL2 depth mode.
+- Known limitations (accepted by Mike): the 1.3B video model does not keep people perfectly consistent. In the stool scene one figure splits into two; the night-road walker comes toward the viewer rather than up to the wanderer; the shore figure's gesture is livelier than the mournful caption. No MP4 export of this version yet: video scenes need frame-accurate capture work in the export tool.
 
 ## 1.0.152 God’s Jewels browser animation (1 December)
 

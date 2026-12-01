@@ -193,20 +193,30 @@ try{
  await jewelsOpening.waitFor();
  assert.match(await jewelsOpening.textContent()??'',/they shall be mine/);
  const jewelsWebGL=await page.evaluate(()=>Boolean(document.createElement('canvas').getContext('webgl2')));
+ // Opening scene is an AI video clip of the gathering; it must load and follow the sermon clock.
+ await jewels.locator('.jewels-camera[data-clip="s00-gathering"][data-kind="video"]').waitFor();
+ await page.waitForFunction(()=>document.querySelector('.jewels-camera')?.getAttribute('data-mode')==='video');
+ assert.equal(await jewels.locator('.jewels-foreground').count(),0,'No vector overlay layer');
+ const clipTime=await jewels.evaluate(figure=>Array.from(figure.querySelectorAll('video')).find(video=>video.style.opacity==='1')?.currentTime??-1);
+ assert(clipTime>11&&clipTime<12.3,'Video clip has played once and holds its final frame: '+clipTime);
+ console.log('Jewels opening clip at '+clipTime.toFixed(2)+'s');
+ // A painted scene animated by its depth map.
+ await seekJewels(300);
+ await jewels.locator('.jewels-camera[data-clip="s08-dig"][data-kind="plate"]').waitFor();
  await page.waitForFunction(webgl=>{
   const mode=document.querySelector('.jewels-plate')?.getAttribute('data-mode');
   return webgl?mode==='depth':mode==='canvas';
  },jewelsWebGL);
  console.log('Jewels plate mode: '+(jewelsWebGL?'WebGL2 depth':'Canvas fallback'));
  await seekJewels(209);
- await jewels.locator('[data-plate="lapidary"]').waitFor();
+ await jewels.locator('.jewels-camera[data-clip="s06-wheel"]').waitFor();
  const wheelCaption=jewels.locator('[data-caption-id="4"]:not([hidden])');
  await wheelCaption.waitFor();
  assert.match(await wheelCaption.textContent()??'',/wheel upon which to polish/);
  await page.setViewportSize({width:390,height:844});
  await page.emulateMedia({reducedMotion:'reduce'});
  await seekJewels(1635);
- await jewels.locator('[data-plate="calvary-hill"]').waitFor();
+ await jewels.locator('.jewels-camera[data-clip="s40-cross"]').waitFor();
  await page.waitForFunction(()=>document.querySelector('.jewels-plate')?.getAttribute('data-mode')==='canvas');
  assert(await jewels.evaluate(figure=>{
   const art=figure.querySelector('.jewels-stage')?.getBoundingClientRect();

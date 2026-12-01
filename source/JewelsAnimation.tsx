@@ -1,25 +1,34 @@
+/// <reference types="vite/client" />
 import {useEffect,useRef} from 'react';
 import type {RefObject} from 'react';
 import cues from './gods-jewels-cues.json';
-import schedule from './jewels-remake.json';
+import schedule from './jewels-video.json';
 import {makeExcellencyTimeline,captionExit} from './excellency-kinetic';
+import {paintAtmosphere} from './jewels-atmosphere';
+import type {Atmosphere} from './jewels-atmosphere';
 import {createPlatePlayer} from './jewels-plates';
-import {jewelsAB} from './jewels-remake-ab';
-import {jewelsCDE} from './jewels-remake-cde';
-import {jewelsFGHI} from './jewels-remake-fghi';
+import type {Plate} from './jewels-plates';
 import './prayer-animation.css';
 import './excellency-remake.css';
 import './jewels-remake.css';
 
-const plates=new Map(schedule.plates.map(plate=>[plate.key,plate] as const));
-const painters={...jewelsAB,...jewelsCDE,...jewelsFGHI};
-const {cuts,captions,duration}=schedule;
-if(plates.size!==25||captions.length!==31||!Number.isFinite(duration)||duration<=0)throw Error('Incomplete Jewels schedule');
+// Every scene is a single painterly frame: either an AI video clip that plays once and holds its last frame (people and hands in motion)
+// or a painting animated by its depth map. No vector figures are drawn over the artwork.
+type Cut={start:number;clip:string;kind:'video'|'plate';loop:number;depth:string;camera:'strong'|'gentle';atmosphere:Atmosphere};
+const atmospheres=new Set(['candle','sun','night','water','sky']);
+const {captions,duration}=schedule;
+const cuts:Cut[]=schedule.cuts.map((cut,i)=>{
+ const a=cut.atmosphere;
+ const kind=cut.kind==='video'?'video':cut.kind==='plate'?'plate':null;
+ if(!kind||!/^s\d\d-[a-z-]+$/.test(cut.clip)||!Number.isFinite(cut.start)
+  ||(kind==='video'&&!(cut.loop>1&&cut.loop<30))||!['suitable','soft-only','fallback'].includes(cut.depth)
+  ||(cut.camera!=='strong'&&cut.camera!=='gentle')||!atmospheres.has(a.kind)||!(a.x>=0&&a.x<=1&&a.y>=0&&a.y<=1))throw Error('Invalid Jewels picture cut '+i);
+ return {start:cut.start,clip:cut.clip,kind,loop:cut.loop,depth:cut.depth,camera:cut.camera==='strong'?'strong':'gentle',atmosphere:{kind:a.kind as Atmosphere['kind'],x:a.x,y:a.y}};
+});
+if(captions.length!==31||cuts.length!==42||!Number.isFinite(duration)||duration<=0)throw Error('Incomplete Jewels schedule');
 for(const [i,cut] of cuts.entries()){
  const prev=cuts[i-1];
- if(!plates.has(cut.plate)||!painters[cut.art]||!Number.isFinite(cut.start)
-  ||(prev?cut.start<=prev.start||cut.start-prev.start>60:cut.start!==0))
-  throw Error('Invalid Jewels picture cut '+i);
+ if(prev?cut.start<=prev.start||cut.start-prev.start>60:cut.start!==0)throw Error('Invalid Jewels picture cut '+i);
 }
 if(duration-(cuts.at(-1)?.start??0)>60)throw Error('Missing final Jewels picture');
 for(const [i,caption] of captions.entries()){
@@ -33,42 +42,123 @@ for(const [i,caption] of captions.entries()){
   ||(next&&next.start-.1-exit.end<.999))throw Error('Invalid Jewels caption '+i);
 }
 
+const FADE=.9;
+const videoBase=import.meta.env.BASE_URL+'animation/jewels/video/';
+const plateOf=(cut:Cut):Plate=>({key:cut.clip,crop:[0,0,1152,768],depth:cut.depth});
+
+/** Plays a clip once from the start of its scene on the sermon clock, then holds its final frame. */
+function syncVideo(video:HTMLVideoElement,cut:Cut,position:number,playing:boolean,rate:number,reduced:boolean){
+ if(video.dataset['clip']!==cut.clip){
+  video.dataset['clip']=cut.clip;
+  delete video.dataset['failed'];
+  video.poster=videoBase+cut.clip+'.webp';
+  video.src=videoBase+cut.clip+'.mp4';
+  video.load();
+ }
+ if(video.readyState<1)return;
+ const end=Math.max(0,(Number.isFinite(video.duration)?video.duration:cut.loop)-.05);
+ const local=Math.max(0,position-cut.start);
+ const target=reduced?end:Math.min(local,end);
+ if(playing&&!reduced&&local<end){
+  if(video.playbackRate!==rate)video.playbackRate=rate;
+  if(Math.abs(video.currentTime-target)>.3)video.currentTime=target;
+  if(video.paused)void video.play().catch(()=>{});
+ }else{
+  if(!video.paused)video.pause();
+  if(Math.abs(video.currentTime-target)>.04)video.currentTime=target;
+ }
+}
+
+/** Ken Burns camera for one scene: a clear zoom plus a pan whose direction varies by scene.
+ * Painting scenes use the strong move; most video scenes use a gentler one because the clip already moves. */
+function cameraMove(index:number,cut:Cut,since:number,length:number,reduced:boolean){
+ if(reduced)return 'scale(1.04)';
+ const t=Math.max(0,Math.min(1,since/Math.max(8,length)));
+ const e=.5-.5*Math.cos(Math.PI*t);
+ const video=cut.camera==='gentle';
+ const zoom=video?.06:.12;
+ const scale=(video?1.04:1.06)+zoom*e;
+ const reach=video?2:3; // percent; always within the zoom margin so the edges stay covered
+ const fx=(cut.atmosphere.x-.5)*2,fy=(cut.atmosphere.y-.5)*2;
+ const pattern=index%4;
+ const [x0,y0,x1,y1]=pattern===0?[-reach,0,reach,-reach*.3]:pattern===1?[reach,-reach*.3,-reach,0]
+  :pattern===2?[0,reach,reach*.3,-reach]:[0,0,-fx*reach,-fy*reach];
+ const x=x0+(x1-x0)*e,y=y0+(y1-y0)*e;
+ return `translate(${x.toFixed(3)}%,${y.toFixed(3)}%) scale(${scale.toFixed(4)})`;
+}
+
 export default function JewelsAnimation({audio,time,playing}:{
  audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean;
 }){
  const figure=useRef<HTMLElement>(null),camera=useRef<HTMLDivElement>(null);
  const fallback=useRef<HTMLCanvasElement>(null),depth=useRef<HTMLCanvasElement>(null);
- const foreground=useRef<HTMLCanvasElement>(null),light=useRef<HTMLDivElement>(null),captionBox=useRef<HTMLElement>(null);
+ const videoA=useRef<HTMLVideoElement>(null),videoB=useRef<HTMLVideoElement>(null);
+ const air=useRef<HTMLCanvasElement>(null),light=useRef<HTMLDivElement>(null),captionBox=useRef<HTMLElement>(null);
  const state=useRef({audio,time,playing}),wake=useRef<(()=>void)|null>(null);
  useEffect(()=>{state.current={audio,time,playing};wake.current?.();},[audio,time,playing]);
  useEffect(()=>{
-  const stage=camera.current,back=fallback.current,webgl=depth.current,front=foreground.current;
-  const glow=light.current,box=captionBox.current,context=front?.getContext('2d');
-  if(!stage||!back||!webgl||!front||!glow||!box||!context)return;
+  const stage=camera.current,back=fallback.current,webgl=depth.current,a=videoA.current,b=videoB.current,overlay=air.current;
+  const glow=light.current,box=captionBox.current,context=overlay?.getContext('2d');
+  if(!stage||!back||!webgl||!a||!b||!overlay||!glow||!box||!context)return;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  let timeline=makeExcellencyTimeline(stage,glow,captions,box,duration,motion.matches);
+  const drift=document.createElement('div');
+  let timeline=makeExcellencyTimeline(drift,glow,captions,box,duration,motion.matches);
   let frame=0,last=-Infinity;
-  const background=createPlatePlayer(back,webgl,()=>{last=-Infinity;wake.current?.();});
+  const plates=createPlatePlayer(back,webgl,()=>{last=-Infinity;wake.current?.();});
+  const players=[a,b];
+  const loaded=()=>{wake.current?.();};
+  const failed=(event:Event)=>{if(event.currentTarget instanceof HTMLVideoElement)event.currentTarget.dataset['failed']='true';};
+  for(const video of players){
+   video.muted=true;video.playsInline=true;video.loop=false;video.preload='auto';
+   for(const type of ['loadeddata','seeked','canplay'])video.addEventListener(type,loaded);
+   video.addEventListener('error',failed);
+  }
   function draw(){
    frame=0;
    const {audio,time,playing}=state.current;
    const position=Math.max(0,Math.min(duration,audio.current?.currentTime??time));
-   if(Math.abs(last-position)>=1/30||(!playing&&last!==position)){
-    const index=cuts.findLastIndex(cut=>cut.start<=position);
-    const cut=cuts[index],next=cuts[index+1];
-    const plate=cut&&plates.get(cut.plate),paint=cut&&painters[cut.art];
-    if(cut&&plate&&paint&&context&&front&&stage){
-     const rate=motion.matches?.35:1;
-     background.draw(plate,next?plates.get(next.plate):undefined,position*rate,motion.matches);
-     context.save();
-     try{
-      context.clearRect(0,0,front.width,front.height);
-      paint(context,position*rate,(position-cut.start)*rate);
-     }finally{context.restore();}
-     stage.dataset['plate']=plate.key;
-     timeline.seek(position);
-     last=position;
+   const rate=audio.current?.playbackRate||1;
+   const reduced=motion.matches;
+   const index=Math.max(0,cuts.findLastIndex(cut=>cut.start<=position));
+   const cut=cuts[index],previous=cuts[index-1],next=cuts[index+1];
+   const front=players[index%2],other=players[(index+1)%2];
+   if(cut&&front&&other&&stage&&context&&back){
+    const since=position-cut.start;
+    const blending=Boolean(previous)&&since<FADE&&!reduced;
+    const fadeIn=blending?Math.min(1,since/FADE):1;
+    // Painting layer: this cut's plate, or the previous plate while a video fades in over it.
+    const underPlate=cut.kind==='plate'?cut:blending&&previous?.kind==='plate'?previous:undefined;
+    if(underPlate)plates.draw(plateOf(underPlate),next?.kind==='plate'?plateOf(next):undefined,position,reduced);
+    if(cut.kind==='video'){
+     syncVideo(front,cut,position,playing,rate,reduced);
+     front.style.opacity=String(fadeIn);front.style.zIndex='3';
+     if(blending&&previous?.kind==='video'){
+      syncVideo(other,previous,position,playing,rate,reduced);
+      other.style.opacity='1';other.style.zIndex='2';
+     }else{
+      other.style.opacity='0';
+      if(next?.kind==='video'&&next.start-position<8)syncVideo(other,next,next.start,false,rate,false);
+     }
+     stage.dataset['mode']=front.dataset['failed']?'poster':front.readyState>=2?'video':'loading';
+    }else{
+     // Previous video fades out over this cut's painting.
+     const outgoing=blending&&previous?.kind==='video'?other:undefined;
+     if(outgoing&&previous){
+      syncVideo(outgoing,previous,position,playing,rate,reduced);
+      outgoing.style.opacity=String(1-fadeIn);outgoing.style.zIndex='3';
+     }
+     for(const video of players)if(video!==outgoing){
+      video.style.opacity='0';
+      if(!video.paused)video.pause();
+     }
+     if(next?.kind==='video'&&next.start-position<8)syncVideo(front,next,next.start,false,rate,false);
+     stage.dataset['mode']=back.dataset['mode']??'canvas';
     }
+    stage.dataset['clip']=cut.clip;
+    stage.style.transform=cameraMove(index,cut,since,(next?.start??duration)-cut.start,reduced);
+    stage.dataset['kind']=cut.kind;
+    paintAtmosphere(context,cut.atmosphere,position,since,reduced);
+    if(Math.abs(last-position)>=1/30||!playing){timeline.seek(position);last=position;}
    }
    if(playing)frame=requestAnimationFrame(draw);
   }
@@ -76,7 +166,7 @@ export default function JewelsAnimation({audio,time,playing}:{
   wake.current=refresh;
   const change=()=>{
    timeline.destroy();
-   timeline=makeExcellencyTimeline(stage,glow,captions,box,duration,motion.matches);
+   timeline=makeExcellencyTimeline(drift,glow,captions,box,duration,motion.matches);
    last=-Infinity;refresh();
   };
   motion.addEventListener('change',change);
@@ -85,7 +175,11 @@ export default function JewelsAnimation({audio,time,playing}:{
   return ()=>{
    wake.current=null;
    cancelAnimationFrame(frame);motion.removeEventListener('change',change);
-   background.destroy();timeline.destroy();
+   for(const video of players){
+    for(const type of ['loadeddata','seeked','canplay'])video.removeEventListener(type,loaded);video.removeEventListener('error',failed);
+    video.pause();video.removeAttribute('src');video.load();
+   }
+   plates.destroy();timeline.destroy();
   };
  },[]);
  return <figure ref={figure} className="prayer-animation jewels-remake" aria-label="God’s Jewels animation">
@@ -93,8 +187,10 @@ export default function JewelsAnimation({audio,time,playing}:{
    <div ref={camera} className="jewels-camera" aria-hidden="true">
     <canvas ref={fallback} width={960} height={640} className="jewels-plate"/>
     <canvas ref={depth} width={960} height={640} className="jewels-depth" hidden/>
-    <canvas ref={foreground} width={960} height={640} className="jewels-foreground"/>
+    <video ref={videoA} className="jewels-video" muted playsInline disablePictureInPicture/>
+    <video ref={videoB} className="jewels-video" muted playsInline disablePictureInPicture/>
    </div>
+   <canvas ref={air} width={960} height={640} className="jewels-air" aria-hidden="true"/>
    <div ref={light} className="jewels-light" aria-hidden="true"/>
   </div>
   <figcaption ref={captionBox} className="excellency-captions" aria-label="Spoken captions"/>

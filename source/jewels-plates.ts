@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-type Plate={key:string;crop:readonly number[];depth:string};
+export type Plate={key:string;crop:readonly number[];depth:string};
 type Pair={rgb:HTMLImageElement;depth:HTMLImageElement|undefined};
 
 const vertex=`#version 300 es
@@ -69,9 +69,10 @@ function depthPainter(canvas:HTMLCanvasElement){
     if(gl.getError()!==gl.NO_ERROR)return false;
     current=plate.key;
    }
-   const strength=plate.depth==='soft-only'?.006:.014;
+   const strength=plate.depth==='soft-only'?.012:.022;
    gl.viewport(0,0,canvas.width,canvas.height);
-   gl.uniform4f(crop,left/1344,top/768,(right-left)/1344,(bottom-top)/768);
+   const iw=pair.rgb.naturalWidth||1152,ih=pair.rgb.naturalHeight||768;
+   gl.uniform4f(crop,left/iw,top/ih,(right-left)/iw,(bottom-top)/ih);
    gl.uniform2f(shift,Math.sin(t*.18)*strength,Math.sin(t*.11)*strength*.51);
    gl.drawArrays(gl.TRIANGLES,0,3);
    return true;
@@ -107,10 +108,10 @@ export function createPlatePlayer(fallback:HTMLCanvasElement,canvas:HTMLCanvasEl
   }
   const pair:{rgb?:HTMLImageElement;depth?:HTMLImageElement}={};
   pending.set(plate.key,pair);
-  const path=import.meta.env.BASE_URL+'animation/jewels/'+plate.key;
+  const path=import.meta.env.BASE_URL+'animation/jewels/paint/'+plate.key;
   void load(path+'.webp').then(rgb=>{pair.rgb=rgb;if(active&&pending.has(plate.key))refresh();}).catch(()=>{});
   if(webgl&&plate.depth!=='fallback'){
-   void load(path+'-depth-soft.png').then(depth=>{pair.depth=depth;if(active&&pending.has(plate.key))refresh();}).catch(()=>{});
+   void load(path+'-depth.png').then(depth=>{pair.depth=depth;if(active&&pending.has(plate.key))refresh();}).catch(()=>{});
   }
   return pair;
  }

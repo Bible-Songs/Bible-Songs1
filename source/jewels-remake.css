@@ -1,5 +1,8 @@
 .jewels-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:3/2;max-height:56dvh;margin-inline:auto;background:#2f2522;}
-.jewels-camera,.jewels-light{position:absolute;inset:0;}
-.jewels-camera canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.jewels-camera,.jewels-light,.jewels-air{position:absolute;inset:0;}
+.jewels-camera{will-change:transform;transform-origin:50% 50%;backface-visibility:hidden;}
+.jewels-camera canvas,.jewels-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
 .jewels-camera canvas[hidden]{display:none;}
-.jewels-light{pointer-events:none;background:radial-gradient(ellipse at 55% 40%,#fbcc8038,transparent 60%),radial-gradient(ellipse,transparent 57%,#130c16a0);}
+.jewels-video{opacity:0;}
+.jewels-air{width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;}
+.jewels-light{pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(ellipse at 55% 40%,#fbcc8030,transparent 62%),radial-gradient(ellipse,transparent 58%,#130c16b0);}
