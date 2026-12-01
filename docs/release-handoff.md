@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.153 |
+| Release | 1.0.154 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | God's Jewels painterly AI animation: no vector figures |
-| Previous release | 1.0.152 / `52f5091` |
+| Latest change | God's Jewels animation on Android (gentle reduced motion) |
+| Previous release | 1.0.153 / `cdd0030` |
+
+## 1.0.154 God’s Jewels animation on Android (PC Claude, 1 December)
+
+- Mike reported the 1.0.153 animation showed on the Mac but not on his Android phone. That phone asks apps for reduced motion, and 1.0.153 then held still frames (clips jumped to their last frame, no camera, depth or atmosphere). It now follows the project's gentle reduced-motion rule: clips, depth parallax and atmosphere keep playing, and only the camera move is halved.
+- Removed two late compositing changes that can hide video on some Android GPUs: `will-change`/`backface-visibility` on the camera layer and the soft-light blend on the vignette (now a normal overlay). The hidden second video element now pauses instead of decoding in the background.
+- Checks: strict check, build and the full Chrome suite passed. The suite now expects WebGL2 depth under reduced motion. Pixel 7 emulation with reduced motion showed the garden clip advancing, the camera moving and the dig-site depth painting animating.
 
 ## 1.0.153 God’s Jewels painterly AI animation (PC Claude, 1 December)
 

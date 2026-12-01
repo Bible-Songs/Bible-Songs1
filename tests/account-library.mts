@@ -217,7 +217,8 @@ try{
  await page.emulateMedia({reducedMotion:'reduce'});
  await seekJewels(1635);
  await jewels.locator('.jewels-camera[data-clip="s40-cross"]').waitFor();
- await page.waitForFunction(()=>document.querySelector('.jewels-plate')?.getAttribute('data-mode')==='canvas');
+ // Gentle reduced motion: depth animation continues on devices that ask for reduced motion.
+ await page.waitForFunction(webgl=>document.querySelector('.jewels-plate')?.getAttribute('data-mode')===(webgl?'depth':'canvas'),jewelsWebGL);
  assert(await jewels.evaluate(figure=>{
   const art=figure.querySelector('.jewels-stage')?.getBoundingClientRect();
   const caption=figure.querySelector('figcaption')?.getBoundingClientRect();

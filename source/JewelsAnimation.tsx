@@ -71,14 +71,14 @@ function syncVideo(video:HTMLVideoElement,cut:Cut,position:number,playing:boolea
 
 /** Ken Burns camera for one scene: a clear zoom plus a pan whose direction varies by scene.
  * Painting scenes use the strong move; most video scenes use a gentler one because the clip already moves. */
-function cameraMove(index:number,cut:Cut,since:number,length:number,reduced:boolean){
- if(reduced)return 'scale(1.04)';
+function cameraMove(index:number,cut:Cut,since:number,length:number,gentle:boolean){
  const t=Math.max(0,Math.min(1,since/Math.max(8,length)));
  const e=.5-.5*Math.cos(Math.PI*t);
  const video=cut.camera==='gentle';
- const zoom=video?.06:.12;
+ const amount=gentle?.5:1; // devices asking for reduced motion get the same moves at half size
+ const zoom=(video?.06:.12)*amount;
  const scale=(video?1.04:1.06)+zoom*e;
- const reach=video?2:3; // percent; always within the zoom margin so the edges stay covered
+ const reach=(video?2:3)*amount; // percent; always within the zoom margin so the edges stay covered
  const fx=(cut.atmosphere.x-.5)*2,fy=(cut.atmosphere.y-.5)*2;
  const pattern=index%4;
  const [x0,y0,x1,y1]=pattern===0?[-reach,0,reach,-reach*.3]:pattern===1?[reach,-reach*.3,-reach,0]
@@ -118,7 +118,9 @@ export default function JewelsAnimation({audio,time,playing}:{
    const {audio,time,playing}=state.current;
    const position=Math.max(0,Math.min(duration,audio.current?.currentTime??time));
    const rate=audio.current?.playbackRate||1;
-   const reduced=motion.matches;
+   // Gentle reduced motion (project rule since 22 November 2026): Android often asks for reduced motion,
+   // so clips, depth and atmosphere keep playing and only the camera move is halved.
+   const gentle=motion.matches,reduced=false;
    const index=Math.max(0,cuts.findLastIndex(cut=>cut.start<=position));
    const cut=cuts[index],previous=cuts[index-1],next=cuts[index+1];
    const front=players[index%2],other=players[(index+1)%2];
@@ -138,6 +140,7 @@ export default function JewelsAnimation({audio,time,playing}:{
      }else{
       other.style.opacity='0';
       if(next?.kind==='video'&&next.start-position<8)syncVideo(other,next,next.start,false,rate,false);
+      else if(!other.paused)other.pause();
      }
      stage.dataset['mode']=front.dataset['failed']?'poster':front.readyState>=2?'video':'loading';
     }else{
@@ -155,7 +158,7 @@ export default function JewelsAnimation({audio,time,playing}:{
      stage.dataset['mode']=back.dataset['mode']??'canvas';
     }
     stage.dataset['clip']=cut.clip;
-    stage.style.transform=cameraMove(index,cut,since,(next?.start??duration)-cut.start,reduced);
+    stage.style.transform=cameraMove(index,cut,since,(next?.start??duration)-cut.start,gentle);
     stage.dataset['kind']=cut.kind;
     paintAtmosphere(context,cut.atmosphere,position,since,reduced);
     if(Math.abs(last-position)>=1/30||!playing){timeline.seek(position);last=position;}
