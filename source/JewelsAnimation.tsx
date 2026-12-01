@@ -101,8 +101,10 @@ export default function JewelsAnimation({audio,time,playing}:{
   const glow=light.current,box=captionBox.current,context=overlay?.getContext('2d');
   if(!stage||!back||!webgl||!a||!b||!overlay||!glow||!box||!context)return;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  const drift=document.createElement('div');
-  let timeline=makeExcellencyTimeline(drift,glow,captions,box,duration,motion.matches);
+  // The shared timeline also pulses its light layer every few seconds; give it detached elements so the
+  // God's Jewels picture has no pulsing light, and keep the vignette steady.
+  const drift=document.createElement('div'),pulse=document.createElement('div');
+  let timeline=makeExcellencyTimeline(drift,pulse,captions,box,duration,motion.matches);
   let frame=0,last=-Infinity;
   const plates=createPlatePlayer(back,webgl,()=>{last=-Infinity;wake.current?.();});
   const players=[a,b];
@@ -169,7 +171,7 @@ export default function JewelsAnimation({audio,time,playing}:{
   wake.current=refresh;
   const change=()=>{
    timeline.destroy();
-   timeline=makeExcellencyTimeline(drift,glow,captions,box,duration,motion.matches);
+   timeline=makeExcellencyTimeline(drift,pulse,captions,box,duration,motion.matches);
    last=-Infinity;refresh();
   };
   motion.addEventListener('change',change);

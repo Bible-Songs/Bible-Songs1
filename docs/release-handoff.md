@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.154 |
+| Release | 1.0.155 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | God's Jewels animation on Android (gentle reduced motion) |
-| Previous release | 1.0.153 / `cdd0030` |
+| Latest change | God's Jewels: removed flashing light effects |
+| Previous release | 1.0.154 / `288c886` |
+
+## 1.0.155 God’s Jewels without flashing light (PC Claude, 1 December)
+
+- Mike asked for blinking light to be removed because it can cause headaches. The candle glow no longer flickers (it was changing several times a second). It's now steady, with a swell of a few percent over about 25 s. Sun rays, sky glow and night glow change only slightly over about 30 s, and water glints and dust motes fade slowly instead of sparkling.
+- The shared kinetic timeline pulsed the light layer every 4.1 s. God's Jewels now passes it a detached element, and the vignette layer is fixed at half strength.
+- Measured in Chrome screencasts of all 42 scenes: whole-picture brightness changes by at most 0.14/255 within any half second in painting scenes, and at most 1.2/255 in video scenes, where only the moving subjects change. The 12 clip files themselves change by at most 1.5/255 per half second.
+- Checks: strict check, build, the full Chrome suite and the Pixel 7 reduced-motion check passed.
 
 ## 1.0.154 God’s Jewels animation on Android (PC Claude, 1 December)
 
