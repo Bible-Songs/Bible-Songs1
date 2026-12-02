@@ -302,16 +302,17 @@ try{
  const excellencyOpening=animation.locator('[data-caption-id="0"]');
  await excellencyOpening.waitFor();
  assert.match(await excellencyOpening.textContent()??'',/^And one /);
- assert(await excellencyOpening.locator('.excellency-word-ink').evaluateAll(words=>{
+ assert(await excellencyOpening.locator('.prayer-animation-word').evaluateAll(words=>{
   const and=words[0]?.getBoundingClientRect(),one=words[1]?.getBoundingClientRect();
   return and&&one&&one.left-and.right>=2;
  }));
- const canvas=animation.locator('canvas');
- const first=await canvas.evaluate(node=>node instanceof HTMLCanvasElement?node.toDataURL():'');
- assert(first.startsWith('data:image/png'));
+ await animation.locator('[data-picture="ex-001"]').waitFor();
+ const picture=animation.locator('.still-sermon-stage img');
+ await picture.evaluate(node=>{if(!(node instanceof HTMLImageElement))throw Error('Missing still image');return node.decode();});
+ assert.match(await picture.getAttribute('src')??'', /ex-001\.webp$/);
  await seekExcellency(20.5);
  await excellencyOpening.waitFor();
- assert(await excellencyOpening.locator('.excellency-word').evaluateAll(words=>words.every(word=>getComputedStyle(word).opacity==='1')));
+ assert(await excellencyOpening.locator('.prayer-animation-word').evaluateAll(words=>words.every(word=>(getComputedStyle(word).clipPath.match(/-?\d+(?:\.\d+)?/g)??[]).every(value=>Number(value)===0))));
  await seekExcellency(96);
  await excellencyOpening.waitFor({state:'hidden'});
  assert.equal(await animation.locator('[data-caption-id]:not([hidden])').count(),0);
@@ -319,7 +320,7 @@ try{
  const decrees=animation.locator('[data-caption-id="1"]');
  await decrees.waitFor();
  assert.match(await decrees.textContent()??'',/^God.s decrees /);
- assert(await decrees.locator('.excellency-word-ink').evaluateAll(words=>{
+ assert(await decrees.locator('.prayer-animation-word').evaluateAll(words=>{
   const gods=words[0]?.getBoundingClientRect(),decrees=words[1]?.getBoundingClientRect();
   return gods&&decrees&&decrees.left-gods.right>=2;
  }));
@@ -328,7 +329,7 @@ try{
  await seekExcellency(2900);
  await animation.locator('[data-caption-id="42"]').waitFor();
  assert(await animation.evaluate(figure=>{
-  const picture=figure.querySelector('.excellency-stage')?.getBoundingClientRect();
+  const picture=figure.querySelector('.still-sermon-stage')?.getBoundingClientRect();
   const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
   return picture&&caption&&picture.width<=innerWidth&&caption.top>=picture.bottom-1;
  }));
