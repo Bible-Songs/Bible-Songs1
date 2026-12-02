@@ -4,11 +4,19 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.161 |
+| Release | 1.0.162 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | The Excellency of Christ MP4 |
-| Previous release | 1.0.160 / `8f075f2` |
+| Latest change | Immeasurable Love still illustrations; phone transcript fit; back-to-top; God's Jewels stool clip |
+| Previous release | 1.0.161 / `0765742` |
+
+## 1.0.162 Immeasurable Love still-frame remake and player fixes
+
+- Replaced the Immeasurable Love browser picture track with 82 narrative oil-style illustrations generated using ComfyUI and SDXL-Lightning, with gentle pans and zooms tied to the recording. Preserved the recording and transcript; added 45 approved, word-timed excerpts (all verbatim, at most 40 words).
+- The animation transcript now grows to fit the passage being read, so long passages are not cut off on phones.
+- Added a back-to-top button to both bottom players.
+- Re-rendered the God's Jewels stool clip (s13-seat) as a single figure after an anatomy fault; Jewels clip URLs now carry the app version so revised clips bypass old caches.
+- Verified strict checks, the production build, the Chrome regression suite, and Pixel 7 reduced-motion playback, captions, seeking, transcript fit and back-to-top.
 
 ## 1.0.161 The Excellency of Christ still-frame MP4
 

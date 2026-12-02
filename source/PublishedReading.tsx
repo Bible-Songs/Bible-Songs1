@@ -12,6 +12,12 @@ export default function PublishedReading({cues,title,author,time,onPlay,speed,on
  useLayoutEffect(()=>{
   const panel=transcript.current,button=current.current;
   if(!panel||!button)return;
+  if(followAnimation){
+   // Grow the animation transcript to fit the passage being read, so long passages are never cut off on phones.
+   const style=getComputedStyle(panel);
+   const padding=(Number.parseFloat(style.paddingTop)||0)+(Number.parseFloat(style.paddingBottom)||0);
+   panel.style.setProperty('--transcript-fit',`${Math.ceil(button.getBoundingClientRect().height+padding+2)}px`);
+  }
   const bounds=panel.getBoundingClientRect(),cue=button.getBoundingClientRect();
   if(followAnimation||cue.top<bounds.top||cue.bottom>bounds.bottom)panel.scrollTop+=cue.top-bounds.top;
  },[active,followAnimation]);

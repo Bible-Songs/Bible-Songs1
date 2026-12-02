@@ -12,6 +12,7 @@ import immeasurableLoveCues from './immeasurable-love-cues.json';
 import downloadSizes from './library-download-sizes.json';
 import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Pause,Play,Volume2} from 'lucide-react';
+import BackToTop from './BackToTop';
 import compelCues from './compel-cues.json';
 import immutabilityCues from './immutability-cues.json';
 import PublishedReading from './PublishedReading';
@@ -180,7 +181,7 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
    onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
   {message&&<p role="status">{message}</p>}
   <div className="player original-player">
-   <div className="now-playing"><div><strong>{selected.title}</strong><span>{selected.author}</span></div><span className="player-version">Version {APP_VERSION}</span></div>
+   <div className="now-playing"><div><strong>{selected.title}</strong><span>{selected.author}</span></div><span className="player-version">Version {APP_VERSION}</span><BackToTop/></div>
    <div className="player-center">
     <div className="transport">
      <button className="main-play" aria-label={playing?'Pause audio':'Play audio'} disabled={selectedHidden} onClick={()=>playing?audio.current?.pause():play(selected)}>

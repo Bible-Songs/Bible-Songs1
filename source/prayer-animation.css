@@ -45,12 +45,13 @@
 }
 .prayer-animation-control { margin: .4rem 0; }
 .document-preview.animation-transcript {
- height: clamp(84px, 18dvh, 144px);
+ height: max(clamp(84px, 18dvh, 144px), var(--transcript-fit, 0px));
+ max-height: none;
  overflow-anchor: none;
 }
 .animation-transcript::after {
  content: '';
- min-height: clamp(84px, 18dvh, 144px);
+ min-height: max(clamp(84px, 18dvh, 144px), var(--transcript-fit, 0px));
 }
 .prayer-animation-word {
  display: inline-block;

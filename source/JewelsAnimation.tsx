@@ -1,4 +1,5 @@
 /// <reference types="vite/client" />
+import {APP_VERSION} from './version';
 import {useEffect,useRef} from 'react';
 import type {RefObject} from 'react';
 import cues from './gods-jewels-cues.json';
@@ -51,8 +52,9 @@ function syncVideo(video:HTMLVideoElement,cut:Cut,position:number,playing:boolea
  if(video.dataset['clip']!==cut.clip){
   video.dataset['clip']=cut.clip;
   delete video.dataset['failed'];
-  video.poster=videoBase+cut.clip+'.webp';
-  video.src=videoBase+cut.clip+'.mp4';
+  // Versioned URLs so a re-rendered clip (such as the 1.0.163 stool fix) is never served from an old cache.
+  video.poster=videoBase+cut.clip+'.webp?v='+APP_VERSION;
+  video.src=videoBase+cut.clip+'.mp4?v='+APP_VERSION;
   video.load();
  }
  if(video.readyState<1)return;
