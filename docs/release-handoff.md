@@ -4,11 +4,15 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.157 |
+| Release | 1.0.158 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | The Work of the Holy Spirit: still illustrations |
-| Previous release | 1.0.156 / `7d89bb2` |
+| Latest change | Prayer, the Cure for Care MP4 |
+| Previous release | 1.0.157 / `b000532` |
+
+## 1.0.158 Prayer, the Cure for Care still-frame MP4
+
+- Added the verified 250.9 MB H.264 1080p download with the same still sequence and source narration. Strict build and Chrome regression suite passed.
 
 ## 1.0.157 The Work of the Holy Spirit still-frame remake
 
