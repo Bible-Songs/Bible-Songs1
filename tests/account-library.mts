@@ -124,6 +124,8 @@ try{
  await page.getByRole('searchbox',{name:'Title'}).fill('The Way of Salvation');
  assert.equal(await table.locator('tbody tr').count(),1);
  await table.getByRole('button',{name:'Watch animation for The Way of Salvation',exact:true}).waitFor();
+ await page.getByRole('searchbox',{name:'Title'}).fill('The Immutability of God');
+ await table.getByRole('button',{name:'Watch animation for The Immutability of God',exact:true}).waitFor();
  await page.getByRole('searchbox',{name:'Title'}).fill('Compel Them to Come In');
  await table.getByRole('button',{name:'Watch animation for Compel Them to Come In',exact:true}).waitFor();
  await page.getByRole('searchbox',{name:'Title'}).fill('Free Grace');

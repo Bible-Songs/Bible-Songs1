@@ -1,0 +1,3644 @@
+{
+  "duration": 2207.056689,
+  "cuts": [
+    {
+      "key": "chapel-pulpit",
+      "start": 0,
+      "alt": "chapel pulpit"
+    },
+    {
+      "key": "chapel-pulpit-v2",
+      "start": 37.4,
+      "alt": "chapel pulpit"
+    },
+    {
+      "key": "plumb-line",
+      "start": 74.8,
+      "alt": "plumb line"
+    },
+    {
+      "key": "naturalist",
+      "start": 113.243,
+      "alt": "naturalist"
+    },
+    {
+      "key": "naturalist-v2",
+      "start": 147.612,
+      "alt": "naturalist"
+    },
+    {
+      "key": "deep-sea",
+      "start": 181.981,
+      "alt": "deep sea"
+    },
+    {
+      "key": "deep-sea-v2",
+      "start": 226.981,
+      "alt": "deep sea"
+    },
+    {
+      "key": "deep-sea-v3",
+      "start": 255.35,
+      "alt": "deep sea"
+    },
+    {
+      "key": "snow-mountains",
+      "start": 283.718,
+      "alt": "snow mountains"
+    },
+    {
+      "key": "ocean-mist",
+      "start": 299.08,
+      "alt": "ocean mist"
+    },
+    {
+      "key": "river-flow",
+      "start": 340.06,
+      "alt": "river flow"
+    },
+    {
+      "key": "ageless-sky",
+      "start": 363.1,
+      "alt": "ageless sky"
+    },
+    {
+      "key": "manger",
+      "start": 401.901,
+      "alt": "manger"
+    },
+    {
+      "key": "manger-v2",
+      "start": 429.071,
+      "alt": "manger"
+    },
+    {
+      "key": "mountains-deep",
+      "start": 456.24,
+      "alt": "mountains deep"
+    },
+    {
+      "key": "mountains-deep-v2",
+      "start": 496.92,
+      "alt": "mountains deep"
+    },
+    {
+      "key": "granite-rock",
+      "start": 537.6,
+      "alt": "granite rock"
+    },
+    {
+      "key": "setting-sun",
+      "start": 569.2,
+      "alt": "setting sun"
+    },
+    {
+      "key": "unfinished-tower",
+      "start": 599.66,
+      "alt": "unfinished tower"
+    },
+    {
+      "key": "master-plan",
+      "start": 648.12,
+      "alt": "master plan"
+    },
+    {
+      "key": "master-plan-v2",
+      "start": 674.706,
+      "alt": "master plan"
+    },
+    {
+      "key": "bayleaf",
+      "start": 701.292,
+      "alt": "bayleaf"
+    },
+    {
+      "key": "bank-notes",
+      "start": 735.194,
+      "alt": "bank notes"
+    },
+    {
+      "key": "bank-notes-v2",
+      "start": 762.147,
+      "alt": "bank notes"
+    },
+    {
+      "key": "honeycomb",
+      "start": 789.1,
+      "alt": "honeycomb"
+    },
+    {
+      "key": "fallen-hut",
+      "start": 816.9,
+      "alt": "fallen hut"
+    },
+    {
+      "key": "prostrate-rock",
+      "start": 851.94,
+      "alt": "prostrate rock"
+    },
+    {
+      "key": "prostrate-rock-v2",
+      "start": 877.38,
+      "alt": "prostrate rock"
+    },
+    {
+      "key": "stone-decree",
+      "start": 902.82,
+      "alt": "stone decree"
+    },
+    {
+      "key": "stone-decree-v2",
+      "start": 947.82,
+      "alt": "stone decree"
+    },
+    {
+      "key": "stone-decree-v3",
+      "start": 977.35,
+      "alt": "stone decree"
+    },
+    {
+      "key": "sinai",
+      "start": 1006.88,
+      "alt": "sinai"
+    },
+    {
+      "key": "sinai-v2",
+      "start": 1049.678,
+      "alt": "sinai"
+    },
+    {
+      "key": "creation",
+      "start": 1092.477,
+      "alt": "creation"
+    },
+    {
+      "key": "creation-v2",
+      "start": 1137.477,
+      "alt": "creation"
+    },
+    {
+      "key": "creation-v3",
+      "start": 1182.477,
+      "alt": "creation"
+    },
+    {
+      "key": "creation-v4",
+      "start": 1227.477,
+      "alt": "creation"
+    },
+    {
+      "key": "ruins-gaza",
+      "start": 1276.81,
+      "alt": "ruins gaza"
+    },
+    {
+      "key": "petra",
+      "start": 1286.11,
+      "alt": "petra"
+    },
+    {
+      "key": "petra-v2",
+      "start": 1312.51,
+      "alt": "petra"
+    },
+    {
+      "key": "hezekiah-sick",
+      "start": 1338.91,
+      "alt": "hezekiah sick"
+    },
+    {
+      "key": "hezekiah-prays",
+      "start": 1352.77,
+      "alt": "hezekiah prays"
+    },
+    {
+      "key": "hezekiah-prays-v2",
+      "start": 1397.77,
+      "alt": "hezekiah prays"
+    },
+    {
+      "key": "hezekiah-prays-v3",
+      "start": 1433.68,
+      "alt": "hezekiah prays"
+    },
+    {
+      "key": "jacob-esau",
+      "start": 1469.59,
+      "alt": "jacob esau"
+    },
+    {
+      "key": "pottage",
+      "start": 1507.99,
+      "alt": "pottage"
+    },
+    {
+      "key": "pottage-v2",
+      "start": 1540.16,
+      "alt": "pottage"
+    },
+    {
+      "key": "ladder",
+      "start": 1572.33,
+      "alt": "ladder"
+    },
+    {
+      "key": "peniel",
+      "start": 1591.65,
+      "alt": "peniel"
+    },
+    {
+      "key": "peniel-v2",
+      "start": 1624.14,
+      "alt": "peniel"
+    },
+    {
+      "key": "laban",
+      "start": 1656.63,
+      "alt": "laban"
+    },
+    {
+      "key": "laban-v2",
+      "start": 1683.86,
+      "alt": "laban"
+    },
+    {
+      "key": "old-jacob",
+      "start": 1711.09,
+      "alt": "old jacob"
+    },
+    {
+      "key": "old-jacob-v2",
+      "start": 1739.27,
+      "alt": "old jacob"
+    },
+    {
+      "key": "gethsemane-cup",
+      "start": 1767.45,
+      "alt": "gethsemane cup"
+    },
+    {
+      "key": "gethsemane-cup-v2",
+      "start": 1794.395,
+      "alt": "gethsemane cup"
+    },
+    {
+      "key": "praying-man",
+      "start": 1821.34,
+      "alt": "praying man"
+    },
+    {
+      "key": "praying-man-v2",
+      "start": 1866.34,
+      "alt": "praying man"
+    },
+    {
+      "key": "praying-man-v3",
+      "start": 1911.34,
+      "alt": "praying man"
+    },
+    {
+      "key": "praying-man-v4",
+      "start": 1937.476,
+      "alt": "praying man"
+    },
+    {
+      "key": "precipice",
+      "start": 1963.613,
+      "alt": "precipice"
+    },
+    {
+      "key": "furnace",
+      "start": 1992.584,
+      "alt": "furnace"
+    },
+    {
+      "key": "furnace-v2",
+      "start": 2024.719,
+      "alt": "furnace"
+    },
+    {
+      "key": "father-family",
+      "start": 2056.854,
+      "alt": "father family"
+    },
+    {
+      "key": "father-family-v2",
+      "start": 2101.854,
+      "alt": "father family"
+    },
+    {
+      "key": "father-family-v3",
+      "start": 2146.854,
+      "alt": "father family"
+    },
+    {
+      "key": "unchanging-dawn",
+      "start": 2194.825,
+      "alt": "unchanging dawn"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 2,
+      "line": "“I am the Lord, I change not; therefore, ye sons of Jacob are not consumed.” — Malachi 3:6.",
+      "start": 12.96,
+      "end": 19.34,
+      "words": [
+        {
+          "text": "“I",
+          "start": 12.96,
+          "end": 13.04
+        },
+        {
+          "text": "am",
+          "start": 13.04,
+          "end": 13.16
+        },
+        {
+          "text": "the",
+          "start": 13.16,
+          "end": 13.32
+        },
+        {
+          "text": "Lord,",
+          "start": 13.32,
+          "end": 13.52
+        },
+        {
+          "text": "I",
+          "start": 13.8,
+          "end": 13.9
+        },
+        {
+          "text": "change",
+          "start": 13.9,
+          "end": 14.2
+        },
+        {
+          "text": "not;",
+          "start": 14.2,
+          "end": 14.52
+        },
+        {
+          "text": "therefore,",
+          "start": 14.82,
+          "end": 15.12
+        },
+        {
+          "text": "ye",
+          "start": 15.12,
+          "end": 15.46
+        },
+        {
+          "text": "sons",
+          "start": 15.46,
+          "end": 15.72
+        },
+        {
+          "text": "of",
+          "start": 15.72,
+          "end": 15.92
+        },
+        {
+          "text": "Jacob",
+          "start": 15.92,
+          "end": 16.24
+        },
+        {
+          "text": "are",
+          "start": 16.24,
+          "end": 16.48
+        },
+        {
+          "text": "not",
+          "start": 16.48,
+          "end": 16.74
+        },
+        {
+          "text": "consumed.” —",
+          "start": 16.74,
+          "end": 17.24
+        },
+        {
+          "text": "Malachi",
+          "start": 17.96,
+          "end": 18.38
+        },
+        {
+          "text": "3:6.",
+          "start": 18.38,
+          "end": 19.34
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 7,
+      "line": "finding that our plumb-line cannot sound its depth, and that our eagle eye cannot see its height,",
+      "start": 75.3,
+      "end": 80.48,
+      "words": [
+        {
+          "text": "finding",
+          "start": 75.3,
+          "end": 75.52
+        },
+        {
+          "text": "that",
+          "start": 75.52,
+          "end": 75.78
+        },
+        {
+          "text": "our",
+          "start": 75.78,
+          "end": 75.92
+        },
+        {
+          "text": "plumb-line",
+          "start": 75.92,
+          "end": 76.5
+        },
+        {
+          "text": "cannot",
+          "start": 76.5,
+          "end": 76.84
+        },
+        {
+          "text": "sound",
+          "start": 76.84,
+          "end": 77.28
+        },
+        {
+          "text": "its",
+          "start": 77.28,
+          "end": 77.48
+        },
+        {
+          "text": "depth,",
+          "start": 77.48,
+          "end": 77.84
+        },
+        {
+          "text": "and",
+          "start": 77.84,
+          "end": 78.42
+        },
+        {
+          "text": "that",
+          "start": 78.42,
+          "end": 78.52
+        },
+        {
+          "text": "our",
+          "start": 78.52,
+          "end": 78.66
+        },
+        {
+          "text": "eagle",
+          "start": 78.66,
+          "end": 78.98
+        },
+        {
+          "text": "eye",
+          "start": 78.98,
+          "end": 79.34
+        },
+        {
+          "text": "cannot",
+          "start": 79.34,
+          "end": 79.64
+        },
+        {
+          "text": "see",
+          "start": 79.64,
+          "end": 80.04
+        },
+        {
+          "text": "its",
+          "start": 80.04,
+          "end": 80.2
+        },
+        {
+          "text": "height,",
+          "start": 80.2,
+          "end": 80.48
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 10,
+      "line": "He may be a naturalist, boasting of his ability to dissect a beetle,",
+      "start": 113.32,
+      "end": 117.04,
+      "words": [
+        {
+          "text": "He",
+          "start": 113.32,
+          "end": 113.38
+        },
+        {
+          "text": "may",
+          "start": 113.38,
+          "end": 113.5
+        },
+        {
+          "text": "be",
+          "start": 113.5,
+          "end": 113.62
+        },
+        {
+          "text": "a",
+          "start": 113.62,
+          "end": 113.7
+        },
+        {
+          "text": "naturalist,",
+          "start": 113.7,
+          "end": 114.46
+        },
+        {
+          "text": "boasting",
+          "start": 114.88,
+          "end": 115.16
+        },
+        {
+          "text": "of",
+          "start": 115.16,
+          "end": 115.44
+        },
+        {
+          "text": "his",
+          "start": 115.44,
+          "end": 115.56
+        },
+        {
+          "text": "ability",
+          "start": 115.56,
+          "end": 115.9
+        },
+        {
+          "text": "to",
+          "start": 115.9,
+          "end": 116.22
+        },
+        {
+          "text": "dissect",
+          "start": 116.22,
+          "end": 116.52
+        },
+        {
+          "text": "a",
+          "start": 116.52,
+          "end": 116.72
+        },
+        {
+          "text": "beetle,",
+          "start": 116.72,
+          "end": 117.04
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 14,
+      "line": "Then go, plunge yourself in the Godhead’s deepest sea; be lost in his immensity;",
+      "start": 181.981,
+      "end": 186.72,
+      "words": [
+        {
+          "text": "Then",
+          "start": 181.981,
+          "end": 182.18
+        },
+        {
+          "text": "go,",
+          "start": 182.18,
+          "end": 182.54
+        },
+        {
+          "text": "plunge",
+          "start": 182.54,
+          "end": 183.04
+        },
+        {
+          "text": "yourself",
+          "start": 183.04,
+          "end": 183.4
+        },
+        {
+          "text": "in",
+          "start": 183.4,
+          "end": 183.62
+        },
+        {
+          "text": "the",
+          "start": 183.62,
+          "end": 183.74
+        },
+        {
+          "text": "Godhead’s",
+          "start": 183.74,
+          "end": 184.3
+        },
+        {
+          "text": "deepest",
+          "start": 184.3,
+          "end": 184.54
+        },
+        {
+          "text": "sea;",
+          "start": 184.54,
+          "end": 184.94
+        },
+        {
+          "text": "be",
+          "start": 185.4,
+          "end": 185.58
+        },
+        {
+          "text": "lost",
+          "start": 185.58,
+          "end": 185.9
+        },
+        {
+          "text": "in",
+          "start": 185.9,
+          "end": 186.18
+        },
+        {
+          "text": "his",
+          "start": 186.18,
+          "end": 186.28
+        },
+        {
+          "text": "immensity;",
+          "start": 186.28,
+          "end": 186.72
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 21,
+      "line": "The mountains with their snow-white crowns, doff their old diadems in summer, in rivers trickling down their sides,",
+      "start": 283.72,
+      "end": 290.64,
+      "words": [
+        {
+          "text": "The",
+          "start": 283.72,
+          "end": 283.88
+        },
+        {
+          "text": "mountains",
+          "start": 283.88,
+          "end": 284.28
+        },
+        {
+          "text": "with",
+          "start": 284.28,
+          "end": 284.6
+        },
+        {
+          "text": "their",
+          "start": 284.6,
+          "end": 284.78
+        },
+        {
+          "text": "snow-white",
+          "start": 284.78,
+          "end": 285.48
+        },
+        {
+          "text": "crowns,",
+          "start": 285.48,
+          "end": 286.56
+        },
+        {
+          "text": "doff",
+          "start": 286.58,
+          "end": 286.9
+        },
+        {
+          "text": "their",
+          "start": 286.9,
+          "end": 287.06
+        },
+        {
+          "text": "old",
+          "start": 287.06,
+          "end": 287.38
+        },
+        {
+          "text": "diadems",
+          "start": 287.38,
+          "end": 287.86
+        },
+        {
+          "text": "in",
+          "start": 287.86,
+          "end": 288.1
+        },
+        {
+          "text": "summer,",
+          "start": 288.1,
+          "end": 288.42
+        },
+        {
+          "text": "in",
+          "start": 288.8,
+          "end": 288.96
+        },
+        {
+          "text": "rivers",
+          "start": 288.96,
+          "end": 289.34
+        },
+        {
+          "text": "trickling",
+          "start": 289.34,
+          "end": 289.86
+        },
+        {
+          "text": "down",
+          "start": 289.86,
+          "end": 290.04
+        },
+        {
+          "text": "their",
+          "start": 290.04,
+          "end": 290.24
+        },
+        {
+          "text": "sides,",
+          "start": 290.24,
+          "end": 290.64
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 22,
+      "line": "and snatch them in mists to heaven; even the sun himself requires fresh fuel from the hand of the Infinite Almighty",
+      "start": 299.58,
+      "end": 306.38,
+      "words": [
+        {
+          "text": "and",
+          "start": 299.58,
+          "end": 299.76
+        },
+        {
+          "text": "snatch",
+          "start": 299.76,
+          "end": 300.08
+        },
+        {
+          "text": "them",
+          "start": 300.08,
+          "end": 300.38
+        },
+        {
+          "text": "in",
+          "start": 300.38,
+          "end": 300.58
+        },
+        {
+          "text": "mists",
+          "start": 300.58,
+          "end": 300.82
+        },
+        {
+          "text": "to",
+          "start": 300.82,
+          "end": 301.08
+        },
+        {
+          "text": "heaven;",
+          "start": 301.08,
+          "end": 301.32
+        },
+        {
+          "text": "even",
+          "start": 302,
+          "end": 302.2
+        },
+        {
+          "text": "the",
+          "start": 302.2,
+          "end": 302.38
+        },
+        {
+          "text": "sun",
+          "start": 302.38,
+          "end": 302.58
+        },
+        {
+          "text": "himself",
+          "start": 302.58,
+          "end": 303
+        },
+        {
+          "text": "requires",
+          "start": 303,
+          "end": 303.64
+        },
+        {
+          "text": "fresh",
+          "start": 303.64,
+          "end": 304.08
+        },
+        {
+          "text": "fuel",
+          "start": 304.08,
+          "end": 304.46
+        },
+        {
+          "text": "from",
+          "start": 304.46,
+          "end": 304.72
+        },
+        {
+          "text": "the",
+          "start": 304.72,
+          "end": 304.9
+        },
+        {
+          "text": "hand",
+          "start": 304.9,
+          "end": 305.16
+        },
+        {
+          "text": "of",
+          "start": 305.16,
+          "end": 305.34
+        },
+        {
+          "text": "the",
+          "start": 305.34,
+          "end": 305.46
+        },
+        {
+          "text": "Infinite",
+          "start": 305.46,
+          "end": 305.9
+        },
+        {
+          "text": "Almighty",
+          "start": 305.9,
+          "end": 306.38
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 25,
+      "line": "like a stream of water, drops are running away and others are following after, keeping the river still full,",
+      "start": 340.56,
+      "end": 346.72,
+      "words": [
+        {
+          "text": "like",
+          "start": 340.56,
+          "end": 340.78
+        },
+        {
+          "text": "a",
+          "start": 340.78,
+          "end": 340.92
+        },
+        {
+          "text": "stream",
+          "start": 340.92,
+          "end": 341.2
+        },
+        {
+          "text": "of",
+          "start": 341.2,
+          "end": 341.4
+        },
+        {
+          "text": "water,",
+          "start": 341.4,
+          "end": 341.74
+        },
+        {
+          "text": "drops",
+          "start": 342.16,
+          "end": 342.36
+        },
+        {
+          "text": "are",
+          "start": 342.36,
+          "end": 342.58
+        },
+        {
+          "text": "running",
+          "start": 342.58,
+          "end": 342.8
+        },
+        {
+          "text": "away",
+          "start": 342.8,
+          "end": 343.2
+        },
+        {
+          "text": "and",
+          "start": 343.2,
+          "end": 343.5
+        },
+        {
+          "text": "others",
+          "start": 343.5,
+          "end": 343.78
+        },
+        {
+          "text": "are",
+          "start": 343.78,
+          "end": 344.04
+        },
+        {
+          "text": "following",
+          "start": 344.04,
+          "end": 344.44
+        },
+        {
+          "text": "after,",
+          "start": 344.44,
+          "end": 344.88
+        },
+        {
+          "text": "keeping",
+          "start": 345.38,
+          "end": 345.6
+        },
+        {
+          "text": "the",
+          "start": 345.6,
+          "end": 345.82
+        },
+        {
+          "text": "river",
+          "start": 345.82,
+          "end": 345.98
+        },
+        {
+          "text": "still",
+          "start": 345.98,
+          "end": 346.32
+        },
+        {
+          "text": "full,",
+          "start": 346.32,
+          "end": 346.72
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 26,
+      "line": "There are no furrows on his eternal brow.",
+      "start": 363.6,
+      "end": 365.6,
+      "words": [
+        {
+          "text": "There",
+          "start": 363.6,
+          "end": 363.7
+        },
+        {
+          "text": "are",
+          "start": 363.7,
+          "end": 363.8
+        },
+        {
+          "text": "no",
+          "start": 363.8,
+          "end": 364
+        },
+        {
+          "text": "furrows",
+          "start": 364,
+          "end": 364.5
+        },
+        {
+          "text": "on",
+          "start": 364.5,
+          "end": 364.76
+        },
+        {
+          "text": "his",
+          "start": 364.76,
+          "end": 364.88
+        },
+        {
+          "text": "eternal",
+          "start": 364.88,
+          "end": 365.3
+        },
+        {
+          "text": "brow.",
+          "start": 365.3,
+          "end": 365.6
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 29,
+      "line": "It was the same when he was a babe in the manger, as it was when he stretched the curtains of heaven;",
+      "start": 401.94,
+      "end": 407.04,
+      "words": [
+        {
+          "text": "It",
+          "start": 401.94,
+          "end": 402.06
+        },
+        {
+          "text": "was",
+          "start": 402.06,
+          "end": 402.2
+        },
+        {
+          "text": "the",
+          "start": 402.2,
+          "end": 402.38
+        },
+        {
+          "text": "same",
+          "start": 402.38,
+          "end": 402.68
+        },
+        {
+          "text": "when",
+          "start": 402.68,
+          "end": 402.92
+        },
+        {
+          "text": "he",
+          "start": 402.92,
+          "end": 403.06
+        },
+        {
+          "text": "was",
+          "start": 403.06,
+          "end": 403.18
+        },
+        {
+          "text": "a",
+          "start": 403.18,
+          "end": 403.34
+        },
+        {
+          "text": "babe",
+          "start": 403.34,
+          "end": 403.52
+        },
+        {
+          "text": "in",
+          "start": 403.52,
+          "end": 403.76
+        },
+        {
+          "text": "the",
+          "start": 403.76,
+          "end": 403.88
+        },
+        {
+          "text": "manger,",
+          "start": 403.88,
+          "end": 404.28
+        },
+        {
+          "text": "as",
+          "start": 404.74,
+          "end": 404.94
+        },
+        {
+          "text": "it",
+          "start": 404.94,
+          "end": 405.06
+        },
+        {
+          "text": "was",
+          "start": 405.06,
+          "end": 405.32
+        },
+        {
+          "text": "when",
+          "start": 405.32,
+          "end": 405.7
+        },
+        {
+          "text": "he",
+          "start": 405.7,
+          "end": 405.84
+        },
+        {
+          "text": "stretched",
+          "start": 405.84,
+          "end": 406.08
+        },
+        {
+          "text": "the",
+          "start": 406.08,
+          "end": 406.36
+        },
+        {
+          "text": "curtains",
+          "start": 406.36,
+          "end": 406.6
+        },
+        {
+          "text": "of",
+          "start": 406.6,
+          "end": 406.84
+        },
+        {
+          "text": "heaven;",
+          "start": 406.84,
+          "end": 407.04
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 33,
+      "line": "when he piled the mountains and scooped out the hollow places for the rolling deep?",
+      "start": 456.74,
+      "end": 461.18,
+      "words": [
+        {
+          "text": "when",
+          "start": 456.74,
+          "end": 457.08
+        },
+        {
+          "text": "he",
+          "start": 457.08,
+          "end": 457.26
+        },
+        {
+          "text": "piled",
+          "start": 457.26,
+          "end": 457.52
+        },
+        {
+          "text": "the",
+          "start": 457.52,
+          "end": 457.74
+        },
+        {
+          "text": "mountains",
+          "start": 457.74,
+          "end": 458.16
+        },
+        {
+          "text": "and",
+          "start": 458.16,
+          "end": 458.84
+        },
+        {
+          "text": "scooped",
+          "start": 458.84,
+          "end": 459.24
+        },
+        {
+          "text": "out",
+          "start": 459.24,
+          "end": 459.34
+        },
+        {
+          "text": "the",
+          "start": 459.34,
+          "end": 459.5
+        },
+        {
+          "text": "hollow",
+          "start": 459.5,
+          "end": 459.74
+        },
+        {
+          "text": "places",
+          "start": 459.74,
+          "end": 460.2
+        },
+        {
+          "text": "for",
+          "start": 460.2,
+          "end": 460.46
+        },
+        {
+          "text": "the",
+          "start": 460.46,
+          "end": 460.6
+        },
+        {
+          "text": "rolling",
+          "start": 460.6,
+          "end": 460.9
+        },
+        {
+          "text": "deep?",
+          "start": 460.9,
+          "end": 461.18
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 39,
+      "line": "his strong love stands like a granite rock, unmoved by the hurricanes of our iniquity.",
+      "start": 538.1,
+      "end": 543.26,
+      "words": [
+        {
+          "text": "his",
+          "start": 538.1,
+          "end": 538.22
+        },
+        {
+          "text": "strong",
+          "start": 538.22,
+          "end": 538.64
+        },
+        {
+          "text": "love",
+          "start": 538.64,
+          "end": 538.98
+        },
+        {
+          "text": "stands",
+          "start": 538.98,
+          "end": 539.38
+        },
+        {
+          "text": "like",
+          "start": 539.38,
+          "end": 539.62
+        },
+        {
+          "text": "a",
+          "start": 539.62,
+          "end": 539.84
+        },
+        {
+          "text": "granite",
+          "start": 539.84,
+          "end": 540.1
+        },
+        {
+          "text": "rock,",
+          "start": 540.1,
+          "end": 540.54
+        },
+        {
+          "text": "unmoved",
+          "start": 540.54,
+          "end": 541.5
+        },
+        {
+          "text": "by",
+          "start": 541.5,
+          "end": 541.74
+        },
+        {
+          "text": "the",
+          "start": 541.74,
+          "end": 541.9
+        },
+        {
+          "text": "hurricanes",
+          "start": 541.9,
+          "end": 542.38
+        },
+        {
+          "text": "of",
+          "start": 542.38,
+          "end": 542.7
+        },
+        {
+          "text": "our",
+          "start": 542.7,
+          "end": 542.82
+        },
+        {
+          "text": "iniquity.",
+          "start": 542.82,
+          "end": 543.26
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 41,
+      "line": "He loves as much now as he did then, and when suns shall cease to shine, and moons to show their feeble light, he still shall love on for ever and for ever.",
+      "start": 569.7,
+      "end": 579.261,
+      "words": [
+        {
+          "text": "He",
+          "start": 569.7,
+          "end": 569.82
+        },
+        {
+          "text": "loves",
+          "start": 569.82,
+          "end": 570.12
+        },
+        {
+          "text": "as",
+          "start": 570.12,
+          "end": 570.36
+        },
+        {
+          "text": "much",
+          "start": 570.36,
+          "end": 570.58
+        },
+        {
+          "text": "now",
+          "start": 570.58,
+          "end": 570.84
+        },
+        {
+          "text": "as",
+          "start": 570.84,
+          "end": 571.04
+        },
+        {
+          "text": "he",
+          "start": 571.04,
+          "end": 571.16
+        },
+        {
+          "text": "did",
+          "start": 571.16,
+          "end": 571.32
+        },
+        {
+          "text": "then,",
+          "start": 571.32,
+          "end": 571.62
+        },
+        {
+          "text": "and",
+          "start": 571.98,
+          "end": 572.16
+        },
+        {
+          "text": "when",
+          "start": 572.16,
+          "end": 572.38
+        },
+        {
+          "text": "suns",
+          "start": 572.38,
+          "end": 572.84
+        },
+        {
+          "text": "shall",
+          "start": 572.84,
+          "end": 572.96
+        },
+        {
+          "text": "cease",
+          "start": 572.96,
+          "end": 573.2
+        },
+        {
+          "text": "to",
+          "start": 573.2,
+          "end": 573.46
+        },
+        {
+          "text": "shine,",
+          "start": 573.46,
+          "end": 573.78
+        },
+        {
+          "text": "and",
+          "start": 573.78,
+          "end": 574.4
+        },
+        {
+          "text": "moons",
+          "start": 574.4,
+          "end": 574.68
+        },
+        {
+          "text": "to",
+          "start": 574.68,
+          "end": 574.96
+        },
+        {
+          "text": "show",
+          "start": 574.96,
+          "end": 575.16
+        },
+        {
+          "text": "their",
+          "start": 575.16,
+          "end": 575.34
+        },
+        {
+          "text": "feeble",
+          "start": 575.34,
+          "end": 575.58
+        },
+        {
+          "text": "light,",
+          "start": 575.58,
+          "end": 576
+        },
+        {
+          "text": "he",
+          "start": 576.5,
+          "end": 576.535
+        },
+        {
+          "text": "still",
+          "start": 576.535,
+          "end": 576.8
+        },
+        {
+          "text": "shall",
+          "start": 576.8,
+          "end": 577.04
+        },
+        {
+          "text": "love",
+          "start": 577.04,
+          "end": 577.3
+        },
+        {
+          "text": "on",
+          "start": 577.3,
+          "end": 577.54
+        },
+        {
+          "text": "for",
+          "start": 577.54,
+          "end": 577.76
+        },
+        {
+          "text": "ever",
+          "start": 577.76,
+          "end": 577.98
+        },
+        {
+          "text": "and",
+          "start": 577.98,
+          "end": 578.38
+        },
+        {
+          "text": "for",
+          "start": 578.38,
+          "end": 578.821
+        },
+        {
+          "text": "ever.",
+          "start": 578.821,
+          "end": 579.261
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 43,
+      "line": "That man began to build, but was not able to finish,",
+      "start": 600.16,
+      "end": 602.86,
+      "words": [
+        {
+          "text": "That",
+          "start": 600.16,
+          "end": 600.44
+        },
+        {
+          "text": "man",
+          "start": 600.44,
+          "end": 600.7
+        },
+        {
+          "text": "began",
+          "start": 600.7,
+          "end": 601
+        },
+        {
+          "text": "to",
+          "start": 601,
+          "end": 601.22
+        },
+        {
+          "text": "build,",
+          "start": 601.22,
+          "end": 601.48
+        },
+        {
+          "text": "but",
+          "start": 601.7,
+          "end": 601.86
+        },
+        {
+          "text": "was",
+          "start": 601.86,
+          "end": 601.98
+        },
+        {
+          "text": "not",
+          "start": 601.98,
+          "end": 602.2
+        },
+        {
+          "text": "able",
+          "start": 602.2,
+          "end": 602.36
+        },
+        {
+          "text": "to",
+          "start": 602.36,
+          "end": 602.58
+        },
+        {
+          "text": "finish,",
+          "start": 602.58,
+          "end": 602.86
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 46,
+      "line": "God is a master-mind; he arranged everything in his gigantic intellect long before he did it;",
+      "start": 648.62,
+      "end": 654.26,
+      "words": [
+        {
+          "text": "God",
+          "start": 648.62,
+          "end": 648.94
+        },
+        {
+          "text": "is",
+          "start": 648.94,
+          "end": 649.14
+        },
+        {
+          "text": "a",
+          "start": 649.14,
+          "end": 649.3
+        },
+        {
+          "text": "master-mind;",
+          "start": 649.3,
+          "end": 650.48
+        },
+        {
+          "text": "he",
+          "start": 650.48,
+          "end": 650.6
+        },
+        {
+          "text": "arranged",
+          "start": 650.6,
+          "end": 651
+        },
+        {
+          "text": "everything",
+          "start": 651,
+          "end": 651.54
+        },
+        {
+          "text": "in",
+          "start": 651.54,
+          "end": 651.76
+        },
+        {
+          "text": "his",
+          "start": 651.76,
+          "end": 651.88
+        },
+        {
+          "text": "gigantic",
+          "start": 651.88,
+          "end": 652.36
+        },
+        {
+          "text": "intellect",
+          "start": 652.36,
+          "end": 652.94
+        },
+        {
+          "text": "long",
+          "start": 652.94,
+          "end": 653.36
+        },
+        {
+          "text": "before",
+          "start": 653.36,
+          "end": 653.68
+        },
+        {
+          "text": "he",
+          "start": 653.68,
+          "end": 653.84
+        },
+        {
+          "text": "did",
+          "start": 653.84,
+          "end": 653.98
+        },
+        {
+          "text": "it;",
+          "start": 653.98,
+          "end": 654.26
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 50,
+      "line": "Ye creeping insects upon this bayleaf of existence!",
+      "start": 701.36,
+      "end": 704,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 701.36,
+          "end": 701.44
+        },
+        {
+          "text": "creeping",
+          "start": 701.44,
+          "end": 701.82
+        },
+        {
+          "text": "insects",
+          "start": 701.82,
+          "end": 702.28
+        },
+        {
+          "text": "upon",
+          "start": 702.28,
+          "end": 702.68
+        },
+        {
+          "text": "this",
+          "start": 702.68,
+          "end": 702.9
+        },
+        {
+          "text": "bayleaf",
+          "start": 702.9,
+          "end": 703.36
+        },
+        {
+          "text": "of",
+          "start": 703.36,
+          "end": 703.48
+        },
+        {
+          "text": "existence!",
+          "start": 703.48,
+          "end": 704
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 53,
+      "line": "If I thought that the notes of the bank of England could not be cashed next week, I should decline to take them;",
+      "start": 735.2,
+      "end": 740.94,
+      "words": [
+        {
+          "text": "If",
+          "start": 735.2,
+          "end": 735.36
+        },
+        {
+          "text": "I",
+          "start": 735.36,
+          "end": 735.52
+        },
+        {
+          "text": "thought",
+          "start": 735.52,
+          "end": 735.76
+        },
+        {
+          "text": "that",
+          "start": 735.76,
+          "end": 736
+        },
+        {
+          "text": "the",
+          "start": 736,
+          "end": 736.14
+        },
+        {
+          "text": "notes",
+          "start": 736.14,
+          "end": 736.36
+        },
+        {
+          "text": "of",
+          "start": 736.36,
+          "end": 736.56
+        },
+        {
+          "text": "the",
+          "start": 736.56,
+          "end": 736.66
+        },
+        {
+          "text": "bank",
+          "start": 736.66,
+          "end": 736.86
+        },
+        {
+          "text": "of",
+          "start": 736.86,
+          "end": 737.02
+        },
+        {
+          "text": "England",
+          "start": 737.02,
+          "end": 737.32
+        },
+        {
+          "text": "could",
+          "start": 737.32,
+          "end": 737.58
+        },
+        {
+          "text": "not",
+          "start": 737.58,
+          "end": 737.78
+        },
+        {
+          "text": "be",
+          "start": 737.78,
+          "end": 737.92
+        },
+        {
+          "text": "cashed",
+          "start": 737.92,
+          "end": 738.36
+        },
+        {
+          "text": "next",
+          "start": 738.36,
+          "end": 738.64
+        },
+        {
+          "text": "week,",
+          "start": 738.64,
+          "end": 738.98
+        },
+        {
+          "text": "I",
+          "start": 739.34,
+          "end": 739.62
+        },
+        {
+          "text": "should",
+          "start": 739.62,
+          "end": 739.78
+        },
+        {
+          "text": "decline",
+          "start": 739.78,
+          "end": 740.16
+        },
+        {
+          "text": "to",
+          "start": 740.16,
+          "end": 740.4
+        },
+        {
+          "text": "take",
+          "start": 740.4,
+          "end": 740.58
+        },
+        {
+          "text": "them;",
+          "start": 740.58,
+          "end": 740.94
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 56,
+      "line": "You had been eating some of the grapes of Sodom, and your mouth was thereby put out of taste,",
+      "start": 789.6,
+      "end": 794.66,
+      "words": [
+        {
+          "text": "You",
+          "start": 789.6,
+          "end": 790.46
+        },
+        {
+          "text": "had",
+          "start": 790.46,
+          "end": 790.56
+        },
+        {
+          "text": "been",
+          "start": 790.56,
+          "end": 790.72
+        },
+        {
+          "text": "eating",
+          "start": 790.72,
+          "end": 791
+        },
+        {
+          "text": "some",
+          "start": 791,
+          "end": 791.26
+        },
+        {
+          "text": "of",
+          "start": 791.26,
+          "end": 791.38
+        },
+        {
+          "text": "the",
+          "start": 791.38,
+          "end": 791.48
+        },
+        {
+          "text": "grapes",
+          "start": 791.48,
+          "end": 791.72
+        },
+        {
+          "text": "of",
+          "start": 791.72,
+          "end": 791.94
+        },
+        {
+          "text": "Sodom,",
+          "start": 791.94,
+          "end": 792.4
+        },
+        {
+          "text": "and",
+          "start": 792.58,
+          "end": 792.66
+        },
+        {
+          "text": "your",
+          "start": 792.66,
+          "end": 792.8
+        },
+        {
+          "text": "mouth",
+          "start": 792.8,
+          "end": 793.12
+        },
+        {
+          "text": "was",
+          "start": 793.12,
+          "end": 793.34
+        },
+        {
+          "text": "thereby",
+          "start": 793.34,
+          "end": 793.76
+        },
+        {
+          "text": "put",
+          "start": 793.76,
+          "end": 794.06
+        },
+        {
+          "text": "out",
+          "start": 794.06,
+          "end": 794.2
+        },
+        {
+          "text": "of",
+          "start": 794.2,
+          "end": 794.36
+        },
+        {
+          "text": "taste,",
+          "start": 794.36,
+          "end": 794.66
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 58,
+      "line": "it was your little “wood, hay, stubble” hut, that you had been building. It was that which fell down.",
+      "start": 817.4,
+      "end": 823.54,
+      "words": [
+        {
+          "text": "it",
+          "start": 817.4,
+          "end": 817.94
+        },
+        {
+          "text": "was",
+          "start": 817.94,
+          "end": 818.06
+        },
+        {
+          "text": "your",
+          "start": 818.06,
+          "end": 818.22
+        },
+        {
+          "text": "little",
+          "start": 818.22,
+          "end": 818.54
+        },
+        {
+          "text": "“wood,",
+          "start": 818.54,
+          "end": 819.02
+        },
+        {
+          "text": "hay,",
+          "start": 819.12,
+          "end": 819.5
+        },
+        {
+          "text": "stubble”",
+          "start": 819.82,
+          "end": 820.26
+        },
+        {
+          "text": "hut,",
+          "start": 820.26,
+          "end": 820.48
+        },
+        {
+          "text": "that",
+          "start": 820.48,
+          "end": 820.84
+        },
+        {
+          "text": "you",
+          "start": 820.84,
+          "end": 820.98
+        },
+        {
+          "text": "had",
+          "start": 820.98,
+          "end": 821.1
+        },
+        {
+          "text": "been",
+          "start": 821.1,
+          "end": 821.28
+        },
+        {
+          "text": "building.",
+          "start": 821.28,
+          "end": 821.62
+        },
+        {
+          "text": "It",
+          "start": 822.34,
+          "end": 822.42
+        },
+        {
+          "text": "was",
+          "start": 822.42,
+          "end": 822.54
+        },
+        {
+          "text": "that",
+          "start": 822.54,
+          "end": 822.78
+        },
+        {
+          "text": "which",
+          "start": 822.78,
+          "end": 822.96
+        },
+        {
+          "text": "fell",
+          "start": 822.96,
+          "end": 823.22
+        },
+        {
+          "text": "down.",
+          "start": 823.22,
+          "end": 823.54
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 60,
+      "line": "I go flat on the promise at once, and that is why I fear no fall.",
+      "start": 852.44,
+      "end": 856.14,
+      "words": [
+        {
+          "text": "I",
+          "start": 852.44,
+          "end": 852.66
+        },
+        {
+          "text": "go",
+          "start": 852.66,
+          "end": 852.82
+        },
+        {
+          "text": "flat",
+          "start": 852.82,
+          "end": 853.16
+        },
+        {
+          "text": "on",
+          "start": 853.16,
+          "end": 853.32
+        },
+        {
+          "text": "the",
+          "start": 853.32,
+          "end": 853.44
+        },
+        {
+          "text": "promise",
+          "start": 853.44,
+          "end": 853.74
+        },
+        {
+          "text": "at",
+          "start": 853.74,
+          "end": 853.9
+        },
+        {
+          "text": "once,",
+          "start": 853.9,
+          "end": 854.22
+        },
+        {
+          "text": "and",
+          "start": 854.42,
+          "end": 854.6
+        },
+        {
+          "text": "that",
+          "start": 854.6,
+          "end": 854.76
+        },
+        {
+          "text": "is",
+          "start": 854.76,
+          "end": 854.94
+        },
+        {
+          "text": "why",
+          "start": 854.94,
+          "end": 855.14
+        },
+        {
+          "text": "I",
+          "start": 855.14,
+          "end": 855.34
+        },
+        {
+          "text": "fear",
+          "start": 855.34,
+          "end": 855.58
+        },
+        {
+          "text": "no",
+          "start": 855.58,
+          "end": 855.8
+        },
+        {
+          "text": "fall.",
+          "start": 855.8,
+          "end": 856.14
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 65,
+      "line": "“He that believeth not shall be damned.” That is a decree, and a statute that can never change.",
+      "start": 903.32,
+      "end": 908.56,
+      "words": [
+        {
+          "text": "“He",
+          "start": 903.32,
+          "end": 903.355
+        },
+        {
+          "text": "that",
+          "start": 903.355,
+          "end": 903.54
+        },
+        {
+          "text": "believeth",
+          "start": 903.54,
+          "end": 904.14
+        },
+        {
+          "text": "not",
+          "start": 904.14,
+          "end": 904.28
+        },
+        {
+          "text": "shall",
+          "start": 904.28,
+          "end": 904.48
+        },
+        {
+          "text": "be",
+          "start": 904.48,
+          "end": 904.64
+        },
+        {
+          "text": "damned.”",
+          "start": 904.64,
+          "end": 904.98
+        },
+        {
+          "text": "That",
+          "start": 905.58,
+          "end": 905.74
+        },
+        {
+          "text": "is",
+          "start": 905.74,
+          "end": 905.9
+        },
+        {
+          "text": "a",
+          "start": 905.9,
+          "end": 906.04
+        },
+        {
+          "text": "decree,",
+          "start": 906.04,
+          "end": 906.4
+        },
+        {
+          "text": "and",
+          "start": 906.4,
+          "end": 906.96
+        },
+        {
+          "text": "a",
+          "start": 906.96,
+          "end": 907.06
+        },
+        {
+          "text": "statute",
+          "start": 907.06,
+          "end": 907.42
+        },
+        {
+          "text": "that",
+          "start": 907.42,
+          "end": 907.7
+        },
+        {
+          "text": "can",
+          "start": 907.7,
+          "end": 907.84
+        },
+        {
+          "text": "never",
+          "start": 907.84,
+          "end": 908.1
+        },
+        {
+          "text": "change.",
+          "start": 908.1,
+          "end": 908.56
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 73,
+      "line": "“it is a fearful thing to fall into the hands of the living God.”",
+      "start": 1007.38,
+      "end": 1010.68,
+      "words": [
+        {
+          "text": "“it",
+          "start": 1007.38,
+          "end": 1007.6
+        },
+        {
+          "text": "is",
+          "start": 1007.6,
+          "end": 1007.76
+        },
+        {
+          "text": "a",
+          "start": 1007.76,
+          "end": 1007.92
+        },
+        {
+          "text": "fearful",
+          "start": 1007.92,
+          "end": 1008.2
+        },
+        {
+          "text": "thing",
+          "start": 1008.2,
+          "end": 1008.54
+        },
+        {
+          "text": "to",
+          "start": 1008.54,
+          "end": 1008.8
+        },
+        {
+          "text": "fall",
+          "start": 1008.8,
+          "end": 1009.02
+        },
+        {
+          "text": "into",
+          "start": 1009.02,
+          "end": 1009.24
+        },
+        {
+          "text": "the",
+          "start": 1009.24,
+          "end": 1009.42
+        },
+        {
+          "text": "hands",
+          "start": 1009.42,
+          "end": 1009.68
+        },
+        {
+          "text": "of",
+          "start": 1009.68,
+          "end": 1009.9
+        },
+        {
+          "text": "the",
+          "start": 1009.9,
+          "end": 1010
+        },
+        {
+          "text": "living",
+          "start": 1010,
+          "end": 1010.26
+        },
+        {
+          "text": "God.”",
+          "start": 1010.26,
+          "end": 1010.68
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 82,
+      "line": "There is a God; this God rules and governs all things; this God fashioned the world: he upholds and maintains it.",
+      "start": 1092.477,
+      "end": 1099.97,
+      "words": [
+        {
+          "text": "There",
+          "start": 1092.477,
+          "end": 1092.61
+        },
+        {
+          "text": "is",
+          "start": 1092.61,
+          "end": 1092.77
+        },
+        {
+          "text": "a",
+          "start": 1092.77,
+          "end": 1092.91
+        },
+        {
+          "text": "God;",
+          "start": 1092.91,
+          "end": 1093.25
+        },
+        {
+          "text": "this",
+          "start": 1093.59,
+          "end": 1093.83
+        },
+        {
+          "text": "God",
+          "start": 1093.83,
+          "end": 1094.13
+        },
+        {
+          "text": "rules",
+          "start": 1094.13,
+          "end": 1094.53
+        },
+        {
+          "text": "and",
+          "start": 1094.53,
+          "end": 1094.85
+        },
+        {
+          "text": "governs",
+          "start": 1094.85,
+          "end": 1095.15
+        },
+        {
+          "text": "all",
+          "start": 1095.15,
+          "end": 1095.51
+        },
+        {
+          "text": "things;",
+          "start": 1095.51,
+          "end": 1095.91
+        },
+        {
+          "text": "this",
+          "start": 1096.41,
+          "end": 1096.51
+        },
+        {
+          "text": "God",
+          "start": 1096.51,
+          "end": 1096.81
+        },
+        {
+          "text": "fashioned",
+          "start": 1096.81,
+          "end": 1097.25
+        },
+        {
+          "text": "the",
+          "start": 1097.25,
+          "end": 1097.43
+        },
+        {
+          "text": "world:",
+          "start": 1097.43,
+          "end": 1097.67
+        },
+        {
+          "text": "he",
+          "start": 1098.09,
+          "end": 1098.25
+        },
+        {
+          "text": "upholds",
+          "start": 1098.25,
+          "end": 1098.89
+        },
+        {
+          "text": "and",
+          "start": 1098.89,
+          "end": 1098.97
+        },
+        {
+          "text": "maintains",
+          "start": 1098.97,
+          "end": 1099.37
+        },
+        {
+          "text": "it.",
+          "start": 1099.37,
+          "end": 1099.97
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 95,
+      "line": "Turn ye to Philistia; ask where she is.",
+      "start": 1277.31,
+      "end": 1279.99,
+      "words": [
+        {
+          "text": "Turn",
+          "start": 1277.31,
+          "end": 1277.47
+        },
+        {
+          "text": "ye",
+          "start": 1277.47,
+          "end": 1277.61
+        },
+        {
+          "text": "to",
+          "start": 1277.61,
+          "end": 1277.75
+        },
+        {
+          "text": "Philistia;",
+          "start": 1277.75,
+          "end": 1278.49
+        },
+        {
+          "text": "ask",
+          "start": 1278.49,
+          "end": 1278.75
+        },
+        {
+          "text": "where",
+          "start": 1278.75,
+          "end": 1278.97
+        },
+        {
+          "text": "she",
+          "start": 1278.97,
+          "end": 1279.19
+        },
+        {
+          "text": "is.",
+          "start": 1279.19,
+          "end": 1279.99
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 97,
+      "line": "Where is Edom? Ask Petra and its ruined walls.",
+      "start": 1286.61,
+      "end": 1289.43,
+      "words": [
+        {
+          "text": "Where",
+          "start": 1286.61,
+          "end": 1286.73
+        },
+        {
+          "text": "is",
+          "start": 1286.73,
+          "end": 1286.89
+        },
+        {
+          "text": "Edom?",
+          "start": 1286.89,
+          "end": 1287.23
+        },
+        {
+          "text": "Ask",
+          "start": 1287.57,
+          "end": 1287.81
+        },
+        {
+          "text": "Petra",
+          "start": 1287.81,
+          "end": 1288.19
+        },
+        {
+          "text": "and",
+          "start": 1288.19,
+          "end": 1288.47
+        },
+        {
+          "text": "its",
+          "start": 1288.47,
+          "end": 1288.65
+        },
+        {
+          "text": "ruined",
+          "start": 1288.65,
+          "end": 1288.93
+        },
+        {
+          "text": "walls.",
+          "start": 1288.93,
+          "end": 1289.43
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 100,
+      "line": "Isaiah came in and said, ‘Hezekiah, you must die, your disease is incurable, set your house in order.’",
+      "start": 1339.41,
+      "end": 1345.43,
+      "words": [
+        {
+          "text": "Isaiah",
+          "start": 1339.41,
+          "end": 1339.49
+        },
+        {
+          "text": "came",
+          "start": 1339.49,
+          "end": 1339.85
+        },
+        {
+          "text": "in",
+          "start": 1339.85,
+          "end": 1340.13
+        },
+        {
+          "text": "and",
+          "start": 1340.13,
+          "end": 1340.31
+        },
+        {
+          "text": "said,",
+          "start": 1340.31,
+          "end": 1340.55
+        },
+        {
+          "text": "‘Hezekiah,",
+          "start": 1340.81,
+          "end": 1341.31
+        },
+        {
+          "text": "you",
+          "start": 1341.63,
+          "end": 1341.75
+        },
+        {
+          "text": "must",
+          "start": 1341.75,
+          "end": 1341.93
+        },
+        {
+          "text": "die,",
+          "start": 1341.93,
+          "end": 1342.29
+        },
+        {
+          "text": "your",
+          "start": 1342.69,
+          "end": 1342.79
+        },
+        {
+          "text": "disease",
+          "start": 1342.79,
+          "end": 1343.21
+        },
+        {
+          "text": "is",
+          "start": 1343.21,
+          "end": 1343.49
+        },
+        {
+          "text": "incurable,",
+          "start": 1343.49,
+          "end": 1344.07
+        },
+        {
+          "text": "set",
+          "start": 1344.47,
+          "end": 1344.59
+        },
+        {
+          "text": "your",
+          "start": 1344.59,
+          "end": 1344.71
+        },
+        {
+          "text": "house",
+          "start": 1344.71,
+          "end": 1344.93
+        },
+        {
+          "text": "in",
+          "start": 1344.93,
+          "end": 1345.15
+        },
+        {
+          "text": "order.’",
+          "start": 1345.15,
+          "end": 1345.43
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 101,
+      "line": "“Thou shalt live fifteen years more.”",
+      "start": 1353.27,
+      "end": 1354.85,
+      "words": [
+        {
+          "text": "“Thou",
+          "start": 1353.27,
+          "end": 1353.305
+        },
+        {
+          "text": "shalt",
+          "start": 1353.305,
+          "end": 1353.63
+        },
+        {
+          "text": "live",
+          "start": 1353.63,
+          "end": 1353.91
+        },
+        {
+          "text": "fifteen",
+          "start": 1353.91,
+          "end": 1354.23
+        },
+        {
+          "text": "years",
+          "start": 1354.23,
+          "end": 1354.49
+        },
+        {
+          "text": "more.”",
+          "start": 1354.49,
+          "end": 1354.85
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 110,
+      "line": "Jacob have I loved, and Esau have I hated,",
+      "start": 1470.09,
+      "end": 1472.43,
+      "words": [
+        {
+          "text": "Jacob",
+          "start": 1470.09,
+          "end": 1470.19
+        },
+        {
+          "text": "have",
+          "start": 1470.19,
+          "end": 1470.43
+        },
+        {
+          "text": "I",
+          "start": 1470.43,
+          "end": 1470.63
+        },
+        {
+          "text": "loved,",
+          "start": 1470.63,
+          "end": 1470.99
+        },
+        {
+          "text": "and",
+          "start": 1470.99,
+          "end": 1471.31
+        },
+        {
+          "text": "Esau",
+          "start": 1471.31,
+          "end": 1471.71
+        },
+        {
+          "text": "have",
+          "start": 1471.71,
+          "end": 1471.91
+        },
+        {
+          "text": "I",
+          "start": 1471.91,
+          "end": 1472.09
+        },
+        {
+          "text": "hated,",
+          "start": 1472.09,
+          "end": 1472.43
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 112,
+      "line": "He changed a mess of pottage with his brother Esau, and thus gained the birthright.",
+      "start": 1508.49,
+      "end": 1512.71,
+      "words": [
+        {
+          "text": "He",
+          "start": 1508.49,
+          "end": 1508.57
+        },
+        {
+          "text": "changed",
+          "start": 1508.57,
+          "end": 1508.93
+        },
+        {
+          "text": "a",
+          "start": 1508.93,
+          "end": 1509.09
+        },
+        {
+          "text": "mess",
+          "start": 1509.09,
+          "end": 1509.21
+        },
+        {
+          "text": "of",
+          "start": 1509.21,
+          "end": 1509.43
+        },
+        {
+          "text": "pottage",
+          "start": 1509.43,
+          "end": 1509.73
+        },
+        {
+          "text": "with",
+          "start": 1509.73,
+          "end": 1510.05
+        },
+        {
+          "text": "his",
+          "start": 1510.05,
+          "end": 1510.21
+        },
+        {
+          "text": "brother",
+          "start": 1510.21,
+          "end": 1510.45
+        },
+        {
+          "text": "Esau,",
+          "start": 1510.45,
+          "end": 1510.97
+        },
+        {
+          "text": "and",
+          "start": 1510.97,
+          "end": 1511.39
+        },
+        {
+          "text": "thus",
+          "start": 1511.39,
+          "end": 1511.63
+        },
+        {
+          "text": "gained",
+          "start": 1511.63,
+          "end": 1511.99
+        },
+        {
+          "text": "the",
+          "start": 1511.99,
+          "end": 1512.17
+        },
+        {
+          "text": "birthright.",
+          "start": 1512.17,
+          "end": 1512.71
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 117,
+      "line": "There was a ladder, and he saw the angels of God ascending and descending.",
+      "start": 1572.83,
+      "end": 1576.77,
+      "words": [
+        {
+          "text": "There",
+          "start": 1572.83,
+          "end": 1573.07
+        },
+        {
+          "text": "was",
+          "start": 1573.07,
+          "end": 1573.17
+        },
+        {
+          "text": "a",
+          "start": 1573.17,
+          "end": 1573.37
+        },
+        {
+          "text": "ladder,",
+          "start": 1573.37,
+          "end": 1573.59
+        },
+        {
+          "text": "and",
+          "start": 1573.95,
+          "end": 1574.13
+        },
+        {
+          "text": "he",
+          "start": 1574.13,
+          "end": 1574.25
+        },
+        {
+          "text": "saw",
+          "start": 1574.25,
+          "end": 1574.43
+        },
+        {
+          "text": "the",
+          "start": 1574.43,
+          "end": 1574.63
+        },
+        {
+          "text": "angels",
+          "start": 1574.63,
+          "end": 1575.03
+        },
+        {
+          "text": "of",
+          "start": 1575.03,
+          "end": 1575.31
+        },
+        {
+          "text": "God",
+          "start": 1575.31,
+          "end": 1575.65
+        },
+        {
+          "text": "ascending",
+          "start": 1575.65,
+          "end": 1576.03
+        },
+        {
+          "text": "and",
+          "start": 1576.03,
+          "end": 1576.43
+        },
+        {
+          "text": "descending.",
+          "start": 1576.43,
+          "end": 1576.77
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 119,
+      "line": "at Peniel, when he wrestled with God, and saw him face to face.",
+      "start": 1592.15,
+      "end": 1595.93,
+      "words": [
+        {
+          "text": "at",
+          "start": 1592.15,
+          "end": 1592.37
+        },
+        {
+          "text": "Peniel,",
+          "start": 1592.37,
+          "end": 1592.79
+        },
+        {
+          "text": "when",
+          "start": 1593.03,
+          "end": 1593.19
+        },
+        {
+          "text": "he",
+          "start": 1593.19,
+          "end": 1593.31
+        },
+        {
+          "text": "wrestled",
+          "start": 1593.31,
+          "end": 1593.71
+        },
+        {
+          "text": "with",
+          "start": 1593.71,
+          "end": 1593.89
+        },
+        {
+          "text": "God,",
+          "start": 1593.89,
+          "end": 1594.25
+        },
+        {
+          "text": "and",
+          "start": 1594.25,
+          "end": 1594.71
+        },
+        {
+          "text": "saw",
+          "start": 1594.71,
+          "end": 1594.91
+        },
+        {
+          "text": "him",
+          "start": 1594.91,
+          "end": 1595.15
+        },
+        {
+          "text": "face",
+          "start": 1595.15,
+          "end": 1595.35
+        },
+        {
+          "text": "to",
+          "start": 1595.35,
+          "end": 1595.59
+        },
+        {
+          "text": "face.",
+          "start": 1595.59,
+          "end": 1595.93
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "cue": 124,
+      "line": "that surly old Laban cheated him all the years he was there—cheated him of his wife, cheated him in his wages, cheated him in his flocks,",
+      "start": 1657.13,
+      "end": 1665.51,
+      "words": [
+        {
+          "text": "that",
+          "start": 1657.13,
+          "end": 1657.37
+        },
+        {
+          "text": "surly",
+          "start": 1657.37,
+          "end": 1657.87
+        },
+        {
+          "text": "old",
+          "start": 1657.87,
+          "end": 1658.15
+        },
+        {
+          "text": "Laban",
+          "start": 1658.15,
+          "end": 1658.59
+        },
+        {
+          "text": "cheated",
+          "start": 1658.59,
+          "end": 1658.83
+        },
+        {
+          "text": "him",
+          "start": 1658.83,
+          "end": 1659.11
+        },
+        {
+          "text": "all",
+          "start": 1659.11,
+          "end": 1659.41
+        },
+        {
+          "text": "the",
+          "start": 1659.41,
+          "end": 1659.55
+        },
+        {
+          "text": "years",
+          "start": 1659.55,
+          "end": 1659.79
+        },
+        {
+          "text": "he",
+          "start": 1659.79,
+          "end": 1660.09
+        },
+        {
+          "text": "was",
+          "start": 1660.09,
+          "end": 1660.21
+        },
+        {
+          "text": "there—cheated",
+          "start": 1660.21,
+          "end": 1661.31
+        },
+        {
+          "text": "him",
+          "start": 1661.31,
+          "end": 1661.63
+        },
+        {
+          "text": "of",
+          "start": 1661.63,
+          "end": 1661.75
+        },
+        {
+          "text": "his",
+          "start": 1661.75,
+          "end": 1661.89
+        },
+        {
+          "text": "wife,",
+          "start": 1661.89,
+          "end": 1662.17
+        },
+        {
+          "text": "cheated",
+          "start": 1662.71,
+          "end": 1662.87
+        },
+        {
+          "text": "him",
+          "start": 1662.87,
+          "end": 1663.17
+        },
+        {
+          "text": "in",
+          "start": 1663.17,
+          "end": 1663.29
+        },
+        {
+          "text": "his",
+          "start": 1663.29,
+          "end": 1663.43
+        },
+        {
+          "text": "wages,",
+          "start": 1663.43,
+          "end": 1663.81
+        },
+        {
+          "text": "cheated",
+          "start": 1664.29,
+          "end": 1664.55
+        },
+        {
+          "text": "him",
+          "start": 1664.55,
+          "end": 1664.79
+        },
+        {
+          "text": "in",
+          "start": 1664.79,
+          "end": 1664.91
+        },
+        {
+          "text": "his",
+          "start": 1664.91,
+          "end": 1665.09
+        },
+        {
+          "text": "flocks,",
+          "start": 1665.09,
+          "end": 1665.51
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "cue": 128,
+      "line": "“Joseph is not, and Simeon is not, and ye will take Benjamin away.”",
+      "start": 1711.59,
+      "end": 1715.61,
+      "words": [
+        {
+          "text": "“Joseph",
+          "start": 1711.59,
+          "end": 1711.77
+        },
+        {
+          "text": "is",
+          "start": 1711.77,
+          "end": 1712.01
+        },
+        {
+          "text": "not,",
+          "start": 1712.01,
+          "end": 1712.35
+        },
+        {
+          "text": "and",
+          "start": 1712.35,
+          "end": 1712.79
+        },
+        {
+          "text": "Simeon",
+          "start": 1712.79,
+          "end": 1713.11
+        },
+        {
+          "text": "is",
+          "start": 1713.11,
+          "end": 1713.37
+        },
+        {
+          "text": "not,",
+          "start": 1713.37,
+          "end": 1713.71
+        },
+        {
+          "text": "and",
+          "start": 1713.71,
+          "end": 1714.23
+        },
+        {
+          "text": "ye",
+          "start": 1714.23,
+          "end": 1714.37
+        },
+        {
+          "text": "will",
+          "start": 1714.37,
+          "end": 1714.49
+        },
+        {
+          "text": "take",
+          "start": 1714.49,
+          "end": 1714.73
+        },
+        {
+          "text": "Benjamin",
+          "start": 1714.73,
+          "end": 1715.17
+        },
+        {
+          "text": "away.”",
+          "start": 1715.17,
+          "end": 1715.61
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "cue": 131,
+      "line": "Jesus drunk the dregs.",
+      "start": 1767.95,
+      "end": 1769.43,
+      "words": [
+        {
+          "text": "Jesus",
+          "start": 1767.95,
+          "end": 1768.33
+        },
+        {
+          "text": "drunk",
+          "start": 1768.33,
+          "end": 1768.69
+        },
+        {
+          "text": "the",
+          "start": 1768.69,
+          "end": 1768.93
+        },
+        {
+          "text": "dregs.",
+          "start": 1768.93,
+          "end": 1769.43
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "cue": 137,
+      "line": "Then Jacob was a man of prayer—a man who wrestled, and groaned, and prayed.",
+      "start": 1821.34,
+      "end": 1825.89,
+      "words": [
+        {
+          "text": "Then",
+          "start": 1821.34,
+          "end": 1821.57
+        },
+        {
+          "text": "Jacob",
+          "start": 1821.57,
+          "end": 1821.95
+        },
+        {
+          "text": "was",
+          "start": 1821.95,
+          "end": 1822.25
+        },
+        {
+          "text": "a",
+          "start": 1822.25,
+          "end": 1822.39
+        },
+        {
+          "text": "man",
+          "start": 1822.39,
+          "end": 1822.57
+        },
+        {
+          "text": "of",
+          "start": 1822.57,
+          "end": 1822.75
+        },
+        {
+          "text": "prayer—a",
+          "start": 1822.75,
+          "end": 1823.67
+        },
+        {
+          "text": "man",
+          "start": 1823.67,
+          "end": 1823.87
+        },
+        {
+          "text": "who",
+          "start": 1823.87,
+          "end": 1824.11
+        },
+        {
+          "text": "wrestled,",
+          "start": 1824.11,
+          "end": 1824.61
+        },
+        {
+          "text": "and",
+          "start": 1824.61,
+          "end": 1824.79
+        },
+        {
+          "text": "groaned,",
+          "start": 1824.79,
+          "end": 1825.37
+        },
+        {
+          "text": "and",
+          "start": 1825.37,
+          "end": 1825.57
+        },
+        {
+          "text": "prayed.",
+          "start": 1825.57,
+          "end": 1825.89
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "cue": 147,
+      "line": "I have been pushed alone, dragged as by an awful satanic power to the very edge of some horrid precipice.",
+      "start": 1963.613,
+      "end": 1969.73,
+      "words": [
+        {
+          "text": "I",
+          "start": 1963.613,
+          "end": 1963.77
+        },
+        {
+          "text": "have",
+          "start": 1963.77,
+          "end": 1963.89
+        },
+        {
+          "text": "been",
+          "start": 1963.89,
+          "end": 1964.05
+        },
+        {
+          "text": "pushed",
+          "start": 1964.05,
+          "end": 1964.27
+        },
+        {
+          "text": "alone,",
+          "start": 1964.27,
+          "end": 1964.71
+        },
+        {
+          "text": "dragged",
+          "start": 1965.19,
+          "end": 1965.47
+        },
+        {
+          "text": "as",
+          "start": 1965.47,
+          "end": 1965.77
+        },
+        {
+          "text": "by",
+          "start": 1965.77,
+          "end": 1965.97
+        },
+        {
+          "text": "an",
+          "start": 1965.97,
+          "end": 1966.09
+        },
+        {
+          "text": "awful",
+          "start": 1966.09,
+          "end": 1966.43
+        },
+        {
+          "text": "satanic",
+          "start": 1966.43,
+          "end": 1966.95
+        },
+        {
+          "text": "power",
+          "start": 1966.95,
+          "end": 1967.31
+        },
+        {
+          "text": "to",
+          "start": 1967.31,
+          "end": 1967.59
+        },
+        {
+          "text": "the",
+          "start": 1967.59,
+          "end": 1967.71
+        },
+        {
+          "text": "very",
+          "start": 1967.71,
+          "end": 1967.95
+        },
+        {
+          "text": "edge",
+          "start": 1967.95,
+          "end": 1968.33
+        },
+        {
+          "text": "of",
+          "start": 1968.33,
+          "end": 1968.55
+        },
+        {
+          "text": "some",
+          "start": 1968.55,
+          "end": 1968.73
+        },
+        {
+          "text": "horrid",
+          "start": 1968.73,
+          "end": 1969.11
+        },
+        {
+          "text": "precipice.",
+          "start": 1969.11,
+          "end": 1969.73
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "cue": 149,
+      "line": "Could I have walked right up to the furnace and not fallen down, like Nebuchadnezzar’s strong men, devoured by the very heat?",
+      "start": 1992.65,
+      "end": 1999.83,
+      "words": [
+        {
+          "text": "Could",
+          "start": 1992.65,
+          "end": 1992.73
+        },
+        {
+          "text": "I",
+          "start": 1992.73,
+          "end": 1992.87
+        },
+        {
+          "text": "have",
+          "start": 1992.87,
+          "end": 1993.01
+        },
+        {
+          "text": "walked",
+          "start": 1993.01,
+          "end": 1993.27
+        },
+        {
+          "text": "right",
+          "start": 1993.27,
+          "end": 1993.57
+        },
+        {
+          "text": "up",
+          "start": 1993.57,
+          "end": 1993.73
+        },
+        {
+          "text": "to",
+          "start": 1993.73,
+          "end": 1993.87
+        },
+        {
+          "text": "the",
+          "start": 1993.87,
+          "end": 1993.99
+        },
+        {
+          "text": "furnace",
+          "start": 1993.99,
+          "end": 1994.29
+        },
+        {
+          "text": "and",
+          "start": 1994.61,
+          "end": 1994.77
+        },
+        {
+          "text": "not",
+          "start": 1994.77,
+          "end": 1995.01
+        },
+        {
+          "text": "fallen",
+          "start": 1995.01,
+          "end": 1995.31
+        },
+        {
+          "text": "down,",
+          "start": 1995.31,
+          "end": 1995.77
+        },
+        {
+          "text": "like",
+          "start": 1996.13,
+          "end": 1996.31
+        },
+        {
+          "text": "Nebuchadnezzar’s",
+          "start": 1996.31,
+          "end": 1997.39
+        },
+        {
+          "text": "strong",
+          "start": 1997.39,
+          "end": 1997.63
+        },
+        {
+          "text": "men,",
+          "start": 1997.63,
+          "end": 1997.99
+        },
+        {
+          "text": "devoured",
+          "start": 1998.37,
+          "end": 1998.85
+        },
+        {
+          "text": "by",
+          "start": 1998.85,
+          "end": 1999.13
+        },
+        {
+          "text": "the",
+          "start": 1999.13,
+          "end": 1999.25
+        },
+        {
+          "text": "very",
+          "start": 1999.25,
+          "end": 1999.49
+        },
+        {
+          "text": "heat?",
+          "start": 1999.49,
+          "end": 1999.83
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "cue": 154,
+      "line": "He has the most troublesome family in the whole world—",
+      "start": 2056.89,
+      "end": 2059.47,
+      "words": [
+        {
+          "text": "He",
+          "start": 2056.89,
+          "end": 2056.99
+        },
+        {
+          "text": "has",
+          "start": 2056.99,
+          "end": 2057.13
+        },
+        {
+          "text": "the",
+          "start": 2057.13,
+          "end": 2057.29
+        },
+        {
+          "text": "most",
+          "start": 2057.29,
+          "end": 2057.47
+        },
+        {
+          "text": "troublesome",
+          "start": 2057.47,
+          "end": 2057.93
+        },
+        {
+          "text": "family",
+          "start": 2057.93,
+          "end": 2058.53
+        },
+        {
+          "text": "in",
+          "start": 2058.53,
+          "end": 2058.73
+        },
+        {
+          "text": "the",
+          "start": 2058.73,
+          "end": 2058.83
+        },
+        {
+          "text": "whole",
+          "start": 2058.83,
+          "end": 2059.05
+        },
+        {
+          "text": "world—",
+          "start": 2059.05,
+          "end": 2059.47
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "cue": 164,
+      "line": "there is one heart which never can alter; that heart is God’s—that name Love.",
+      "start": 2194.91,
+      "end": 2199.17,
+      "words": [
+        {
+          "text": "there",
+          "start": 2194.91,
+          "end": 2195.03
+        },
+        {
+          "text": "is",
+          "start": 2195.03,
+          "end": 2195.19
+        },
+        {
+          "text": "one",
+          "start": 2195.19,
+          "end": 2195.45
+        },
+        {
+          "text": "heart",
+          "start": 2195.45,
+          "end": 2195.69
+        },
+        {
+          "text": "which",
+          "start": 2195.69,
+          "end": 2195.91
+        },
+        {
+          "text": "never",
+          "start": 2195.91,
+          "end": 2196.19
+        },
+        {
+          "text": "can",
+          "start": 2196.19,
+          "end": 2196.39
+        },
+        {
+          "text": "alter;",
+          "start": 2196.39,
+          "end": 2196.75
+        },
+        {
+          "text": "that",
+          "start": 2197.15,
+          "end": 2197.27
+        },
+        {
+          "text": "heart",
+          "start": 2197.27,
+          "end": 2197.49
+        },
+        {
+          "text": "is",
+          "start": 2197.49,
+          "end": 2197.73
+        },
+        {
+          "text": "God’s—that",
+          "start": 2197.73,
+          "end": 2198.63
+        },
+        {
+          "text": "name",
+          "start": 2198.63,
+          "end": 2198.85
+        },
+        {
+          "text": "Love.",
+          "start": 2198.85,
+          "end": 2199.17
+        }
+      ]
+    }
+  ]
+}
