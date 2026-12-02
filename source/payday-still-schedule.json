@@ -1,0 +1,4915 @@
+{
+  "duration": 2973.849252,
+  "cuts": [
+    {
+      "key": "naboth",
+      "start": 0,
+      "alt": "naboth"
+    },
+    {
+      "key": "ahab",
+      "start": 27,
+      "alt": "ahab"
+    },
+    {
+      "key": "jezebel",
+      "start": 74.471,
+      "alt": "jezebel"
+    },
+    {
+      "key": "elijah",
+      "start": 113.26,
+      "alt": "elijah"
+    },
+    {
+      "key": "elijah-v2",
+      "start": 144.19,
+      "alt": "elijah"
+    },
+    {
+      "key": "request",
+      "start": 175.12,
+      "alt": "request"
+    },
+    {
+      "key": "request-v2",
+      "start": 203.7,
+      "alt": "request"
+    },
+    {
+      "key": "refusal",
+      "start": 232.28,
+      "alt": "refusal"
+    },
+    {
+      "key": "inheritance",
+      "start": 245.78,
+      "alt": "inheritance"
+    },
+    {
+      "key": "pouting-king",
+      "start": 293.717,
+      "alt": "pouting king"
+    },
+    {
+      "key": "whale",
+      "start": 330.532,
+      "alt": "whale"
+    },
+    {
+      "key": "smoky-lantern",
+      "start": 363.84,
+      "alt": "smoky lantern"
+    },
+    {
+      "key": "jezebel-enters",
+      "start": 413.16,
+      "alt": "jezebel enters"
+    },
+    {
+      "key": "jezebel-enters-v2",
+      "start": 458.16,
+      "alt": "jezebel enters"
+    },
+    {
+      "key": "jezebel-enters-v3",
+      "start": 489.2,
+      "alt": "jezebel enters"
+    },
+    {
+      "key": "taunt",
+      "start": 520.24,
+      "alt": "taunt"
+    },
+    {
+      "key": "turtle",
+      "start": 534.336,
+      "alt": "turtle"
+    },
+    {
+      "key": "turtle-v2",
+      "start": 579.336,
+      "alt": "turtle"
+    },
+    {
+      "key": "turtle-v3",
+      "start": 624.336,
+      "alt": "turtle"
+    },
+    {
+      "key": "turtle-v4",
+      "start": 659.118,
+      "alt": "turtle"
+    },
+    {
+      "key": "godly-women",
+      "start": 693.9,
+      "alt": "godly women"
+    },
+    {
+      "key": "writing-letter",
+      "start": 731.531,
+      "alt": "writing letter"
+    },
+    {
+      "key": "seal-ring",
+      "start": 777.642,
+      "alt": "seal ring"
+    },
+    {
+      "key": "naboth-family",
+      "start": 812.668,
+      "alt": "naboth family"
+    },
+    {
+      "key": "naboth-family-v2",
+      "start": 845.224,
+      "alt": "naboth family"
+    },
+    {
+      "key": "gathering",
+      "start": 877.78,
+      "alt": "gathering"
+    },
+    {
+      "key": "accused-seat",
+      "start": 915.94,
+      "alt": "accused seat"
+    },
+    {
+      "key": "false-witnesses",
+      "start": 947.8,
+      "alt": "false witnesses"
+    },
+    {
+      "key": "false-witnesses-v2",
+      "start": 992.8,
+      "alt": "false witnesses"
+    },
+    {
+      "key": "false-witnesses-v3",
+      "start": 1031.349,
+      "alt": "false witnesses"
+    },
+    {
+      "key": "widow",
+      "start": 1069.898,
+      "alt": "widow"
+    },
+    {
+      "key": "take-possession",
+      "start": 1101.38,
+      "alt": "take possession"
+    },
+    {
+      "key": "take-possession-v2",
+      "start": 1139.6,
+      "alt": "take possession"
+    },
+    {
+      "key": "chariot",
+      "start": 1177.82,
+      "alt": "chariot"
+    },
+    {
+      "key": "chariot-v2",
+      "start": 1209.054,
+      "alt": "chariot"
+    },
+    {
+      "key": "ivory-palace",
+      "start": 1240.289,
+      "alt": "ivory palace"
+    },
+    {
+      "key": "where-god",
+      "start": 1283.816,
+      "alt": "where god"
+    },
+    {
+      "key": "wilderness-night",
+      "start": 1313.92,
+      "alt": "wilderness night"
+    },
+    {
+      "key": "elijah-sent",
+      "start": 1330.78,
+      "alt": "elijah sent"
+    },
+    {
+      "key": "elijah-sent-v2",
+      "start": 1362.84,
+      "alt": "elijah sent"
+    },
+    {
+      "key": "vineyard-sun",
+      "start": 1394.9,
+      "alt": "vineyard sun"
+    },
+    {
+      "key": "shadow",
+      "start": 1429.057,
+      "alt": "shadow"
+    },
+    {
+      "key": "face-to-face",
+      "start": 1449.38,
+      "alt": "face to face"
+    },
+    {
+      "key": "judgment-spoken",
+      "start": 1479.16,
+      "alt": "judgment spoken"
+    },
+    {
+      "key": "constitution",
+      "start": 1526.14,
+      "alt": "constitution"
+    },
+    {
+      "key": "constitution-v2",
+      "start": 1570.52,
+      "alt": "constitution"
+    },
+    {
+      "key": "drink",
+      "start": 1614.9,
+      "alt": "drink"
+    },
+    {
+      "key": "sow-reap",
+      "start": 1659.52,
+      "alt": "sow reap"
+    },
+    {
+      "key": "charity-hospital",
+      "start": 1694.708,
+      "alt": "charity hospital"
+    },
+    {
+      "key": "charity-ward",
+      "start": 1731.382,
+      "alt": "charity ward"
+    },
+    {
+      "key": "charity-ward-v2",
+      "start": 1759.843,
+      "alt": "charity ward"
+    },
+    {
+      "key": "counterfeit",
+      "start": 1788.304,
+      "alt": "counterfeit"
+    },
+    {
+      "key": "reaching-hand",
+      "start": 1830.66,
+      "alt": "reaching hand"
+    },
+    {
+      "key": "reaching-hand-v2",
+      "start": 1875.66,
+      "alt": "reaching hand"
+    },
+    {
+      "key": "reaching-hand-v3",
+      "start": 1920.66,
+      "alt": "reaching hand"
+    },
+    {
+      "key": "reaching-hand-v4",
+      "start": 1945.78,
+      "alt": "reaching hand"
+    },
+    {
+      "key": "river",
+      "start": 1970.9,
+      "alt": "river"
+    },
+    {
+      "key": "broken-egg",
+      "start": 2009.06,
+      "alt": "broken egg"
+    },
+    {
+      "key": "broken-egg-v2",
+      "start": 2054.06,
+      "alt": "broken egg"
+    },
+    {
+      "key": "broken-egg-v3",
+      "start": 2096.506,
+      "alt": "broken egg"
+    },
+    {
+      "key": "prison-corridor",
+      "start": 2138.953,
+      "alt": "prison corridor"
+    },
+    {
+      "key": "prison-corridor-v2",
+      "start": 2183.953,
+      "alt": "prison corridor"
+    },
+    {
+      "key": "prison-corridor-v3",
+      "start": 2228.953,
+      "alt": "prison corridor"
+    },
+    {
+      "key": "prison-corridor-v4",
+      "start": 2264.738,
+      "alt": "prison corridor"
+    },
+    {
+      "key": "two-kings",
+      "start": 2300.522,
+      "alt": "two kings"
+    },
+    {
+      "key": "two-kings-v2",
+      "start": 2327.704,
+      "alt": "two kings"
+    },
+    {
+      "key": "disguise",
+      "start": 2354.887,
+      "alt": "disguise"
+    },
+    {
+      "key": "battle",
+      "start": 2370.7,
+      "alt": "battle"
+    },
+    {
+      "key": "battle-v2",
+      "start": 2415.7,
+      "alt": "battle"
+    },
+    {
+      "key": "battle-v3",
+      "start": 2448.23,
+      "alt": "battle"
+    },
+    {
+      "key": "horn-of-oil",
+      "start": 2480.76,
+      "alt": "horn of oil"
+    },
+    {
+      "key": "horn-of-oil-v2",
+      "start": 2506.14,
+      "alt": "horn of oil"
+    },
+    {
+      "key": "jehu-anointed",
+      "start": 2531.52,
+      "alt": "jehu anointed"
+    },
+    {
+      "key": "jehu-rides",
+      "start": 2573.072,
+      "alt": "jehu rides"
+    },
+    {
+      "key": "watchman",
+      "start": 2593.14,
+      "alt": "watchman"
+    },
+    {
+      "key": "watchman-v2",
+      "start": 2638.14,
+      "alt": "watchman"
+    },
+    {
+      "key": "watchman-v3",
+      "start": 2683.14,
+      "alt": "watchman"
+    },
+    {
+      "key": "watchman-v4",
+      "start": 2717.45,
+      "alt": "watchman"
+    },
+    {
+      "key": "painted-face",
+      "start": 2751.76,
+      "alt": "painted face"
+    },
+    {
+      "key": "who-on-my-side",
+      "start": 2769.52,
+      "alt": "who on my side"
+    },
+    {
+      "key": "who-on-my-side-v2",
+      "start": 2814.52,
+      "alt": "who on my side"
+    },
+    {
+      "key": "who-on-my-side-v3",
+      "start": 2859.52,
+      "alt": "who on my side"
+    },
+    {
+      "key": "word-done",
+      "start": 2908.592,
+      "alt": "word done"
+    },
+    {
+      "key": "word-done-v2",
+      "start": 2934.746,
+      "alt": "word done"
+    },
+    {
+      "key": "cross",
+      "start": 2960.9,
+      "alt": "cross"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 3,
+      "line": "I introduce to you Naboth. Naboth was a citizen of the little town of Jezreel. He was a good man.",
+      "start": 5.22,
+      "end": 11.38,
+      "words": [
+        {
+          "text": "I",
+          "start": 5.22,
+          "end": 5.255
+        },
+        {
+          "text": "introduce",
+          "start": 5.255,
+          "end": 5.64
+        },
+        {
+          "text": "to",
+          "start": 5.64,
+          "end": 5.96
+        },
+        {
+          "text": "you",
+          "start": 5.96,
+          "end": 6.1
+        },
+        {
+          "text": "Naboth.",
+          "start": 6.1,
+          "end": 6.54
+        },
+        {
+          "text": "Naboth",
+          "start": 7.26,
+          "end": 7.66
+        },
+        {
+          "text": "was",
+          "start": 7.66,
+          "end": 7.82
+        },
+        {
+          "text": "a",
+          "start": 7.82,
+          "end": 8
+        },
+        {
+          "text": "citizen",
+          "start": 8,
+          "end": 8.26
+        },
+        {
+          "text": "of",
+          "start": 8.26,
+          "end": 8.62
+        },
+        {
+          "text": "the",
+          "start": 8.62,
+          "end": 8.76
+        },
+        {
+          "text": "little",
+          "start": 8.76,
+          "end": 8.94
+        },
+        {
+          "text": "town",
+          "start": 8.94,
+          "end": 9.28
+        },
+        {
+          "text": "of",
+          "start": 9.28,
+          "end": 9.5
+        },
+        {
+          "text": "Jezreel.",
+          "start": 9.5,
+          "end": 10.1
+        },
+        {
+          "text": "He",
+          "start": 10.58,
+          "end": 10.66
+        },
+        {
+          "text": "was",
+          "start": 10.66,
+          "end": 10.76
+        },
+        {
+          "text": "a",
+          "start": 10.76,
+          "end": 10.9
+        },
+        {
+          "text": "good",
+          "start": 10.9,
+          "end": 11.06
+        },
+        {
+          "text": "man.",
+          "start": 11.06,
+          "end": 11.38
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 4,
+      "line": "I introduce to you Ahab, the vile human toad who squatted on the throne of a nation.",
+      "start": 27.5,
+      "end": 33.32,
+      "words": [
+        {
+          "text": "I",
+          "start": 27.5,
+          "end": 28.34
+        },
+        {
+          "text": "introduce",
+          "start": 28.34,
+          "end": 28.74
+        },
+        {
+          "text": "to",
+          "start": 28.74,
+          "end": 29.04
+        },
+        {
+          "text": "you",
+          "start": 29.04,
+          "end": 29.18
+        },
+        {
+          "text": "Ahab,",
+          "start": 29.18,
+          "end": 29.6
+        },
+        {
+          "text": "the",
+          "start": 29.6,
+          "end": 30.18
+        },
+        {
+          "text": "vile",
+          "start": 30.18,
+          "end": 30.48
+        },
+        {
+          "text": "human",
+          "start": 30.48,
+          "end": 30.9
+        },
+        {
+          "text": "toad",
+          "start": 30.9,
+          "end": 31.4
+        },
+        {
+          "text": "who",
+          "start": 31.4,
+          "end": 31.6
+        },
+        {
+          "text": "squatted",
+          "start": 31.6,
+          "end": 32.04
+        },
+        {
+          "text": "on",
+          "start": 32.04,
+          "end": 32.28
+        },
+        {
+          "text": "the",
+          "start": 32.28,
+          "end": 32.42
+        },
+        {
+          "text": "throne",
+          "start": 32.42,
+          "end": 32.66
+        },
+        {
+          "text": "of",
+          "start": 32.66,
+          "end": 32.88
+        },
+        {
+          "text": "a",
+          "start": 32.88,
+          "end": 32.98
+        },
+        {
+          "text": "nation.",
+          "start": 32.98,
+          "end": 33.32
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 8,
+      "line": "I introduce to you Jezebel, the daughter of Ethbaal, king of Tyre, the wife of Ahab, king of Israel.",
+      "start": 74.56,
+      "end": 81.06,
+      "words": [
+        {
+          "text": "I",
+          "start": 74.56,
+          "end": 74.72
+        },
+        {
+          "text": "introduce",
+          "start": 74.72,
+          "end": 75.1
+        },
+        {
+          "text": "to",
+          "start": 75.1,
+          "end": 75.38
+        },
+        {
+          "text": "you",
+          "start": 75.38,
+          "end": 75.58
+        },
+        {
+          "text": "Jezebel,",
+          "start": 75.58,
+          "end": 76.08
+        },
+        {
+          "text": "the",
+          "start": 76.4,
+          "end": 76.52
+        },
+        {
+          "text": "daughter",
+          "start": 76.52,
+          "end": 76.74
+        },
+        {
+          "text": "of",
+          "start": 76.74,
+          "end": 76.98
+        },
+        {
+          "text": "Ethbaal,",
+          "start": 76.98,
+          "end": 77.86
+        },
+        {
+          "text": "king",
+          "start": 77.86,
+          "end": 77.96
+        },
+        {
+          "text": "of",
+          "start": 77.96,
+          "end": 78.16
+        },
+        {
+          "text": "Tyre,",
+          "start": 78.16,
+          "end": 78.62
+        },
+        {
+          "text": "the",
+          "start": 78.94,
+          "end": 79.04
+        },
+        {
+          "text": "wife",
+          "start": 79.04,
+          "end": 79.28
+        },
+        {
+          "text": "of",
+          "start": 79.28,
+          "end": 79.48
+        },
+        {
+          "text": "Ahab,",
+          "start": 79.48,
+          "end": 79.88
+        },
+        {
+          "text": "king",
+          "start": 80.28,
+          "end": 80.4
+        },
+        {
+          "text": "of",
+          "start": 80.4,
+          "end": 80.64
+        },
+        {
+          "text": "Israel.",
+          "start": 80.64,
+          "end": 81.06
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 12,
+      "line": "I introduce to you Elijah, God's preacher. He wore rough clothes, but he had underneath these clothes a righteous and courageous heart.",
+      "start": 113.42,
+      "end": 121.38,
+      "words": [
+        {
+          "text": "I",
+          "start": 113.42,
+          "end": 113.48
+        },
+        {
+          "text": "introduce",
+          "start": 113.48,
+          "end": 113.86
+        },
+        {
+          "text": "to",
+          "start": 113.86,
+          "end": 114.16
+        },
+        {
+          "text": "you",
+          "start": 114.16,
+          "end": 114.34
+        },
+        {
+          "text": "Elijah,",
+          "start": 114.34,
+          "end": 114.72
+        },
+        {
+          "text": "God's",
+          "start": 115.28,
+          "end": 115.58
+        },
+        {
+          "text": "preacher.",
+          "start": 115.58,
+          "end": 115.82
+        },
+        {
+          "text": "He",
+          "start": 116.56,
+          "end": 116.7
+        },
+        {
+          "text": "wore",
+          "start": 116.7,
+          "end": 116.92
+        },
+        {
+          "text": "rough",
+          "start": 116.92,
+          "end": 117.2
+        },
+        {
+          "text": "clothes,",
+          "start": 117.2,
+          "end": 117.68
+        },
+        {
+          "text": "but",
+          "start": 118,
+          "end": 118.18
+        },
+        {
+          "text": "he",
+          "start": 118.18,
+          "end": 118.28
+        },
+        {
+          "text": "had",
+          "start": 118.28,
+          "end": 118.42
+        },
+        {
+          "text": "underneath",
+          "start": 118.42,
+          "end": 118.82
+        },
+        {
+          "text": "these",
+          "start": 118.82,
+          "end": 119.18
+        },
+        {
+          "text": "clothes",
+          "start": 119.18,
+          "end": 119.52
+        },
+        {
+          "text": "a",
+          "start": 119.52,
+          "end": 119.74
+        },
+        {
+          "text": "righteous",
+          "start": 119.74,
+          "end": 120.14
+        },
+        {
+          "text": "and",
+          "start": 120.14,
+          "end": 120.52
+        },
+        {
+          "text": "courageous",
+          "start": 120.52,
+          "end": 121
+        },
+        {
+          "text": "heart.",
+          "start": 121,
+          "end": 121.38
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 16,
+      "line": "let me have thy vineyard for a garden of herbs, because it is close to my palace,",
+      "start": 175.62,
+      "end": 179.42,
+      "words": [
+        {
+          "text": "let",
+          "start": 175.62,
+          "end": 175.655
+        },
+        {
+          "text": "me",
+          "start": 175.655,
+          "end": 175.78
+        },
+        {
+          "text": "have",
+          "start": 175.78,
+          "end": 175.98
+        },
+        {
+          "text": "thy",
+          "start": 175.98,
+          "end": 176.16
+        },
+        {
+          "text": "vineyard",
+          "start": 176.16,
+          "end": 176.6
+        },
+        {
+          "text": "for",
+          "start": 176.6,
+          "end": 176.78
+        },
+        {
+          "text": "a",
+          "start": 176.78,
+          "end": 176.92
+        },
+        {
+          "text": "garden",
+          "start": 176.92,
+          "end": 177.2
+        },
+        {
+          "text": "of",
+          "start": 177.2,
+          "end": 177.4
+        },
+        {
+          "text": "herbs,",
+          "start": 177.4,
+          "end": 177.8
+        },
+        {
+          "text": "because",
+          "start": 178,
+          "end": 178.2
+        },
+        {
+          "text": "it",
+          "start": 178.2,
+          "end": 178.32
+        },
+        {
+          "text": "is",
+          "start": 178.32,
+          "end": 178.48
+        },
+        {
+          "text": "close",
+          "start": 178.48,
+          "end": 178.68
+        },
+        {
+          "text": "to",
+          "start": 178.68,
+          "end": 178.88
+        },
+        {
+          "text": "my",
+          "start": 178.88,
+          "end": 179.04
+        },
+        {
+          "text": "palace,",
+          "start": 179.04,
+          "end": 179.42
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 20,
+      "line": "Naboth said, God forbid it me that I should let thee have my vineyard.",
+      "start": 232.78,
+      "end": 236.52,
+      "words": [
+        {
+          "text": "Naboth",
+          "start": 232.78,
+          "end": 232.98
+        },
+        {
+          "text": "said,",
+          "start": 232.98,
+          "end": 233.36
+        },
+        {
+          "text": "God",
+          "start": 233.92,
+          "end": 234.1
+        },
+        {
+          "text": "forbid",
+          "start": 234.1,
+          "end": 234.46
+        },
+        {
+          "text": "it",
+          "start": 234.46,
+          "end": 234.66
+        },
+        {
+          "text": "me",
+          "start": 234.66,
+          "end": 234.8
+        },
+        {
+          "text": "that",
+          "start": 234.8,
+          "end": 234.98
+        },
+        {
+          "text": "I",
+          "start": 234.98,
+          "end": 235.12
+        },
+        {
+          "text": "should",
+          "start": 235.12,
+          "end": 235.28
+        },
+        {
+          "text": "let",
+          "start": 235.28,
+          "end": 235.52
+        },
+        {
+          "text": "thee",
+          "start": 235.52,
+          "end": 235.64
+        },
+        {
+          "text": "have",
+          "start": 235.64,
+          "end": 235.84
+        },
+        {
+          "text": "my",
+          "start": 235.84,
+          "end": 236.1
+        },
+        {
+          "text": "vineyard.",
+          "start": 236.1,
+          "end": 236.52
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 21,
+      "line": "His father, sleeping now in some obscure grave, had loved that vineyard and worked it.",
+      "start": 246.28,
+      "end": 251.38,
+      "words": [
+        {
+          "text": "His",
+          "start": 246.28,
+          "end": 246.38
+        },
+        {
+          "text": "father,",
+          "start": 246.38,
+          "end": 246.76
+        },
+        {
+          "text": "sleeping",
+          "start": 247.16,
+          "end": 247.5
+        },
+        {
+          "text": "now",
+          "start": 247.5,
+          "end": 247.86
+        },
+        {
+          "text": "in",
+          "start": 247.86,
+          "end": 248.08
+        },
+        {
+          "text": "some",
+          "start": 248.08,
+          "end": 248.26
+        },
+        {
+          "text": "obscure",
+          "start": 248.26,
+          "end": 248.68
+        },
+        {
+          "text": "grave,",
+          "start": 248.68,
+          "end": 249.12
+        },
+        {
+          "text": "had",
+          "start": 249.52,
+          "end": 249.7
+        },
+        {
+          "text": "loved",
+          "start": 249.7,
+          "end": 250
+        },
+        {
+          "text": "that",
+          "start": 250,
+          "end": 250.28
+        },
+        {
+          "text": "vineyard",
+          "start": 250.28,
+          "end": 250.68
+        },
+        {
+          "text": "and",
+          "start": 250.68,
+          "end": 250.88
+        },
+        {
+          "text": "worked",
+          "start": 250.88,
+          "end": 251.1
+        },
+        {
+          "text": "it.",
+          "start": 251.1,
+          "end": 251.38
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 26,
+      "line": "There angry, he went to his house in the daytime and went to bed and turned his face to the wall and would not eat.",
+      "start": 293.76,
+      "end": 299.58,
+      "words": [
+        {
+          "text": "There",
+          "start": 293.76,
+          "end": 293.9
+        },
+        {
+          "text": "angry,",
+          "start": 293.9,
+          "end": 294.24
+        },
+        {
+          "text": "he",
+          "start": 294.58,
+          "end": 294.68
+        },
+        {
+          "text": "went",
+          "start": 294.68,
+          "end": 294.86
+        },
+        {
+          "text": "to",
+          "start": 294.86,
+          "end": 295
+        },
+        {
+          "text": "his",
+          "start": 295,
+          "end": 295.12
+        },
+        {
+          "text": "house",
+          "start": 295.12,
+          "end": 295.32
+        },
+        {
+          "text": "in",
+          "start": 295.32,
+          "end": 295.48
+        },
+        {
+          "text": "the",
+          "start": 295.48,
+          "end": 295.6
+        },
+        {
+          "text": "daytime",
+          "start": 295.6,
+          "end": 295.98
+        },
+        {
+          "text": "and",
+          "start": 295.98,
+          "end": 296.44
+        },
+        {
+          "text": "went",
+          "start": 296.44,
+          "end": 296.62
+        },
+        {
+          "text": "to",
+          "start": 296.62,
+          "end": 296.8
+        },
+        {
+          "text": "bed",
+          "start": 296.8,
+          "end": 297.04
+        },
+        {
+          "text": "and",
+          "start": 297.04,
+          "end": 297.44
+        },
+        {
+          "text": "turned",
+          "start": 297.44,
+          "end": 297.66
+        },
+        {
+          "text": "his",
+          "start": 297.66,
+          "end": 297.84
+        },
+        {
+          "text": "face",
+          "start": 297.84,
+          "end": 298.06
+        },
+        {
+          "text": "to",
+          "start": 298.06,
+          "end": 298.24
+        },
+        {
+          "text": "the",
+          "start": 298.24,
+          "end": 298.38
+        },
+        {
+          "text": "wall",
+          "start": 298.38,
+          "end": 298.66
+        },
+        {
+          "text": "and",
+          "start": 298.66,
+          "end": 298.94
+        },
+        {
+          "text": "would",
+          "start": 298.94,
+          "end": 299.06
+        },
+        {
+          "text": "not",
+          "start": 299.06,
+          "end": 299.28
+        },
+        {
+          "text": "eat.",
+          "start": 299.28,
+          "end": 299.58
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 29,
+      "line": "Yes, look at this old whale, wallowing and spouting because he is denied minnow food.",
+      "start": 330.62,
+      "end": 335.44,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 330.62,
+          "end": 330.84
+        },
+        {
+          "text": "look",
+          "start": 331.2,
+          "end": 331.32
+        },
+        {
+          "text": "at",
+          "start": 331.32,
+          "end": 331.44
+        },
+        {
+          "text": "this",
+          "start": 331.44,
+          "end": 331.56
+        },
+        {
+          "text": "old",
+          "start": 331.56,
+          "end": 331.78
+        },
+        {
+          "text": "whale,",
+          "start": 331.78,
+          "end": 332.08
+        },
+        {
+          "text": "wallowing",
+          "start": 332.64,
+          "end": 333.02
+        },
+        {
+          "text": "and",
+          "start": 333.02,
+          "end": 333.24
+        },
+        {
+          "text": "spouting",
+          "start": 333.24,
+          "end": 333.68
+        },
+        {
+          "text": "because",
+          "start": 333.68,
+          "end": 334.08
+        },
+        {
+          "text": "he",
+          "start": 334.08,
+          "end": 334.24
+        },
+        {
+          "text": "is",
+          "start": 334.24,
+          "end": 334.36
+        },
+        {
+          "text": "denied",
+          "start": 334.36,
+          "end": 334.72
+        },
+        {
+          "text": "minnow",
+          "start": 334.72,
+          "end": 335.12
+        },
+        {
+          "text": "food.",
+          "start": 335.12,
+          "end": 335.44
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 31,
+      "line": "think of the men and women today who have incandescent light powers making no more light for Christ than a smoky lantern on a stormy night.",
+      "start": 364.34,
+      "end": 372.02,
+      "words": [
+        {
+          "text": "think",
+          "start": 364.34,
+          "end": 364.42
+        },
+        {
+          "text": "of",
+          "start": 364.42,
+          "end": 364.58
+        },
+        {
+          "text": "the",
+          "start": 364.58,
+          "end": 364.72
+        },
+        {
+          "text": "men",
+          "start": 364.72,
+          "end": 364.94
+        },
+        {
+          "text": "and",
+          "start": 364.94,
+          "end": 365.16
+        },
+        {
+          "text": "women",
+          "start": 365.16,
+          "end": 365.36
+        },
+        {
+          "text": "today",
+          "start": 365.36,
+          "end": 365.76
+        },
+        {
+          "text": "who",
+          "start": 365.76,
+          "end": 366
+        },
+        {
+          "text": "have",
+          "start": 366,
+          "end": 366.18
+        },
+        {
+          "text": "incandescent",
+          "start": 366.18,
+          "end": 366.86
+        },
+        {
+          "text": "light",
+          "start": 366.86,
+          "end": 367.16
+        },
+        {
+          "text": "powers",
+          "start": 367.16,
+          "end": 367.64
+        },
+        {
+          "text": "making",
+          "start": 367.64,
+          "end": 368.16
+        },
+        {
+          "text": "no",
+          "start": 368.16,
+          "end": 368.52
+        },
+        {
+          "text": "more",
+          "start": 368.52,
+          "end": 368.76
+        },
+        {
+          "text": "light",
+          "start": 368.76,
+          "end": 369.02
+        },
+        {
+          "text": "for",
+          "start": 369.02,
+          "end": 369.28
+        },
+        {
+          "text": "Christ",
+          "start": 369.28,
+          "end": 369.62
+        },
+        {
+          "text": "than",
+          "start": 369.62,
+          "end": 370.18
+        },
+        {
+          "text": "a",
+          "start": 370.18,
+          "end": 370.32
+        },
+        {
+          "text": "smoky",
+          "start": 370.32,
+          "end": 370.68
+        },
+        {
+          "text": "lantern",
+          "start": 370.68,
+          "end": 371.04
+        },
+        {
+          "text": "on",
+          "start": 371.04,
+          "end": 371.3
+        },
+        {
+          "text": "a",
+          "start": 371.3,
+          "end": 371.46
+        },
+        {
+          "text": "stormy",
+          "start": 371.46,
+          "end": 371.8
+        },
+        {
+          "text": "night.",
+          "start": 371.8,
+          "end": 372.02
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 35,
+      "line": "trippingly, like a gay dancer, she went running into the king's room,",
+      "start": 413.66,
+      "end": 417.2,
+      "words": [
+        {
+          "text": "trippingly,",
+          "start": 413.66,
+          "end": 414.14
+        },
+        {
+          "text": "like",
+          "start": 414.36,
+          "end": 414.44
+        },
+        {
+          "text": "a",
+          "start": 414.44,
+          "end": 414.62
+        },
+        {
+          "text": "gay",
+          "start": 414.62,
+          "end": 414.82
+        },
+        {
+          "text": "dancer,",
+          "start": 414.82,
+          "end": 415.26
+        },
+        {
+          "text": "she",
+          "start": 415.64,
+          "end": 415.84
+        },
+        {
+          "text": "went",
+          "start": 415.84,
+          "end": 416
+        },
+        {
+          "text": "running",
+          "start": 416,
+          "end": 416.28
+        },
+        {
+          "text": "into",
+          "start": 416.28,
+          "end": 416.52
+        },
+        {
+          "text": "the",
+          "start": 416.52,
+          "end": 416.66
+        },
+        {
+          "text": "king's",
+          "start": 416.66,
+          "end": 417
+        },
+        {
+          "text": "room,",
+          "start": 417,
+          "end": 417.2
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 43,
+      "line": "Aren't you the king? Can you not command and have it done?",
+      "start": 520.74,
+      "end": 523.36,
+      "words": [
+        {
+          "text": "Aren't",
+          "start": 520.74,
+          "end": 520.82
+        },
+        {
+          "text": "you",
+          "start": 520.82,
+          "end": 520.92
+        },
+        {
+          "text": "the",
+          "start": 520.92,
+          "end": 521.06
+        },
+        {
+          "text": "king?",
+          "start": 521.06,
+          "end": 521.26
+        },
+        {
+          "text": "Can",
+          "start": 521.86,
+          "end": 521.96
+        },
+        {
+          "text": "you",
+          "start": 521.96,
+          "end": 522.08
+        },
+        {
+          "text": "not",
+          "start": 522.08,
+          "end": 522.24
+        },
+        {
+          "text": "command",
+          "start": 522.24,
+          "end": 522.62
+        },
+        {
+          "text": "and",
+          "start": 522.62,
+          "end": 522.88
+        },
+        {
+          "text": "have",
+          "start": 522.88,
+          "end": 523.06
+        },
+        {
+          "text": "it",
+          "start": 523.06,
+          "end": 523.18
+        },
+        {
+          "text": "done?",
+          "start": 523.18,
+          "end": 523.36
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 45,
+      "line": "For like an old turtle that's been asleep in the cold winter's mud and the warm sunshine warms the mud, he began slowly to crawl out of the slime of his thoughts.",
+      "start": 534.336,
+      "end": 543.18,
+      "words": [
+        {
+          "text": "For",
+          "start": 534.336,
+          "end": 534.5
+        },
+        {
+          "text": "like",
+          "start": 534.5,
+          "end": 534.68
+        },
+        {
+          "text": "an",
+          "start": 534.68,
+          "end": 534.78
+        },
+        {
+          "text": "old",
+          "start": 534.78,
+          "end": 535.04
+        },
+        {
+          "text": "turtle",
+          "start": 535.04,
+          "end": 535.4
+        },
+        {
+          "text": "that's",
+          "start": 535.4,
+          "end": 535.76
+        },
+        {
+          "text": "been",
+          "start": 535.76,
+          "end": 535.9
+        },
+        {
+          "text": "asleep",
+          "start": 535.9,
+          "end": 536.32
+        },
+        {
+          "text": "in",
+          "start": 536.32,
+          "end": 536.56
+        },
+        {
+          "text": "the",
+          "start": 536.56,
+          "end": 536.7
+        },
+        {
+          "text": "cold",
+          "start": 536.7,
+          "end": 537.02
+        },
+        {
+          "text": "winter's",
+          "start": 537.02,
+          "end": 537.5
+        },
+        {
+          "text": "mud",
+          "start": 537.5,
+          "end": 537.74
+        },
+        {
+          "text": "and",
+          "start": 537.74,
+          "end": 538.14
+        },
+        {
+          "text": "the",
+          "start": 538.14,
+          "end": 538.26
+        },
+        {
+          "text": "warm",
+          "start": 538.26,
+          "end": 538.54
+        },
+        {
+          "text": "sunshine",
+          "start": 538.54,
+          "end": 539.1
+        },
+        {
+          "text": "warms",
+          "start": 539.1,
+          "end": 539.54
+        },
+        {
+          "text": "the",
+          "start": 539.54,
+          "end": 539.7
+        },
+        {
+          "text": "mud,",
+          "start": 539.7,
+          "end": 539.94
+        },
+        {
+          "text": "he",
+          "start": 540.4,
+          "end": 540.56
+        },
+        {
+          "text": "began",
+          "start": 540.56,
+          "end": 540.84
+        },
+        {
+          "text": "slowly",
+          "start": 540.84,
+          "end": 541.28
+        },
+        {
+          "text": "to",
+          "start": 541.28,
+          "end": 541.62
+        },
+        {
+          "text": "crawl",
+          "start": 541.62,
+          "end": 541.86
+        },
+        {
+          "text": "out",
+          "start": 541.86,
+          "end": 542.1
+        },
+        {
+          "text": "of",
+          "start": 542.1,
+          "end": 542.22
+        },
+        {
+          "text": "the",
+          "start": 542.22,
+          "end": 542.3
+        },
+        {
+          "text": "slime",
+          "start": 542.3,
+          "end": 542.56
+        },
+        {
+          "text": "of",
+          "start": 542.56,
+          "end": 542.74
+        },
+        {
+          "text": "his",
+          "start": 542.74,
+          "end": 542.86
+        },
+        {
+          "text": "thoughts.",
+          "start": 542.86,
+          "end": 543.18
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 57,
+      "line": "some of the most beautiful and spiritually fragrant flowers that blossom in God's kingdom gardens,",
+      "start": 694.4,
+      "end": 699.96,
+      "words": [
+        {
+          "text": "some",
+          "start": 694.4,
+          "end": 694.62
+        },
+        {
+          "text": "of",
+          "start": 694.62,
+          "end": 694.74
+        },
+        {
+          "text": "the",
+          "start": 694.74,
+          "end": 694.8
+        },
+        {
+          "text": "most",
+          "start": 694.8,
+          "end": 695.02
+        },
+        {
+          "text": "beautiful",
+          "start": 695.02,
+          "end": 695.5
+        },
+        {
+          "text": "and",
+          "start": 695.5,
+          "end": 695.92
+        },
+        {
+          "text": "spiritually",
+          "start": 695.92,
+          "end": 696.48
+        },
+        {
+          "text": "fragrant",
+          "start": 696.48,
+          "end": 697.14
+        },
+        {
+          "text": "flowers",
+          "start": 697.14,
+          "end": 697.52
+        },
+        {
+          "text": "that",
+          "start": 697.52,
+          "end": 698.22
+        },
+        {
+          "text": "blossom",
+          "start": 698.22,
+          "end": 698.66
+        },
+        {
+          "text": "in",
+          "start": 698.66,
+          "end": 698.94
+        },
+        {
+          "text": "God's",
+          "start": 698.94,
+          "end": 699.36
+        },
+        {
+          "text": "kingdom",
+          "start": 699.36,
+          "end": 699.52
+        },
+        {
+          "text": "gardens,",
+          "start": 699.52,
+          "end": 699.96
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 60,
+      "line": "Jezebel got the piece of paper and a pen and wrote this letter.",
+      "start": 731.74,
+      "end": 734.96,
+      "words": [
+        {
+          "text": "Jezebel",
+          "start": 731.74,
+          "end": 732.1
+        },
+        {
+          "text": "got",
+          "start": 732.1,
+          "end": 732.26
+        },
+        {
+          "text": "the",
+          "start": 732.26,
+          "end": 732.44
+        },
+        {
+          "text": "piece",
+          "start": 732.44,
+          "end": 732.6
+        },
+        {
+          "text": "of",
+          "start": 732.6,
+          "end": 732.78
+        },
+        {
+          "text": "paper",
+          "start": 732.78,
+          "end": 733.12
+        },
+        {
+          "text": "and",
+          "start": 733.12,
+          "end": 733.4
+        },
+        {
+          "text": "a",
+          "start": 733.4,
+          "end": 733.52
+        },
+        {
+          "text": "pen",
+          "start": 733.52,
+          "end": 733.78
+        },
+        {
+          "text": "and",
+          "start": 733.78,
+          "end": 734.16
+        },
+        {
+          "text": "wrote",
+          "start": 734.16,
+          "end": 734.34
+        },
+        {
+          "text": "this",
+          "start": 734.34,
+          "end": 734.62
+        },
+        {
+          "text": "letter.",
+          "start": 734.62,
+          "end": 734.96
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 64,
+      "line": "She melted some wax at the mouth of a hot candle",
+      "start": 777.642,
+      "end": 780.26,
+      "words": [
+        {
+          "text": "She",
+          "start": 777.642,
+          "end": 777.84
+        },
+        {
+          "text": "melted",
+          "start": 777.84,
+          "end": 778.12
+        },
+        {
+          "text": "some",
+          "start": 778.12,
+          "end": 778.46
+        },
+        {
+          "text": "wax",
+          "start": 778.46,
+          "end": 778.76
+        },
+        {
+          "text": "at",
+          "start": 778.76,
+          "end": 778.96
+        },
+        {
+          "text": "the",
+          "start": 778.96,
+          "end": 779.1
+        },
+        {
+          "text": "mouth",
+          "start": 779.1,
+          "end": 779.32
+        },
+        {
+          "text": "of",
+          "start": 779.32,
+          "end": 779.5
+        },
+        {
+          "text": "a",
+          "start": 779.5,
+          "end": 779.62
+        },
+        {
+          "text": "hot",
+          "start": 779.62,
+          "end": 779.84
+        },
+        {
+          "text": "candle",
+          "start": 779.84,
+          "end": 780.26
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 67,
+      "line": "Maybe he and his wife had gone for a stroll. Maybe he was playing a game with his little sons. Maybe he was working in his vineyard.",
+      "start": 812.76,
+      "end": 820.12,
+      "words": [
+        {
+          "text": "Maybe",
+          "start": 812.76,
+          "end": 812.94
+        },
+        {
+          "text": "he",
+          "start": 812.94,
+          "end": 813.3
+        },
+        {
+          "text": "and",
+          "start": 813.3,
+          "end": 813.52
+        },
+        {
+          "text": "his",
+          "start": 813.52,
+          "end": 813.68
+        },
+        {
+          "text": "wife",
+          "start": 813.68,
+          "end": 813.94
+        },
+        {
+          "text": "had",
+          "start": 813.94,
+          "end": 814.24
+        },
+        {
+          "text": "gone",
+          "start": 814.24,
+          "end": 814.48
+        },
+        {
+          "text": "for",
+          "start": 814.48,
+          "end": 814.76
+        },
+        {
+          "text": "a",
+          "start": 814.76,
+          "end": 814.92
+        },
+        {
+          "text": "stroll.",
+          "start": 814.92,
+          "end": 815.18
+        },
+        {
+          "text": "Maybe",
+          "start": 815.8,
+          "end": 815.96
+        },
+        {
+          "text": "he",
+          "start": 815.96,
+          "end": 816.18
+        },
+        {
+          "text": "was",
+          "start": 816.18,
+          "end": 816.32
+        },
+        {
+          "text": "playing",
+          "start": 816.32,
+          "end": 816.56
+        },
+        {
+          "text": "a",
+          "start": 816.56,
+          "end": 816.76
+        },
+        {
+          "text": "game",
+          "start": 816.76,
+          "end": 816.96
+        },
+        {
+          "text": "with",
+          "start": 816.96,
+          "end": 817.2
+        },
+        {
+          "text": "his",
+          "start": 817.2,
+          "end": 817.34
+        },
+        {
+          "text": "little",
+          "start": 817.34,
+          "end": 817.58
+        },
+        {
+          "text": "sons.",
+          "start": 817.58,
+          "end": 817.88
+        },
+        {
+          "text": "Maybe",
+          "start": 818.62,
+          "end": 818.78
+        },
+        {
+          "text": "he",
+          "start": 818.78,
+          "end": 818.98
+        },
+        {
+          "text": "was",
+          "start": 818.98,
+          "end": 819.1
+        },
+        {
+          "text": "working",
+          "start": 819.1,
+          "end": 819.4
+        },
+        {
+          "text": "in",
+          "start": 819.4,
+          "end": 819.58
+        },
+        {
+          "text": "his",
+          "start": 819.58,
+          "end": 819.7
+        },
+        {
+          "text": "vineyard.",
+          "start": 819.7,
+          "end": 820.12
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 73,
+      "line": "People have gathered, there were thousands, little children, there were hundreds running here and there with their gay clothes laughing and playing.",
+      "start": 878.28,
+      "end": 885.6,
+      "words": [
+        {
+          "text": "People",
+          "start": 878.28,
+          "end": 878.52
+        },
+        {
+          "text": "have",
+          "start": 878.52,
+          "end": 878.76
+        },
+        {
+          "text": "gathered,",
+          "start": 878.76,
+          "end": 879.16
+        },
+        {
+          "text": "there",
+          "start": 879.5,
+          "end": 879.66
+        },
+        {
+          "text": "were",
+          "start": 879.66,
+          "end": 879.84
+        },
+        {
+          "text": "thousands,",
+          "start": 879.84,
+          "end": 880.3
+        },
+        {
+          "text": "little",
+          "start": 880.3,
+          "end": 880.68
+        },
+        {
+          "text": "children,",
+          "start": 880.68,
+          "end": 881.14
+        },
+        {
+          "text": "there",
+          "start": 881.62,
+          "end": 881.82
+        },
+        {
+          "text": "were",
+          "start": 881.82,
+          "end": 882
+        },
+        {
+          "text": "hundreds",
+          "start": 882,
+          "end": 882.3
+        },
+        {
+          "text": "running",
+          "start": 882.3,
+          "end": 882.62
+        },
+        {
+          "text": "here",
+          "start": 882.68,
+          "end": 882.96
+        },
+        {
+          "text": "and",
+          "start": 882.96,
+          "end": 883.14
+        },
+        {
+          "text": "there",
+          "start": 883.14,
+          "end": 883.36
+        },
+        {
+          "text": "with",
+          "start": 883.36,
+          "end": 883.56
+        },
+        {
+          "text": "their",
+          "start": 883.56,
+          "end": 883.76
+        },
+        {
+          "text": "gay",
+          "start": 883.76,
+          "end": 884
+        },
+        {
+          "text": "clothes",
+          "start": 884,
+          "end": 884.5
+        },
+        {
+          "text": "laughing",
+          "start": 884.5,
+          "end": 884.94
+        },
+        {
+          "text": "and",
+          "start": 884.94,
+          "end": 885.28
+        },
+        {
+          "text": "playing.",
+          "start": 885.28,
+          "end": 885.6
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 76,
+      "line": "there's Naboth sitting on high among the people, where everyone could watch him,",
+      "start": 916.44,
+      "end": 920.7,
+      "words": [
+        {
+          "text": "there's",
+          "start": 916.44,
+          "end": 916.68
+        },
+        {
+          "text": "Naboth",
+          "start": 916.68,
+          "end": 917.14
+        },
+        {
+          "text": "sitting",
+          "start": 917.14,
+          "end": 917.4
+        },
+        {
+          "text": "on",
+          "start": 917.4,
+          "end": 917.68
+        },
+        {
+          "text": "high",
+          "start": 917.68,
+          "end": 918.02
+        },
+        {
+          "text": "among",
+          "start": 918.02,
+          "end": 918.26
+        },
+        {
+          "text": "the",
+          "start": 918.26,
+          "end": 918.44
+        },
+        {
+          "text": "people,",
+          "start": 918.44,
+          "end": 918.76
+        },
+        {
+          "text": "where",
+          "start": 919.16,
+          "end": 919.36
+        },
+        {
+          "text": "everyone",
+          "start": 919.36,
+          "end": 919.84
+        },
+        {
+          "text": "could",
+          "start": 919.84,
+          "end": 920.1
+        },
+        {
+          "text": "watch",
+          "start": 920.1,
+          "end": 920.38
+        },
+        {
+          "text": "him,",
+          "start": 920.38,
+          "end": 920.7
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 78,
+      "line": "They sat there a little while and then they sprang to their feet and they cried aloud, Naboth blasphemed God!",
+      "start": 948.3,
+      "end": 953.88,
+      "words": [
+        {
+          "text": "They",
+          "start": 948.3,
+          "end": 948.38
+        },
+        {
+          "text": "sat",
+          "start": 948.38,
+          "end": 948.6
+        },
+        {
+          "text": "there",
+          "start": 948.6,
+          "end": 948.84
+        },
+        {
+          "text": "a",
+          "start": 948.84,
+          "end": 948.98
+        },
+        {
+          "text": "little",
+          "start": 948.98,
+          "end": 949.14
+        },
+        {
+          "text": "while",
+          "start": 949.14,
+          "end": 949.48
+        },
+        {
+          "text": "and",
+          "start": 949.86,
+          "end": 949.9
+        },
+        {
+          "text": "then",
+          "start": 949.9,
+          "end": 950.04
+        },
+        {
+          "text": "they",
+          "start": 950.04,
+          "end": 950.18
+        },
+        {
+          "text": "sprang",
+          "start": 950.18,
+          "end": 950.48
+        },
+        {
+          "text": "to",
+          "start": 950.48,
+          "end": 950.68
+        },
+        {
+          "text": "their",
+          "start": 950.68,
+          "end": 950.82
+        },
+        {
+          "text": "feet",
+          "start": 950.82,
+          "end": 951.1
+        },
+        {
+          "text": "and",
+          "start": 951.1,
+          "end": 951.34
+        },
+        {
+          "text": "they",
+          "start": 951.34,
+          "end": 951.48
+        },
+        {
+          "text": "cried",
+          "start": 951.48,
+          "end": 951.7
+        },
+        {
+          "text": "aloud,",
+          "start": 951.7,
+          "end": 952.12
+        },
+        {
+          "text": "Naboth",
+          "start": 952.64,
+          "end": 952.94
+        },
+        {
+          "text": "blasphemed",
+          "start": 952.94,
+          "end": 953.52
+        },
+        {
+          "text": "God!",
+          "start": 953.52,
+          "end": 953.88
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 88,
+      "line": "What did it matter to her that down yonder, sixty-odd miles away, sat a newly widowed woman?",
+      "start": 1069.94,
+      "end": 1075.22,
+      "words": [
+        {
+          "text": "What",
+          "start": 1069.94,
+          "end": 1070.08
+        },
+        {
+          "text": "did",
+          "start": 1070.08,
+          "end": 1070.2
+        },
+        {
+          "text": "it",
+          "start": 1070.2,
+          "end": 1070.32
+        },
+        {
+          "text": "matter",
+          "start": 1070.32,
+          "end": 1070.5
+        },
+        {
+          "text": "to",
+          "start": 1070.5,
+          "end": 1070.72
+        },
+        {
+          "text": "her",
+          "start": 1070.72,
+          "end": 1070.88
+        },
+        {
+          "text": "that",
+          "start": 1070.88,
+          "end": 1071.1
+        },
+        {
+          "text": "down",
+          "start": 1071.1,
+          "end": 1071.36
+        },
+        {
+          "text": "yonder,",
+          "start": 1071.36,
+          "end": 1071.68
+        },
+        {
+          "text": "sixty-odd",
+          "start": 1072.18,
+          "end": 1072.72
+        },
+        {
+          "text": "miles",
+          "start": 1072.72,
+          "end": 1073.04
+        },
+        {
+          "text": "away,",
+          "start": 1073.04,
+          "end": 1073.42
+        },
+        {
+          "text": "sat",
+          "start": 1073.74,
+          "end": 1074
+        },
+        {
+          "text": "a",
+          "start": 1074,
+          "end": 1074.18
+        },
+        {
+          "text": "newly",
+          "start": 1074.18,
+          "end": 1074.44
+        },
+        {
+          "text": "widowed",
+          "start": 1074.44,
+          "end": 1074.94
+        },
+        {
+          "text": "woman?",
+          "start": 1074.94,
+          "end": 1075.22
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 90,
+      "line": "Arise, arise, get thee down to Jezreel and take possession.",
+      "start": 1101.88,
+      "end": 1105.68,
+      "words": [
+        {
+          "text": "Arise,",
+          "start": 1101.88,
+          "end": 1102.71
+        },
+        {
+          "text": "arise,",
+          "start": 1102.71,
+          "end": 1103.54
+        },
+        {
+          "text": "get",
+          "start": 1103.54,
+          "end": 1103.66
+        },
+        {
+          "text": "thee",
+          "start": 1103.66,
+          "end": 1103.82
+        },
+        {
+          "text": "down",
+          "start": 1103.82,
+          "end": 1104.02
+        },
+        {
+          "text": "to",
+          "start": 1104.02,
+          "end": 1104.2
+        },
+        {
+          "text": "Jezreel",
+          "start": 1104.2,
+          "end": 1104.76
+        },
+        {
+          "text": "and",
+          "start": 1104.76,
+          "end": 1105
+        },
+        {
+          "text": "take",
+          "start": 1105,
+          "end": 1105.2
+        },
+        {
+          "text": "possession.",
+          "start": 1105.2,
+          "end": 1105.68
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 96,
+      "line": "When people heard chariot wheels whirling faster along the highways than other chariot wheels,",
+      "start": 1178.32,
+      "end": 1183,
+      "words": [
+        {
+          "text": "When",
+          "start": 1178.32,
+          "end": 1178.48
+        },
+        {
+          "text": "people",
+          "start": 1178.48,
+          "end": 1178.76
+        },
+        {
+          "text": "heard",
+          "start": 1178.76,
+          "end": 1179.08
+        },
+        {
+          "text": "chariot",
+          "start": 1179.08,
+          "end": 1179.56
+        },
+        {
+          "text": "wheels",
+          "start": 1179.56,
+          "end": 1179.84
+        },
+        {
+          "text": "whirling",
+          "start": 1179.84,
+          "end": 1180.38
+        },
+        {
+          "text": "faster",
+          "start": 1180.38,
+          "end": 1180.86
+        },
+        {
+          "text": "along",
+          "start": 1180.86,
+          "end": 1181.24
+        },
+        {
+          "text": "the",
+          "start": 1181.24,
+          "end": 1181.4
+        },
+        {
+          "text": "highways",
+          "start": 1181.4,
+          "end": 1181.74
+        },
+        {
+          "text": "than",
+          "start": 1181.74,
+          "end": 1182
+        },
+        {
+          "text": "other",
+          "start": 1182,
+          "end": 1182.24
+        },
+        {
+          "text": "chariot",
+          "start": 1182.24,
+          "end": 1182.66
+        },
+        {
+          "text": "wheels,",
+          "start": 1182.66,
+          "end": 1183
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 100,
+      "line": "This cavalcade drove up to this gorgeous ivory palace with its solid ivory doors and solid ivory steps.",
+      "start": 1240.38,
+      "end": 1246.8,
+      "words": [
+        {
+          "text": "This",
+          "start": 1240.38,
+          "end": 1240.5
+        },
+        {
+          "text": "cavalcade",
+          "start": 1240.5,
+          "end": 1241.08
+        },
+        {
+          "text": "drove",
+          "start": 1241.08,
+          "end": 1241.36
+        },
+        {
+          "text": "up",
+          "start": 1241.36,
+          "end": 1241.58
+        },
+        {
+          "text": "to",
+          "start": 1241.58,
+          "end": 1241.76
+        },
+        {
+          "text": "this",
+          "start": 1241.76,
+          "end": 1241.94
+        },
+        {
+          "text": "gorgeous",
+          "start": 1241.94,
+          "end": 1242.4
+        },
+        {
+          "text": "ivory",
+          "start": 1242.4,
+          "end": 1242.78
+        },
+        {
+          "text": "palace",
+          "start": 1242.78,
+          "end": 1243.24
+        },
+        {
+          "text": "with",
+          "start": 1243.24,
+          "end": 1243.68
+        },
+        {
+          "text": "its",
+          "start": 1243.68,
+          "end": 1243.88
+        },
+        {
+          "text": "solid",
+          "start": 1243.88,
+          "end": 1244.22
+        },
+        {
+          "text": "ivory",
+          "start": 1244.22,
+          "end": 1244.64
+        },
+        {
+          "text": "doors",
+          "start": 1244.64,
+          "end": 1245.06
+        },
+        {
+          "text": "and",
+          "start": 1245.06,
+          "end": 1245.54
+        },
+        {
+          "text": "solid",
+          "start": 1245.54,
+          "end": 1246
+        },
+        {
+          "text": "ivory",
+          "start": 1246,
+          "end": 1246.36
+        },
+        {
+          "text": "steps.",
+          "start": 1246.36,
+          "end": 1246.8
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 103,
+      "line": "Where is God? Where is God? Is he blind that he cannot see?",
+      "start": 1283.94,
+      "end": 1287.64,
+      "words": [
+        {
+          "text": "Where",
+          "start": 1283.94,
+          "end": 1284.06
+        },
+        {
+          "text": "is",
+          "start": 1284.06,
+          "end": 1284.22
+        },
+        {
+          "text": "God?",
+          "start": 1284.22,
+          "end": 1284.52
+        },
+        {
+          "text": "Where",
+          "start": 1284.98,
+          "end": 1285.14
+        },
+        {
+          "text": "is",
+          "start": 1285.14,
+          "end": 1285.32
+        },
+        {
+          "text": "God?",
+          "start": 1285.32,
+          "end": 1285.62
+        },
+        {
+          "text": "Is",
+          "start": 1286.14,
+          "end": 1286.26
+        },
+        {
+          "text": "he",
+          "start": 1286.26,
+          "end": 1286.38
+        },
+        {
+          "text": "blind",
+          "start": 1286.38,
+          "end": 1286.66
+        },
+        {
+          "text": "that",
+          "start": 1286.66,
+          "end": 1286.88
+        },
+        {
+          "text": "he",
+          "start": 1286.88,
+          "end": 1287
+        },
+        {
+          "text": "cannot",
+          "start": 1287,
+          "end": 1287.28
+        },
+        {
+          "text": "see?",
+          "start": 1287.28,
+          "end": 1287.64
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 105,
+      "line": "out there in the wilderness.",
+      "start": 1314.42,
+      "end": 1315.6,
+      "words": [
+        {
+          "text": "out",
+          "start": 1314.42,
+          "end": 1314.6
+        },
+        {
+          "text": "there",
+          "start": 1314.6,
+          "end": 1314.9
+        },
+        {
+          "text": "in",
+          "start": 1314.9,
+          "end": 1315.16
+        },
+        {
+          "text": "the",
+          "start": 1315.16,
+          "end": 1315.26
+        },
+        {
+          "text": "wilderness.",
+          "start": 1315.26,
+          "end": 1315.6
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 107,
+      "line": "God said to his preacher, Elijah, go down and see Ahab at Jezreel.",
+      "start": 1331.28,
+      "end": 1335.68,
+      "words": [
+        {
+          "text": "God",
+          "start": 1331.28,
+          "end": 1331.34
+        },
+        {
+          "text": "said",
+          "start": 1331.34,
+          "end": 1331.56
+        },
+        {
+          "text": "to",
+          "start": 1331.56,
+          "end": 1331.7
+        },
+        {
+          "text": "his",
+          "start": 1331.7,
+          "end": 1331.86
+        },
+        {
+          "text": "preacher,",
+          "start": 1331.86,
+          "end": 1332.24
+        },
+        {
+          "text": "Elijah,",
+          "start": 1332.82,
+          "end": 1333.02
+        },
+        {
+          "text": "go",
+          "start": 1333.58,
+          "end": 1333.68
+        },
+        {
+          "text": "down",
+          "start": 1333.68,
+          "end": 1334.04
+        },
+        {
+          "text": "and",
+          "start": 1334.04,
+          "end": 1334.26
+        },
+        {
+          "text": "see",
+          "start": 1334.26,
+          "end": 1334.48
+        },
+        {
+          "text": "Ahab",
+          "start": 1334.48,
+          "end": 1334.86
+        },
+        {
+          "text": "at",
+          "start": 1334.86,
+          "end": 1335.06
+        },
+        {
+          "text": "Jezreel.",
+          "start": 1335.06,
+          "end": 1335.68
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 113,
+      "line": "There were the rows of vines rustling in the sunlight, maybe rustling in a quiet breeze.",
+      "start": 1395.4,
+      "end": 1400.34,
+      "words": [
+        {
+          "text": "There",
+          "start": 1395.4,
+          "end": 1395.54
+        },
+        {
+          "text": "were",
+          "start": 1395.54,
+          "end": 1395.68
+        },
+        {
+          "text": "the",
+          "start": 1395.68,
+          "end": 1395.84
+        },
+        {
+          "text": "rows",
+          "start": 1395.84,
+          "end": 1396.06
+        },
+        {
+          "text": "of",
+          "start": 1396.06,
+          "end": 1396.3
+        },
+        {
+          "text": "vines",
+          "start": 1396.3,
+          "end": 1396.62
+        },
+        {
+          "text": "rustling",
+          "start": 1396.62,
+          "end": 1397.28
+        },
+        {
+          "text": "in",
+          "start": 1397.28,
+          "end": 1397.48
+        },
+        {
+          "text": "the",
+          "start": 1397.48,
+          "end": 1397.6
+        },
+        {
+          "text": "sunlight,",
+          "start": 1397.6,
+          "end": 1398.04
+        },
+        {
+          "text": "maybe",
+          "start": 1398.52,
+          "end": 1398.82
+        },
+        {
+          "text": "rustling",
+          "start": 1398.82,
+          "end": 1399.38
+        },
+        {
+          "text": "in",
+          "start": 1399.38,
+          "end": 1399.56
+        },
+        {
+          "text": "a",
+          "start": 1399.56,
+          "end": 1399.7
+        },
+        {
+          "text": "quiet",
+          "start": 1399.7,
+          "end": 1400
+        },
+        {
+          "text": "breeze.",
+          "start": 1400,
+          "end": 1400.34
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 116,
+      "line": "As he walks among these vines, suddenly there's a shadow falls across in front of him.",
+      "start": 1429.08,
+      "end": 1433.92,
+      "words": [
+        {
+          "text": "As",
+          "start": 1429.08,
+          "end": 1429.26
+        },
+        {
+          "text": "he",
+          "start": 1429.26,
+          "end": 1429.38
+        },
+        {
+          "text": "walks",
+          "start": 1429.38,
+          "end": 1429.58
+        },
+        {
+          "text": "among",
+          "start": 1429.58,
+          "end": 1429.82
+        },
+        {
+          "text": "these",
+          "start": 1429.82,
+          "end": 1430.1
+        },
+        {
+          "text": "vines,",
+          "start": 1430.1,
+          "end": 1430.46
+        },
+        {
+          "text": "suddenly",
+          "start": 1430.46,
+          "end": 1431.34
+        },
+        {
+          "text": "there's",
+          "start": 1431.7,
+          "end": 1432
+        },
+        {
+          "text": "a",
+          "start": 1432,
+          "end": 1432.14
+        },
+        {
+          "text": "shadow",
+          "start": 1432.14,
+          "end": 1432.44
+        },
+        {
+          "text": "falls",
+          "start": 1432.44,
+          "end": 1432.76
+        },
+        {
+          "text": "across",
+          "start": 1432.76,
+          "end": 1433.14
+        },
+        {
+          "text": "in",
+          "start": 1433.14,
+          "end": 1433.44
+        },
+        {
+          "text": "front",
+          "start": 1433.44,
+          "end": 1433.6
+        },
+        {
+          "text": "of",
+          "start": 1433.6,
+          "end": 1433.74
+        },
+        {
+          "text": "him.",
+          "start": 1433.74,
+          "end": 1433.92
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 118,
+      "line": "Hath thou fooled me, O mine enemy?",
+      "start": 1449.88,
+      "end": 1451.36,
+      "words": [
+        {
+          "text": "Hath",
+          "start": 1449.88,
+          "end": 1449.915
+        },
+        {
+          "text": "thou",
+          "start": 1449.915,
+          "end": 1450.12
+        },
+        {
+          "text": "fooled",
+          "start": 1450.12,
+          "end": 1450.42
+        },
+        {
+          "text": "me,",
+          "start": 1450.42,
+          "end": 1450.64
+        },
+        {
+          "text": "O",
+          "start": 1450.64,
+          "end": 1450.76
+        },
+        {
+          "text": "mine",
+          "start": 1450.76,
+          "end": 1451
+        },
+        {
+          "text": "enemy?",
+          "start": 1451,
+          "end": 1451.36
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "cue": 120,
+      "line": "someday where the dogs licked Naboth's blood, shall dogs lick thy blood, even thine.",
+      "start": 1479.66,
+      "end": 1485.28,
+      "words": [
+        {
+          "text": "someday",
+          "start": 1479.66,
+          "end": 1480.44
+        },
+        {
+          "text": "where",
+          "start": 1480.44,
+          "end": 1480.56
+        },
+        {
+          "text": "the",
+          "start": 1480.56,
+          "end": 1480.7
+        },
+        {
+          "text": "dogs",
+          "start": 1480.7,
+          "end": 1481.06
+        },
+        {
+          "text": "licked",
+          "start": 1481.06,
+          "end": 1481.44
+        },
+        {
+          "text": "Naboth's",
+          "start": 1481.44,
+          "end": 1481.98
+        },
+        {
+          "text": "blood,",
+          "start": 1481.98,
+          "end": 1482.26
+        },
+        {
+          "text": "shall",
+          "start": 1482.74,
+          "end": 1482.88
+        },
+        {
+          "text": "dogs",
+          "start": 1482.88,
+          "end": 1483.34
+        },
+        {
+          "text": "lick",
+          "start": 1483.34,
+          "end": 1483.62
+        },
+        {
+          "text": "thy",
+          "start": 1483.62,
+          "end": 1483.84
+        },
+        {
+          "text": "blood,",
+          "start": 1483.84,
+          "end": 1484.2
+        },
+        {
+          "text": "even",
+          "start": 1484.54,
+          "end": 1484.8
+        },
+        {
+          "text": "thine.",
+          "start": 1484.8,
+          "end": 1485.28
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "cue": 124,
+      "line": "Payday someday is written in the Constitution of God's universe by God himself.",
+      "start": 1526.64,
+      "end": 1530.7,
+      "words": [
+        {
+          "text": "Payday",
+          "start": 1526.64,
+          "end": 1526.88
+        },
+        {
+          "text": "someday",
+          "start": 1526.88,
+          "end": 1527.14
+        },
+        {
+          "text": "is",
+          "start": 1527.14,
+          "end": 1527.5
+        },
+        {
+          "text": "written",
+          "start": 1527.5,
+          "end": 1527.72
+        },
+        {
+          "text": "in",
+          "start": 1527.72,
+          "end": 1527.92
+        },
+        {
+          "text": "the",
+          "start": 1527.92,
+          "end": 1528.06
+        },
+        {
+          "text": "Constitution",
+          "start": 1528.06,
+          "end": 1528.56
+        },
+        {
+          "text": "of",
+          "start": 1528.56,
+          "end": 1528.94
+        },
+        {
+          "text": "God's",
+          "start": 1528.94,
+          "end": 1529.34
+        },
+        {
+          "text": "universe",
+          "start": 1529.34,
+          "end": 1529.64
+        },
+        {
+          "text": "by",
+          "start": 1529.64,
+          "end": 1530
+        },
+        {
+          "text": "God",
+          "start": 1530,
+          "end": 1530.32
+        },
+        {
+          "text": "himself.",
+          "start": 1530.32,
+          "end": 1530.7
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "cue": 133,
+      "line": "Wine is a mocker, strong drink is raging,",
+      "start": 1615.4,
+      "end": 1617.94,
+      "words": [
+        {
+          "text": "Wine",
+          "start": 1615.4,
+          "end": 1615.46
+        },
+        {
+          "text": "is",
+          "start": 1615.46,
+          "end": 1615.7
+        },
+        {
+          "text": "a",
+          "start": 1615.7,
+          "end": 1615.84
+        },
+        {
+          "text": "mocker,",
+          "start": 1615.84,
+          "end": 1616.16
+        },
+        {
+          "text": "strong",
+          "start": 1616.66,
+          "end": 1616.92
+        },
+        {
+          "text": "drink",
+          "start": 1616.92,
+          "end": 1617.22
+        },
+        {
+          "text": "is",
+          "start": 1617.22,
+          "end": 1617.44
+        },
+        {
+          "text": "raging,",
+          "start": 1617.44,
+          "end": 1617.94
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "cue": 136,
+      "line": "Whatsoever man soweth, says this book, that shall he also reap.",
+      "start": 1660.02,
+      "end": 1663.48,
+      "words": [
+        {
+          "text": "Whatsoever",
+          "start": 1660.02,
+          "end": 1660.42
+        },
+        {
+          "text": "man",
+          "start": 1660.42,
+          "end": 1660.74
+        },
+        {
+          "text": "soweth,",
+          "start": 1660.74,
+          "end": 1661.28
+        },
+        {
+          "text": "says",
+          "start": 1661.28,
+          "end": 1661.5
+        },
+        {
+          "text": "this",
+          "start": 1661.5,
+          "end": 1661.76
+        },
+        {
+          "text": "book,",
+          "start": 1661.76,
+          "end": 1662.04
+        },
+        {
+          "text": "that",
+          "start": 1662.48,
+          "end": 1662.56
+        },
+        {
+          "text": "shall",
+          "start": 1662.56,
+          "end": 1662.76
+        },
+        {
+          "text": "he",
+          "start": 1662.76,
+          "end": 1662.88
+        },
+        {
+          "text": "also",
+          "start": 1662.88,
+          "end": 1663.18
+        },
+        {
+          "text": "reap.",
+          "start": 1663.18,
+          "end": 1663.48
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "cue": 139,
+      "line": "One day a little nurse phoned me from the Charity Hospital",
+      "start": 1694.72,
+      "end": 1697.38,
+      "words": [
+        {
+          "text": "One",
+          "start": 1694.72,
+          "end": 1694.96
+        },
+        {
+          "text": "day",
+          "start": 1694.96,
+          "end": 1695.2
+        },
+        {
+          "text": "a",
+          "start": 1695.2,
+          "end": 1695.34
+        },
+        {
+          "text": "little",
+          "start": 1695.34,
+          "end": 1695.5
+        },
+        {
+          "text": "nurse",
+          "start": 1695.5,
+          "end": 1695.8
+        },
+        {
+          "text": "phoned",
+          "start": 1695.8,
+          "end": 1696.06
+        },
+        {
+          "text": "me",
+          "start": 1696.06,
+          "end": 1696.24
+        },
+        {
+          "text": "from",
+          "start": 1696.24,
+          "end": 1696.4
+        },
+        {
+          "text": "the",
+          "start": 1696.4,
+          "end": 1696.52
+        },
+        {
+          "text": "Charity",
+          "start": 1696.52,
+          "end": 1696.84
+        },
+        {
+          "text": "Hospital",
+          "start": 1696.84,
+          "end": 1697.38
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "cue": 143,
+      "line": "That blessed little nurse took me in that great big charity ward, men on every cot in it,",
+      "start": 1731.382,
+      "end": 1736.14,
+      "words": [
+        {
+          "text": "That",
+          "start": 1731.382,
+          "end": 1731.58
+        },
+        {
+          "text": "blessed",
+          "start": 1731.58,
+          "end": 1731.8
+        },
+        {
+          "text": "little",
+          "start": 1731.8,
+          "end": 1732.1
+        },
+        {
+          "text": "nurse",
+          "start": 1732.1,
+          "end": 1732.36
+        },
+        {
+          "text": "took",
+          "start": 1732.36,
+          "end": 1732.6
+        },
+        {
+          "text": "me",
+          "start": 1732.6,
+          "end": 1732.8
+        },
+        {
+          "text": "in",
+          "start": 1732.8,
+          "end": 1732.92
+        },
+        {
+          "text": "that",
+          "start": 1732.92,
+          "end": 1733.06
+        },
+        {
+          "text": "great",
+          "start": 1733.06,
+          "end": 1733.36
+        },
+        {
+          "text": "big",
+          "start": 1733.36,
+          "end": 1733.62
+        },
+        {
+          "text": "charity",
+          "start": 1733.62,
+          "end": 1734.02
+        },
+        {
+          "text": "ward,",
+          "start": 1734.02,
+          "end": 1734.34
+        },
+        {
+          "text": "men",
+          "start": 1734.94,
+          "end": 1735
+        },
+        {
+          "text": "on",
+          "start": 1735,
+          "end": 1735.22
+        },
+        {
+          "text": "every",
+          "start": 1735.22,
+          "end": 1735.54
+        },
+        {
+          "text": "cot",
+          "start": 1735.54,
+          "end": 1735.78
+        },
+        {
+          "text": "in",
+          "start": 1735.78,
+          "end": 1735.94
+        },
+        {
+          "text": "it,",
+          "start": 1735.94,
+          "end": 1736.14
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "cue": 147,
+      "line": "I want you to tell them from me that the devil always pays in counterfeit money.",
+      "start": 1788.304,
+      "end": 1792.54,
+      "words": [
+        {
+          "text": "I",
+          "start": 1788.304,
+          "end": 1788.52
+        },
+        {
+          "text": "want",
+          "start": 1788.52,
+          "end": 1788.68
+        },
+        {
+          "text": "you",
+          "start": 1788.68,
+          "end": 1788.8
+        },
+        {
+          "text": "to",
+          "start": 1788.8,
+          "end": 1788.92
+        },
+        {
+          "text": "tell",
+          "start": 1788.92,
+          "end": 1789.08
+        },
+        {
+          "text": "them",
+          "start": 1789.08,
+          "end": 1789.24
+        },
+        {
+          "text": "from",
+          "start": 1789.24,
+          "end": 1789.42
+        },
+        {
+          "text": "me",
+          "start": 1789.42,
+          "end": 1789.66
+        },
+        {
+          "text": "that",
+          "start": 1789.66,
+          "end": 1790.14
+        },
+        {
+          "text": "the",
+          "start": 1790.14,
+          "end": 1790.3
+        },
+        {
+          "text": "devil",
+          "start": 1790.3,
+          "end": 1790.56
+        },
+        {
+          "text": "always",
+          "start": 1790.56,
+          "end": 1791
+        },
+        {
+          "text": "pays",
+          "start": 1791,
+          "end": 1791.36
+        },
+        {
+          "text": "in",
+          "start": 1791.36,
+          "end": 1791.66
+        },
+        {
+          "text": "counterfeit",
+          "start": 1791.66,
+          "end": 1792.14
+        },
+        {
+          "text": "money.",
+          "start": 1792.14,
+          "end": 1792.54
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "cue": 150,
+      "line": "I can see him now with his big hand reaching out, trying to grab mine like a drowning man grabbing at a life belt.",
+      "start": 1831.16,
+      "end": 1837.66,
+      "words": [
+        {
+          "text": "I",
+          "start": 1831.16,
+          "end": 1831.28
+        },
+        {
+          "text": "can",
+          "start": 1831.28,
+          "end": 1831.44
+        },
+        {
+          "text": "see",
+          "start": 1831.44,
+          "end": 1831.68
+        },
+        {
+          "text": "him",
+          "start": 1831.68,
+          "end": 1831.84
+        },
+        {
+          "text": "now",
+          "start": 1831.84,
+          "end": 1832.12
+        },
+        {
+          "text": "with",
+          "start": 1832.12,
+          "end": 1832.3
+        },
+        {
+          "text": "his",
+          "start": 1832.3,
+          "end": 1832.48
+        },
+        {
+          "text": "big",
+          "start": 1832.48,
+          "end": 1832.68
+        },
+        {
+          "text": "hand",
+          "start": 1832.68,
+          "end": 1833.04
+        },
+        {
+          "text": "reaching",
+          "start": 1833.04,
+          "end": 1833.34
+        },
+        {
+          "text": "out,",
+          "start": 1833.34,
+          "end": 1833.76
+        },
+        {
+          "text": "trying",
+          "start": 1834.2,
+          "end": 1834.4
+        },
+        {
+          "text": "to",
+          "start": 1834.4,
+          "end": 1834.6
+        },
+        {
+          "text": "grab",
+          "start": 1834.6,
+          "end": 1834.88
+        },
+        {
+          "text": "mine",
+          "start": 1834.88,
+          "end": 1835.24
+        },
+        {
+          "text": "like",
+          "start": 1835.24,
+          "end": 1835.52
+        },
+        {
+          "text": "a",
+          "start": 1835.52,
+          "end": 1835.68
+        },
+        {
+          "text": "drowning",
+          "start": 1835.68,
+          "end": 1836
+        },
+        {
+          "text": "man",
+          "start": 1836,
+          "end": 1836.42
+        },
+        {
+          "text": "grabbing",
+          "start": 1836.42,
+          "end": 1836.84
+        },
+        {
+          "text": "at",
+          "start": 1836.84,
+          "end": 1837.1
+        },
+        {
+          "text": "a",
+          "start": 1837.1,
+          "end": 1837.24
+        },
+        {
+          "text": "life",
+          "start": 1837.24,
+          "end": 1837.44
+        },
+        {
+          "text": "belt.",
+          "start": 1837.44,
+          "end": 1837.66
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "cue": 163,
+      "line": "No river ever runs around and goes to its source.",
+      "start": 1971.4,
+      "end": 1973.8,
+      "words": [
+        {
+          "text": "No",
+          "start": 1971.4,
+          "end": 1971.6
+        },
+        {
+          "text": "river",
+          "start": 1971.6,
+          "end": 1971.86
+        },
+        {
+          "text": "ever",
+          "start": 1971.86,
+          "end": 1972.1
+        },
+        {
+          "text": "runs",
+          "start": 1972.1,
+          "end": 1972.42
+        },
+        {
+          "text": "around",
+          "start": 1972.42,
+          "end": 1972.68
+        },
+        {
+          "text": "and",
+          "start": 1972.68,
+          "end": 1972.9
+        },
+        {
+          "text": "goes",
+          "start": 1972.9,
+          "end": 1973.08
+        },
+        {
+          "text": "to",
+          "start": 1973.08,
+          "end": 1973.32
+        },
+        {
+          "text": "its",
+          "start": 1973.32,
+          "end": 1973.48
+        },
+        {
+          "text": "source.",
+          "start": 1973.48,
+          "end": 1973.8
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "cue": 167,
+      "line": "Nobody can put an egg back when you step on it.",
+      "start": 2009.56,
+      "end": 2011.7,
+      "words": [
+        {
+          "text": "Nobody",
+          "start": 2009.56,
+          "end": 2009.74
+        },
+        {
+          "text": "can",
+          "start": 2009.74,
+          "end": 2010.06
+        },
+        {
+          "text": "put",
+          "start": 2010.06,
+          "end": 2010.18
+        },
+        {
+          "text": "an",
+          "start": 2010.18,
+          "end": 2010.3
+        },
+        {
+          "text": "egg",
+          "start": 2010.3,
+          "end": 2010.44
+        },
+        {
+          "text": "back",
+          "start": 2010.44,
+          "end": 2010.68
+        },
+        {
+          "text": "when",
+          "start": 2010.68,
+          "end": 2010.84
+        },
+        {
+          "text": "you",
+          "start": 2010.84,
+          "end": 2010.98
+        },
+        {
+          "text": "step",
+          "start": 2010.98,
+          "end": 2011.16
+        },
+        {
+          "text": "on",
+          "start": 2011.16,
+          "end": 2011.36
+        },
+        {
+          "text": "it.",
+          "start": 2011.36,
+          "end": 2011.7
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "cue": 179,
+      "line": "There she goes, her last walk on earth.",
+      "start": 2138.953,
+      "end": 2141.24,
+      "words": [
+        {
+          "text": "There",
+          "start": 2138.953,
+          "end": 2139.12
+        },
+        {
+          "text": "she",
+          "start": 2139.12,
+          "end": 2139.32
+        },
+        {
+          "text": "goes,",
+          "start": 2139.32,
+          "end": 2139.7
+        },
+        {
+          "text": "her",
+          "start": 2140.12,
+          "end": 2140.22
+        },
+        {
+          "text": "last",
+          "start": 2140.22,
+          "end": 2140.54
+        },
+        {
+          "text": "walk",
+          "start": 2140.54,
+          "end": 2140.78
+        },
+        {
+          "text": "on",
+          "start": 2140.78,
+          "end": 2140.98
+        },
+        {
+          "text": "earth.",
+          "start": 2140.98,
+          "end": 2141.24
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "cue": 191,
+      "line": "Will you go out with me and have me take it out of their hands?",
+      "start": 2300.56,
+      "end": 2303.06,
+      "words": [
+        {
+          "text": "Will",
+          "start": 2300.56,
+          "end": 2300.68
+        },
+        {
+          "text": "you",
+          "start": 2300.68,
+          "end": 2300.8
+        },
+        {
+          "text": "go",
+          "start": 2300.8,
+          "end": 2300.92
+        },
+        {
+          "text": "out",
+          "start": 2300.92,
+          "end": 2301.1
+        },
+        {
+          "text": "with",
+          "start": 2301.1,
+          "end": 2301.24
+        },
+        {
+          "text": "me",
+          "start": 2301.24,
+          "end": 2301.42
+        },
+        {
+          "text": "and",
+          "start": 2301.42,
+          "end": 2301.62
+        },
+        {
+          "text": "have",
+          "start": 2301.62,
+          "end": 2301.8
+        },
+        {
+          "text": "me",
+          "start": 2301.8,
+          "end": 2301.98
+        },
+        {
+          "text": "take",
+          "start": 2301.98,
+          "end": 2302.18
+        },
+        {
+          "text": "it",
+          "start": 2302.18,
+          "end": 2302.28
+        },
+        {
+          "text": "out",
+          "start": 2302.28,
+          "end": 2302.38
+        },
+        {
+          "text": "of",
+          "start": 2302.38,
+          "end": 2302.5
+        },
+        {
+          "text": "their",
+          "start": 2302.5,
+          "end": 2302.62
+        },
+        {
+          "text": "hands?",
+          "start": 2302.62,
+          "end": 2303.06
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "cue": 196,
+      "line": "I'm going to put a common man's suit. But you go in in your king's clothes, I'm going in in disguise.",
+      "start": 2354.887,
+      "end": 2360.78,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 2354.887,
+          "end": 2355.2
+        },
+        {
+          "text": "going",
+          "start": 2355.2,
+          "end": 2355.34
+        },
+        {
+          "text": "to",
+          "start": 2355.34,
+          "end": 2355.48
+        },
+        {
+          "text": "put",
+          "start": 2355.48,
+          "end": 2355.58
+        },
+        {
+          "text": "a",
+          "start": 2355.58,
+          "end": 2355.7
+        },
+        {
+          "text": "common",
+          "start": 2355.7,
+          "end": 2355.96
+        },
+        {
+          "text": "man's",
+          "start": 2355.96,
+          "end": 2356.4
+        },
+        {
+          "text": "suit.",
+          "start": 2356.4,
+          "end": 2356.62
+        },
+        {
+          "text": "But",
+          "start": 2357.06,
+          "end": 2357.26
+        },
+        {
+          "text": "you",
+          "start": 2357.26,
+          "end": 2357.4
+        },
+        {
+          "text": "go",
+          "start": 2357.4,
+          "end": 2357.58
+        },
+        {
+          "text": "in",
+          "start": 2357.58,
+          "end": 2357.74
+        },
+        {
+          "text": "in",
+          "start": 2357.74,
+          "end": 2357.84
+        },
+        {
+          "text": "your",
+          "start": 2357.84,
+          "end": 2357.96
+        },
+        {
+          "text": "king's",
+          "start": 2357.96,
+          "end": 2358.28
+        },
+        {
+          "text": "clothes,",
+          "start": 2358.28,
+          "end": 2358.56
+        },
+        {
+          "text": "I'm",
+          "start": 2358.56,
+          "end": 2359.14
+        },
+        {
+          "text": "going",
+          "start": 2359.14,
+          "end": 2359.34
+        },
+        {
+          "text": "in",
+          "start": 2359.34,
+          "end": 2359.58
+        },
+        {
+          "text": "in",
+          "start": 2359.58,
+          "end": 2359.78
+        },
+        {
+          "text": "disguise.",
+          "start": 2359.78,
+          "end": 2360.78
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "cue": 197,
+      "line": "And over yonder are these men of the King of Syria and they see Jehoshaphat in his king's clothes and they grab him.",
+      "start": 2371.2,
+      "end": 2377.14,
+      "words": [
+        {
+          "text": "And",
+          "start": 2371.2,
+          "end": 2371.28
+        },
+        {
+          "text": "over",
+          "start": 2371.28,
+          "end": 2371.48
+        },
+        {
+          "text": "yonder",
+          "start": 2371.48,
+          "end": 2371.84
+        },
+        {
+          "text": "are",
+          "start": 2371.84,
+          "end": 2372.06
+        },
+        {
+          "text": "these",
+          "start": 2372.06,
+          "end": 2372.3
+        },
+        {
+          "text": "men",
+          "start": 2372.3,
+          "end": 2372.54
+        },
+        {
+          "text": "of",
+          "start": 2372.54,
+          "end": 2372.76
+        },
+        {
+          "text": "the",
+          "start": 2372.76,
+          "end": 2372.9
+        },
+        {
+          "text": "King",
+          "start": 2372.9,
+          "end": 2373.06
+        },
+        {
+          "text": "of",
+          "start": 2373.06,
+          "end": 2373.24
+        },
+        {
+          "text": "Syria",
+          "start": 2373.24,
+          "end": 2373.6
+        },
+        {
+          "text": "and",
+          "start": 2374,
+          "end": 2374.14
+        },
+        {
+          "text": "they",
+          "start": 2374.14,
+          "end": 2374.28
+        },
+        {
+          "text": "see",
+          "start": 2374.28,
+          "end": 2374.52
+        },
+        {
+          "text": "Jehoshaphat",
+          "start": 2374.52,
+          "end": 2375.18
+        },
+        {
+          "text": "in",
+          "start": 2375.18,
+          "end": 2375.34
+        },
+        {
+          "text": "his",
+          "start": 2375.34,
+          "end": 2375.52
+        },
+        {
+          "text": "king's",
+          "start": 2375.52,
+          "end": 2375.86
+        },
+        {
+          "text": "clothes",
+          "start": 2375.86,
+          "end": 2376.12
+        },
+        {
+          "text": "and",
+          "start": 2376.12,
+          "end": 2376.5
+        },
+        {
+          "text": "they",
+          "start": 2376.5,
+          "end": 2376.64
+        },
+        {
+          "text": "grab",
+          "start": 2376.64,
+          "end": 2376.86
+        },
+        {
+          "text": "him.",
+          "start": 2376.86,
+          "end": 2377.14
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "cue": 207,
+      "line": "You take it and you go down to Ramoth, Gilead, to a certain street and to a certain house.",
+      "start": 2481.26,
+      "end": 2486.14,
+      "words": [
+        {
+          "text": "You",
+          "start": 2481.26,
+          "end": 2481.36
+        },
+        {
+          "text": "take",
+          "start": 2481.36,
+          "end": 2481.6
+        },
+        {
+          "text": "it",
+          "start": 2481.6,
+          "end": 2481.82
+        },
+        {
+          "text": "and",
+          "start": 2481.82,
+          "end": 2481.94
+        },
+        {
+          "text": "you",
+          "start": 2481.94,
+          "end": 2482.08
+        },
+        {
+          "text": "go",
+          "start": 2482.08,
+          "end": 2482.24
+        },
+        {
+          "text": "down",
+          "start": 2482.24,
+          "end": 2482.46
+        },
+        {
+          "text": "to",
+          "start": 2482.46,
+          "end": 2482.64
+        },
+        {
+          "text": "Ramoth,",
+          "start": 2482.64,
+          "end": 2483.08
+        },
+        {
+          "text": "Gilead,",
+          "start": 2483.32,
+          "end": 2483.72
+        },
+        {
+          "text": "to",
+          "start": 2484.04,
+          "end": 2484.22
+        },
+        {
+          "text": "a",
+          "start": 2484.22,
+          "end": 2484.36
+        },
+        {
+          "text": "certain",
+          "start": 2484.36,
+          "end": 2484.64
+        },
+        {
+          "text": "street",
+          "start": 2484.64,
+          "end": 2484.98
+        },
+        {
+          "text": "and",
+          "start": 2485.18,
+          "end": 2485.28
+        },
+        {
+          "text": "to",
+          "start": 2485.28,
+          "end": 2485.42
+        },
+        {
+          "text": "a",
+          "start": 2485.42,
+          "end": 2485.56
+        },
+        {
+          "text": "certain",
+          "start": 2485.56,
+          "end": 2485.84
+        },
+        {
+          "text": "house.",
+          "start": 2485.84,
+          "end": 2486.14
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "cue": 211,
+      "line": "I do hereby by the word of the Lord anoint thee king of Israel.",
+      "start": 2532.02,
+      "end": 2535.82,
+      "words": [
+        {
+          "text": "I",
+          "start": 2532.02,
+          "end": 2532.12
+        },
+        {
+          "text": "do",
+          "start": 2532.12,
+          "end": 2532.34
+        },
+        {
+          "text": "hereby",
+          "start": 2532.34,
+          "end": 2532.74
+        },
+        {
+          "text": "by",
+          "start": 2532.74,
+          "end": 2533.02
+        },
+        {
+          "text": "the",
+          "start": 2533.02,
+          "end": 2533.18
+        },
+        {
+          "text": "word",
+          "start": 2533.18,
+          "end": 2533.4
+        },
+        {
+          "text": "of",
+          "start": 2533.4,
+          "end": 2533.6
+        },
+        {
+          "text": "the",
+          "start": 2533.6,
+          "end": 2533.76
+        },
+        {
+          "text": "Lord",
+          "start": 2533.76,
+          "end": 2533.98
+        },
+        {
+          "text": "anoint",
+          "start": 2533.98,
+          "end": 2534.44
+        },
+        {
+          "text": "thee",
+          "start": 2534.44,
+          "end": 2534.9
+        },
+        {
+          "text": "king",
+          "start": 2534.9,
+          "end": 2535.12
+        },
+        {
+          "text": "of",
+          "start": 2535.12,
+          "end": 2535.42
+        },
+        {
+          "text": "Israel.",
+          "start": 2535.42,
+          "end": 2535.82
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "cue": 215,
+      "line": "Jehu said, Come, we ride.",
+      "start": 2573.072,
+      "end": 2575.18,
+      "words": [
+        {
+          "text": "Jehu",
+          "start": 2573.072,
+          "end": 2573.52
+        },
+        {
+          "text": "said,",
+          "start": 2573.52,
+          "end": 2573.8
+        },
+        {
+          "text": "Come,",
+          "start": 2574.22,
+          "end": 2574.28
+        },
+        {
+          "text": "we",
+          "start": 2574.64,
+          "end": 2574.78
+        },
+        {
+          "text": "ride.",
+          "start": 2574.78,
+          "end": 2575.18
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "cue": 216,
+      "line": "The watchman on the tower saw this cavalcade coming",
+      "start": 2593.64,
+      "end": 2596.42,
+      "words": [
+        {
+          "text": "The",
+          "start": 2593.64,
+          "end": 2593.74
+        },
+        {
+          "text": "watchman",
+          "start": 2593.74,
+          "end": 2594.28
+        },
+        {
+          "text": "on",
+          "start": 2594.28,
+          "end": 2594.5
+        },
+        {
+          "text": "the",
+          "start": 2594.5,
+          "end": 2594.64
+        },
+        {
+          "text": "tower",
+          "start": 2594.64,
+          "end": 2594.98
+        },
+        {
+          "text": "saw",
+          "start": 2594.98,
+          "end": 2595.28
+        },
+        {
+          "text": "this",
+          "start": 2595.28,
+          "end": 2595.5
+        },
+        {
+          "text": "cavalcade",
+          "start": 2595.5,
+          "end": 2596.08
+        },
+        {
+          "text": "coming",
+          "start": 2596.08,
+          "end": 2596.42
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "cue": 229,
+      "line": "she adorned her head, painted her face, put in her earrings, put on her necklaces,",
+      "start": 2752.26,
+      "end": 2757.26,
+      "words": [
+        {
+          "text": "she",
+          "start": 2752.26,
+          "end": 2752.66
+        },
+        {
+          "text": "adorned",
+          "start": 2752.66,
+          "end": 2752.88
+        },
+        {
+          "text": "her",
+          "start": 2752.88,
+          "end": 2753.12
+        },
+        {
+          "text": "head,",
+          "start": 2753.58,
+          "end": 2753.8
+        },
+        {
+          "text": "painted",
+          "start": 2753.8,
+          "end": 2754.06
+        },
+        {
+          "text": "her",
+          "start": 2754.06,
+          "end": 2754.36
+        },
+        {
+          "text": "face,",
+          "start": 2754.78,
+          "end": 2754.92
+        },
+        {
+          "text": "put",
+          "start": 2754.92,
+          "end": 2755.04
+        },
+        {
+          "text": "in",
+          "start": 2755.04,
+          "end": 2755.16
+        },
+        {
+          "text": "her",
+          "start": 2755.16,
+          "end": 2755.64
+        },
+        {
+          "text": "earrings,",
+          "start": 2755.98,
+          "end": 2756.12
+        },
+        {
+          "text": "put",
+          "start": 2756.12,
+          "end": 2756.28
+        },
+        {
+          "text": "on",
+          "start": 2756.28,
+          "end": 2756.38
+        },
+        {
+          "text": "her",
+          "start": 2756.38,
+          "end": 2756.84
+        },
+        {
+          "text": "necklaces,",
+          "start": 2756.84,
+          "end": 2757.26
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "cue": 230,
+      "line": "Jehu, looking up at this painted woman, said, Who is on my side? Who?",
+      "start": 2770.02,
+      "end": 2774.56,
+      "words": [
+        {
+          "text": "Jehu,",
+          "start": 2770.02,
+          "end": 2770.3
+        },
+        {
+          "text": "looking",
+          "start": 2770.52,
+          "end": 2770.7
+        },
+        {
+          "text": "up",
+          "start": 2770.7,
+          "end": 2770.94
+        },
+        {
+          "text": "at",
+          "start": 2770.94,
+          "end": 2771.08
+        },
+        {
+          "text": "this",
+          "start": 2771.08,
+          "end": 2771.28
+        },
+        {
+          "text": "painted",
+          "start": 2771.28,
+          "end": 2771.66
+        },
+        {
+          "text": "woman,",
+          "start": 2771.66,
+          "end": 2771.96
+        },
+        {
+          "text": "said,",
+          "start": 2772.1,
+          "end": 2772.44
+        },
+        {
+          "text": "Who",
+          "start": 2772.82,
+          "end": 2772.9
+        },
+        {
+          "text": "is",
+          "start": 2772.9,
+          "end": 2773.06
+        },
+        {
+          "text": "on",
+          "start": 2773.06,
+          "end": 2773.22
+        },
+        {
+          "text": "my",
+          "start": 2773.22,
+          "end": 2773.44
+        },
+        {
+          "text": "side?",
+          "start": 2773.44,
+          "end": 2773.78
+        },
+        {
+          "text": "Who?",
+          "start": 2774.3,
+          "end": 2774.56
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "cue": 242,
+      "line": "God said it, and it was done. When I see Ahab dead on the chariot rim,",
+      "start": 2908.66,
+      "end": 2913.1,
+      "words": [
+        {
+          "text": "God",
+          "start": 2908.66,
+          "end": 2908.9
+        },
+        {
+          "text": "said",
+          "start": 2908.9,
+          "end": 2909.12
+        },
+        {
+          "text": "it,",
+          "start": 2909.12,
+          "end": 2909.34
+        },
+        {
+          "text": "and",
+          "start": 2909.5,
+          "end": 2909.54
+        },
+        {
+          "text": "it",
+          "start": 2909.54,
+          "end": 2909.64
+        },
+        {
+          "text": "was",
+          "start": 2909.64,
+          "end": 2909.76
+        },
+        {
+          "text": "done.",
+          "start": 2909.76,
+          "end": 2910.02
+        },
+        {
+          "text": "When",
+          "start": 2910.78,
+          "end": 2910.86
+        },
+        {
+          "text": "I",
+          "start": 2910.86,
+          "end": 2911.02
+        },
+        {
+          "text": "see",
+          "start": 2911.02,
+          "end": 2911.24
+        },
+        {
+          "text": "Ahab",
+          "start": 2911.24,
+          "end": 2911.68
+        },
+        {
+          "text": "dead",
+          "start": 2911.68,
+          "end": 2912.02
+        },
+        {
+          "text": "on",
+          "start": 2912.02,
+          "end": 2912.26
+        },
+        {
+          "text": "the",
+          "start": 2912.26,
+          "end": 2912.4
+        },
+        {
+          "text": "chariot",
+          "start": 2912.4,
+          "end": 2912.84
+        },
+        {
+          "text": "rim,",
+          "start": 2912.84,
+          "end": 2913.1
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "cue": 246,
+      "line": "is through Jesus Christ, who took the sinner's place on the cross,",
+      "start": 2961.4,
+      "end": 2965.12,
+      "words": [
+        {
+          "text": "is",
+          "start": 2961.4,
+          "end": 2961.72
+        },
+        {
+          "text": "through",
+          "start": 2961.72,
+          "end": 2962
+        },
+        {
+          "text": "Jesus",
+          "start": 2962,
+          "end": 2962.4
+        },
+        {
+          "text": "Christ,",
+          "start": 2962.4,
+          "end": 2962.82
+        },
+        {
+          "text": "who",
+          "start": 2963.3,
+          "end": 2963.5
+        },
+        {
+          "text": "took",
+          "start": 2963.5,
+          "end": 2963.68
+        },
+        {
+          "text": "the",
+          "start": 2963.68,
+          "end": 2963.88
+        },
+        {
+          "text": "sinner's",
+          "start": 2963.88,
+          "end": 2964.28
+        },
+        {
+          "text": "place",
+          "start": 2964.28,
+          "end": 2964.46
+        },
+        {
+          "text": "on",
+          "start": 2964.46,
+          "end": 2964.74
+        },
+        {
+          "text": "the",
+          "start": 2964.74,
+          "end": 2964.9
+        },
+        {
+          "text": "cross,",
+          "start": 2964.9,
+          "end": 2965.12
+        }
+      ]
+    }
+  ]
+}
