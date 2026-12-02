@@ -1,0 +1,3 @@
+.still-sermon{max-width:66rem;margin-inline:auto;}
+.still-sermon-stage{position:relative;aspect-ratio:16 / 9;overflow:hidden;background:#271f24;isolation:isolate;}
+.still-sermon-stage img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;transform-origin:center;}

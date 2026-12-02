@@ -1,0 +1,4546 @@
+{
+  "duration": 1675.041088,
+  "cuts": [
+    {
+      "key": "tabernacle-exterior",
+      "start": 0,
+      "alt": "tabernacle exterior"
+    },
+    {
+      "key": "scripture-table",
+      "start": 18.439,
+      "alt": "scripture table"
+    },
+    {
+      "key": "luther-sparrow",
+      "start": 64.907,
+      "alt": "luther sparrow"
+    },
+    {
+      "key": "empty-cage",
+      "start": 80.089,
+      "alt": "empty cage"
+    },
+    {
+      "key": "open-field-bird",
+      "start": 103.429,
+      "alt": "open field bird"
+    },
+    {
+      "key": "careful-mending",
+      "start": 133.343,
+      "alt": "careful mending"
+    },
+    {
+      "key": "crowded-ledger",
+      "start": 162.819,
+      "alt": "crowded ledger"
+    },
+    {
+      "key": "hands-and-papers",
+      "start": 202.401,
+      "alt": "hands and papers"
+    },
+    {
+      "key": "open-passage",
+      "start": 215.667,
+      "alt": "open passage"
+    },
+    {
+      "key": "one-concern",
+      "start": 271.768,
+      "alt": "one concern"
+    },
+    {
+      "key": "alchemy-crucible",
+      "start": 284.771,
+      "alt": "alchemy crucible"
+    },
+    {
+      "key": "purses-and-scales",
+      "start": 309.456,
+      "alt": "purses and scales"
+    },
+    {
+      "key": "ebb-and-loss",
+      "start": 335.187,
+      "alt": "ebb and loss"
+    },
+    {
+      "key": "winter-loss",
+      "start": 346.689,
+      "alt": "winter loss"
+    },
+    {
+      "key": "daily-loaf",
+      "start": 361.44,
+      "alt": "daily loaf"
+    },
+    {
+      "key": "field-birds",
+      "start": 384.452,
+      "alt": "field birds"
+    },
+    {
+      "key": "bread-at-table",
+      "start": 404.856,
+      "alt": "bread at table"
+    },
+    {
+      "key": "crossroads-fog",
+      "start": 434.644,
+      "alt": "crossroads fog"
+    },
+    {
+      "key": "next-lamp-fog",
+      "start": 451.012,
+      "alt": "next lamp fog"
+    },
+    {
+      "key": "path-clearing",
+      "start": 454.839,
+      "alt": "path clearing"
+    },
+    {
+      "key": "gibeonite-shoes",
+      "start": 476.943,
+      "alt": "gibeonite shoes"
+    },
+    {
+      "key": "gibeonite-treaty",
+      "start": 496.147,
+      "alt": "gibeonite treaty"
+    },
+    {
+      "key": "simple-fork",
+      "start": 509.269,
+      "alt": "simple fork"
+    },
+    {
+      "key": "future-calendar",
+      "start": 527.784,
+      "alt": "future calendar"
+    },
+    {
+      "key": "one-request-today",
+      "start": 562.783,
+      "alt": "one request today"
+    },
+    {
+      "key": "threshold-parent",
+      "start": 583.961,
+      "alt": "threshold parent"
+    },
+    {
+      "key": "available-chair",
+      "start": 599.342,
+      "alt": "available chair"
+    },
+    {
+      "key": "farmer-window",
+      "start": 648.012,
+      "alt": "farmer window"
+    },
+    {
+      "key": "farmer-field",
+      "start": 661.256,
+      "alt": "farmer field"
+    },
+    {
+      "key": "telescope-condensation",
+      "start": 684.316,
+      "alt": "telescope condensation"
+    },
+    {
+      "key": "telescope-clear",
+      "start": 705.622,
+      "alt": "telescope clear"
+    },
+    {
+      "key": "unfinished-wall",
+      "start": 741.538,
+      "alt": "unfinished wall"
+    },
+    {
+      "key": "praying-friend",
+      "start": 762.08,
+      "alt": "praying friend"
+    },
+    {
+      "key": "young-birds-eaves",
+      "start": 769.653,
+      "alt": "young birds eaves"
+    },
+    {
+      "key": "first-flight",
+      "start": 782.436,
+      "alt": "first flight"
+    },
+    {
+      "key": "open-hand-at-sill",
+      "start": 810.554,
+      "alt": "open hand at sill"
+    },
+    {
+      "key": "loose-hand-window",
+      "start": 839.04,
+      "alt": "loose hand window"
+    },
+    {
+      "key": "tarn-rings",
+      "start": 863.127,
+      "alt": "tarn rings"
+    },
+    {
+      "key": "tarn-wider",
+      "start": 877.109,
+      "alt": "tarn wider"
+    },
+    {
+      "key": "boots-bread-prayer",
+      "start": 892.819,
+      "alt": "boots bread prayer"
+    },
+    {
+      "key": "necessities-around-prayer",
+      "start": 929.187,
+      "alt": "necessities around prayer"
+    },
+    {
+      "key": "shore-scale",
+      "start": 951.227,
+      "alt": "shore scale"
+    },
+    {
+      "key": "grain-on-fingertip",
+      "start": 966.482,
+      "alt": "grain on fingertip"
+    },
+    {
+      "key": "returning-hillside",
+      "start": 992.093,
+      "alt": "returning hillside"
+    },
+    {
+      "key": "elijah-sea",
+      "start": 1006.195,
+      "alt": "elijah sea"
+    },
+    {
+      "key": "jacob-dawn",
+      "start": 1022.741,
+      "alt": "jacob dawn"
+    },
+    {
+      "key": "riverboat-rope",
+      "start": 1045.407,
+      "alt": "riverboat rope"
+    },
+    {
+      "key": "blank-page-request",
+      "start": 1103.794,
+      "alt": "blank page request"
+    },
+    {
+      "key": "specific-request",
+      "start": 1120.954,
+      "alt": "specific request"
+    },
+    {
+      "key": "plain-prayer",
+      "start": 1156.91,
+      "alt": "plain prayer"
+    },
+    {
+      "key": "communion-open-space",
+      "start": 1191.39,
+      "alt": "communion open space"
+    },
+    {
+      "key": "letter-in-grating",
+      "start": 1207.444,
+      "alt": "letter in grating"
+    },
+    {
+      "key": "letter-postbox",
+      "start": 1213.423,
+      "alt": "letter postbox"
+    },
+    {
+      "key": "silver-and-gold",
+      "start": 1246.056,
+      "alt": "silver and gold"
+    },
+    {
+      "key": "neighbour-closed-door",
+      "start": 1268.532,
+      "alt": "neighbour closed door"
+    },
+    {
+      "key": "welcome-open-room",
+      "start": 1289.841,
+      "alt": "welcome open room"
+    },
+    {
+      "key": "thankful-bread",
+      "start": 1315.412,
+      "alt": "thankful bread"
+    },
+    {
+      "key": "bedside-lamp",
+      "start": 1330.653,
+      "alt": "bedside lamp"
+    },
+    {
+      "key": "thanksgiving-envelope",
+      "start": 1338.553,
+      "alt": "thanksgiving envelope"
+    },
+    {
+      "key": "apothecary-measures",
+      "start": 1356.477,
+      "alt": "apothecary measures"
+    },
+    {
+      "key": "peace-with-daily-care",
+      "start": 1375.627,
+      "alt": "peace with daily care"
+    },
+    {
+      "key": "unfathomable-water",
+      "start": 1396.491,
+      "alt": "unfathomable water"
+    },
+    {
+      "key": "quiet-observed",
+      "start": 1416.922,
+      "alt": "quiet observed"
+    },
+    {
+      "key": "judge-pulse",
+      "start": 1435.062,
+      "alt": "judge pulse"
+    },
+    {
+      "key": "peaceful-sleeper",
+      "start": 1456.062,
+      "alt": "peaceful sleeper"
+    },
+    {
+      "key": "distant-amphitheatre",
+      "start": 1474.671,
+      "alt": "distant amphitheatre"
+    },
+    {
+      "key": "galilee-before-calm",
+      "start": 1507.02,
+      "alt": "galilee before calm"
+    },
+    {
+      "key": "master-calm-sea",
+      "start": 1514.328,
+      "alt": "master calm sea"
+    },
+    {
+      "key": "garrison-protects",
+      "start": 1538.604,
+      "alt": "garrison protects"
+    },
+    {
+      "key": "fear-empty-cupboard",
+      "start": 1553.902,
+      "alt": "fear empty cupboard"
+    },
+    {
+      "key": "peace-set-table",
+      "start": 1568.515,
+      "alt": "peace set table"
+    },
+    {
+      "key": "christ-and-peace",
+      "start": 1599.122,
+      "alt": "christ and peace"
+    },
+    {
+      "key": "carried-book-threshold",
+      "start": 1641.942,
+      "alt": "carried book threshold"
+    },
+    {
+      "key": "open-window-end",
+      "start": 1657.704,
+      "alt": "open window end"
+    },
+    {
+      "key": "sheltering-eaves",
+      "start": 1668.685,
+      "alt": "sheltering eaves"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 2,
+      "line": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+      "start": 18.9,
+      "end": 26.36,
+      "words": [
+        {
+          "text": "Be",
+          "start": 18.9,
+          "end": 19.02
+        },
+        {
+          "text": "careful",
+          "start": 19.02,
+          "end": 19.32
+        },
+        {
+          "text": "for",
+          "start": 19.32,
+          "end": 19.6
+        },
+        {
+          "text": "nothing;",
+          "start": 19.6,
+          "end": 19.96
+        },
+        {
+          "text": "but",
+          "start": 20.46,
+          "end": 20.64
+        },
+        {
+          "text": "in",
+          "start": 20.64,
+          "end": 20.78
+        },
+        {
+          "text": "every",
+          "start": 20.78,
+          "end": 21
+        },
+        {
+          "text": "thing",
+          "start": 21,
+          "end": 21.22
+        },
+        {
+          "text": "by",
+          "start": 21.22,
+          "end": 21.54
+        },
+        {
+          "text": "prayer",
+          "start": 21.54,
+          "end": 21.96
+        },
+        {
+          "text": "and",
+          "start": 21.96,
+          "end": 22.24
+        },
+        {
+          "text": "supplication",
+          "start": 22.24,
+          "end": 22.88
+        },
+        {
+          "text": "with",
+          "start": 22.88,
+          "end": 23.16
+        },
+        {
+          "text": "thanksgiving",
+          "start": 23.16,
+          "end": 23.72
+        },
+        {
+          "text": "let",
+          "start": 24.22,
+          "end": 24.32
+        },
+        {
+          "text": "your",
+          "start": 24.32,
+          "end": 24.48
+        },
+        {
+          "text": "requests",
+          "start": 24.48,
+          "end": 24.88
+        },
+        {
+          "text": "be",
+          "start": 24.88,
+          "end": 25.14
+        },
+        {
+          "text": "made",
+          "start": 25.14,
+          "end": 25.36
+        },
+        {
+          "text": "known",
+          "start": 25.36,
+          "end": 25.64
+        },
+        {
+          "text": "unto",
+          "start": 25.64,
+          "end": 25.98
+        },
+        {
+          "text": "God.",
+          "start": 25.98,
+          "end": 26.36
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 8,
+      "line": "it would not be much of a loss if we were cast adrift into the glorious liberty of a life of humble dependence upon God.",
+      "start": 104.08,
+      "end": 110.88,
+      "words": [
+        {
+          "text": "it",
+          "start": 104.08,
+          "end": 104.28
+        },
+        {
+          "text": "would",
+          "start": 104.28,
+          "end": 104.38
+        },
+        {
+          "text": "not",
+          "start": 104.38,
+          "end": 104.62
+        },
+        {
+          "text": "be",
+          "start": 104.62,
+          "end": 104.78
+        },
+        {
+          "text": "much",
+          "start": 104.78,
+          "end": 104.96
+        },
+        {
+          "text": "of",
+          "start": 104.96,
+          "end": 105.12
+        },
+        {
+          "text": "a",
+          "start": 105.12,
+          "end": 105.24
+        },
+        {
+          "text": "loss",
+          "start": 105.24,
+          "end": 105.5
+        },
+        {
+          "text": "if",
+          "start": 105.5,
+          "end": 105.82
+        },
+        {
+          "text": "we",
+          "start": 105.82,
+          "end": 105.94
+        },
+        {
+          "text": "were",
+          "start": 105.94,
+          "end": 106.06
+        },
+        {
+          "text": "cast",
+          "start": 106.06,
+          "end": 106.34
+        },
+        {
+          "text": "adrift",
+          "start": 106.34,
+          "end": 106.88
+        },
+        {
+          "text": "into",
+          "start": 106.88,
+          "end": 107.18
+        },
+        {
+          "text": "the",
+          "start": 107.18,
+          "end": 107.34
+        },
+        {
+          "text": "glorious",
+          "start": 107.34,
+          "end": 107.8
+        },
+        {
+          "text": "liberty",
+          "start": 107.8,
+          "end": 108.18
+        },
+        {
+          "text": "of",
+          "start": 108.18,
+          "end": 108.48
+        },
+        {
+          "text": "a",
+          "start": 108.48,
+          "end": 108.6
+        },
+        {
+          "text": "life",
+          "start": 108.6,
+          "end": 108.84
+        },
+        {
+          "text": "of",
+          "start": 108.84,
+          "end": 109.06
+        },
+        {
+          "text": "humble",
+          "start": 109.06,
+          "end": 109.46
+        },
+        {
+          "text": "dependence",
+          "start": 109.46,
+          "end": 109.98
+        },
+        {
+          "text": "upon",
+          "start": 109.98,
+          "end": 110.36
+        },
+        {
+          "text": "God.",
+          "start": 110.36,
+          "end": 110.88
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 13,
+      "line": "The text means, be not anxious; be not constantly thinking about the needs of this mortal life.",
+      "start": 163.64,
+      "end": 169.18,
+      "words": [
+        {
+          "text": "The",
+          "start": 163.64,
+          "end": 163.76
+        },
+        {
+          "text": "text",
+          "start": 163.76,
+          "end": 164.08
+        },
+        {
+          "text": "means,",
+          "start": 164.08,
+          "end": 164.6
+        },
+        {
+          "text": "be",
+          "start": 164.82,
+          "end": 164.855
+        },
+        {
+          "text": "not",
+          "start": 164.855,
+          "end": 165.06
+        },
+        {
+          "text": "anxious;",
+          "start": 165.06,
+          "end": 165.52
+        },
+        {
+          "text": "be",
+          "start": 166.12,
+          "end": 166.2
+        },
+        {
+          "text": "not",
+          "start": 166.2,
+          "end": 166.44
+        },
+        {
+          "text": "constantly",
+          "start": 166.44,
+          "end": 166.94
+        },
+        {
+          "text": "thinking",
+          "start": 166.94,
+          "end": 167.36
+        },
+        {
+          "text": "about",
+          "start": 167.36,
+          "end": 167.68
+        },
+        {
+          "text": "the",
+          "start": 167.68,
+          "end": 167.86
+        },
+        {
+          "text": "needs",
+          "start": 167.86,
+          "end": 168.1
+        },
+        {
+          "text": "of",
+          "start": 168.1,
+          "end": 168.3
+        },
+        {
+          "text": "this",
+          "start": 168.3,
+          "end": 168.46
+        },
+        {
+          "text": "mortal",
+          "start": 168.46,
+          "end": 168.76
+        },
+        {
+          "text": "life.",
+          "start": 168.76,
+          "end": 169.18
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 15,
+      "line": "Be careful for nothing, but be prayerful for everything; that is the substitute for care, “prayer and supplication.”",
+      "start": 203.1,
+      "end": 209.58,
+      "words": [
+        {
+          "text": "Be",
+          "start": 203.1,
+          "end": 203.28
+        },
+        {
+          "text": "careful",
+          "start": 203.28,
+          "end": 203.6
+        },
+        {
+          "text": "for",
+          "start": 203.6,
+          "end": 203.84
+        },
+        {
+          "text": "nothing,",
+          "start": 203.84,
+          "end": 204.16
+        },
+        {
+          "text": "but",
+          "start": 204.44,
+          "end": 204.56
+        },
+        {
+          "text": "be",
+          "start": 204.56,
+          "end": 204.68
+        },
+        {
+          "text": "prayerful",
+          "start": 204.68,
+          "end": 205.1
+        },
+        {
+          "text": "for",
+          "start": 205.1,
+          "end": 205.28
+        },
+        {
+          "text": "everything;",
+          "start": 205.28,
+          "end": 205.76
+        },
+        {
+          "text": "that",
+          "start": 206.28,
+          "end": 206.52
+        },
+        {
+          "text": "is",
+          "start": 206.52,
+          "end": 206.7
+        },
+        {
+          "text": "the",
+          "start": 206.7,
+          "end": 206.88
+        },
+        {
+          "text": "substitute",
+          "start": 206.88,
+          "end": 207.3
+        },
+        {
+          "text": "for",
+          "start": 207.3,
+          "end": 207.64
+        },
+        {
+          "text": "care,",
+          "start": 207.64,
+          "end": 207.98
+        },
+        {
+          "text": "“prayer",
+          "start": 208.32,
+          "end": 208.66
+        },
+        {
+          "text": "and",
+          "start": 208.88,
+          "end": 208.96
+        },
+        {
+          "text": "supplication.”",
+          "start": 208.96,
+          "end": 209.58
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 21,
+      "line": "Cares are manifold; therefore, let your prayers be as manifold. Turn into a prayer everything that is a care.",
+      "start": 270.9,
+      "end": 278.78,
+      "words": [
+        {
+          "text": "Cares",
+          "start": 270.9,
+          "end": 271.88
+        },
+        {
+          "text": "are",
+          "start": 271.88,
+          "end": 272.08
+        },
+        {
+          "text": "manifold;",
+          "start": 272.08,
+          "end": 272.54
+        },
+        {
+          "text": "therefore,",
+          "start": 273.26,
+          "end": 273.6
+        },
+        {
+          "text": "let",
+          "start": 274.18,
+          "end": 274.215
+        },
+        {
+          "text": "your",
+          "start": 274.215,
+          "end": 274.4
+        },
+        {
+          "text": "prayers",
+          "start": 274.4,
+          "end": 274.7
+        },
+        {
+          "text": "be",
+          "start": 274.7,
+          "end": 275
+        },
+        {
+          "text": "as",
+          "start": 275,
+          "end": 275.18
+        },
+        {
+          "text": "manifold.",
+          "start": 275.18,
+          "end": 275.64
+        },
+        {
+          "text": "Turn",
+          "start": 276.52,
+          "end": 276.68
+        },
+        {
+          "text": "into",
+          "start": 276.68,
+          "end": 276.96
+        },
+        {
+          "text": "a",
+          "start": 276.96,
+          "end": 277.12
+        },
+        {
+          "text": "prayer",
+          "start": 277.12,
+          "end": 277.38
+        },
+        {
+          "text": "everything",
+          "start": 277.38,
+          "end": 277.88
+        },
+        {
+          "text": "that",
+          "start": 277.88,
+          "end": 278.22
+        },
+        {
+          "text": "is",
+          "start": 278.22,
+          "end": 278.36
+        },
+        {
+          "text": "a",
+          "start": 278.36,
+          "end": 278.5
+        },
+        {
+          "text": "care.",
+          "start": 278.5,
+          "end": 278.78
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 24,
+      "line": "I beseech you, have no more care to gain than you dare turn into a prayer. Do not desire to have what you dare not ask God to give you.",
+      "start": 309.96,
+      "end": 317.94,
+      "words": [
+        {
+          "text": "I",
+          "start": 309.96,
+          "end": 310.14
+        },
+        {
+          "text": "beseech",
+          "start": 310.14,
+          "end": 310.5
+        },
+        {
+          "text": "you,",
+          "start": 310.5,
+          "end": 310.78
+        },
+        {
+          "text": "have",
+          "start": 311.02,
+          "end": 311.22
+        },
+        {
+          "text": "no",
+          "start": 311.22,
+          "end": 311.46
+        },
+        {
+          "text": "more",
+          "start": 311.46,
+          "end": 311.68
+        },
+        {
+          "text": "care",
+          "start": 311.68,
+          "end": 311.88
+        },
+        {
+          "text": "to",
+          "start": 311.88,
+          "end": 312.1
+        },
+        {
+          "text": "gain",
+          "start": 312.1,
+          "end": 312.36
+        },
+        {
+          "text": "than",
+          "start": 312.36,
+          "end": 312.58
+        },
+        {
+          "text": "you",
+          "start": 312.58,
+          "end": 312.76
+        },
+        {
+          "text": "dare",
+          "start": 312.76,
+          "end": 312.98
+        },
+        {
+          "text": "turn",
+          "start": 312.98,
+          "end": 313.32
+        },
+        {
+          "text": "into",
+          "start": 313.32,
+          "end": 313.62
+        },
+        {
+          "text": "a",
+          "start": 313.62,
+          "end": 313.76
+        },
+        {
+          "text": "prayer.",
+          "start": 313.76,
+          "end": 314.02
+        },
+        {
+          "text": "Do",
+          "start": 314.76,
+          "end": 314.9
+        },
+        {
+          "text": "not",
+          "start": 314.9,
+          "end": 315.14
+        },
+        {
+          "text": "desire",
+          "start": 315.14,
+          "end": 315.54
+        },
+        {
+          "text": "to",
+          "start": 315.54,
+          "end": 315.74
+        },
+        {
+          "text": "have",
+          "start": 315.74,
+          "end": 315.96
+        },
+        {
+          "text": "what",
+          "start": 315.96,
+          "end": 316.16
+        },
+        {
+          "text": "you",
+          "start": 316.16,
+          "end": 316.34
+        },
+        {
+          "text": "dare",
+          "start": 316.34,
+          "end": 316.54
+        },
+        {
+          "text": "not",
+          "start": 316.54,
+          "end": 316.76
+        },
+        {
+          "text": "ask",
+          "start": 316.76,
+          "end": 317.06
+        },
+        {
+          "text": "God",
+          "start": 317.06,
+          "end": 317.32
+        },
+        {
+          "text": "to",
+          "start": 317.32,
+          "end": 317.52
+        },
+        {
+          "text": "give",
+          "start": 317.52,
+          "end": 317.66
+        },
+        {
+          "text": "you.",
+          "start": 317.66,
+          "end": 317.94
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 26,
+      "line": "Do not wonder if you lose as other people do; but pray about your losses.",
+      "start": 336.9,
+      "end": 340.52,
+      "words": [
+        {
+          "text": "Do",
+          "start": 336.9,
+          "end": 336.98
+        },
+        {
+          "text": "not",
+          "start": 336.98,
+          "end": 337.2
+        },
+        {
+          "text": "wonder",
+          "start": 337.2,
+          "end": 337.46
+        },
+        {
+          "text": "if",
+          "start": 337.46,
+          "end": 337.64
+        },
+        {
+          "text": "you",
+          "start": 337.64,
+          "end": 337.78
+        },
+        {
+          "text": "lose",
+          "start": 337.78,
+          "end": 338
+        },
+        {
+          "text": "as",
+          "start": 338,
+          "end": 338.2
+        },
+        {
+          "text": "other",
+          "start": 338.2,
+          "end": 338.44
+        },
+        {
+          "text": "people",
+          "start": 338.44,
+          "end": 338.7
+        },
+        {
+          "text": "do;",
+          "start": 338.7,
+          "end": 339.02
+        },
+        {
+          "text": "but",
+          "start": 339.24,
+          "end": 339.52
+        },
+        {
+          "text": "pray",
+          "start": 339.52,
+          "end": 339.76
+        },
+        {
+          "text": "about",
+          "start": 339.76,
+          "end": 340.02
+        },
+        {
+          "text": "your",
+          "start": 340.02,
+          "end": 340.2
+        },
+        {
+          "text": "losses.",
+          "start": 340.2,
+          "end": 340.52
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 32,
+      "line": "you have so many excuses for knocking at God’s door, so many more reasons for being often found at the throne of grace.",
+      "start": 405.68,
+      "end": 412.38,
+      "words": [
+        {
+          "text": "you",
+          "start": 405.68,
+          "end": 405.82
+        },
+        {
+          "text": "have",
+          "start": 405.82,
+          "end": 405.98
+        },
+        {
+          "text": "so",
+          "start": 405.98,
+          "end": 406.2
+        },
+        {
+          "text": "many",
+          "start": 406.2,
+          "end": 406.34
+        },
+        {
+          "text": "excuses",
+          "start": 406.34,
+          "end": 406.88
+        },
+        {
+          "text": "for",
+          "start": 406.88,
+          "end": 407.26
+        },
+        {
+          "text": "knocking",
+          "start": 407.26,
+          "end": 407.58
+        },
+        {
+          "text": "at",
+          "start": 407.58,
+          "end": 407.9
+        },
+        {
+          "text": "God’s",
+          "start": 407.9,
+          "end": 408.26
+        },
+        {
+          "text": "door,",
+          "start": 408.26,
+          "end": 408.42
+        },
+        {
+          "text": "so",
+          "start": 409,
+          "end": 409.2
+        },
+        {
+          "text": "many",
+          "start": 409.2,
+          "end": 409.36
+        },
+        {
+          "text": "more",
+          "start": 409.36,
+          "end": 409.64
+        },
+        {
+          "text": "reasons",
+          "start": 409.64,
+          "end": 410.04
+        },
+        {
+          "text": "for",
+          "start": 410.04,
+          "end": 410.38
+        },
+        {
+          "text": "being",
+          "start": 410.38,
+          "end": 410.54
+        },
+        {
+          "text": "often",
+          "start": 410.54,
+          "end": 410.88
+        },
+        {
+          "text": "found",
+          "start": 410.88,
+          "end": 411.22
+        },
+        {
+          "text": "at",
+          "start": 411.22,
+          "end": 411.5
+        },
+        {
+          "text": "the",
+          "start": 411.5,
+          "end": 411.7
+        },
+        {
+          "text": "throne",
+          "start": 411.7,
+          "end": 411.92
+        },
+        {
+          "text": "of",
+          "start": 411.92,
+          "end": 412.16
+        },
+        {
+          "text": "grace.",
+          "start": 412.16,
+          "end": 412.38
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 35,
+      "line": "Well, then, dear friend, you should certainly pray when you cannot tell whether it is the right hand road, or the left hand, or straight on, or whether you should go back.",
+      "start": 435.76,
+      "end": 445.06,
+      "words": [
+        {
+          "text": "Well,",
+          "start": 435.76,
+          "end": 436.04
+        },
+        {
+          "text": "then,",
+          "start": 436.04,
+          "end": 436.36
+        },
+        {
+          "text": "dear",
+          "start": 436.6,
+          "end": 436.72
+        },
+        {
+          "text": "friend,",
+          "start": 436.72,
+          "end": 437.14
+        },
+        {
+          "text": "you",
+          "start": 437.48,
+          "end": 437.64
+        },
+        {
+          "text": "should",
+          "start": 437.64,
+          "end": 437.8
+        },
+        {
+          "text": "certainly",
+          "start": 437.8,
+          "end": 438.22
+        },
+        {
+          "text": "pray",
+          "start": 438.22,
+          "end": 438.56
+        },
+        {
+          "text": "when",
+          "start": 438.56,
+          "end": 438.78
+        },
+        {
+          "text": "you",
+          "start": 438.78,
+          "end": 438.92
+        },
+        {
+          "text": "cannot",
+          "start": 438.92,
+          "end": 439.22
+        },
+        {
+          "text": "tell",
+          "start": 439.22,
+          "end": 439.54
+        },
+        {
+          "text": "whether",
+          "start": 439.54,
+          "end": 439.78
+        },
+        {
+          "text": "it",
+          "start": 439.78,
+          "end": 439.98
+        },
+        {
+          "text": "is",
+          "start": 439.98,
+          "end": 440.1
+        },
+        {
+          "text": "the",
+          "start": 440.1,
+          "end": 440.28
+        },
+        {
+          "text": "right",
+          "start": 440.28,
+          "end": 440.5
+        },
+        {
+          "text": "hand",
+          "start": 440.5,
+          "end": 440.82
+        },
+        {
+          "text": "road,",
+          "start": 440.82,
+          "end": 441.1
+        },
+        {
+          "text": "or",
+          "start": 441.1,
+          "end": 441.62
+        },
+        {
+          "text": "the",
+          "start": 441.62,
+          "end": 441.8
+        },
+        {
+          "text": "left",
+          "start": 441.8,
+          "end": 442.02
+        },
+        {
+          "text": "hand,",
+          "start": 442.02,
+          "end": 442.38
+        },
+        {
+          "text": "or",
+          "start": 442.38,
+          "end": 442.74
+        },
+        {
+          "text": "straight",
+          "start": 442.74,
+          "end": 443.08
+        },
+        {
+          "text": "on,",
+          "start": 443.08,
+          "end": 443.42
+        },
+        {
+          "text": "or",
+          "start": 443.42,
+          "end": 443.92
+        },
+        {
+          "text": "whether",
+          "start": 443.92,
+          "end": 444.16
+        },
+        {
+          "text": "you",
+          "start": 444.16,
+          "end": 444.38
+        },
+        {
+          "text": "should",
+          "start": 444.38,
+          "end": 444.52
+        },
+        {
+          "text": "go",
+          "start": 444.52,
+          "end": 444.72
+        },
+        {
+          "text": "back.",
+          "start": 444.72,
+          "end": 445.06
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 42,
+      "line": "If we would in everything go to God in prayer, our perplexities would lead us into no more mistakes than our simplicities; and in simple things and difficult things we should be guided by the Most High.",
+      "start": 510.08,
+      "end": 521.78,
+      "words": [
+        {
+          "text": "If",
+          "start": 510.08,
+          "end": 510.22
+        },
+        {
+          "text": "we",
+          "start": 510.22,
+          "end": 510.38
+        },
+        {
+          "text": "would",
+          "start": 510.38,
+          "end": 510.54
+        },
+        {
+          "text": "in",
+          "start": 510.54,
+          "end": 510.68
+        },
+        {
+          "text": "everything",
+          "start": 510.68,
+          "end": 511.16
+        },
+        {
+          "text": "go",
+          "start": 511.16,
+          "end": 511.44
+        },
+        {
+          "text": "to",
+          "start": 511.44,
+          "end": 511.68
+        },
+        {
+          "text": "God",
+          "start": 511.68,
+          "end": 511.96
+        },
+        {
+          "text": "in",
+          "start": 511.96,
+          "end": 512.18
+        },
+        {
+          "text": "prayer,",
+          "start": 512.18,
+          "end": 512.5
+        },
+        {
+          "text": "our",
+          "start": 512.96,
+          "end": 513.18
+        },
+        {
+          "text": "perplexities",
+          "start": 513.18,
+          "end": 513.78
+        },
+        {
+          "text": "would",
+          "start": 513.78,
+          "end": 514.02
+        },
+        {
+          "text": "lead",
+          "start": 514.02,
+          "end": 514.24
+        },
+        {
+          "text": "us",
+          "start": 514.24,
+          "end": 514.46
+        },
+        {
+          "text": "into",
+          "start": 514.46,
+          "end": 514.62
+        },
+        {
+          "text": "no",
+          "start": 514.62,
+          "end": 514.94
+        },
+        {
+          "text": "more",
+          "start": 514.94,
+          "end": 515.2
+        },
+        {
+          "text": "mistakes",
+          "start": 515.2,
+          "end": 515.64
+        },
+        {
+          "text": "than",
+          "start": 515.64,
+          "end": 516
+        },
+        {
+          "text": "our",
+          "start": 516,
+          "end": 516.14
+        },
+        {
+          "text": "simplicities;",
+          "start": 516.14,
+          "end": 516.84
+        },
+        {
+          "text": "and",
+          "start": 517.44,
+          "end": 517.66
+        },
+        {
+          "text": "in",
+          "start": 517.66,
+          "end": 517.82
+        },
+        {
+          "text": "simple",
+          "start": 517.82,
+          "end": 518.18
+        },
+        {
+          "text": "things",
+          "start": 518.18,
+          "end": 518.56
+        },
+        {
+          "text": "and",
+          "start": 518.56,
+          "end": 518.9
+        },
+        {
+          "text": "difficult",
+          "start": 518.9,
+          "end": 519.2
+        },
+        {
+          "text": "things",
+          "start": 519.2,
+          "end": 519.72
+        },
+        {
+          "text": "we",
+          "start": 519.8,
+          "end": 520.16
+        },
+        {
+          "text": "should",
+          "start": 520.16,
+          "end": 520.3
+        },
+        {
+          "text": "be",
+          "start": 520.3,
+          "end": 520.46
+        },
+        {
+          "text": "guided",
+          "start": 520.46,
+          "end": 520.8
+        },
+        {
+          "text": "by",
+          "start": 520.8,
+          "end": 521.1
+        },
+        {
+          "text": "the",
+          "start": 521.1,
+          "end": 521.22
+        },
+        {
+          "text": "Most",
+          "start": 521.22,
+          "end": 521.42
+        },
+        {
+          "text": "High.",
+          "start": 521.42,
+          "end": 521.78
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 47,
+      "line": "turn everything that might be a subject of care into a subject of prayer.",
+      "start": 563.88,
+      "end": 567.72,
+      "words": [
+        {
+          "text": "turn",
+          "start": 563.88,
+          "end": 564.1
+        },
+        {
+          "text": "everything",
+          "start": 564.1,
+          "end": 564.6
+        },
+        {
+          "text": "that",
+          "start": 564.6,
+          "end": 564.86
+        },
+        {
+          "text": "might",
+          "start": 564.86,
+          "end": 565.08
+        },
+        {
+          "text": "be",
+          "start": 565.08,
+          "end": 565.24
+        },
+        {
+          "text": "a",
+          "start": 565.24,
+          "end": 565.4
+        },
+        {
+          "text": "subject",
+          "start": 565.4,
+          "end": 565.72
+        },
+        {
+          "text": "of",
+          "start": 565.72,
+          "end": 565.96
+        },
+        {
+          "text": "care",
+          "start": 565.96,
+          "end": 566.28
+        },
+        {
+          "text": "into",
+          "start": 566.28,
+          "end": 566.6
+        },
+        {
+          "text": "a",
+          "start": 566.6,
+          "end": 566.82
+        },
+        {
+          "text": "subject",
+          "start": 566.82,
+          "end": 567.14
+        },
+        {
+          "text": "of",
+          "start": 567.14,
+          "end": 567.44
+        },
+        {
+          "text": "prayer.",
+          "start": 567.44,
+          "end": 567.72
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 50,
+      "line": "Now, if, instead of doing that, you will turn care into prayer, there will be no intrusion, for you may come to God in prayer without being charged with presumption.",
+      "start": 600.24,
+      "end": 609.22,
+      "words": [
+        {
+          "text": "Now,",
+          "start": 600.24,
+          "end": 600.46
+        },
+        {
+          "text": "if,",
+          "start": 600.58,
+          "end": 600.82
+        },
+        {
+          "text": "instead",
+          "start": 600.82,
+          "end": 601.18
+        },
+        {
+          "text": "of",
+          "start": 601.18,
+          "end": 601.34
+        },
+        {
+          "text": "doing",
+          "start": 601.34,
+          "end": 601.52
+        },
+        {
+          "text": "that,",
+          "start": 601.52,
+          "end": 601.88
+        },
+        {
+          "text": "you",
+          "start": 602.08,
+          "end": 602.26
+        },
+        {
+          "text": "will",
+          "start": 602.26,
+          "end": 602.38
+        },
+        {
+          "text": "turn",
+          "start": 602.38,
+          "end": 602.64
+        },
+        {
+          "text": "care",
+          "start": 602.64,
+          "end": 602.9
+        },
+        {
+          "text": "into",
+          "start": 602.9,
+          "end": 603.12
+        },
+        {
+          "text": "prayer,",
+          "start": 603.12,
+          "end": 603.52
+        },
+        {
+          "text": "there",
+          "start": 603.84,
+          "end": 604.08
+        },
+        {
+          "text": "will",
+          "start": 604.08,
+          "end": 604.2
+        },
+        {
+          "text": "be",
+          "start": 604.2,
+          "end": 604.36
+        },
+        {
+          "text": "no",
+          "start": 604.36,
+          "end": 604.62
+        },
+        {
+          "text": "intrusion,",
+          "start": 604.62,
+          "end": 605.18
+        },
+        {
+          "text": "for",
+          "start": 605.18,
+          "end": 605.86
+        },
+        {
+          "text": "you",
+          "start": 605.86,
+          "end": 606.02
+        },
+        {
+          "text": "may",
+          "start": 606.02,
+          "end": 606.2
+        },
+        {
+          "text": "come",
+          "start": 606.2,
+          "end": 606.44
+        },
+        {
+          "text": "to",
+          "start": 606.44,
+          "end": 606.64
+        },
+        {
+          "text": "God",
+          "start": 606.64,
+          "end": 606.9
+        },
+        {
+          "text": "in",
+          "start": 606.9,
+          "end": 607.14
+        },
+        {
+          "text": "prayer",
+          "start": 607.14,
+          "end": 607.5
+        },
+        {
+          "text": "without",
+          "start": 607.5,
+          "end": 607.9
+        },
+        {
+          "text": "being",
+          "start": 607.9,
+          "end": 608.14
+        },
+        {
+          "text": "charged",
+          "start": 608.14,
+          "end": 608.52
+        },
+        {
+          "text": "with",
+          "start": 608.52,
+          "end": 608.82
+        },
+        {
+          "text": "presumption.",
+          "start": 608.82,
+          "end": 609.22
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 56,
+      "line": "A care-full heart hinders us from judging rightly in many things.",
+      "start": 684.76,
+      "end": 688.24,
+      "words": [
+        {
+          "text": "A",
+          "start": 684.76,
+          "end": 684.98
+        },
+        {
+          "text": "care-full",
+          "start": 684.98,
+          "end": 685.36
+        },
+        {
+          "text": "heart",
+          "start": 685.36,
+          "end": 685.7
+        },
+        {
+          "text": "hinders",
+          "start": 685.7,
+          "end": 686.14
+        },
+        {
+          "text": "us",
+          "start": 686.14,
+          "end": 686.3
+        },
+        {
+          "text": "from",
+          "start": 686.3,
+          "end": 686.52
+        },
+        {
+          "text": "judging",
+          "start": 686.52,
+          "end": 686.88
+        },
+        {
+          "text": "rightly",
+          "start": 686.88,
+          "end": 687.32
+        },
+        {
+          "text": "in",
+          "start": 687.32,
+          "end": 687.62
+        },
+        {
+          "text": "many",
+          "start": 687.62,
+          "end": 687.8
+        },
+        {
+          "text": "things.",
+          "start": 687.8,
+          "end": 688.24
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 61,
+      "line": "Prayer is wonderful material for building up the spiritual fabric. We are ourselves edified by prayer; we grow in grace by prayer; and if we will but come to God every moment with petitions, we shall be fast-growing Christians.",
+      "start": 742.48,
+      "end": 755.92,
+      "words": [
+        {
+          "text": "Prayer",
+          "start": 742.48,
+          "end": 742.6
+        },
+        {
+          "text": "is",
+          "start": 742.6,
+          "end": 742.92
+        },
+        {
+          "text": "wonderful",
+          "start": 742.92,
+          "end": 743.46
+        },
+        {
+          "text": "material",
+          "start": 743.46,
+          "end": 743.92
+        },
+        {
+          "text": "for",
+          "start": 743.92,
+          "end": 744.26
+        },
+        {
+          "text": "building",
+          "start": 744.26,
+          "end": 744.56
+        },
+        {
+          "text": "up",
+          "start": 744.56,
+          "end": 744.78
+        },
+        {
+          "text": "the",
+          "start": 744.78,
+          "end": 744.94
+        },
+        {
+          "text": "spiritual",
+          "start": 744.94,
+          "end": 745.42
+        },
+        {
+          "text": "fabric.",
+          "start": 745.42,
+          "end": 745.92
+        },
+        {
+          "text": "We",
+          "start": 745.92,
+          "end": 746.72
+        },
+        {
+          "text": "are",
+          "start": 746.72,
+          "end": 746.88
+        },
+        {
+          "text": "ourselves",
+          "start": 746.88,
+          "end": 747.32
+        },
+        {
+          "text": "edified",
+          "start": 747.32,
+          "end": 747.92
+        },
+        {
+          "text": "by",
+          "start": 747.92,
+          "end": 748.2
+        },
+        {
+          "text": "prayer;",
+          "start": 748.2,
+          "end": 748.56
+        },
+        {
+          "text": "we",
+          "start": 748.92,
+          "end": 749.08
+        },
+        {
+          "text": "grow",
+          "start": 749.08,
+          "end": 749.3
+        },
+        {
+          "text": "in",
+          "start": 749.3,
+          "end": 749.5
+        },
+        {
+          "text": "grace",
+          "start": 749.5,
+          "end": 749.8
+        },
+        {
+          "text": "by",
+          "start": 749.8,
+          "end": 750.1
+        },
+        {
+          "text": "prayer;",
+          "start": 750.1,
+          "end": 750.52
+        },
+        {
+          "text": "and",
+          "start": 751.12,
+          "end": 751.18
+        },
+        {
+          "text": "if",
+          "start": 751.18,
+          "end": 751.3
+        },
+        {
+          "text": "we",
+          "start": 751.3,
+          "end": 751.46
+        },
+        {
+          "text": "will",
+          "start": 751.46,
+          "end": 751.6
+        },
+        {
+          "text": "but",
+          "start": 751.6,
+          "end": 751.74
+        },
+        {
+          "text": "come",
+          "start": 751.74,
+          "end": 751.92
+        },
+        {
+          "text": "to",
+          "start": 751.92,
+          "end": 752.12
+        },
+        {
+          "text": "God",
+          "start": 752.12,
+          "end": 752.4
+        },
+        {
+          "text": "every",
+          "start": 752.4,
+          "end": 752.8
+        },
+        {
+          "text": "moment",
+          "start": 752.8,
+          "end": 753.1
+        },
+        {
+          "text": "with",
+          "start": 753.1,
+          "end": 753.34
+        },
+        {
+          "text": "petitions,",
+          "start": 753.34,
+          "end": 753.78
+        },
+        {
+          "text": "we",
+          "start": 754.26,
+          "end": 754.44
+        },
+        {
+          "text": "shall",
+          "start": 754.44,
+          "end": 754.56
+        },
+        {
+          "text": "be",
+          "start": 754.56,
+          "end": 754.74
+        },
+        {
+          "text": "fast-growing",
+          "start": 754.74,
+          "end": 755.44
+        },
+        {
+          "text": "Christians.",
+          "start": 755.44,
+          "end": 755.92
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 66,
+      "line": "Then, again, cares are the effect of forgetfulness of Christ’s closeness to us.",
+      "start": 811.52,
+      "end": 815.76,
+      "words": [
+        {
+          "text": "Then,",
+          "start": 811.52,
+          "end": 811.68
+        },
+        {
+          "text": "again,",
+          "start": 811.68,
+          "end": 812.06
+        },
+        {
+          "text": "cares",
+          "start": 812.46,
+          "end": 812.6
+        },
+        {
+          "text": "are",
+          "start": 812.6,
+          "end": 812.88
+        },
+        {
+          "text": "the",
+          "start": 812.88,
+          "end": 813.02
+        },
+        {
+          "text": "effect",
+          "start": 813.02,
+          "end": 813.3
+        },
+        {
+          "text": "of",
+          "start": 813.3,
+          "end": 813.52
+        },
+        {
+          "text": "forgetfulness",
+          "start": 813.52,
+          "end": 814.06
+        },
+        {
+          "text": "of",
+          "start": 814.06,
+          "end": 814.36
+        },
+        {
+          "text": "Christ’s",
+          "start": 814.36,
+          "end": 814.9
+        },
+        {
+          "text": "closeness",
+          "start": 814.9,
+          "end": 815.26
+        },
+        {
+          "text": "to",
+          "start": 815.26,
+          "end": 815.46
+        },
+        {
+          "text": "us.",
+          "start": 815.46,
+          "end": 815.76
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 70,
+      "line": "let the text, which I have read to you over and over again, now drop into your hearts as a pebble falls into a mountain tarn",
+      "start": 864.52,
+      "end": 871.42,
+      "words": [
+        {
+          "text": "let",
+          "start": 864.52,
+          "end": 864.62
+        },
+        {
+          "text": "the",
+          "start": 864.62,
+          "end": 864.8
+        },
+        {
+          "text": "text,",
+          "start": 864.8,
+          "end": 865.18
+        },
+        {
+          "text": "which",
+          "start": 865.52,
+          "end": 865.64
+        },
+        {
+          "text": "I",
+          "start": 865.64,
+          "end": 865.78
+        },
+        {
+          "text": "have",
+          "start": 865.78,
+          "end": 865.9
+        },
+        {
+          "text": "read",
+          "start": 865.9,
+          "end": 866.1
+        },
+        {
+          "text": "to",
+          "start": 866.1,
+          "end": 866.28
+        },
+        {
+          "text": "you",
+          "start": 866.28,
+          "end": 866.46
+        },
+        {
+          "text": "over",
+          "start": 866.46,
+          "end": 866.7
+        },
+        {
+          "text": "and",
+          "start": 866.7,
+          "end": 866.9
+        },
+        {
+          "text": "over",
+          "start": 866.9,
+          "end": 867.1
+        },
+        {
+          "text": "again,",
+          "start": 867.1,
+          "end": 867.48
+        },
+        {
+          "text": "now",
+          "start": 867.98,
+          "end": 868.26
+        },
+        {
+          "text": "drop",
+          "start": 868.26,
+          "end": 868.58
+        },
+        {
+          "text": "into",
+          "start": 868.58,
+          "end": 868.78
+        },
+        {
+          "text": "your",
+          "start": 868.78,
+          "end": 868.96
+        },
+        {
+          "text": "hearts",
+          "start": 868.96,
+          "end": 869.22
+        },
+        {
+          "text": "as",
+          "start": 869.22,
+          "end": 869.52
+        },
+        {
+          "text": "a",
+          "start": 869.52,
+          "end": 869.66
+        },
+        {
+          "text": "pebble",
+          "start": 869.66,
+          "end": 869.9
+        },
+        {
+          "text": "falls",
+          "start": 869.9,
+          "end": 870.2
+        },
+        {
+          "text": "into",
+          "start": 870.2,
+          "end": 870.48
+        },
+        {
+          "text": "a",
+          "start": 870.48,
+          "end": 870.66
+        },
+        {
+          "text": "mountain",
+          "start": 870.66,
+          "end": 870.98
+        },
+        {
+          "text": "tarn",
+          "start": 870.98,
+          "end": 871.42
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 72,
+      "line": "You may pray about the smallest thing and about the greatest thing; you may not only pray for the Holy Spirit, but you may pray for a new pair of boots.",
+      "start": 894.58,
+      "end": 902.4,
+      "words": [
+        {
+          "text": "You",
+          "start": 894.58,
+          "end": 894.7
+        },
+        {
+          "text": "may",
+          "start": 894.7,
+          "end": 894.84
+        },
+        {
+          "text": "pray",
+          "start": 894.84,
+          "end": 895.08
+        },
+        {
+          "text": "about",
+          "start": 895.08,
+          "end": 895.34
+        },
+        {
+          "text": "the",
+          "start": 895.34,
+          "end": 895.5
+        },
+        {
+          "text": "smallest",
+          "start": 895.5,
+          "end": 895.9
+        },
+        {
+          "text": "thing",
+          "start": 895.9,
+          "end": 896.26
+        },
+        {
+          "text": "and",
+          "start": 896.26,
+          "end": 896.56
+        },
+        {
+          "text": "about",
+          "start": 896.56,
+          "end": 896.74
+        },
+        {
+          "text": "the",
+          "start": 896.74,
+          "end": 896.9
+        },
+        {
+          "text": "greatest",
+          "start": 896.9,
+          "end": 897.2
+        },
+        {
+          "text": "thing;",
+          "start": 897.2,
+          "end": 897.6
+        },
+        {
+          "text": "you",
+          "start": 898,
+          "end": 898.1
+        },
+        {
+          "text": "may",
+          "start": 898.1,
+          "end": 898.22
+        },
+        {
+          "text": "not",
+          "start": 898.22,
+          "end": 898.36
+        },
+        {
+          "text": "only",
+          "start": 898.36,
+          "end": 898.64
+        },
+        {
+          "text": "pray",
+          "start": 898.64,
+          "end": 898.9
+        },
+        {
+          "text": "for",
+          "start": 898.9,
+          "end": 899.12
+        },
+        {
+          "text": "the",
+          "start": 899.12,
+          "end": 899.28
+        },
+        {
+          "text": "Holy",
+          "start": 899.28,
+          "end": 899.58
+        },
+        {
+          "text": "Spirit,",
+          "start": 899.58,
+          "end": 899.94
+        },
+        {
+          "text": "but",
+          "start": 900.4,
+          "end": 900.56
+        },
+        {
+          "text": "you",
+          "start": 900.56,
+          "end": 900.7
+        },
+        {
+          "text": "may",
+          "start": 900.7,
+          "end": 900.9
+        },
+        {
+          "text": "pray",
+          "start": 900.9,
+          "end": 901.16
+        },
+        {
+          "text": "for",
+          "start": 901.16,
+          "end": 901.42
+        },
+        {
+          "text": "a",
+          "start": 901.42,
+          "end": 901.54
+        },
+        {
+          "text": "new",
+          "start": 901.54,
+          "end": 901.76
+        },
+        {
+          "text": "pair",
+          "start": 901.76,
+          "end": 901.98
+        },
+        {
+          "text": "of",
+          "start": 901.98,
+          "end": 902.16
+        },
+        {
+          "text": "boots.",
+          "start": 902.16,
+          "end": 902.4
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 78,
+      "line": "if God condescends to consider it, he may as well stoop a little lower, and consider us; and he does so, for he says, “Even the very hairs of your head are all numbered.”",
+      "start": 966.94,
+      "end": 976.96,
+      "words": [
+        {
+          "text": "if",
+          "start": 966.94,
+          "end": 967.08
+        },
+        {
+          "text": "God",
+          "start": 967.08,
+          "end": 967.38
+        },
+        {
+          "text": "condescends",
+          "start": 967.38,
+          "end": 968.08
+        },
+        {
+          "text": "to",
+          "start": 968.08,
+          "end": 968.26
+        },
+        {
+          "text": "consider",
+          "start": 968.26,
+          "end": 968.6
+        },
+        {
+          "text": "it,",
+          "start": 968.6,
+          "end": 968.9
+        },
+        {
+          "text": "he",
+          "start": 969.26,
+          "end": 969.295
+        },
+        {
+          "text": "may",
+          "start": 969.295,
+          "end": 969.46
+        },
+        {
+          "text": "as",
+          "start": 969.46,
+          "end": 969.64
+        },
+        {
+          "text": "well",
+          "start": 969.64,
+          "end": 969.9
+        },
+        {
+          "text": "stoop",
+          "start": 969.9,
+          "end": 970.3
+        },
+        {
+          "text": "a",
+          "start": 970.3,
+          "end": 970.42
+        },
+        {
+          "text": "little",
+          "start": 970.42,
+          "end": 970.54
+        },
+        {
+          "text": "lower,",
+          "start": 970.54,
+          "end": 970.94
+        },
+        {
+          "text": "and",
+          "start": 970.94,
+          "end": 971.36
+        },
+        {
+          "text": "consider",
+          "start": 971.36,
+          "end": 971.72
+        },
+        {
+          "text": "us;",
+          "start": 971.72,
+          "end": 972.12
+        },
+        {
+          "text": "and",
+          "start": 972.68,
+          "end": 972.8
+        },
+        {
+          "text": "he",
+          "start": 972.8,
+          "end": 972.9
+        },
+        {
+          "text": "does",
+          "start": 972.9,
+          "end": 973.08
+        },
+        {
+          "text": "so,",
+          "start": 973.08,
+          "end": 973.42
+        },
+        {
+          "text": "for",
+          "start": 973.7,
+          "end": 973.76
+        },
+        {
+          "text": "he",
+          "start": 973.76,
+          "end": 973.92
+        },
+        {
+          "text": "says,",
+          "start": 973.92,
+          "end": 974.28
+        },
+        {
+          "text": "“Even",
+          "start": 974.28,
+          "end": 974.94
+        },
+        {
+          "text": "the",
+          "start": 974.94,
+          "end": 975.14
+        },
+        {
+          "text": "very",
+          "start": 975.14,
+          "end": 975.42
+        },
+        {
+          "text": "hairs",
+          "start": 975.42,
+          "end": 975.74
+        },
+        {
+          "text": "of",
+          "start": 975.74,
+          "end": 975.94
+        },
+        {
+          "text": "your",
+          "start": 975.94,
+          "end": 976.02
+        },
+        {
+          "text": "head",
+          "start": 976.02,
+          "end": 976.22
+        },
+        {
+          "text": "are",
+          "start": 976.22,
+          "end": 976.34
+        },
+        {
+          "text": "all",
+          "start": 976.34,
+          "end": 976.58
+        },
+        {
+          "text": "numbered.”",
+          "start": 976.58,
+          "end": 976.96
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 81,
+      "line": "If the Lord does not answer you the first time, be very grateful that you have a good reason for praying again.",
+      "start": 992.893,
+      "end": 998.68,
+      "words": [
+        {
+          "text": "If",
+          "start": 992.893,
+          "end": 993.04
+        },
+        {
+          "text": "the",
+          "start": 993.04,
+          "end": 993.22
+        },
+        {
+          "text": "Lord",
+          "start": 993.22,
+          "end": 993.44
+        },
+        {
+          "text": "does",
+          "start": 993.44,
+          "end": 993.72
+        },
+        {
+          "text": "not",
+          "start": 993.72,
+          "end": 994
+        },
+        {
+          "text": "answer",
+          "start": 994,
+          "end": 994.3
+        },
+        {
+          "text": "you",
+          "start": 994.3,
+          "end": 994.5
+        },
+        {
+          "text": "the",
+          "start": 994.5,
+          "end": 994.62
+        },
+        {
+          "text": "first",
+          "start": 994.62,
+          "end": 994.82
+        },
+        {
+          "text": "time,",
+          "start": 994.82,
+          "end": 995.26
+        },
+        {
+          "text": "be",
+          "start": 995.64,
+          "end": 995.8
+        },
+        {
+          "text": "very",
+          "start": 995.8,
+          "end": 996.12
+        },
+        {
+          "text": "grateful",
+          "start": 996.12,
+          "end": 996.52
+        },
+        {
+          "text": "that",
+          "start": 996.52,
+          "end": 996.82
+        },
+        {
+          "text": "you",
+          "start": 996.82,
+          "end": 996.96
+        },
+        {
+          "text": "have",
+          "start": 996.96,
+          "end": 997.12
+        },
+        {
+          "text": "a",
+          "start": 997.12,
+          "end": 997.26
+        },
+        {
+          "text": "good",
+          "start": 997.26,
+          "end": 997.4
+        },
+        {
+          "text": "reason",
+          "start": 997.4,
+          "end": 997.78
+        },
+        {
+          "text": "for",
+          "start": 997.78,
+          "end": 998.04
+        },
+        {
+          "text": "praying",
+          "start": 998.04,
+          "end": 998.34
+        },
+        {
+          "text": "again.",
+          "start": 998.34,
+          "end": 998.68
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 91,
+      "line": "when you have made your requests known to him, as the text tells you, you will more clearly have made them known to yourself.",
+      "start": 1122.1,
+      "end": 1128.12,
+      "words": [
+        {
+          "text": "when",
+          "start": 1122.1,
+          "end": 1122.24
+        },
+        {
+          "text": "you",
+          "start": 1122.24,
+          "end": 1122.38
+        },
+        {
+          "text": "have",
+          "start": 1122.38,
+          "end": 1122.52
+        },
+        {
+          "text": "made",
+          "start": 1122.52,
+          "end": 1122.74
+        },
+        {
+          "text": "your",
+          "start": 1122.74,
+          "end": 1122.9
+        },
+        {
+          "text": "requests",
+          "start": 1122.9,
+          "end": 1123.32
+        },
+        {
+          "text": "known",
+          "start": 1123.32,
+          "end": 1123.62
+        },
+        {
+          "text": "to",
+          "start": 1123.62,
+          "end": 1123.84
+        },
+        {
+          "text": "him,",
+          "start": 1123.84,
+          "end": 1124.04
+        },
+        {
+          "text": "as",
+          "start": 1124.4,
+          "end": 1124.54
+        },
+        {
+          "text": "the",
+          "start": 1124.54,
+          "end": 1124.7
+        },
+        {
+          "text": "text",
+          "start": 1124.7,
+          "end": 1124.96
+        },
+        {
+          "text": "tells",
+          "start": 1124.96,
+          "end": 1125.22
+        },
+        {
+          "text": "you,",
+          "start": 1125.22,
+          "end": 1125.56
+        },
+        {
+          "text": "you",
+          "start": 1125.88,
+          "end": 1126.02
+        },
+        {
+          "text": "will",
+          "start": 1126.02,
+          "end": 1126.14
+        },
+        {
+          "text": "more",
+          "start": 1126.14,
+          "end": 1126.3
+        },
+        {
+          "text": "clearly",
+          "start": 1126.3,
+          "end": 1126.68
+        },
+        {
+          "text": "have",
+          "start": 1126.68,
+          "end": 1126.92
+        },
+        {
+          "text": "made",
+          "start": 1126.92,
+          "end": 1127.16
+        },
+        {
+          "text": "them",
+          "start": 1127.16,
+          "end": 1127.34
+        },
+        {
+          "text": "known",
+          "start": 1127.34,
+          "end": 1127.54
+        },
+        {
+          "text": "to",
+          "start": 1127.54,
+          "end": 1127.76
+        },
+        {
+          "text": "yourself.",
+          "start": 1127.76,
+          "end": 1128.12
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 94,
+      "line": "That is, in plain English, say what you want; for this is true prayer. Get alone, and tell the Lord what you want; pour out your heart before him.",
+      "start": 1157.44,
+      "end": 1166.54,
+      "words": [
+        {
+          "text": "That",
+          "start": 1157.44,
+          "end": 1157.82
+        },
+        {
+          "text": "is,",
+          "start": 1157.82,
+          "end": 1158.14
+        },
+        {
+          "text": "in",
+          "start": 1158.38,
+          "end": 1158.46
+        },
+        {
+          "text": "plain",
+          "start": 1158.46,
+          "end": 1158.84
+        },
+        {
+          "text": "English,",
+          "start": 1158.84,
+          "end": 1159.28
+        },
+        {
+          "text": "say",
+          "start": 1159.48,
+          "end": 1159.62
+        },
+        {
+          "text": "what",
+          "start": 1159.62,
+          "end": 1159.82
+        },
+        {
+          "text": "you",
+          "start": 1159.82,
+          "end": 1159.98
+        },
+        {
+          "text": "want;",
+          "start": 1159.98,
+          "end": 1160.28
+        },
+        {
+          "text": "for",
+          "start": 1160.64,
+          "end": 1160.86
+        },
+        {
+          "text": "this",
+          "start": 1160.86,
+          "end": 1161.06
+        },
+        {
+          "text": "is",
+          "start": 1161.06,
+          "end": 1161.32
+        },
+        {
+          "text": "true",
+          "start": 1161.32,
+          "end": 1161.54
+        },
+        {
+          "text": "prayer.",
+          "start": 1161.54,
+          "end": 1161.86
+        },
+        {
+          "text": "Get",
+          "start": 1162.62,
+          "end": 1162.74
+        },
+        {
+          "text": "alone,",
+          "start": 1162.74,
+          "end": 1163.12
+        },
+        {
+          "text": "and",
+          "start": 1163.12,
+          "end": 1163.54
+        },
+        {
+          "text": "tell",
+          "start": 1163.54,
+          "end": 1163.78
+        },
+        {
+          "text": "the",
+          "start": 1163.78,
+          "end": 1163.98
+        },
+        {
+          "text": "Lord",
+          "start": 1163.98,
+          "end": 1164.2
+        },
+        {
+          "text": "what",
+          "start": 1164.2,
+          "end": 1164.42
+        },
+        {
+          "text": "you",
+          "start": 1164.42,
+          "end": 1164.58
+        },
+        {
+          "text": "want;",
+          "start": 1164.58,
+          "end": 1164.92
+        },
+        {
+          "text": "pour",
+          "start": 1165.26,
+          "end": 1165.44
+        },
+        {
+          "text": "out",
+          "start": 1165.44,
+          "end": 1165.6
+        },
+        {
+          "text": "your",
+          "start": 1165.6,
+          "end": 1165.74
+        },
+        {
+          "text": "heart",
+          "start": 1165.74,
+          "end": 1165.96
+        },
+        {
+          "text": "before",
+          "start": 1165.96,
+          "end": 1166.28
+        },
+        {
+          "text": "him.",
+          "start": 1166.28,
+          "end": 1166.54
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 97,
+      "line": "So, dear friends, again, the kind of prayer that brings freedom from care is communion with God. If you have not spoken to God, you have not really prayed.",
+      "start": 1192.24,
+      "end": 1201.38,
+      "words": [
+        {
+          "text": "So,",
+          "start": 1192.24,
+          "end": 1192.5
+        },
+        {
+          "text": "dear",
+          "start": 1192.68,
+          "end": 1192.88
+        },
+        {
+          "text": "friends,",
+          "start": 1192.88,
+          "end": 1193.3
+        },
+        {
+          "text": "again,",
+          "start": 1193.6,
+          "end": 1193.88
+        },
+        {
+          "text": "the",
+          "start": 1194.38,
+          "end": 1194.48
+        },
+        {
+          "text": "kind",
+          "start": 1194.48,
+          "end": 1194.62
+        },
+        {
+          "text": "of",
+          "start": 1194.62,
+          "end": 1194.78
+        },
+        {
+          "text": "prayer",
+          "start": 1194.78,
+          "end": 1194.98
+        },
+        {
+          "text": "that",
+          "start": 1194.98,
+          "end": 1195.22
+        },
+        {
+          "text": "brings",
+          "start": 1195.22,
+          "end": 1195.5
+        },
+        {
+          "text": "freedom",
+          "start": 1195.5,
+          "end": 1195.9
+        },
+        {
+          "text": "from",
+          "start": 1195.9,
+          "end": 1196.14
+        },
+        {
+          "text": "care",
+          "start": 1196.14,
+          "end": 1196.48
+        },
+        {
+          "text": "is",
+          "start": 1196.48,
+          "end": 1196.74
+        },
+        {
+          "text": "communion",
+          "start": 1196.74,
+          "end": 1197.12
+        },
+        {
+          "text": "with",
+          "start": 1197.12,
+          "end": 1197.48
+        },
+        {
+          "text": "God.",
+          "start": 1197.48,
+          "end": 1197.78
+        },
+        {
+          "text": "If",
+          "start": 1198.52,
+          "end": 1198.62
+        },
+        {
+          "text": "you",
+          "start": 1198.62,
+          "end": 1198.74
+        },
+        {
+          "text": "have",
+          "start": 1198.74,
+          "end": 1198.86
+        },
+        {
+          "text": "not",
+          "start": 1198.86,
+          "end": 1199.06
+        },
+        {
+          "text": "spoken",
+          "start": 1199.06,
+          "end": 1199.36
+        },
+        {
+          "text": "to",
+          "start": 1199.36,
+          "end": 1199.62
+        },
+        {
+          "text": "God,",
+          "start": 1199.62,
+          "end": 1199.94
+        },
+        {
+          "text": "you",
+          "start": 1200.24,
+          "end": 1200.38
+        },
+        {
+          "text": "have",
+          "start": 1200.38,
+          "end": 1200.52
+        },
+        {
+          "text": "not",
+          "start": 1200.52,
+          "end": 1200.78
+        },
+        {
+          "text": "really",
+          "start": 1200.78,
+          "end": 1201.1
+        },
+        {
+          "text": "prayed.",
+          "start": 1201.1,
+          "end": 1201.38
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 101,
+      "line": "He may keep you waiting for a while; but delays are not denials, and he has often answered a prayer that asked for silver by giving gold.",
+      "start": 1246.856,
+      "end": 1254.76,
+      "words": [
+        {
+          "text": "He",
+          "start": 1246.856,
+          "end": 1247
+        },
+        {
+          "text": "may",
+          "start": 1247,
+          "end": 1247.14
+        },
+        {
+          "text": "keep",
+          "start": 1247.14,
+          "end": 1247.34
+        },
+        {
+          "text": "you",
+          "start": 1247.34,
+          "end": 1247.52
+        },
+        {
+          "text": "waiting",
+          "start": 1247.52,
+          "end": 1247.74
+        },
+        {
+          "text": "for",
+          "start": 1247.74,
+          "end": 1248.02
+        },
+        {
+          "text": "a",
+          "start": 1248.02,
+          "end": 1248.14
+        },
+        {
+          "text": "while;",
+          "start": 1248.14,
+          "end": 1248.4
+        },
+        {
+          "text": "but",
+          "start": 1248.88,
+          "end": 1249.08
+        },
+        {
+          "text": "delays",
+          "start": 1249.08,
+          "end": 1249.42
+        },
+        {
+          "text": "are",
+          "start": 1249.42,
+          "end": 1249.74
+        },
+        {
+          "text": "not",
+          "start": 1249.74,
+          "end": 1250
+        },
+        {
+          "text": "denials,",
+          "start": 1250,
+          "end": 1250.6
+        },
+        {
+          "text": "and",
+          "start": 1251.06,
+          "end": 1251.22
+        },
+        {
+          "text": "he",
+          "start": 1251.22,
+          "end": 1251.34
+        },
+        {
+          "text": "has",
+          "start": 1251.34,
+          "end": 1251.46
+        },
+        {
+          "text": "often",
+          "start": 1251.46,
+          "end": 1251.82
+        },
+        {
+          "text": "answered",
+          "start": 1251.82,
+          "end": 1252.18
+        },
+        {
+          "text": "a",
+          "start": 1252.18,
+          "end": 1252.32
+        },
+        {
+          "text": "prayer",
+          "start": 1252.32,
+          "end": 1252.62
+        },
+        {
+          "text": "that",
+          "start": 1252.62,
+          "end": 1252.88
+        },
+        {
+          "text": "asked",
+          "start": 1252.88,
+          "end": 1253.18
+        },
+        {
+          "text": "for",
+          "start": 1253.18,
+          "end": 1253.4
+        },
+        {
+          "text": "silver",
+          "start": 1253.4,
+          "end": 1253.8
+        },
+        {
+          "text": "by",
+          "start": 1253.8,
+          "end": 1254.12
+        },
+        {
+          "text": "giving",
+          "start": 1254.12,
+          "end": 1254.38
+        },
+        {
+          "text": "gold.",
+          "start": 1254.38,
+          "end": 1254.76
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 105,
+      "line": "but if you go to your God, he will never give you the cold shoulder, he will never say that you come too often.",
+      "start": 1290.2,
+      "end": 1296.04,
+      "words": [
+        {
+          "text": "but",
+          "start": 1290.2,
+          "end": 1290.52
+        },
+        {
+          "text": "if",
+          "start": 1290.52,
+          "end": 1290.62
+        },
+        {
+          "text": "you",
+          "start": 1290.62,
+          "end": 1290.76
+        },
+        {
+          "text": "go",
+          "start": 1290.76,
+          "end": 1290.92
+        },
+        {
+          "text": "to",
+          "start": 1290.92,
+          "end": 1291.08
+        },
+        {
+          "text": "your",
+          "start": 1291.08,
+          "end": 1291.2
+        },
+        {
+          "text": "God,",
+          "start": 1291.2,
+          "end": 1291.52
+        },
+        {
+          "text": "he",
+          "start": 1291.84,
+          "end": 1292.04
+        },
+        {
+          "text": "will",
+          "start": 1292.04,
+          "end": 1292.16
+        },
+        {
+          "text": "never",
+          "start": 1292.16,
+          "end": 1292.36
+        },
+        {
+          "text": "give",
+          "start": 1292.36,
+          "end": 1292.58
+        },
+        {
+          "text": "you",
+          "start": 1292.58,
+          "end": 1292.72
+        },
+        {
+          "text": "the",
+          "start": 1292.72,
+          "end": 1292.86
+        },
+        {
+          "text": "cold",
+          "start": 1292.86,
+          "end": 1293.16
+        },
+        {
+          "text": "shoulder,",
+          "start": 1293.16,
+          "end": 1293.58
+        },
+        {
+          "text": "he",
+          "start": 1294,
+          "end": 1294.14
+        },
+        {
+          "text": "will",
+          "start": 1294.14,
+          "end": 1294.24
+        },
+        {
+          "text": "never",
+          "start": 1294.24,
+          "end": 1294.44
+        },
+        {
+          "text": "say",
+          "start": 1294.44,
+          "end": 1294.8
+        },
+        {
+          "text": "that",
+          "start": 1294.8,
+          "end": 1295.02
+        },
+        {
+          "text": "you",
+          "start": 1295.02,
+          "end": 1295.18
+        },
+        {
+          "text": "come",
+          "start": 1295.18,
+          "end": 1295.38
+        },
+        {
+          "text": "too",
+          "start": 1295.38,
+          "end": 1295.62
+        },
+        {
+          "text": "often.",
+          "start": 1295.62,
+          "end": 1296.04
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 110,
+      "line": "“Lord, I am in a great trouble; but I praise thee for the trouble, for I know that it contains a blessing though the envelope is black-edged; and then, Lord, help me through my trouble!”",
+      "start": 1339.4,
+      "end": 1349.44,
+      "words": [
+        {
+          "text": "“Lord,",
+          "start": 1339.4,
+          "end": 1339.7
+        },
+        {
+          "text": "I",
+          "start": 1339.94,
+          "end": 1340.12
+        },
+        {
+          "text": "am",
+          "start": 1340.12,
+          "end": 1340.3
+        },
+        {
+          "text": "in",
+          "start": 1340.3,
+          "end": 1340.4
+        },
+        {
+          "text": "a",
+          "start": 1340.4,
+          "end": 1340.5
+        },
+        {
+          "text": "great",
+          "start": 1340.5,
+          "end": 1340.72
+        },
+        {
+          "text": "trouble;",
+          "start": 1340.72,
+          "end": 1341.08
+        },
+        {
+          "text": "but",
+          "start": 1341.5,
+          "end": 1341.66
+        },
+        {
+          "text": "I",
+          "start": 1341.66,
+          "end": 1341.82
+        },
+        {
+          "text": "praise",
+          "start": 1341.82,
+          "end": 1342.06
+        },
+        {
+          "text": "thee",
+          "start": 1342.06,
+          "end": 1342.28
+        },
+        {
+          "text": "for",
+          "start": 1342.28,
+          "end": 1342.42
+        },
+        {
+          "text": "the",
+          "start": 1342.42,
+          "end": 1342.54
+        },
+        {
+          "text": "trouble,",
+          "start": 1342.54,
+          "end": 1342.84
+        },
+        {
+          "text": "for",
+          "start": 1343.14,
+          "end": 1343.32
+        },
+        {
+          "text": "I",
+          "start": 1343.32,
+          "end": 1343.48
+        },
+        {
+          "text": "know",
+          "start": 1343.48,
+          "end": 1343.66
+        },
+        {
+          "text": "that",
+          "start": 1343.66,
+          "end": 1343.82
+        },
+        {
+          "text": "it",
+          "start": 1343.82,
+          "end": 1343.96
+        },
+        {
+          "text": "contains",
+          "start": 1343.96,
+          "end": 1344.3
+        },
+        {
+          "text": "a",
+          "start": 1344.3,
+          "end": 1344.54
+        },
+        {
+          "text": "blessing",
+          "start": 1344.54,
+          "end": 1344.86
+        },
+        {
+          "text": "though",
+          "start": 1344.86,
+          "end": 1345.1
+        },
+        {
+          "text": "the",
+          "start": 1345.1,
+          "end": 1345.24
+        },
+        {
+          "text": "envelope",
+          "start": 1345.24,
+          "end": 1345.72
+        },
+        {
+          "text": "is",
+          "start": 1345.72,
+          "end": 1346
+        },
+        {
+          "text": "black-edged;",
+          "start": 1346,
+          "end": 1346.56
+        },
+        {
+          "text": "and",
+          "start": 1347.14,
+          "end": 1347.32
+        },
+        {
+          "text": "then,",
+          "start": 1347.32,
+          "end": 1347.62
+        },
+        {
+          "text": "Lord,",
+          "start": 1347.92,
+          "end": 1348.08
+        },
+        {
+          "text": "help",
+          "start": 1348.36,
+          "end": 1348.44
+        },
+        {
+          "text": "me",
+          "start": 1348.44,
+          "end": 1348.68
+        },
+        {
+          "text": "through",
+          "start": 1348.68,
+          "end": 1348.88
+        },
+        {
+          "text": "my",
+          "start": 1348.88,
+          "end": 1349.14
+        },
+        {
+          "text": "trouble!”",
+          "start": 1349.14,
+          "end": 1349.44
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 112,
+      "line": "“And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.”",
+      "start": 1375.72,
+      "end": 1382.3,
+      "words": [
+        {
+          "text": "“And",
+          "start": 1375.72,
+          "end": 1376.5
+        },
+        {
+          "text": "the",
+          "start": 1376.5,
+          "end": 1376.6
+        },
+        {
+          "text": "peace",
+          "start": 1376.6,
+          "end": 1376.8
+        },
+        {
+          "text": "of",
+          "start": 1376.8,
+          "end": 1376.98
+        },
+        {
+          "text": "God,",
+          "start": 1376.98,
+          "end": 1377.32
+        },
+        {
+          "text": "which",
+          "start": 1377.62,
+          "end": 1377.76
+        },
+        {
+          "text": "passeth",
+          "start": 1377.76,
+          "end": 1378.24
+        },
+        {
+          "text": "all",
+          "start": 1378.24,
+          "end": 1378.5
+        },
+        {
+          "text": "understanding,",
+          "start": 1378.5,
+          "end": 1379.1
+        },
+        {
+          "text": "shall",
+          "start": 1379.64,
+          "end": 1379.74
+        },
+        {
+          "text": "keep",
+          "start": 1379.74,
+          "end": 1379.92
+        },
+        {
+          "text": "your",
+          "start": 1379.92,
+          "end": 1380.14
+        },
+        {
+          "text": "hearts",
+          "start": 1380.14,
+          "end": 1380.44
+        },
+        {
+          "text": "and",
+          "start": 1380.44,
+          "end": 1380.7
+        },
+        {
+          "text": "minds",
+          "start": 1380.7,
+          "end": 1381.1
+        },
+        {
+          "text": "through",
+          "start": 1381.1,
+          "end": 1381.48
+        },
+        {
+          "text": "Christ",
+          "start": 1381.48,
+          "end": 1381.8
+        },
+        {
+          "text": "Jesus.”",
+          "start": 1381.8,
+          "end": 1382.3
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 116,
+      "line": "What is more, you will not be able to tell them; for if it surpasses all understanding, it certainly passes all expression; and what is even more wonderful, you will not understand it yourself.",
+      "start": 1417.82,
+      "end": 1428.96,
+      "words": [
+        {
+          "text": "What",
+          "start": 1417.82,
+          "end": 1417.9
+        },
+        {
+          "text": "is",
+          "start": 1417.9,
+          "end": 1418.04
+        },
+        {
+          "text": "more,",
+          "start": 1418.04,
+          "end": 1418.28
+        },
+        {
+          "text": "you",
+          "start": 1418.58,
+          "end": 1418.64
+        },
+        {
+          "text": "will",
+          "start": 1418.64,
+          "end": 1418.8
+        },
+        {
+          "text": "not",
+          "start": 1418.8,
+          "end": 1419.02
+        },
+        {
+          "text": "be",
+          "start": 1419.02,
+          "end": 1419.18
+        },
+        {
+          "text": "able",
+          "start": 1419.18,
+          "end": 1419.32
+        },
+        {
+          "text": "to",
+          "start": 1419.32,
+          "end": 1419.48
+        },
+        {
+          "text": "tell",
+          "start": 1419.48,
+          "end": 1419.66
+        },
+        {
+          "text": "them;",
+          "start": 1419.66,
+          "end": 1419.98
+        },
+        {
+          "text": "for",
+          "start": 1420.36,
+          "end": 1420.52
+        },
+        {
+          "text": "if",
+          "start": 1420.52,
+          "end": 1420.64
+        },
+        {
+          "text": "it",
+          "start": 1420.64,
+          "end": 1420.76
+        },
+        {
+          "text": "surpasses",
+          "start": 1420.76,
+          "end": 1421.4
+        },
+        {
+          "text": "all",
+          "start": 1421.4,
+          "end": 1421.7
+        },
+        {
+          "text": "understanding,",
+          "start": 1421.7,
+          "end": 1422.32
+        },
+        {
+          "text": "it",
+          "start": 1422.78,
+          "end": 1422.96
+        },
+        {
+          "text": "certainly",
+          "start": 1422.96,
+          "end": 1423.34
+        },
+        {
+          "text": "passes",
+          "start": 1423.34,
+          "end": 1423.9
+        },
+        {
+          "text": "all",
+          "start": 1423.9,
+          "end": 1424.26
+        },
+        {
+          "text": "expression;",
+          "start": 1424.26,
+          "end": 1424.78
+        },
+        {
+          "text": "and",
+          "start": 1425.54,
+          "end": 1425.72
+        },
+        {
+          "text": "what",
+          "start": 1425.72,
+          "end": 1425.84
+        },
+        {
+          "text": "is",
+          "start": 1425.84,
+          "end": 1425.98
+        },
+        {
+          "text": "even",
+          "start": 1425.98,
+          "end": 1426.28
+        },
+        {
+          "text": "more",
+          "start": 1426.28,
+          "end": 1426.52
+        },
+        {
+          "text": "wonderful,",
+          "start": 1426.52,
+          "end": 1427.02
+        },
+        {
+          "text": "you",
+          "start": 1427.38,
+          "end": 1427.54
+        },
+        {
+          "text": "will",
+          "start": 1427.54,
+          "end": 1427.66
+        },
+        {
+          "text": "not",
+          "start": 1427.66,
+          "end": 1427.9
+        },
+        {
+          "text": "understand",
+          "start": 1427.9,
+          "end": 1428.44
+        },
+        {
+          "text": "it",
+          "start": 1428.44,
+          "end": 1428.6
+        },
+        {
+          "text": "yourself.",
+          "start": 1428.6,
+          "end": 1428.96
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 124,
+      "line": "After there had been a great storm, the Master stood up in the prow of the vessel, and said to the winds, “Be still,” and “there was a great calm,” we read. Have you ever felt this?",
+      "start": 1515.44,
+      "end": 1525.5,
+      "words": [
+        {
+          "text": "After",
+          "start": 1515.44,
+          "end": 1515.48
+        },
+        {
+          "text": "there",
+          "start": 1515.48,
+          "end": 1515.72
+        },
+        {
+          "text": "had",
+          "start": 1515.72,
+          "end": 1515.92
+        },
+        {
+          "text": "been",
+          "start": 1515.92,
+          "end": 1516.06
+        },
+        {
+          "text": "a",
+          "start": 1516.06,
+          "end": 1516.18
+        },
+        {
+          "text": "great",
+          "start": 1516.18,
+          "end": 1516.38
+        },
+        {
+          "text": "storm,",
+          "start": 1516.38,
+          "end": 1516.82
+        },
+        {
+          "text": "the",
+          "start": 1517.3,
+          "end": 1517.36
+        },
+        {
+          "text": "Master",
+          "start": 1517.36,
+          "end": 1517.66
+        },
+        {
+          "text": "stood",
+          "start": 1517.66,
+          "end": 1517.96
+        },
+        {
+          "text": "up",
+          "start": 1517.96,
+          "end": 1518.14
+        },
+        {
+          "text": "in",
+          "start": 1518.14,
+          "end": 1518.26
+        },
+        {
+          "text": "the",
+          "start": 1518.26,
+          "end": 1518.38
+        },
+        {
+          "text": "prow",
+          "start": 1518.38,
+          "end": 1518.56
+        },
+        {
+          "text": "of",
+          "start": 1518.56,
+          "end": 1518.74
+        },
+        {
+          "text": "the",
+          "start": 1518.74,
+          "end": 1518.86
+        },
+        {
+          "text": "vessel,",
+          "start": 1518.86,
+          "end": 1519.16
+        },
+        {
+          "text": "and",
+          "start": 1519.16,
+          "end": 1519.46
+        },
+        {
+          "text": "said",
+          "start": 1519.46,
+          "end": 1519.64
+        },
+        {
+          "text": "to",
+          "start": 1519.64,
+          "end": 1519.78
+        },
+        {
+          "text": "the",
+          "start": 1519.78,
+          "end": 1519.94
+        },
+        {
+          "text": "winds,",
+          "start": 1519.94,
+          "end": 1520.34
+        },
+        {
+          "text": "“Be",
+          "start": 1520.88,
+          "end": 1520.92
+        },
+        {
+          "text": "still,”",
+          "start": 1520.92,
+          "end": 1521.32
+        },
+        {
+          "text": "and",
+          "start": 1521.9,
+          "end": 1522.06
+        },
+        {
+          "text": "“there",
+          "start": 1522.06,
+          "end": 1522.3
+        },
+        {
+          "text": "was",
+          "start": 1522.3,
+          "end": 1522.44
+        },
+        {
+          "text": "a",
+          "start": 1522.44,
+          "end": 1522.56
+        },
+        {
+          "text": "great",
+          "start": 1522.56,
+          "end": 1522.76
+        },
+        {
+          "text": "calm,”",
+          "start": 1522.76,
+          "end": 1523.2
+        },
+        {
+          "text": "we",
+          "start": 1523.54,
+          "end": 1523.62
+        },
+        {
+          "text": "read.",
+          "start": 1523.62,
+          "end": 1523.94
+        },
+        {
+          "text": "Have",
+          "start": 1524.56,
+          "end": 1524.66
+        },
+        {
+          "text": "you",
+          "start": 1524.66,
+          "end": 1524.8
+        },
+        {
+          "text": "ever",
+          "start": 1524.8,
+          "end": 1524.98
+        },
+        {
+          "text": "felt",
+          "start": 1524.98,
+          "end": 1525.2
+        },
+        {
+          "text": "this?",
+          "start": 1525.2,
+          "end": 1525.5
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 126,
+      "line": "This blessed peace keeps our hearts and minds; it is a guardian peace. The Greek word implies a garrison.",
+      "start": 1539.404,
+      "end": 1545.8,
+      "words": [
+        {
+          "text": "This",
+          "start": 1539.404,
+          "end": 1539.58
+        },
+        {
+          "text": "blessed",
+          "start": 1539.58,
+          "end": 1539.9
+        },
+        {
+          "text": "peace",
+          "start": 1539.9,
+          "end": 1540.3
+        },
+        {
+          "text": "keeps",
+          "start": 1540.3,
+          "end": 1540.52
+        },
+        {
+          "text": "our",
+          "start": 1540.52,
+          "end": 1540.74
+        },
+        {
+          "text": "hearts",
+          "start": 1540.74,
+          "end": 1541.02
+        },
+        {
+          "text": "and",
+          "start": 1541.02,
+          "end": 1541.3
+        },
+        {
+          "text": "minds;",
+          "start": 1541.3,
+          "end": 1541.78
+        },
+        {
+          "text": "it",
+          "start": 1542.28,
+          "end": 1542.34
+        },
+        {
+          "text": "is",
+          "start": 1542.34,
+          "end": 1542.46
+        },
+        {
+          "text": "a",
+          "start": 1542.46,
+          "end": 1542.6
+        },
+        {
+          "text": "guardian",
+          "start": 1542.6,
+          "end": 1543.04
+        },
+        {
+          "text": "peace.",
+          "start": 1543.04,
+          "end": 1543.46
+        },
+        {
+          "text": "The",
+          "start": 1544.22,
+          "end": 1544.26
+        },
+        {
+          "text": "Greek",
+          "start": 1544.26,
+          "end": 1544.46
+        },
+        {
+          "text": "word",
+          "start": 1544.46,
+          "end": 1544.82
+        },
+        {
+          "text": "implies",
+          "start": 1544.82,
+          "end": 1545.22
+        },
+        {
+          "text": "a",
+          "start": 1545.22,
+          "end": 1545.42
+        },
+        {
+          "text": "garrison.",
+          "start": 1545.42,
+          "end": 1545.8
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 130,
+      "line": "It is all “through Christ Jesus,” and therefore it is doubly sweet and precious to us.",
+      "start": 1599.46,
+      "end": 1604.82,
+      "words": [
+        {
+          "text": "It",
+          "start": 1599.46,
+          "end": 1599.5
+        },
+        {
+          "text": "is",
+          "start": 1599.5,
+          "end": 1599.62
+        },
+        {
+          "text": "all",
+          "start": 1599.62,
+          "end": 1599.96
+        },
+        {
+          "text": "“through",
+          "start": 1599.96,
+          "end": 1600.36
+        },
+        {
+          "text": "Christ",
+          "start": 1600.36,
+          "end": 1600.68
+        },
+        {
+          "text": "Jesus,”",
+          "start": 1600.68,
+          "end": 1601.16
+        },
+        {
+          "text": "and",
+          "start": 1601.82,
+          "end": 1601.9
+        },
+        {
+          "text": "therefore",
+          "start": 1601.9,
+          "end": 1602.28
+        },
+        {
+          "text": "it",
+          "start": 1602.28,
+          "end": 1602.6
+        },
+        {
+          "text": "is",
+          "start": 1602.6,
+          "end": 1602.78
+        },
+        {
+          "text": "doubly",
+          "start": 1602.78,
+          "end": 1603.22
+        },
+        {
+          "text": "sweet",
+          "start": 1603.22,
+          "end": 1603.64
+        },
+        {
+          "text": "and",
+          "start": 1603.64,
+          "end": 1603.96
+        },
+        {
+          "text": "precious",
+          "start": 1603.96,
+          "end": 1604.28
+        },
+        {
+          "text": "to",
+          "start": 1604.28,
+          "end": 1604.54
+        },
+        {
+          "text": "us.",
+          "start": 1604.54,
+          "end": 1604.82
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "cue": 135,
+      "line": "live beneath the shadow of the wings of the Almighty, then you shall enjoy a peace that shall make others wonder, and make you yourself marvel, too",
+      "start": 1658.3,
+      "end": 1666.76,
+      "words": [
+        {
+          "text": "live",
+          "start": 1658.3,
+          "end": 1658.54
+        },
+        {
+          "text": "beneath",
+          "start": 1658.54,
+          "end": 1658.88
+        },
+        {
+          "text": "the",
+          "start": 1658.88,
+          "end": 1659.16
+        },
+        {
+          "text": "shadow",
+          "start": 1659.16,
+          "end": 1659.42
+        },
+        {
+          "text": "of",
+          "start": 1659.42,
+          "end": 1659.68
+        },
+        {
+          "text": "the",
+          "start": 1659.68,
+          "end": 1659.84
+        },
+        {
+          "text": "wings",
+          "start": 1659.84,
+          "end": 1660.02
+        },
+        {
+          "text": "of",
+          "start": 1660.02,
+          "end": 1660.28
+        },
+        {
+          "text": "the",
+          "start": 1660.28,
+          "end": 1660.4
+        },
+        {
+          "text": "Almighty,",
+          "start": 1660.4,
+          "end": 1660.8
+        },
+        {
+          "text": "then",
+          "start": 1661.54,
+          "end": 1661.76
+        },
+        {
+          "text": "you",
+          "start": 1661.76,
+          "end": 1661.92
+        },
+        {
+          "text": "shall",
+          "start": 1661.92,
+          "end": 1662.08
+        },
+        {
+          "text": "enjoy",
+          "start": 1662.08,
+          "end": 1662.48
+        },
+        {
+          "text": "a",
+          "start": 1662.48,
+          "end": 1662.72
+        },
+        {
+          "text": "peace",
+          "start": 1662.72,
+          "end": 1662.94
+        },
+        {
+          "text": "that",
+          "start": 1662.94,
+          "end": 1663.2
+        },
+        {
+          "text": "shall",
+          "start": 1663.2,
+          "end": 1663.36
+        },
+        {
+          "text": "make",
+          "start": 1663.36,
+          "end": 1663.56
+        },
+        {
+          "text": "others",
+          "start": 1663.56,
+          "end": 1663.92
+        },
+        {
+          "text": "wonder,",
+          "start": 1663.92,
+          "end": 1664.28
+        },
+        {
+          "text": "and",
+          "start": 1664.74,
+          "end": 1665
+        },
+        {
+          "text": "make",
+          "start": 1665,
+          "end": 1665.18
+        },
+        {
+          "text": "you",
+          "start": 1665.18,
+          "end": 1665.36
+        },
+        {
+          "text": "yourself",
+          "start": 1665.36,
+          "end": 1665.74
+        },
+        {
+          "text": "marvel,",
+          "start": 1665.74,
+          "end": 1666.1
+        },
+        {
+          "text": "too",
+          "start": 1666.46,
+          "end": 1666.76
+        }
+      ]
+    }
+  ]
+}
