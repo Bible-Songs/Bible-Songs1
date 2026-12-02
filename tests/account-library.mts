@@ -118,6 +118,9 @@ try{
  assert.equal(summaryDownload.suggestedFilename(),'bruised-reed-summarized-sibbes.pdf');
  assert.equal(await summaryDownload.failure(),null);
  await table.getByRole('button',{name:'Watch animation for The Bruised Reed — Summarized',exact:true}).waitFor();
+ const summaryVideo=table.getByRole('link',{name:'Download MP4 for The Bruised Reed — Summarized',exact:true});
+ assert.match(await summaryVideo.getAttribute('href')??'',/video-1\.0\.165\/bruised-reed-summarized-sibbes\.mp4/);
+ assert.match(await summaryVideo.innerText(),/400\.1 MB/);
  await page.getByRole('searchbox',{name:'Title'}).fill('Immeasurable Love');
  assert.equal(await table.locator('tbody tr').count(),1);
  assert.match(await table.locator('tbody tr').innerText(),/Immeasurable Love/);

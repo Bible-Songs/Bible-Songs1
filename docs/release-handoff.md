@@ -4,11 +4,15 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.164 |
+| Release | 1.0.165 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized |
-| Latest change | New sermon: The Bruised Reed — Summarized, with audio, transcripts and a still-frame animation |
-| Previous release | 1.0.163 / `3214571` |
+| Latest change | The Bruised Reed — Summarized still-frame MP4 |
+| Previous release | 1.0.164 / `cbff12d` |
+
+## 1.0.165 The Bruised Reed — Summarized still-frame MP4
+
+- Added the verified 400.1 MB H.264 1080p download with the same still sequence and source narration (release `video-1.0.165`). Strict build and Chrome regression suite passed.
 
 ## 1.0.164 The Bruised Reed — Summarized
 
