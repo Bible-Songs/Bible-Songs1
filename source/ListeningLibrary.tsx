@@ -13,6 +13,8 @@ import downloadSizes from './library-download-sizes.json';
 import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Pause,Play,Volume2} from 'lucide-react';
 import BackToTop from './BackToTop';
+import {clearMediaSession,useMediaSession} from './media-session';
+import {useMiniPlayer} from './mini-player';
 import compelCues from './compel-cues.json';
 import immutabilityCues from './immutability-cues.json';
 import PublishedReading from './PublishedReading';
@@ -126,6 +128,13 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
  function remove(reading:typeof selected){
   if(window.confirm(`Remove ${reading.title} from your library? You can restore it in Recovery centre.`))onRemove(reading.filename);
  }
+ function stop(){
+  audio.current?.pause();
+  setWatching(false);
+  clearMediaSession();
+ }
+ useMediaSession(audio,{title:selected.title,artist:selected.author,album:'Bible Songs · Listening Library'},{play:()=>play(selected),stop},playing);
+ const mini=useMiniPlayer(audio,watching,stop);
  function watch(reading:typeof selected){
   setWatching(true);
   if(reading!==selected||audio.current?.ended)play(reading,0);
@@ -170,6 +179,8 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
        if(watching&&reading===selected){setWatching(false);return;}
        watch(reading);
       }}>{watching&&reading===selected?'Hide animation':'Watch with animation'}</button>
+     {watching&&reading===selected&&mini.supported&&<button className="document-upload prayer-animation-control" type="button"
+      aria-pressed={mini.active} onClick={()=>{void mini.open();}}>Mini player</button>}
      {watching&&reading===selected&&(()=>{const Animation=animations.get(reading.filename);return Animation?<Suspense fallback={<p role="status">Loading animation…</p>}><Animation audio={audio} time={time} playing={playing}/></Suspense>:null;})()}
     </>}
    </PublishedReading></div>):<p>{readings.every(reading=>hiddenReadings.includes(reading.filename))?'Your library is empty. Restore a reading in Recovery centre.':'No readings match your search.'}</p>}

@@ -155,8 +155,8 @@ try{
  await loveAnimation.locator('[data-caption-id="44"]').waitFor();
  assert.equal(await loveAudio.evaluate(audio=>audio instanceof HTMLAudioElement&&audio.paused),true);
  const loveVideo=page.getByRole('article').filter({hasText:'Immeasurable Love'}).getByRole('link',{name:/Download MP4/});
- assert.match(await loveVideo.getAttribute('href')??'',/video-1\.0\.147\/immeasurable-love-spurgeon\.mp4/);
- assert.match(await loveVideo.innerText(),/583\.8 MB/);
+ assert.match(await loveVideo.getAttribute('href')??'',/video-1\.0\.163\/immeasurable-love-spurgeon\.mp4/);
+ assert.match(await loveVideo.innerText(),/329\.2 MB/);
  await page.getByRole('button',{name:'Hide animation',exact:true}).click();
  await page.emulateMedia({reducedMotion:'no-preference'});
  await page.setViewportSize({width:1280,height:720});

@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.162 |
+| Release | 1.0.163 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Immeasurable Love still illustrations; phone transcript fit; back-to-top; God's Jewels stool clip |
-| Previous release | 1.0.161 / `0765742` |
+| Latest change | Background playback (phone media panel, animation mini player); Immeasurable Love still-frame MP4 |
+| Previous release | 1.0.162 / `c461e85` |
+
+## 1.0.163 Background playback and Immeasurable Love still-frame MP4
+
+- Sound-only playback (Bible readings, songs, sermons) now publishes Media Session metadata, play/pause/seek/stop handlers and position state, so the phone's media panel stays while the app is in the background; tapping it returns to the app and Stop closes playback.
+- Sermon animations gain a Mini player button: a picture-in-picture window painted from the animation stage (pictures, clips, WebGL plates and the current caption). Its play/pause controls the sermon; expanding returns to the app; closing it while away stops playback. Browsers with automatic picture-in-picture open it when the app is left. Animation loops keep running on timers while the page is hidden and the window is open.
+- Added the verified 329.2 MB H.264 1080p Immeasurable Love still-frame download (release `video-1.0.163`).
+- Verified strict checks, the production build, the Chrome regression suite, Pixel 7 reduced-motion checks, and the media panel and mini player in Chrome.
 
 ## 1.0.162 Immeasurable Love still-frame remake and player fixes
 

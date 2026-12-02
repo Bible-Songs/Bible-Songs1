@@ -35,7 +35,7 @@ function shader(gl:WebGL2RenderingContext,type:number,source:string){
 }
 
 function depthPainter(canvas:HTMLCanvasElement){
- const gl=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:false,powerPreference:'low-power'});
+ const gl=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:false,powerPreference:'low-power',preserveDrawingBuffer:true});
  if(!gl)return null;
  const program=gl.createProgram();
  const front=shader(gl,gl.VERTEX_SHADER,vertex),back=shader(gl,gl.FRAGMENT_SHADER,fragment);

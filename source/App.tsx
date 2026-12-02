@@ -9,6 +9,7 @@ import {APP_VERSION} from './version';
 import {mediaUrl} from './mediaUrl';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import BackToTop from './BackToTop';
+import {clearMediaSession,useMediaSession} from './media-session';
 import {Music2,Compass,Heart,BookOpen,Search,Play,Pause,Volume2,Repeat,ArrowUpRight,Headphones,Download} from 'lucide-react';
 import song from '../public/originals/genesis-1/song.json';
 import scripture from '../public/originals/genesis-1/scripture.json';
@@ -168,6 +169,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   }
  }
  function toggle(){const track=audio.current;if(track){if(playing)track.pause();else void play(track);}}
+ useMediaSession(audio,{title:trackTitle,artist:isBible?'Berean Standard Bible':'Original lyrics',album:'Bible Songs'},{play:()=>{const track=audio.current;if(track)void play(track);},stop:()=>{audio.current?.pause();clearMediaSession();}},playing);
  useEffect(()=>{
   if(audio.current)audio.current.playbackRate=speed;
  },[speed,selectedAudio]);
