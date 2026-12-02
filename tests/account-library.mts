@@ -92,7 +92,7 @@ try{
  assert(await page.getByRole('searchbox',{name:'Title'}).evaluate(input=>input===document.activeElement));
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
- assert.equal(titles.length,14);
+ assert.equal(titles.length,15);
  assert.deepEqual(titles,[...titles].sort((a,b)=>a.localeCompare(b)));
  await page.getByLabel('Sort by').selectOption('Author');
  const authors=await table.locator('tbody tr td:nth-child(3)').allTextContents();
@@ -110,6 +110,14 @@ try{
  const holySpiritVideo=page.getByRole('article').filter({hasText:'The Work of the Holy Spirit'}).getByRole('link',{name:/Download MP4/});
  assert.match(await holySpiritVideo.getAttribute('href')??'',/video-1\.0\.159\/work-of-the-holy-spirit-spurgeon\.mp4/);
  assert.match(await holySpiritVideo.innerText(),/251\.5 MB/);
+ await page.getByRole('searchbox',{name:'Title'}).fill('The Bruised Reed — Summarized');
+ assert.equal(await table.locator('tbody tr').count(),1);
+ assert.match(await table.getByRole('link',{name:'Download MP3 for The Bruised Reed — Summarized',exact:true}).getAttribute('href')??'',/audio-1\.0\.164\/bruised-reed-summarized-sibbes\.mp3/);
+ const summaryPdf=table.getByRole('link',{name:'Download PDF for The Bruised Reed — Summarized',exact:true});
+ const [summaryDownload]=await Promise.all([page.waitForEvent('download'),summaryPdf.click()]);
+ assert.equal(summaryDownload.suggestedFilename(),'bruised-reed-summarized-sibbes.pdf');
+ assert.equal(await summaryDownload.failure(),null);
+ await table.getByRole('button',{name:'Watch animation for The Bruised Reed — Summarized',exact:true}).waitFor();
  await page.getByRole('searchbox',{name:'Title'}).fill('Immeasurable Love');
  assert.equal(await table.locator('tbody tr').count(),1);
  assert.match(await table.locator('tbody tr').innerText(),/Immeasurable Love/);
@@ -263,7 +271,7 @@ try{
  await card.getByRole('button',{name:'Pause '+name,exact:true}).waitFor();
  page.once('dialog',dialog=>void dialog.accept());
  await table.getByRole('button',{name:'Remove '+name+' from table',exact:true}).click();
- assert.equal(await table.locator('tbody tr').count(),13);
+ assert.equal(await table.locator('tbody tr').count(),14);
  await card.waitFor({state:'detached'});
  await page.getByRole('button',{name:'Recovery centre'}).click();
  await page.getByRole('button',{name:'Restore '+name,exact:true}).click();

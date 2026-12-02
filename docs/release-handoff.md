@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.163 |
+| Release | 1.0.164 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love |
-| Latest change | Background playback (phone media panel, animation mini player); Immeasurable Love still-frame MP4 |
-| Previous release | 1.0.162 / `c461e85` |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized |
+| Latest change | New sermon: The Bruised Reed — Summarized, with audio, transcripts and a still-frame animation |
+| Previous release | 1.0.163 / `3214571` |
+
+## 1.0.164 The Bruised Reed — Summarized
+
+- Added a new Listening Library reading: a summary of Richard Sibbes’s The Bruised Reed (1630) at about a quarter of its length, in 28 chapters. Words in quotation marks are Sibbes’s own; the rest restates his meaning more briefly. Narrated with the warm Kokoro reading voice (release `audio-1.0.164`), with MP3, M4A, PDF and Word downloads.
+- Added a "Watch with animation" still-frame track: 92 narrative oil-style illustrations generated using ComfyUI and SDXL-Lightning, each matching its passage, with 54 word-timed verbatim excerpts (at most 40 words).
+- Verified strict checks, the production build, the Chrome regression suite, the library download checks, and Pixel 7 reduced-motion playback, captions and seeking.
 
 ## 1.0.163 Background playback and Immeasurable Love still-frame MP4
 

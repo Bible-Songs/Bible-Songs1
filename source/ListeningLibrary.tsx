@@ -9,6 +9,7 @@ import bruisedReedCues from './bruised-reed-cues.json';
 import trueVirtueCues from './nature-of-true-virtue-cues.json';
 import holySpiritCues from './work-of-the-holy-spirit-cues.json';
 import immeasurableLoveCues from './immeasurable-love-cues.json';
+import bruisedReedSummaryCues from './bruised-reed-summarized-cues.json';
 import downloadSizes from './library-download-sizes.json';
 import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Pause,Play,Volume2} from 'lucide-react';
@@ -23,6 +24,7 @@ import JewelsAnimation from './JewelsAnimation';
 import BruisedReedAnimation from './BruisedReedAnimation';
 import HolySpiritAnimation from './HolySpiritAnimation';
 import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
+import BruisedReedSummaryAnimation from './BruisedReedSummaryAnimation';
 import type {ComponentType,RefObject} from 'react';
 import sermonCues from './gods-jewels-cues.json';
 import PlaybackSpeed from './PlaybackSpeed';
@@ -44,6 +46,7 @@ const readings=[
  {title:'The Nature of True Virtue',author:'Jonathan Edwards',filename:'nature-of-true-virtue-edwards.m4a',cues:trueVirtueCues},
  {title:'The Work of the Holy Spirit',author:'C. H. Spurgeon',filename:'work-of-the-holy-spirit-spurgeon.m4a',cues:holySpiritCues},
  {title:'Immeasurable Love',author:'C. H. Spurgeon',filename:'immeasurable-love-spurgeon.m4a',cues:immeasurableLoveCues},
+ {title:'The Bruised Reed — Summarized',author:'Richard Sibbes',filename:'bruised-reed-summarized-sibbes.m4a',cues:bruisedReedSummaryCues},
 ] as const;
 export const libraryTitles=readings.map(({title,filename})=>({title,filename}));
 type AnimationProps={audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
@@ -54,6 +57,7 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<strin
  ['bruised-reed-sibbes.m4a',BruisedReedAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
+ ['bruised-reed-summarized-sibbes.m4a',BruisedReedSummaryAnimation],
  ['prayer-the-cure-for-care-spurgeon.m4a',PrayerAnimation],
  ['excellency-of-christ-edwards.m4a',ExcellencyAnimation],
 ]);
