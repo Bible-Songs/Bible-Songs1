@@ -20,7 +20,7 @@ const revisedLibraryAudio:ReadonlyMap<string,string>=new Map(libraryReleases.fla
 
 const libraryVideoReleases:ReadonlyMap<string,string>=new Map([
  ['library/prayer-the-cure-for-care-spurgeon.mp4','video-1.0.158'],
- ['library/work-of-the-holy-spirit-spurgeon.mp4','video-1.0.144'],
+ ['library/work-of-the-holy-spirit-spurgeon.mp4','video-1.0.159'],
  ['library/immeasurable-love-spurgeon.mp4','video-1.0.147'],
  ['library/excellency-of-christ-edwards.mp4','video-1.0.150'],
 ]);
