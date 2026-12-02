@@ -121,6 +121,9 @@ try{
  const summaryVideo=table.getByRole('link',{name:'Download MP4 for The Bruised Reed — Summarized',exact:true});
  assert.match(await summaryVideo.getAttribute('href')??'',/video-1\.0\.165\/bruised-reed-summarized-sibbes\.mp4/);
  assert.match(await summaryVideo.innerText(),/400\.1 MB/);
+ await page.getByRole('searchbox',{name:'Title'}).fill('The Way of Salvation');
+ assert.equal(await table.locator('tbody tr').count(),1);
+ await table.getByRole('button',{name:'Watch animation for The Way of Salvation',exact:true}).waitFor();
  await page.getByRole('searchbox',{name:'Title'}).fill('Immeasurable Love');
  assert.equal(await table.locator('tbody tr').count(),1);
  assert.match(await table.locator('tbody tr').innerText(),/Immeasurable Love/);

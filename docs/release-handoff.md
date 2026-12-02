@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.165 |
+| Release | 1.0.166 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized |
-| Latest change | The Bruised Reed — Summarized still-frame MP4 |
-| Previous release | 1.0.164 / `cbff12d` |
+| Latest change | The Way of Salvation still-frame animation |
+| Previous release | 1.0.165 / `f6ba64f` |
+
+## 1.0.166 The Way of Salvation still-frame animation
+
+- Added a "Watch with animation" track to The Way of Salvation (Spurgeon): 52 narrative oil-style illustrations generated using ComfyUI and SDXL-Lightning, each matching its passage, with 32 word-timed verbatim excerpts (at most 40 words). Browser animation only; no MP4 download.
+- Verified strict checks, the production build, the Chrome regression suite, the library download checks, and Pixel 7 reduced-motion playback, captions and seeking.
 
 ## 1.0.165 The Bruised Reed — Summarized still-frame MP4
 

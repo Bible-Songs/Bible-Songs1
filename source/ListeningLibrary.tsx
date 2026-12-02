@@ -25,6 +25,7 @@ import BruisedReedAnimation from './BruisedReedAnimation';
 import HolySpiritAnimation from './HolySpiritAnimation';
 import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
 import BruisedReedSummaryAnimation from './BruisedReedSummaryAnimation';
+import WayOfSalvationAnimation from './WayOfSalvationAnimation';
 import type {ComponentType,RefObject} from 'react';
 import sermonCues from './gods-jewels-cues.json';
 import PlaybackSpeed from './PlaybackSpeed';
@@ -58,6 +59,7 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<strin
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
  ['bruised-reed-summarized-sibbes.m4a',BruisedReedSummaryAnimation],
+ ['way-of-salvation-spurgeon.m4a',WayOfSalvationAnimation],
  ['prayer-the-cure-for-care-spurgeon.m4a',PrayerAnimation],
  ['excellency-of-christ-edwards.m4a',ExcellencyAnimation],
 ]);
