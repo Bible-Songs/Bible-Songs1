@@ -272,11 +272,11 @@ try{
  const excellency=page.getByRole('article').filter({hasText:'The Excellency of Christ'});
  const excellencyVideo=excellency.getByRole('link',{name:/Download MP4/});
  const excellencyTableVideo=table.getByRole('link',{name:'Download MP4 for The Excellency of Christ',exact:true});
- assert.match(await excellencyTableVideo.getAttribute('href')??'',/video-1\.0\.150\/excellency-of-christ-edwards\.mp4/);
- assert.match(await excellencyTableVideo.innerText(),/MP4\s*1483\.9 MB/);
+ assert.match(await excellencyTableVideo.getAttribute('href')??'',/video-1\.0\.161\/excellency-of-christ-edwards\.mp4/);
+ assert.match(await excellencyTableVideo.innerText(),/MP4\s*645\.2 MB/);
  assert.match(await table.getByRole('link',{name:'Download MP3 for The Excellency of Christ',exact:true}).innerText(),/MP3\s*65\.8 MB/);
- assert.match(await excellencyVideo.getAttribute('href')??'',/video-1\.0\.150\/excellency-of-christ-edwards\.mp4/);
- assert.match(await excellencyVideo.innerText(),/1483\.9 MB/);
+ assert.match(await excellencyVideo.getAttribute('href')??'',/video-1\.0\.161\/excellency-of-christ-edwards\.mp4/);
+ assert.match(await excellencyVideo.innerText(),/645\.2 MB/);
  const passage=excellency.getByLabel('The Excellency of Christ transcript').getByRole('button').nth(350);
  await passage.click();
  const libraryAudio=page.locator('.document-library audio');
