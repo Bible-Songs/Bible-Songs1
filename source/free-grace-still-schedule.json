@@ -1,0 +1,3013 @@
+{
+  "duration": 2000.724172,
+  "cuts": [
+    {
+      "key": "field-preaching",
+      "start": 0,
+      "alt": "field preaching"
+    },
+    {
+      "key": "field-preaching-v2",
+      "start": 33.91,
+      "alt": "field preaching"
+    },
+    {
+      "key": "fountain-tree",
+      "start": 67.82,
+      "alt": "fountain tree"
+    },
+    {
+      "key": "all-people",
+      "start": 94.642,
+      "alt": "all people"
+    },
+    {
+      "key": "all-people-v2",
+      "start": 139.642,
+      "alt": "all people"
+    },
+    {
+      "key": "all-people-v3",
+      "start": 168.881,
+      "alt": "all people"
+    },
+    {
+      "key": "pharaoh",
+      "start": 198.12,
+      "alt": "pharaoh"
+    },
+    {
+      "key": "dry-bones",
+      "start": 246.9,
+      "alt": "dry bones"
+    },
+    {
+      "key": "dry-bones-v2",
+      "start": 291.9,
+      "alt": "dry bones"
+    },
+    {
+      "key": "dry-bones-v3",
+      "start": 329.115,
+      "alt": "dry bones"
+    },
+    {
+      "key": "empty-stand",
+      "start": 366.33,
+      "alt": "empty stand"
+    },
+    {
+      "key": "empty-stand-v2",
+      "start": 411.33,
+      "alt": "empty stand"
+    },
+    {
+      "key": "empty-stand-v3",
+      "start": 444.295,
+      "alt": "empty stand"
+    },
+    {
+      "key": "refused-physic",
+      "start": 477.26,
+      "alt": "refused physic"
+    },
+    {
+      "key": "gate-shut",
+      "start": 501.2,
+      "alt": "gate shut"
+    },
+    {
+      "key": "love-enemy",
+      "start": 516.26,
+      "alt": "love enemy"
+    },
+    {
+      "key": "love-enemy-v2",
+      "start": 551.387,
+      "alt": "love enemy"
+    },
+    {
+      "key": "no-comfort",
+      "start": 586.514,
+      "alt": "no comfort"
+    },
+    {
+      "key": "pleasant-path",
+      "start": 616.24,
+      "alt": "pleasant path"
+    },
+    {
+      "key": "warmed-heart",
+      "start": 631.72,
+      "alt": "warmed heart"
+    },
+    {
+      "key": "warmed-heart-v2",
+      "start": 676.72,
+      "alt": "warmed heart"
+    },
+    {
+      "key": "warmed-heart-v3",
+      "start": 706.011,
+      "alt": "warmed heart"
+    },
+    {
+      "key": "sure-road",
+      "start": 735.302,
+      "alt": "sure road"
+    },
+    {
+      "key": "sure-road-v2",
+      "start": 780.302,
+      "alt": "sure road"
+    },
+    {
+      "key": "sure-road-v3",
+      "start": 811.351,
+      "alt": "sure road"
+    },
+    {
+      "key": "epworth-fire",
+      "start": 842.4,
+      "alt": "epworth fire"
+    },
+    {
+      "key": "epworth-fire-v2",
+      "start": 881.301,
+      "alt": "epworth fire"
+    },
+    {
+      "key": "coffee-house",
+      "start": 920.202,
+      "alt": "coffee house"
+    },
+    {
+      "key": "coffee-house-v2",
+      "start": 965.202,
+      "alt": "coffee house"
+    },
+    {
+      "key": "coffee-house-v3",
+      "start": 1004.561,
+      "alt": "coffee house"
+    },
+    {
+      "key": "mercy-over-all",
+      "start": 1043.92,
+      "alt": "mercy over all"
+    },
+    {
+      "key": "mercy-over-all-v2",
+      "start": 1088.92,
+      "alt": "mercy over all"
+    },
+    {
+      "key": "mercy-over-all-v3",
+      "start": 1126.95,
+      "alt": "mercy over all"
+    },
+    {
+      "key": "lamb-of-god",
+      "start": 1164.98,
+      "alt": "lamb of god"
+    },
+    {
+      "key": "cross-every-man",
+      "start": 1187.46,
+      "alt": "cross every man"
+    },
+    {
+      "key": "turning-away",
+      "start": 1233.46,
+      "alt": "turning away"
+    },
+    {
+      "key": "turning-away-v2",
+      "start": 1278.46,
+      "alt": "turning away"
+    },
+    {
+      "key": "turning-away-v3",
+      "start": 1303.66,
+      "alt": "turning away"
+    },
+    {
+      "key": "mob-prayer",
+      "start": 1328.86,
+      "alt": "mob prayer"
+    },
+    {
+      "key": "come-weary",
+      "start": 1376.798,
+      "alt": "come weary"
+    },
+    {
+      "key": "weeping-jerusalem",
+      "start": 1412.78,
+      "alt": "weeping jerusalem"
+    },
+    {
+      "key": "weeping-jerusalem-v2",
+      "start": 1457.78,
+      "alt": "weeping jerusalem"
+    },
+    {
+      "key": "weeping-jerusalem-v3",
+      "start": 1494.087,
+      "alt": "weeping jerusalem"
+    },
+    {
+      "key": "fixed-foot",
+      "start": 1530.394,
+      "alt": "fixed foot"
+    },
+    {
+      "key": "fixed-foot-v2",
+      "start": 1560.135,
+      "alt": "fixed foot"
+    },
+    {
+      "key": "open-bible",
+      "start": 1589.877,
+      "alt": "open bible"
+    },
+    {
+      "key": "open-bible-v2",
+      "start": 1634.877,
+      "alt": "open bible"
+    },
+    {
+      "key": "open-bible-v3",
+      "start": 1679.877,
+      "alt": "open bible"
+    },
+    {
+      "key": "open-bible-v4",
+      "start": 1724.877,
+      "alt": "open bible"
+    },
+    {
+      "key": "open-bible-v5",
+      "start": 1763.708,
+      "alt": "open bible"
+    },
+    {
+      "key": "two-paths",
+      "start": 1802.54,
+      "alt": "two paths"
+    },
+    {
+      "key": "two-paths-v2",
+      "start": 1843.96,
+      "alt": "two paths"
+    },
+    {
+      "key": "moses-people",
+      "start": 1885.38,
+      "alt": "moses people"
+    },
+    {
+      "key": "living-water",
+      "start": 1908.1,
+      "alt": "living water"
+    },
+    {
+      "key": "living-water-v2",
+      "start": 1948.28,
+      "alt": "living water"
+    },
+    {
+      "key": "kingswood",
+      "start": 1988.459,
+      "alt": "kingswood"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 3,
+      "line": "“He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?” — Romans 8:32.",
+      "start": 6.253,
+      "end": 14.64,
+      "words": [
+        {
+          "text": "“He",
+          "start": 6.253,
+          "end": 6.4
+        },
+        {
+          "text": "that",
+          "start": 6.4,
+          "end": 6.6
+        },
+        {
+          "text": "spared",
+          "start": 6.6,
+          "end": 6.88
+        },
+        {
+          "text": "not",
+          "start": 6.88,
+          "end": 7.16
+        },
+        {
+          "text": "his",
+          "start": 7.16,
+          "end": 7.3
+        },
+        {
+          "text": "own",
+          "start": 7.3,
+          "end": 7.5
+        },
+        {
+          "text": "Son,",
+          "start": 7.5,
+          "end": 7.78
+        },
+        {
+          "text": "but",
+          "start": 8.08,
+          "end": 8.22
+        },
+        {
+          "text": "delivered",
+          "start": 8.22,
+          "end": 8.52
+        },
+        {
+          "text": "him",
+          "start": 8.52,
+          "end": 8.72
+        },
+        {
+          "text": "up",
+          "start": 8.72,
+          "end": 8.9
+        },
+        {
+          "text": "for",
+          "start": 8.9,
+          "end": 9.04
+        },
+        {
+          "text": "us",
+          "start": 9.04,
+          "end": 9.2
+        },
+        {
+          "text": "all,",
+          "start": 9.2,
+          "end": 9.48
+        },
+        {
+          "text": "how",
+          "start": 9.94,
+          "end": 10.02
+        },
+        {
+          "text": "shall",
+          "start": 10.02,
+          "end": 10.22
+        },
+        {
+          "text": "he",
+          "start": 10.22,
+          "end": 10.34
+        },
+        {
+          "text": "not",
+          "start": 10.34,
+          "end": 10.5
+        },
+        {
+          "text": "with",
+          "start": 10.5,
+          "end": 10.62
+        },
+        {
+          "text": "him",
+          "start": 10.62,
+          "end": 10.8
+        },
+        {
+          "text": "also",
+          "start": 10.8,
+          "end": 11.14
+        },
+        {
+          "text": "freely",
+          "start": 11.14,
+          "end": 11.52
+        },
+        {
+          "text": "give",
+          "start": 11.52,
+          "end": 11.82
+        },
+        {
+          "text": "us",
+          "start": 11.82,
+          "end": 12
+        },
+        {
+          "text": "all",
+          "start": 12,
+          "end": 12.2
+        },
+        {
+          "text": "things?” —",
+          "start": 12.2,
+          "end": 12.58
+        },
+        {
+          "text": "Romans",
+          "start": 13.3,
+          "end": 13.72
+        },
+        {
+          "text": "8:32.",
+          "start": 13.72,
+          "end": 14.64
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 4,
+      "line": "And how freely with him does he “give us all things!” Verily, FREE GRACE is all in all!",
+      "start": 26.52,
+      "end": 31.64,
+      "words": [
+        {
+          "text": "And",
+          "start": 26.52,
+          "end": 26.64
+        },
+        {
+          "text": "how",
+          "start": 26.64,
+          "end": 26.84
+        },
+        {
+          "text": "freely",
+          "start": 26.84,
+          "end": 27.18
+        },
+        {
+          "text": "with",
+          "start": 27.18,
+          "end": 27.42
+        },
+        {
+          "text": "him",
+          "start": 27.42,
+          "end": 27.6
+        },
+        {
+          "text": "does",
+          "start": 27.6,
+          "end": 27.76
+        },
+        {
+          "text": "he",
+          "start": 27.76,
+          "end": 28.02
+        },
+        {
+          "text": "“give",
+          "start": 28.02,
+          "end": 28.32
+        },
+        {
+          "text": "us",
+          "start": 28.32,
+          "end": 28.48
+        },
+        {
+          "text": "all",
+          "start": 28.48,
+          "end": 28.7
+        },
+        {
+          "text": "things!”",
+          "start": 28.7,
+          "end": 29.08
+        },
+        {
+          "text": "Verily,",
+          "start": 29.66,
+          "end": 30.18
+        },
+        {
+          "text": "FREE",
+          "start": 30.46,
+          "end": 30.6
+        },
+        {
+          "text": "GRACE",
+          "start": 30.6,
+          "end": 30.88
+        },
+        {
+          "text": "is",
+          "start": 30.88,
+          "end": 31.1
+        },
+        {
+          "text": "all",
+          "start": 31.1,
+          "end": 31.28
+        },
+        {
+          "text": "in",
+          "start": 31.28,
+          "end": 31.4
+        },
+        {
+          "text": "all!",
+          "start": 31.4,
+          "end": 31.64
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 8,
+      "line": "they are the streams only, not the fountain. They are the fruits of free grace, and not the root.",
+      "start": 68.32,
+      "end": 73.62,
+      "words": [
+        {
+          "text": "they",
+          "start": 68.32,
+          "end": 68.38
+        },
+        {
+          "text": "are",
+          "start": 68.38,
+          "end": 68.52
+        },
+        {
+          "text": "the",
+          "start": 68.52,
+          "end": 68.62
+        },
+        {
+          "text": "streams",
+          "start": 68.62,
+          "end": 68.94
+        },
+        {
+          "text": "only,",
+          "start": 68.94,
+          "end": 69.4
+        },
+        {
+          "text": "not",
+          "start": 69.62,
+          "end": 69.8
+        },
+        {
+          "text": "the",
+          "start": 69.8,
+          "end": 69.96
+        },
+        {
+          "text": "fountain.",
+          "start": 69.96,
+          "end": 70.32
+        },
+        {
+          "text": "They",
+          "start": 71.04,
+          "end": 71.18
+        },
+        {
+          "text": "are",
+          "start": 71.18,
+          "end": 71.34
+        },
+        {
+          "text": "the",
+          "start": 71.34,
+          "end": 71.48
+        },
+        {
+          "text": "fruits",
+          "start": 71.48,
+          "end": 71.72
+        },
+        {
+          "text": "of",
+          "start": 71.72,
+          "end": 71.98
+        },
+        {
+          "text": "free",
+          "start": 71.98,
+          "end": 72.26
+        },
+        {
+          "text": "grace,",
+          "start": 72.26,
+          "end": 72.62
+        },
+        {
+          "text": "and",
+          "start": 72.94,
+          "end": 73.06
+        },
+        {
+          "text": "not",
+          "start": 73.06,
+          "end": 73.24
+        },
+        {
+          "text": "the",
+          "start": 73.24,
+          "end": 73.4
+        },
+        {
+          "text": "root.",
+          "start": 73.4,
+          "end": 73.62
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 11,
+      "line": "But it is free for ALL, as well as IN ALL.",
+      "start": 94.642,
+      "end": 96.68,
+      "words": [
+        {
+          "text": "But",
+          "start": 94.642,
+          "end": 94.8
+        },
+        {
+          "text": "it",
+          "start": 94.8,
+          "end": 94.9
+        },
+        {
+          "text": "is",
+          "start": 94.9,
+          "end": 95.04
+        },
+        {
+          "text": "free",
+          "start": 95.04,
+          "end": 95.24
+        },
+        {
+          "text": "for",
+          "start": 95.24,
+          "end": 95.44
+        },
+        {
+          "text": "ALL,",
+          "start": 95.44,
+          "end": 95.7
+        },
+        {
+          "text": "as",
+          "start": 95.9,
+          "end": 96.02
+        },
+        {
+          "text": "well",
+          "start": 96.02,
+          "end": 96.2
+        },
+        {
+          "text": "as",
+          "start": 96.2,
+          "end": 96.34
+        },
+        {
+          "text": "IN",
+          "start": 96.34,
+          "end": 96.44
+        },
+        {
+          "text": "ALL.",
+          "start": 96.44,
+          "end": 96.68
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 19,
+      "line": "Do not you believe, he (literally) hardened Pharaoh’s heart; and that for this end he raised him up, or created him?",
+      "start": 198.62,
+      "end": 205.08,
+      "words": [
+        {
+          "text": "Do",
+          "start": 198.62,
+          "end": 198.66
+        },
+        {
+          "text": "not",
+          "start": 198.66,
+          "end": 198.84
+        },
+        {
+          "text": "you",
+          "start": 198.84,
+          "end": 199
+        },
+        {
+          "text": "believe,",
+          "start": 199,
+          "end": 199.36
+        },
+        {
+          "text": "he",
+          "start": 199.36,
+          "end": 199.78
+        },
+        {
+          "text": "(literally)",
+          "start": 199.78,
+          "end": 200.3
+        },
+        {
+          "text": "hardened",
+          "start": 200.3,
+          "end": 200.94
+        },
+        {
+          "text": "Pharaoh’s",
+          "start": 200.94,
+          "end": 201.46
+        },
+        {
+          "text": "heart;",
+          "start": 201.46,
+          "end": 201.72
+        },
+        {
+          "text": "and",
+          "start": 202.32,
+          "end": 202.42
+        },
+        {
+          "text": "that",
+          "start": 202.42,
+          "end": 202.56
+        },
+        {
+          "text": "for",
+          "start": 202.56,
+          "end": 202.74
+        },
+        {
+          "text": "this",
+          "start": 202.74,
+          "end": 202.94
+        },
+        {
+          "text": "end",
+          "start": 202.94,
+          "end": 203.18
+        },
+        {
+          "text": "he",
+          "start": 203.18,
+          "end": 203.36
+        },
+        {
+          "text": "raised",
+          "start": 203.36,
+          "end": 203.62
+        },
+        {
+          "text": "him",
+          "start": 203.62,
+          "end": 203.78
+        },
+        {
+          "text": "up,",
+          "start": 203.78,
+          "end": 203.98
+        },
+        {
+          "text": "or",
+          "start": 203.98,
+          "end": 204.3
+        },
+        {
+          "text": "created",
+          "start": 204.3,
+          "end": 204.7
+        },
+        {
+          "text": "him?",
+          "start": 204.7,
+          "end": 205.08
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 23,
+      "line": "he would say to some of the dry bones, Live, and to others he would not;",
+      "start": 247.4,
+      "end": 251.78,
+      "words": [
+        {
+          "text": "he",
+          "start": 247.4,
+          "end": 247.72
+        },
+        {
+          "text": "would",
+          "start": 247.72,
+          "end": 247.86
+        },
+        {
+          "text": "say",
+          "start": 247.86,
+          "end": 248.12
+        },
+        {
+          "text": "to",
+          "start": 248.12,
+          "end": 248.3
+        },
+        {
+          "text": "some",
+          "start": 248.3,
+          "end": 248.5
+        },
+        {
+          "text": "of",
+          "start": 248.5,
+          "end": 248.62
+        },
+        {
+          "text": "the",
+          "start": 248.62,
+          "end": 248.76
+        },
+        {
+          "text": "dry",
+          "start": 248.76,
+          "end": 249.1
+        },
+        {
+          "text": "bones,",
+          "start": 249.1,
+          "end": 249.62
+        },
+        {
+          "text": "Live,",
+          "start": 249.62,
+          "end": 250.1
+        },
+        {
+          "text": "and",
+          "start": 250.1,
+          "end": 250.54
+        },
+        {
+          "text": "to",
+          "start": 250.54,
+          "end": 250.7
+        },
+        {
+          "text": "others",
+          "start": 250.7,
+          "end": 251.02
+        },
+        {
+          "text": "he",
+          "start": 251.02,
+          "end": 251.24
+        },
+        {
+          "text": "would",
+          "start": 251.24,
+          "end": 251.38
+        },
+        {
+          "text": "not;",
+          "start": 251.38,
+          "end": 251.78
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 32,
+      "line": "But if this be so, then is all preaching vain.",
+      "start": 366.33,
+      "end": 368.88,
+      "words": [
+        {
+          "text": "But",
+          "start": 366.33,
+          "end": 366.46
+        },
+        {
+          "text": "if",
+          "start": 366.46,
+          "end": 366.58
+        },
+        {
+          "text": "this",
+          "start": 366.58,
+          "end": 366.76
+        },
+        {
+          "text": "be",
+          "start": 366.76,
+          "end": 366.94
+        },
+        {
+          "text": "so,",
+          "start": 366.94,
+          "end": 367.24
+        },
+        {
+          "text": "then",
+          "start": 367.52,
+          "end": 367.74
+        },
+        {
+          "text": "is",
+          "start": 367.74,
+          "end": 367.94
+        },
+        {
+          "text": "all",
+          "start": 367.94,
+          "end": 368.2
+        },
+        {
+          "text": "preaching",
+          "start": 368.2,
+          "end": 368.56
+        },
+        {
+          "text": "vain.",
+          "start": 368.56,
+          "end": 368.88
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 40,
+      "line": "if a sick man knows that he must unavoidably die, or unavoidably recover, though he knows not which, it is unreasonable for him to take any physic at all.",
+      "start": 477.76,
+      "end": 487.44,
+      "words": [
+        {
+          "text": "if",
+          "start": 477.76,
+          "end": 477.88
+        },
+        {
+          "text": "a",
+          "start": 477.88,
+          "end": 478
+        },
+        {
+          "text": "sick",
+          "start": 478,
+          "end": 478.22
+        },
+        {
+          "text": "man",
+          "start": 478.22,
+          "end": 478.52
+        },
+        {
+          "text": "knows",
+          "start": 478.52,
+          "end": 478.82
+        },
+        {
+          "text": "that",
+          "start": 478.82,
+          "end": 479.08
+        },
+        {
+          "text": "he",
+          "start": 479.08,
+          "end": 479.22
+        },
+        {
+          "text": "must",
+          "start": 479.22,
+          "end": 479.44
+        },
+        {
+          "text": "unavoidably",
+          "start": 479.44,
+          "end": 480.26
+        },
+        {
+          "text": "die,",
+          "start": 480.26,
+          "end": 480.66
+        },
+        {
+          "text": "or",
+          "start": 480.66,
+          "end": 481.32
+        },
+        {
+          "text": "unavoidably",
+          "start": 481.32,
+          "end": 482.18
+        },
+        {
+          "text": "recover,",
+          "start": 482.18,
+          "end": 482.64
+        },
+        {
+          "text": "though",
+          "start": 483.12,
+          "end": 483.28
+        },
+        {
+          "text": "he",
+          "start": 483.28,
+          "end": 483.42
+        },
+        {
+          "text": "knows",
+          "start": 483.42,
+          "end": 483.62
+        },
+        {
+          "text": "not",
+          "start": 483.62,
+          "end": 483.94
+        },
+        {
+          "text": "which,",
+          "start": 483.94,
+          "end": 484.18
+        },
+        {
+          "text": "it",
+          "start": 484.62,
+          "end": 484.78
+        },
+        {
+          "text": "is",
+          "start": 484.78,
+          "end": 484.92
+        },
+        {
+          "text": "unreasonable",
+          "start": 484.92,
+          "end": 485.42
+        },
+        {
+          "text": "for",
+          "start": 485.42,
+          "end": 485.88
+        },
+        {
+          "text": "him",
+          "start": 485.88,
+          "end": 486.06
+        },
+        {
+          "text": "to",
+          "start": 486.06,
+          "end": 486.26
+        },
+        {
+          "text": "take",
+          "start": 486.26,
+          "end": 486.46
+        },
+        {
+          "text": "any",
+          "start": 486.46,
+          "end": 486.7
+        },
+        {
+          "text": "physic",
+          "start": 486.7,
+          "end": 486.96
+        },
+        {
+          "text": "at",
+          "start": 486.96,
+          "end": 487.18
+        },
+        {
+          "text": "all.",
+          "start": 487.18,
+          "end": 487.44
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 42,
+      "line": "So directly does this doctrine tend to shut the very gate of holiness in general",
+      "start": 501.2,
+      "end": 505.84,
+      "words": [
+        {
+          "text": "So",
+          "start": 501.2,
+          "end": 501.4
+        },
+        {
+          "text": "directly",
+          "start": 501.4,
+          "end": 501.78
+        },
+        {
+          "text": "does",
+          "start": 501.78,
+          "end": 502.14
+        },
+        {
+          "text": "this",
+          "start": 502.14,
+          "end": 502.4
+        },
+        {
+          "text": "doctrine",
+          "start": 502.4,
+          "end": 502.88
+        },
+        {
+          "text": "tend",
+          "start": 502.88,
+          "end": 503.24
+        },
+        {
+          "text": "to",
+          "start": 503.24,
+          "end": 503.46
+        },
+        {
+          "text": "shut",
+          "start": 503.46,
+          "end": 503.72
+        },
+        {
+          "text": "the",
+          "start": 503.72,
+          "end": 503.92
+        },
+        {
+          "text": "very",
+          "start": 503.92,
+          "end": 504.2
+        },
+        {
+          "text": "gate",
+          "start": 504.2,
+          "end": 504.48
+        },
+        {
+          "text": "of",
+          "start": 504.48,
+          "end": 504.72
+        },
+        {
+          "text": "holiness",
+          "start": 504.72,
+          "end": 505.26
+        },
+        {
+          "text": "in",
+          "start": 505.26,
+          "end": 505.5
+        },
+        {
+          "text": "general",
+          "start": 505.5,
+          "end": 505.84
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 43,
+      "line": "Such as meekness and love,—love, I mean, of our enemies,—of the evil and unthankful.",
+      "start": 516.76,
+      "end": 523.54,
+      "words": [
+        {
+          "text": "Such",
+          "start": 516.76,
+          "end": 517.62
+        },
+        {
+          "text": "as",
+          "start": 517.62,
+          "end": 517.8
+        },
+        {
+          "text": "meekness",
+          "start": 517.8,
+          "end": 518.3
+        },
+        {
+          "text": "and",
+          "start": 518.3,
+          "end": 518.6
+        },
+        {
+          "text": "love,—love,",
+          "start": 518.6,
+          "end": 519.84
+        },
+        {
+          "text": "I",
+          "start": 520.08,
+          "end": 520.26
+        },
+        {
+          "text": "mean,",
+          "start": 520.26,
+          "end": 520.5
+        },
+        {
+          "text": "of",
+          "start": 520.7,
+          "end": 520.86
+        },
+        {
+          "text": "our",
+          "start": 520.86,
+          "end": 520.98
+        },
+        {
+          "text": "enemies,—of",
+          "start": 520.98,
+          "end": 522.08
+        },
+        {
+          "text": "the",
+          "start": 522.08,
+          "end": 522.24
+        },
+        {
+          "text": "evil",
+          "start": 522.24,
+          "end": 522.6
+        },
+        {
+          "text": "and",
+          "start": 522.6,
+          "end": 522.86
+        },
+        {
+          "text": "unthankful.",
+          "start": 522.86,
+          "end": 523.54
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 51,
+      "line": "Thirdly. This doctrine tends to destroy the comfort of religion, the happiness of Christianity.",
+      "start": 586.66,
+      "end": 592.36,
+      "words": [
+        {
+          "text": "Thirdly.",
+          "start": 586.66,
+          "end": 587.1
+        },
+        {
+          "text": "This",
+          "start": 587.54,
+          "end": 587.64
+        },
+        {
+          "text": "doctrine",
+          "start": 587.64,
+          "end": 588.06
+        },
+        {
+          "text": "tends",
+          "start": 588.06,
+          "end": 588.46
+        },
+        {
+          "text": "to",
+          "start": 588.46,
+          "end": 588.74
+        },
+        {
+          "text": "destroy",
+          "start": 588.74,
+          "end": 589.18
+        },
+        {
+          "text": "the",
+          "start": 589.18,
+          "end": 589.4
+        },
+        {
+          "text": "comfort",
+          "start": 589.4,
+          "end": 589.72
+        },
+        {
+          "text": "of",
+          "start": 589.72,
+          "end": 590
+        },
+        {
+          "text": "religion,",
+          "start": 590,
+          "end": 590.4
+        },
+        {
+          "text": "the",
+          "start": 590.94,
+          "end": 591.04
+        },
+        {
+          "text": "happiness",
+          "start": 591.04,
+          "end": 591.46
+        },
+        {
+          "text": "of",
+          "start": 591.46,
+          "end": 591.82
+        },
+        {
+          "text": "Christianity.",
+          "start": 591.82,
+          "end": 592.36
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 53,
+      "line": "whose ways are designed to be “ways of pleasantness, and all her paths peace.”",
+      "start": 616.74,
+      "end": 621.38,
+      "words": [
+        {
+          "text": "whose",
+          "start": 616.74,
+          "end": 617.12
+        },
+        {
+          "text": "ways",
+          "start": 617.12,
+          "end": 617.4
+        },
+        {
+          "text": "are",
+          "start": 617.4,
+          "end": 617.64
+        },
+        {
+          "text": "designed",
+          "start": 617.64,
+          "end": 618.04
+        },
+        {
+          "text": "to",
+          "start": 618.04,
+          "end": 618.22
+        },
+        {
+          "text": "be",
+          "start": 618.22,
+          "end": 618.52
+        },
+        {
+          "text": "“ways",
+          "start": 618.76,
+          "end": 618.96
+        },
+        {
+          "text": "of",
+          "start": 618.96,
+          "end": 619.2
+        },
+        {
+          "text": "pleasantness,",
+          "start": 619.2,
+          "end": 619.78
+        },
+        {
+          "text": "and",
+          "start": 620.24,
+          "end": 620.36
+        },
+        {
+          "text": "all",
+          "start": 620.36,
+          "end": 620.62
+        },
+        {
+          "text": "her",
+          "start": 620.62,
+          "end": 620.8
+        },
+        {
+          "text": "paths",
+          "start": 620.8,
+          "end": 621.2
+        },
+        {
+          "text": "peace.”",
+          "start": 621.2,
+          "end": 621.38
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 55,
+      "line": "a feeling possession of God in your heart, wrought in you by the Holy Ghost, or, the witness of God’s Spirit with your spirit that you are a child of God.",
+      "start": 632.22,
+      "end": 641,
+      "words": [
+        {
+          "text": "a",
+          "start": 632.22,
+          "end": 632.34
+        },
+        {
+          "text": "feeling",
+          "start": 632.34,
+          "end": 632.68
+        },
+        {
+          "text": "possession",
+          "start": 632.68,
+          "end": 633.06
+        },
+        {
+          "text": "of",
+          "start": 633.06,
+          "end": 633.34
+        },
+        {
+          "text": "God",
+          "start": 633.34,
+          "end": 633.62
+        },
+        {
+          "text": "in",
+          "start": 633.62,
+          "end": 633.76
+        },
+        {
+          "text": "your",
+          "start": 633.76,
+          "end": 633.9
+        },
+        {
+          "text": "heart,",
+          "start": 633.9,
+          "end": 634.2
+        },
+        {
+          "text": "wrought",
+          "start": 634.62,
+          "end": 634.88
+        },
+        {
+          "text": "in",
+          "start": 634.88,
+          "end": 635.06
+        },
+        {
+          "text": "you",
+          "start": 635.06,
+          "end": 635.26
+        },
+        {
+          "text": "by",
+          "start": 635.26,
+          "end": 635.4
+        },
+        {
+          "text": "the",
+          "start": 635.4,
+          "end": 635.56
+        },
+        {
+          "text": "Holy",
+          "start": 635.56,
+          "end": 635.82
+        },
+        {
+          "text": "Ghost,",
+          "start": 635.82,
+          "end": 636.26
+        },
+        {
+          "text": "or,",
+          "start": 636.72,
+          "end": 636.98
+        },
+        {
+          "text": "the",
+          "start": 636.98,
+          "end": 637.38
+        },
+        {
+          "text": "witness",
+          "start": 637.38,
+          "end": 637.68
+        },
+        {
+          "text": "of",
+          "start": 637.68,
+          "end": 637.94
+        },
+        {
+          "text": "God’s",
+          "start": 637.94,
+          "end": 638.44
+        },
+        {
+          "text": "Spirit",
+          "start": 638.44,
+          "end": 638.66
+        },
+        {
+          "text": "with",
+          "start": 638.66,
+          "end": 638.88
+        },
+        {
+          "text": "your",
+          "start": 638.88,
+          "end": 639.02
+        },
+        {
+          "text": "spirit",
+          "start": 639.02,
+          "end": 639.4
+        },
+        {
+          "text": "that",
+          "start": 639.4,
+          "end": 639.66
+        },
+        {
+          "text": "you",
+          "start": 639.66,
+          "end": 639.82
+        },
+        {
+          "text": "are",
+          "start": 639.82,
+          "end": 640
+        },
+        {
+          "text": "a",
+          "start": 640,
+          "end": 640.2
+        },
+        {
+          "text": "child",
+          "start": 640.2,
+          "end": 640.44
+        },
+        {
+          "text": "of",
+          "start": 640.44,
+          "end": 640.68
+        },
+        {
+          "text": "God.",
+          "start": 640.68,
+          "end": 641
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 63,
+      "line": "That assurance of faith which these enjoy excludes all doubt and fear.",
+      "start": 735.32,
+      "end": 739.34,
+      "words": [
+        {
+          "text": "That",
+          "start": 735.32,
+          "end": 735.48
+        },
+        {
+          "text": "assurance",
+          "start": 735.48,
+          "end": 735.94
+        },
+        {
+          "text": "of",
+          "start": 735.94,
+          "end": 736.18
+        },
+        {
+          "text": "faith",
+          "start": 736.18,
+          "end": 736.42
+        },
+        {
+          "text": "which",
+          "start": 736.42,
+          "end": 736.7
+        },
+        {
+          "text": "these",
+          "start": 736.7,
+          "end": 737
+        },
+        {
+          "text": "enjoy",
+          "start": 737,
+          "end": 737.5
+        },
+        {
+          "text": "excludes",
+          "start": 737.5,
+          "end": 738.08
+        },
+        {
+          "text": "all",
+          "start": 738.08,
+          "end": 738.44
+        },
+        {
+          "text": "doubt",
+          "start": 738.44,
+          "end": 738.74
+        },
+        {
+          "text": "and",
+          "start": 738.74,
+          "end": 739
+        },
+        {
+          "text": "fear.",
+          "start": 739,
+          "end": 739.34
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 71,
+      "line": "“Well; but run and snatch them as brands out of the fire.”",
+      "start": 842.9,
+      "end": 846.36,
+      "words": [
+        {
+          "text": "“Well;",
+          "start": 842.9,
+          "end": 843.3
+        },
+        {
+          "text": "but",
+          "start": 843.7,
+          "end": 843.9
+        },
+        {
+          "text": "run",
+          "start": 843.9,
+          "end": 844.22
+        },
+        {
+          "text": "and",
+          "start": 844.22,
+          "end": 844.56
+        },
+        {
+          "text": "snatch",
+          "start": 844.56,
+          "end": 844.88
+        },
+        {
+          "text": "them",
+          "start": 844.88,
+          "end": 845.18
+        },
+        {
+          "text": "as",
+          "start": 845.18,
+          "end": 845.38
+        },
+        {
+          "text": "brands",
+          "start": 845.38,
+          "end": 845.66
+        },
+        {
+          "text": "out",
+          "start": 845.66,
+          "end": 845.88
+        },
+        {
+          "text": "of",
+          "start": 845.88,
+          "end": 845.98
+        },
+        {
+          "text": "the",
+          "start": 845.98,
+          "end": 846.06
+        },
+        {
+          "text": "fire.”",
+          "start": 846.06,
+          "end": 846.36
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 77,
+      "line": "The point which the wisest of the modern unbelievers most industriously labour to prove, is, that the Christian Revelation is not necessary.",
+      "start": 920.202,
+      "end": 928.48,
+      "words": [
+        {
+          "text": "The",
+          "start": 920.202,
+          "end": 920.36
+        },
+        {
+          "text": "point",
+          "start": 920.36,
+          "end": 920.66
+        },
+        {
+          "text": "which",
+          "start": 920.66,
+          "end": 920.92
+        },
+        {
+          "text": "the",
+          "start": 920.92,
+          "end": 921.14
+        },
+        {
+          "text": "wisest",
+          "start": 921.14,
+          "end": 921.62
+        },
+        {
+          "text": "of",
+          "start": 921.62,
+          "end": 921.8
+        },
+        {
+          "text": "the",
+          "start": 921.8,
+          "end": 921.96
+        },
+        {
+          "text": "modern",
+          "start": 921.96,
+          "end": 922.34
+        },
+        {
+          "text": "unbelievers",
+          "start": 922.34,
+          "end": 923
+        },
+        {
+          "text": "most",
+          "start": 923,
+          "end": 923.38
+        },
+        {
+          "text": "industriously",
+          "start": 923.38,
+          "end": 924.22
+        },
+        {
+          "text": "labour",
+          "start": 924.22,
+          "end": 924.58
+        },
+        {
+          "text": "to",
+          "start": 924.58,
+          "end": 924.8
+        },
+        {
+          "text": "prove,",
+          "start": 924.8,
+          "end": 925.12
+        },
+        {
+          "text": "is,",
+          "start": 925.12,
+          "end": 925.92
+        },
+        {
+          "text": "that",
+          "start": 925.92,
+          "end": 926.24
+        },
+        {
+          "text": "the",
+          "start": 926.24,
+          "end": 926.4
+        },
+        {
+          "text": "Christian",
+          "start": 926.4,
+          "end": 926.82
+        },
+        {
+          "text": "Revelation",
+          "start": 926.82,
+          "end": 927.32
+        },
+        {
+          "text": "is",
+          "start": 927.32,
+          "end": 927.7
+        },
+        {
+          "text": "not",
+          "start": 927.7,
+          "end": 927.96
+        },
+        {
+          "text": "necessary.",
+          "start": 927.96,
+          "end": 928.48
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 86,
+      "line": "“The Lord is loving unto every man; and his mercy is over all his works.”",
+      "start": 1044.42,
+      "end": 1048.6,
+      "words": [
+        {
+          "text": "“The",
+          "start": 1044.42,
+          "end": 1044.455
+        },
+        {
+          "text": "Lord",
+          "start": 1044.455,
+          "end": 1044.7
+        },
+        {
+          "text": "is",
+          "start": 1044.7,
+          "end": 1044.96
+        },
+        {
+          "text": "loving",
+          "start": 1044.96,
+          "end": 1045.32
+        },
+        {
+          "text": "unto",
+          "start": 1045.32,
+          "end": 1045.56
+        },
+        {
+          "text": "every",
+          "start": 1045.56,
+          "end": 1045.94
+        },
+        {
+          "text": "man;",
+          "start": 1045.94,
+          "end": 1046.3
+        },
+        {
+          "text": "and",
+          "start": 1046.68,
+          "end": 1046.8
+        },
+        {
+          "text": "his",
+          "start": 1046.8,
+          "end": 1046.94
+        },
+        {
+          "text": "mercy",
+          "start": 1046.94,
+          "end": 1047.36
+        },
+        {
+          "text": "is",
+          "start": 1047.36,
+          "end": 1047.6
+        },
+        {
+          "text": "over",
+          "start": 1047.6,
+          "end": 1047.82
+        },
+        {
+          "text": "all",
+          "start": 1047.82,
+          "end": 1048.12
+        },
+        {
+          "text": "his",
+          "start": 1048.12,
+          "end": 1048.3
+        },
+        {
+          "text": "works.”",
+          "start": 1048.3,
+          "end": 1048.6
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 93,
+      "line": "He is “the Lamb of God that taketh away the sins of the world;”",
+      "start": 1165.48,
+      "end": 1168.54,
+      "words": [
+        {
+          "text": "He",
+          "start": 1165.48,
+          "end": 1165.62
+        },
+        {
+          "text": "is",
+          "start": 1165.62,
+          "end": 1165.78
+        },
+        {
+          "text": "“the",
+          "start": 1165.78,
+          "end": 1165.96
+        },
+        {
+          "text": "Lamb",
+          "start": 1165.96,
+          "end": 1166.14
+        },
+        {
+          "text": "of",
+          "start": 1166.14,
+          "end": 1166.34
+        },
+        {
+          "text": "God",
+          "start": 1166.34,
+          "end": 1166.58
+        },
+        {
+          "text": "that",
+          "start": 1166.58,
+          "end": 1166.88
+        },
+        {
+          "text": "taketh",
+          "start": 1166.88,
+          "end": 1167.22
+        },
+        {
+          "text": "away",
+          "start": 1167.22,
+          "end": 1167.46
+        },
+        {
+          "text": "the",
+          "start": 1167.46,
+          "end": 1167.7
+        },
+        {
+          "text": "sins",
+          "start": 1167.7,
+          "end": 1167.86
+        },
+        {
+          "text": "of",
+          "start": 1167.86,
+          "end": 1168.08
+        },
+        {
+          "text": "the",
+          "start": 1168.08,
+          "end": 1168.22
+        },
+        {
+          "text": "world;”",
+          "start": 1168.22,
+          "end": 1168.54
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 94,
+      "line": "“He tasted death for every man.”",
+      "start": 1187.96,
+      "end": 1189.64,
+      "words": [
+        {
+          "text": "“He",
+          "start": 1187.96,
+          "end": 1188.14
+        },
+        {
+          "text": "tasted",
+          "start": 1188.14,
+          "end": 1188.46
+        },
+        {
+          "text": "death",
+          "start": 1188.46,
+          "end": 1188.76
+        },
+        {
+          "text": "for",
+          "start": 1188.76,
+          "end": 1189
+        },
+        {
+          "text": "every",
+          "start": 1189,
+          "end": 1189.28
+        },
+        {
+          "text": "man.”",
+          "start": 1189.28,
+          "end": 1189.64
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 96,
+      "line": "“Ye will not come unto me that ye may have life.”",
+      "start": 1233.96,
+      "end": 1236.46,
+      "words": [
+        {
+          "text": "“Ye",
+          "start": 1233.96,
+          "end": 1234.56
+        },
+        {
+          "text": "will",
+          "start": 1234.56,
+          "end": 1234.72
+        },
+        {
+          "text": "not",
+          "start": 1234.72,
+          "end": 1234.94
+        },
+        {
+          "text": "come",
+          "start": 1234.94,
+          "end": 1235.16
+        },
+        {
+          "text": "unto",
+          "start": 1235.16,
+          "end": 1235.34
+        },
+        {
+          "text": "me",
+          "start": 1235.34,
+          "end": 1235.48
+        },
+        {
+          "text": "that",
+          "start": 1235.48,
+          "end": 1235.62
+        },
+        {
+          "text": "ye",
+          "start": 1235.62,
+          "end": 1235.78
+        },
+        {
+          "text": "may",
+          "start": 1235.78,
+          "end": 1235.94
+        },
+        {
+          "text": "have",
+          "start": 1235.94,
+          "end": 1236.18
+        },
+        {
+          "text": "life.”",
+          "start": 1236.18,
+          "end": 1236.46
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 103,
+      "line": "“Father, forgive them; for they know not what they do!”",
+      "start": 1329.36,
+      "end": 1332.32,
+      "words": [
+        {
+          "text": "“Father,",
+          "start": 1329.36,
+          "end": 1329.64
+        },
+        {
+          "text": "forgive",
+          "start": 1329.64,
+          "end": 1330.2
+        },
+        {
+          "text": "them;",
+          "start": 1330.2,
+          "end": 1330.58
+        },
+        {
+          "text": "for",
+          "start": 1330.98,
+          "end": 1331.14
+        },
+        {
+          "text": "they",
+          "start": 1331.14,
+          "end": 1331.32
+        },
+        {
+          "text": "know",
+          "start": 1331.32,
+          "end": 1331.5
+        },
+        {
+          "text": "not",
+          "start": 1331.5,
+          "end": 1331.72
+        },
+        {
+          "text": "what",
+          "start": 1331.72,
+          "end": 1331.88
+        },
+        {
+          "text": "they",
+          "start": 1331.88,
+          "end": 1332.04
+        },
+        {
+          "text": "do!”",
+          "start": 1332.04,
+          "end": 1332.32
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 107,
+      "line": "You cannot deny that he says, “Come unto me, all ye that are weary and heavy laden.”",
+      "start": 1376.82,
+      "end": 1381.76,
+      "words": [
+        {
+          "text": "You",
+          "start": 1376.82,
+          "end": 1376.96
+        },
+        {
+          "text": "cannot",
+          "start": 1376.96,
+          "end": 1377.26
+        },
+        {
+          "text": "deny",
+          "start": 1377.26,
+          "end": 1377.68
+        },
+        {
+          "text": "that",
+          "start": 1377.68,
+          "end": 1377.86
+        },
+        {
+          "text": "he",
+          "start": 1377.86,
+          "end": 1377.98
+        },
+        {
+          "text": "says,",
+          "start": 1377.98,
+          "end": 1378.3
+        },
+        {
+          "text": "“Come",
+          "start": 1378.8,
+          "end": 1378.88
+        },
+        {
+          "text": "unto",
+          "start": 1378.88,
+          "end": 1379.08
+        },
+        {
+          "text": "me,",
+          "start": 1379.08,
+          "end": 1379.38
+        },
+        {
+          "text": "all",
+          "start": 1379.62,
+          "end": 1379.86
+        },
+        {
+          "text": "ye",
+          "start": 1379.86,
+          "end": 1380.04
+        },
+        {
+          "text": "that",
+          "start": 1380.04,
+          "end": 1380.22
+        },
+        {
+          "text": "are",
+          "start": 1380.22,
+          "end": 1380.4
+        },
+        {
+          "text": "weary",
+          "start": 1380.4,
+          "end": 1380.72
+        },
+        {
+          "text": "and",
+          "start": 1380.72,
+          "end": 1381.06
+        },
+        {
+          "text": "heavy",
+          "start": 1381.06,
+          "end": 1381.34
+        },
+        {
+          "text": "laden.”",
+          "start": 1381.34,
+          "end": 1381.76
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 109,
+      "line": "then especially, when, drawing nigh the city, He wept over it",
+      "start": 1413.28,
+      "end": 1416.5,
+      "words": [
+        {
+          "text": "then",
+          "start": 1413.28,
+          "end": 1413.46
+        },
+        {
+          "text": "especially,",
+          "start": 1413.46,
+          "end": 1413.96
+        },
+        {
+          "text": "when,",
+          "start": 1414.38,
+          "end": 1414.48
+        },
+        {
+          "text": "drawing",
+          "start": 1414.48,
+          "end": 1414.94
+        },
+        {
+          "text": "nigh",
+          "start": 1414.94,
+          "end": 1415.16
+        },
+        {
+          "text": "the",
+          "start": 1415.16,
+          "end": 1415.36
+        },
+        {
+          "text": "city,",
+          "start": 1415.36,
+          "end": 1415.56
+        },
+        {
+          "text": "He",
+          "start": 1415.72,
+          "end": 1415.84
+        },
+        {
+          "text": "wept",
+          "start": 1415.84,
+          "end": 1416.1
+        },
+        {
+          "text": "over",
+          "start": 1416.1,
+          "end": 1416.3
+        },
+        {
+          "text": "it",
+          "start": 1416.3,
+          "end": 1416.5
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 118,
+      "line": "This is the blasphemy clearly contained in the horrible decree of predestination! And here I fix my foot.",
+      "start": 1530.394,
+      "end": 1536.64,
+      "words": [
+        {
+          "text": "This",
+          "start": 1530.394,
+          "end": 1530.6
+        },
+        {
+          "text": "is",
+          "start": 1530.6,
+          "end": 1530.8
+        },
+        {
+          "text": "the",
+          "start": 1530.8,
+          "end": 1530.96
+        },
+        {
+          "text": "blasphemy",
+          "start": 1530.96,
+          "end": 1531.38
+        },
+        {
+          "text": "clearly",
+          "start": 1531.38,
+          "end": 1531.84
+        },
+        {
+          "text": "contained",
+          "start": 1531.84,
+          "end": 1532.44
+        },
+        {
+          "text": "in",
+          "start": 1532.44,
+          "end": 1532.74
+        },
+        {
+          "text": "the",
+          "start": 1532.74,
+          "end": 1532.88
+        },
+        {
+          "text": "horrible",
+          "start": 1532.88,
+          "end": 1533.22
+        },
+        {
+          "text": "decree",
+          "start": 1533.22,
+          "end": 1533.64
+        },
+        {
+          "text": "of",
+          "start": 1533.64,
+          "end": 1533.9
+        },
+        {
+          "text": "predestination!",
+          "start": 1533.9,
+          "end": 1534.56
+        },
+        {
+          "text": "And",
+          "start": 1535.34,
+          "end": 1535.44
+        },
+        {
+          "text": "here",
+          "start": 1535.44,
+          "end": 1535.68
+        },
+        {
+          "text": "I",
+          "start": 1535.68,
+          "end": 1535.88
+        },
+        {
+          "text": "fix",
+          "start": 1535.88,
+          "end": 1536.1
+        },
+        {
+          "text": "my",
+          "start": 1536.1,
+          "end": 1536.32
+        },
+        {
+          "text": "foot.",
+          "start": 1536.32,
+          "end": 1536.64
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 123,
+      "line": "No scripture can mean that God is not love, or that his mercy is not over all his works;",
+      "start": 1589.92,
+      "end": 1595.28,
+      "words": [
+        {
+          "text": "No",
+          "start": 1589.92,
+          "end": 1590.16
+        },
+        {
+          "text": "scripture",
+          "start": 1590.16,
+          "end": 1590.46
+        },
+        {
+          "text": "can",
+          "start": 1590.46,
+          "end": 1590.84
+        },
+        {
+          "text": "mean",
+          "start": 1590.84,
+          "end": 1591.06
+        },
+        {
+          "text": "that",
+          "start": 1591.06,
+          "end": 1591.34
+        },
+        {
+          "text": "God",
+          "start": 1591.34,
+          "end": 1591.6
+        },
+        {
+          "text": "is",
+          "start": 1591.6,
+          "end": 1591.86
+        },
+        {
+          "text": "not",
+          "start": 1591.86,
+          "end": 1592.12
+        },
+        {
+          "text": "love,",
+          "start": 1592.12,
+          "end": 1592.5
+        },
+        {
+          "text": "or",
+          "start": 1592.98,
+          "end": 1593.14
+        },
+        {
+          "text": "that",
+          "start": 1593.14,
+          "end": 1593.34
+        },
+        {
+          "text": "his",
+          "start": 1593.34,
+          "end": 1593.48
+        },
+        {
+          "text": "mercy",
+          "start": 1593.48,
+          "end": 1593.8
+        },
+        {
+          "text": "is",
+          "start": 1593.8,
+          "end": 1594.1
+        },
+        {
+          "text": "not",
+          "start": 1594.1,
+          "end": 1594.36
+        },
+        {
+          "text": "over",
+          "start": 1594.36,
+          "end": 1594.6
+        },
+        {
+          "text": "all",
+          "start": 1594.6,
+          "end": 1594.84
+        },
+        {
+          "text": "his",
+          "start": 1594.84,
+          "end": 1595
+        },
+        {
+          "text": "works;",
+          "start": 1595,
+          "end": 1595.28
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 138,
+      "line": "Even this: “I will set before the sons of men ‘life and death, blessing and cursing.’ And the soul that chooseth life shall live, as the soul that chooseth death shall die.”",
+      "start": 1803.04,
+      "end": 1813.52,
+      "words": [
+        {
+          "text": "Even",
+          "start": 1803.04,
+          "end": 1803.24
+        },
+        {
+          "text": "this:",
+          "start": 1803.24,
+          "end": 1803.62
+        },
+        {
+          "text": "“I",
+          "start": 1804.32,
+          "end": 1804.4
+        },
+        {
+          "text": "will",
+          "start": 1804.4,
+          "end": 1804.56
+        },
+        {
+          "text": "set",
+          "start": 1804.56,
+          "end": 1804.8
+        },
+        {
+          "text": "before",
+          "start": 1804.8,
+          "end": 1805.06
+        },
+        {
+          "text": "the",
+          "start": 1805.06,
+          "end": 1805.26
+        },
+        {
+          "text": "sons",
+          "start": 1805.26,
+          "end": 1805.46
+        },
+        {
+          "text": "of",
+          "start": 1805.46,
+          "end": 1805.7
+        },
+        {
+          "text": "men",
+          "start": 1805.7,
+          "end": 1805.92
+        },
+        {
+          "text": "‘life",
+          "start": 1805.92,
+          "end": 1806.22
+        },
+        {
+          "text": "and",
+          "start": 1806.22,
+          "end": 1806.54
+        },
+        {
+          "text": "death,",
+          "start": 1806.54,
+          "end": 1806.9
+        },
+        {
+          "text": "blessing",
+          "start": 1807.3,
+          "end": 1807.5
+        },
+        {
+          "text": "and",
+          "start": 1807.5,
+          "end": 1807.8
+        },
+        {
+          "text": "cursing.’",
+          "start": 1807.8,
+          "end": 1808.24
+        },
+        {
+          "text": "And",
+          "start": 1809.06,
+          "end": 1809.16
+        },
+        {
+          "text": "the",
+          "start": 1809.16,
+          "end": 1809.32
+        },
+        {
+          "text": "soul",
+          "start": 1809.32,
+          "end": 1809.5
+        },
+        {
+          "text": "that",
+          "start": 1809.5,
+          "end": 1809.76
+        },
+        {
+          "text": "chooseth",
+          "start": 1809.76,
+          "end": 1810.3
+        },
+        {
+          "text": "life",
+          "start": 1810.3,
+          "end": 1810.44
+        },
+        {
+          "text": "shall",
+          "start": 1810.44,
+          "end": 1810.7
+        },
+        {
+          "text": "live,",
+          "start": 1810.7,
+          "end": 1811.02
+        },
+        {
+          "text": "as",
+          "start": 1811.4,
+          "end": 1811.58
+        },
+        {
+          "text": "the",
+          "start": 1811.58,
+          "end": 1811.76
+        },
+        {
+          "text": "soul",
+          "start": 1811.76,
+          "end": 1812
+        },
+        {
+          "text": "that",
+          "start": 1812,
+          "end": 1812.24
+        },
+        {
+          "text": "chooseth",
+          "start": 1812.24,
+          "end": 1812.8
+        },
+        {
+          "text": "death",
+          "start": 1812.8,
+          "end": 1812.96
+        },
+        {
+          "text": "shall",
+          "start": 1812.96,
+          "end": 1813.22
+        },
+        {
+          "text": "die.”",
+          "start": 1813.22,
+          "end": 1813.52
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 143,
+      "line": "therefore choose life, that thou and thy seed may live.",
+      "start": 1885.88,
+      "end": 1889.08,
+      "words": [
+        {
+          "text": "therefore",
+          "start": 1885.88,
+          "end": 1886.12
+        },
+        {
+          "text": "choose",
+          "start": 1886.12,
+          "end": 1886.52
+        },
+        {
+          "text": "life,",
+          "start": 1886.52,
+          "end": 1886.9
+        },
+        {
+          "text": "that",
+          "start": 1887.18,
+          "end": 1887.42
+        },
+        {
+          "text": "thou",
+          "start": 1887.42,
+          "end": 1887.76
+        },
+        {
+          "text": "and",
+          "start": 1887.76,
+          "end": 1888.04
+        },
+        {
+          "text": "thy",
+          "start": 1888.04,
+          "end": 1888.28
+        },
+        {
+          "text": "seed",
+          "start": 1888.28,
+          "end": 1888.5
+        },
+        {
+          "text": "may",
+          "start": 1888.5,
+          "end": 1888.74
+        },
+        {
+          "text": "live.",
+          "start": 1888.74,
+          "end": 1889.08
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 144,
+      "line": "“If any man thirst, let him come unto me and drink.”",
+      "start": 1908.6,
+      "end": 1910.9,
+      "words": [
+        {
+          "text": "“If",
+          "start": 1908.6,
+          "end": 1908.68
+        },
+        {
+          "text": "any",
+          "start": 1908.68,
+          "end": 1908.86
+        },
+        {
+          "text": "man",
+          "start": 1908.86,
+          "end": 1909.08
+        },
+        {
+          "text": "thirst,",
+          "start": 1909.08,
+          "end": 1909.36
+        },
+        {
+          "text": "let",
+          "start": 1909.72,
+          "end": 1909.82
+        },
+        {
+          "text": "him",
+          "start": 1909.82,
+          "end": 1909.96
+        },
+        {
+          "text": "come",
+          "start": 1909.96,
+          "end": 1910.1
+        },
+        {
+          "text": "unto",
+          "start": 1910.1,
+          "end": 1910.28
+        },
+        {
+          "text": "me",
+          "start": 1910.28,
+          "end": 1910.46
+        },
+        {
+          "text": "and",
+          "start": 1910.46,
+          "end": 1910.66
+        },
+        {
+          "text": "drink.”",
+          "start": 1910.66,
+          "end": 1910.9
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 148,
+      "line": "“As I live, saith the Lord God, I have no pleasure in the death of the wicked.—Turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?”",
+      "start": 1988.459,
+      "end": 1997.6,
+      "words": [
+        {
+          "text": "“As",
+          "start": 1988.459,
+          "end": 1988.68
+        },
+        {
+          "text": "I",
+          "start": 1988.68,
+          "end": 1988.86
+        },
+        {
+          "text": "live,",
+          "start": 1988.86,
+          "end": 1989.14
+        },
+        {
+          "text": "saith",
+          "start": 1989.42,
+          "end": 1989.6
+        },
+        {
+          "text": "the",
+          "start": 1989.6,
+          "end": 1989.72
+        },
+        {
+          "text": "Lord",
+          "start": 1989.72,
+          "end": 1989.9
+        },
+        {
+          "text": "God,",
+          "start": 1989.9,
+          "end": 1990.26
+        },
+        {
+          "text": "I",
+          "start": 1990.48,
+          "end": 1990.6
+        },
+        {
+          "text": "have",
+          "start": 1990.6,
+          "end": 1990.78
+        },
+        {
+          "text": "no",
+          "start": 1990.78,
+          "end": 1991.02
+        },
+        {
+          "text": "pleasure",
+          "start": 1991.02,
+          "end": 1991.32
+        },
+        {
+          "text": "in",
+          "start": 1991.32,
+          "end": 1991.6
+        },
+        {
+          "text": "the",
+          "start": 1991.6,
+          "end": 1991.74
+        },
+        {
+          "text": "death",
+          "start": 1991.74,
+          "end": 1991.94
+        },
+        {
+          "text": "of",
+          "start": 1991.94,
+          "end": 1992.12
+        },
+        {
+          "text": "the",
+          "start": 1992.12,
+          "end": 1992.24
+        },
+        {
+          "text": "wicked.—Turn",
+          "start": 1992.24,
+          "end": 1993.32
+        },
+        {
+          "text": "ye,",
+          "start": 1993.32,
+          "end": 1993.6
+        },
+        {
+          "text": "turn",
+          "start": 1993.82,
+          "end": 1993.96
+        },
+        {
+          "text": "ye",
+          "start": 1993.96,
+          "end": 1994.12
+        },
+        {
+          "text": "from",
+          "start": 1994.12,
+          "end": 1994.26
+        },
+        {
+          "text": "your",
+          "start": 1994.26,
+          "end": 1994.38
+        },
+        {
+          "text": "evil",
+          "start": 1994.38,
+          "end": 1994.68
+        },
+        {
+          "text": "ways;",
+          "start": 1994.68,
+          "end": 1995
+        },
+        {
+          "text": "for",
+          "start": 1995.42,
+          "end": 1995.58
+        },
+        {
+          "text": "why",
+          "start": 1995.58,
+          "end": 1995.8
+        },
+        {
+          "text": "will",
+          "start": 1995.8,
+          "end": 1995.96
+        },
+        {
+          "text": "ye",
+          "start": 1995.96,
+          "end": 1996.12
+        },
+        {
+          "text": "die,",
+          "start": 1996.12,
+          "end": 1996.4
+        },
+        {
+          "text": "O",
+          "start": 1996.76,
+          "end": 1996.795
+        },
+        {
+          "text": "house",
+          "start": 1996.795,
+          "end": 1997.02
+        },
+        {
+          "text": "of",
+          "start": 1997.02,
+          "end": 1997.22
+        },
+        {
+          "text": "Israel?”",
+          "start": 1997.22,
+          "end": 1997.6
+        }
+      ]
+    }
+  ]
+}

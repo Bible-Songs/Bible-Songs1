@@ -124,6 +124,8 @@ try{
  await page.getByRole('searchbox',{name:'Title'}).fill('The Way of Salvation');
  assert.equal(await table.locator('tbody tr').count(),1);
  await table.getByRole('button',{name:'Watch animation for The Way of Salvation',exact:true}).waitFor();
+ await page.getByRole('searchbox',{name:'Title'}).fill('Free Grace');
+ await table.getByRole('button',{name:'Watch animation for Free Grace',exact:true}).waitFor();
  await page.getByRole('searchbox',{name:'Title'}).fill('Immeasurable Love');
  assert.equal(await table.locator('tbody tr').count(),1);
  assert.match(await table.locator('tbody tr').innerText(),/Immeasurable Love/);
