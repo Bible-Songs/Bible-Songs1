@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.166 |
+| Release | 1.0.174 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized |
-| Latest change | The Way of Salvation still-frame animation |
-| Previous release | 1.0.165 / `f6ba64f` |
+| Latest change | The Excellency of Christ: two clearer Lamb pictures |
+| Previous release | 1.0.173 / `5fa17c0` |
+
+## 1.0.174 The Excellency of Christ Lamb pictures
+
+- Replaced the opening throne-room picture (0:21) with a single Lamb on the throne steps, and the picture at 2:40 with the aged apostle John kneeling before one Lamb. The earlier versions showed several small lambs and read as ordinary flock scenes.
+- Verified the production build, Chrome regression suite, both library checks and Pixel 7 reduced-motion playback.
 
 ## 1.0.173 The Excellency of Christ still-frame remake
 
