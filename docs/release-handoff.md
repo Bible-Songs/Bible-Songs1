@@ -10,6 +10,12 @@ Check GitHub main for the actual latest commit and version before acting.
 | Latest change | The Way of Salvation still-frame animation |
 | Previous release | 1.0.165 / `f6ba64f` |
 
+## 1.0.173 The Excellency of Christ still-frame remake
+
+- Replaced the browser picture track with 142 narrative oil-style illustrations generated using ComfyUI and SDXL-Lightning. Playback follows the recording with gentle pans and zooms.
+- Preserved the recording and transcript. Added 83 approved, word-timed excerpts.
+- Verified the production build, Chrome regression suite, and Pixel 7 reduced-motion playback, image loading, caption text and seeking.
+
 ## 1.0.172 Payday Someday still-frame remake
 
 - Replaced the browser picture track with 85 narrative oil-style illustrations generated using ComfyUI and SDXL-Lightning. Playback follows the recording with gentle pans and zooms.
