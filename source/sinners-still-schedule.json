@@ -1,0 +1,3875 @@
+{
+  "duration": 2400.920091,
+  "cuts": [
+    {
+      "key": "meeting-house",
+      "start": 0,
+      "alt": "meeting house"
+    },
+    {
+      "key": "meeting-house-v2",
+      "start": 26.94,
+      "alt": "meeting house"
+    },
+    {
+      "key": "slippery-rock",
+      "start": 53.88,
+      "alt": "slippery rock"
+    },
+    {
+      "key": "slippery-rock-v2",
+      "start": 98.88,
+      "alt": "slippery rock"
+    },
+    {
+      "key": "pit-edge",
+      "start": 148.468,
+      "alt": "pit edge"
+    },
+    {
+      "key": "held-hand",
+      "start": 161.901,
+      "alt": "held hand"
+    },
+    {
+      "key": "fortress",
+      "start": 209.98,
+      "alt": "fortress"
+    },
+    {
+      "key": "chaff-whirlwind",
+      "start": 235.56,
+      "alt": "chaff whirlwind"
+    },
+    {
+      "key": "slender-thread",
+      "start": 247.4,
+      "alt": "slender thread"
+    },
+    {
+      "key": "barren-fig",
+      "start": 286.94,
+      "alt": "barren fig"
+    },
+    {
+      "key": "sword-over",
+      "start": 295.7,
+      "alt": "sword over"
+    },
+    {
+      "key": "sword-over-v2",
+      "start": 340.7,
+      "alt": "sword over"
+    },
+    {
+      "key": "sword-over-v3",
+      "start": 371.73,
+      "alt": "sword over"
+    },
+    {
+      "key": "furnace-ready",
+      "start": 402.76,
+      "alt": "furnace ready"
+    },
+    {
+      "key": "chained-lions",
+      "start": 439.96,
+      "alt": "chained lions"
+    },
+    {
+      "key": "chained-lions-v2",
+      "start": 472.88,
+      "alt": "chained lions"
+    },
+    {
+      "key": "troubled-sea",
+      "start": 505.8,
+      "alt": "troubled sea"
+    },
+    {
+      "key": "wave-boundary",
+      "start": 520,
+      "alt": "wave boundary"
+    },
+    {
+      "key": "pent-fire",
+      "start": 546.6,
+      "alt": "pent fire"
+    },
+    {
+      "key": "pent-fire-v2",
+      "start": 576.185,
+      "alt": "pent fire"
+    },
+    {
+      "key": "rotten-covering",
+      "start": 605.769,
+      "alt": "rotten covering"
+    },
+    {
+      "key": "rotten-covering-v2",
+      "start": 649.605,
+      "alt": "rotten covering"
+    },
+    {
+      "key": "wise-fool",
+      "start": 693.44,
+      "alt": "wise fool"
+    },
+    {
+      "key": "self-plans",
+      "start": 712.06,
+      "alt": "self plans"
+    },
+    {
+      "key": "self-plans-v2",
+      "start": 757.06,
+      "alt": "self plans"
+    },
+    {
+      "key": "self-plans-v3",
+      "start": 786.953,
+      "alt": "self plans"
+    },
+    {
+      "key": "thief-night",
+      "start": 816.847,
+      "alt": "thief night"
+    },
+    {
+      "key": "thief-night-v2",
+      "start": 855.423,
+      "alt": "thief night"
+    },
+    {
+      "key": "hand-over-pit",
+      "start": 894,
+      "alt": "hand over pit"
+    },
+    {
+      "key": "hand-over-pit-v2",
+      "start": 936.606,
+      "alt": "hand over pit"
+    },
+    {
+      "key": "only-air",
+      "start": 979.211,
+      "alt": "only air"
+    },
+    {
+      "key": "only-air-v2",
+      "start": 1006.956,
+      "alt": "only air"
+    },
+    {
+      "key": "spider-web",
+      "start": 1034.7,
+      "alt": "spider web"
+    },
+    {
+      "key": "groaning-creation",
+      "start": 1045.04,
+      "alt": "groaning creation"
+    },
+    {
+      "key": "black-clouds",
+      "start": 1092.763,
+      "alt": "black clouds"
+    },
+    {
+      "key": "threshing-floor",
+      "start": 1105.628,
+      "alt": "threshing floor"
+    },
+    {
+      "key": "dam",
+      "start": 1121.44,
+      "alt": "dam"
+    },
+    {
+      "key": "floodgate",
+      "start": 1160.575,
+      "alt": "floodgate"
+    },
+    {
+      "key": "bent-bow",
+      "start": 1186.753,
+      "alt": "bent bow"
+    },
+    {
+      "key": "bent-bow-v2",
+      "start": 1229.725,
+      "alt": "bent bow"
+    },
+    {
+      "key": "spider-fire",
+      "start": 1272.697,
+      "alt": "spider fire"
+    },
+    {
+      "key": "waking",
+      "start": 1310.25,
+      "alt": "waking"
+    },
+    {
+      "key": "waking-v2",
+      "start": 1336.858,
+      "alt": "waking"
+    },
+    {
+      "key": "hanging-thread",
+      "start": 1363.465,
+      "alt": "hanging thread"
+    },
+    {
+      "key": "angry-king",
+      "start": 1405.247,
+      "alt": "angry king"
+    },
+    {
+      "key": "roaring-lion",
+      "start": 1418.2,
+      "alt": "roaring lion"
+    },
+    {
+      "key": "grasshoppers",
+      "start": 1456.94,
+      "alt": "grasshoppers"
+    },
+    {
+      "key": "grasshoppers-v2",
+      "start": 1481.945,
+      "alt": "grasshoppers"
+    },
+    {
+      "key": "chariots-whirlwind",
+      "start": 1506.95,
+      "alt": "chariots whirlwind"
+    },
+    {
+      "key": "wine-press",
+      "start": 1523.76,
+      "alt": "wine press"
+    },
+    {
+      "key": "wine-press-v2",
+      "start": 1568.76,
+      "alt": "wine press"
+    },
+    {
+      "key": "wine-press-v3",
+      "start": 1613.76,
+      "alt": "wine press"
+    },
+    {
+      "key": "wine-press-v4",
+      "start": 1658.76,
+      "alt": "wine press"
+    },
+    {
+      "key": "wine-press-v5",
+      "start": 1703.76,
+      "alt": "wine press"
+    },
+    {
+      "key": "wine-press-v6",
+      "start": 1744.486,
+      "alt": "wine press"
+    },
+    {
+      "key": "nebuchadnezzar",
+      "start": 1785.211,
+      "alt": "nebuchadnezzar"
+    },
+    {
+      "key": "nebuchadnezzar-v2",
+      "start": 1830.211,
+      "alt": "nebuchadnezzar"
+    },
+    {
+      "key": "nebuchadnezzar-v3",
+      "start": 1875.211,
+      "alt": "nebuchadnezzar"
+    },
+    {
+      "key": "nebuchadnezzar-v4",
+      "start": 1915.762,
+      "alt": "nebuchadnezzar"
+    },
+    {
+      "key": "long-forever",
+      "start": 1956.313,
+      "alt": "long forever"
+    },
+    {
+      "key": "long-forever-v2",
+      "start": 2001.313,
+      "alt": "long forever"
+    },
+    {
+      "key": "long-forever-v3",
+      "start": 2046.313,
+      "alt": "long forever"
+    },
+    {
+      "key": "long-forever-v4",
+      "start": 2091.313,
+      "alt": "long forever"
+    },
+    {
+      "key": "long-forever-v5",
+      "start": 2120.006,
+      "alt": "long forever"
+    },
+    {
+      "key": "open-door",
+      "start": 2148.7,
+      "alt": "open door"
+    },
+    {
+      "key": "flocking",
+      "start": 2166.64,
+      "alt": "flocking"
+    },
+    {
+      "key": "suffield",
+      "start": 2201.932,
+      "alt": "suffield"
+    },
+    {
+      "key": "suffield-v2",
+      "start": 2246.932,
+      "alt": "suffield"
+    },
+    {
+      "key": "suffield-v3",
+      "start": 2291.932,
+      "alt": "suffield"
+    },
+    {
+      "key": "suffield-v4",
+      "start": 2331.266,
+      "alt": "suffield"
+    },
+    {
+      "key": "axe-root",
+      "start": 2370.6,
+      "alt": "axe root"
+    },
+    {
+      "key": "escape-mountain",
+      "start": 2394.795,
+      "alt": "escape mountain"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 2,
+      "line": "Deuteronomy 32:35 — Their foot shall slide in due time.",
+      "start": 4.22,
+      "end": 8.14,
+      "words": [
+        {
+          "text": "Deuteronomy",
+          "start": 4.22,
+          "end": 4.66
+        },
+        {
+          "text": "32:35 —",
+          "start": 4.66,
+          "end": 6.08
+        },
+        {
+          "text": "Their",
+          "start": 6.54,
+          "end": 6.575
+        },
+        {
+          "text": "foot",
+          "start": 6.575,
+          "end": 6.82
+        },
+        {
+          "text": "shall",
+          "start": 6.82,
+          "end": 7.08
+        },
+        {
+          "text": "slide",
+          "start": 7.08,
+          "end": 7.46
+        },
+        {
+          "text": "in",
+          "start": 7.46,
+          "end": 7.64
+        },
+        {
+          "text": "due",
+          "start": 7.64,
+          "end": 7.78
+        },
+        {
+          "text": "time.",
+          "start": 7.78,
+          "end": 8.14
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 7,
+      "line": "as one that stands or walks in slippery places is always exposed to fall.",
+      "start": 54.38,
+      "end": 59.34,
+      "words": [
+        {
+          "text": "as",
+          "start": 54.38,
+          "end": 54.64
+        },
+        {
+          "text": "one",
+          "start": 54.64,
+          "end": 54.86
+        },
+        {
+          "text": "that",
+          "start": 54.86,
+          "end": 55.08
+        },
+        {
+          "text": "stands",
+          "start": 55.08,
+          "end": 55.48
+        },
+        {
+          "text": "or",
+          "start": 55.48,
+          "end": 55.86
+        },
+        {
+          "text": "walks",
+          "start": 55.86,
+          "end": 56.2
+        },
+        {
+          "text": "in",
+          "start": 56.2,
+          "end": 56.52
+        },
+        {
+          "text": "slippery",
+          "start": 56.52,
+          "end": 56.82
+        },
+        {
+          "text": "places",
+          "start": 56.82,
+          "end": 57.38
+        },
+        {
+          "text": "is",
+          "start": 57.38,
+          "end": 57.84
+        },
+        {
+          "text": "always",
+          "start": 57.84,
+          "end": 58.2
+        },
+        {
+          "text": "exposed",
+          "start": 58.2,
+          "end": 58.76
+        },
+        {
+          "text": "to",
+          "start": 58.76,
+          "end": 59.06
+        },
+        {
+          "text": "fall.",
+          "start": 59.06,
+          "end": 59.34
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 14,
+      "line": "as he that stands in such slippery declining ground on the edge of a pit that he can’t stand alone,",
+      "start": 148.54,
+      "end": 153.82,
+      "words": [
+        {
+          "text": "as",
+          "start": 148.54,
+          "end": 148.64
+        },
+        {
+          "text": "he",
+          "start": 148.64,
+          "end": 148.8
+        },
+        {
+          "text": "that",
+          "start": 148.8,
+          "end": 148.96
+        },
+        {
+          "text": "stands",
+          "start": 148.96,
+          "end": 149.32
+        },
+        {
+          "text": "in",
+          "start": 149.32,
+          "end": 149.64
+        },
+        {
+          "text": "such",
+          "start": 149.64,
+          "end": 149.84
+        },
+        {
+          "text": "slippery",
+          "start": 149.84,
+          "end": 150.36
+        },
+        {
+          "text": "declining",
+          "start": 150.36,
+          "end": 150.84
+        },
+        {
+          "text": "ground",
+          "start": 150.84,
+          "end": 151.22
+        },
+        {
+          "text": "on",
+          "start": 151.64,
+          "end": 151.76
+        },
+        {
+          "text": "the",
+          "start": 151.76,
+          "end": 151.86
+        },
+        {
+          "text": "edge",
+          "start": 151.86,
+          "end": 152.08
+        },
+        {
+          "text": "of",
+          "start": 152.08,
+          "end": 152.22
+        },
+        {
+          "text": "a",
+          "start": 152.22,
+          "end": 152.34
+        },
+        {
+          "text": "pit",
+          "start": 152.34,
+          "end": 152.56
+        },
+        {
+          "text": "that",
+          "start": 152.56,
+          "end": 152.78
+        },
+        {
+          "text": "he",
+          "start": 152.78,
+          "end": 152.9
+        },
+        {
+          "text": "can’t",
+          "start": 152.9,
+          "end": 153.18
+        },
+        {
+          "text": "stand",
+          "start": 153.18,
+          "end": 153.44
+        },
+        {
+          "text": "alone,",
+          "start": 153.44,
+          "end": 153.82
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 16,
+      "line": "There is nothing that keeps wicked men at any one moment out of hell, but the mere pleasure of God.",
+      "start": 161.98,
+      "end": 167,
+      "words": [
+        {
+          "text": "There",
+          "start": 161.98,
+          "end": 162.04
+        },
+        {
+          "text": "is",
+          "start": 162.04,
+          "end": 162.18
+        },
+        {
+          "text": "nothing",
+          "start": 162.18,
+          "end": 162.46
+        },
+        {
+          "text": "that",
+          "start": 162.46,
+          "end": 162.82
+        },
+        {
+          "text": "keeps",
+          "start": 162.82,
+          "end": 163.04
+        },
+        {
+          "text": "wicked",
+          "start": 163.04,
+          "end": 163.42
+        },
+        {
+          "text": "men",
+          "start": 163.42,
+          "end": 163.68
+        },
+        {
+          "text": "at",
+          "start": 163.68,
+          "end": 163.96
+        },
+        {
+          "text": "any",
+          "start": 163.96,
+          "end": 164.2
+        },
+        {
+          "text": "one",
+          "start": 164.2,
+          "end": 164.46
+        },
+        {
+          "text": "moment",
+          "start": 164.46,
+          "end": 164.76
+        },
+        {
+          "text": "out",
+          "start": 164.76,
+          "end": 164.92
+        },
+        {
+          "text": "of",
+          "start": 164.92,
+          "end": 165.08
+        },
+        {
+          "text": "hell,",
+          "start": 165.08,
+          "end": 165.24
+        },
+        {
+          "text": "but",
+          "start": 165.72,
+          "end": 165.84
+        },
+        {
+          "text": "the",
+          "start": 165.84,
+          "end": 165.96
+        },
+        {
+          "text": "mere",
+          "start": 165.96,
+          "end": 166.18
+        },
+        {
+          "text": "pleasure",
+          "start": 166.18,
+          "end": 166.46
+        },
+        {
+          "text": "of",
+          "start": 166.46,
+          "end": 166.74
+        },
+        {
+          "text": "God.",
+          "start": 166.74,
+          "end": 167
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 21,
+      "line": "Sometimes an earthly prince meets with a great deal of difficulty to subdue a rebel that has found means to fortify himself,",
+      "start": 210.48,
+      "end": 217.76,
+      "words": [
+        {
+          "text": "Sometimes",
+          "start": 210.48,
+          "end": 210.94
+        },
+        {
+          "text": "an",
+          "start": 210.94,
+          "end": 211.32
+        },
+        {
+          "text": "earthly",
+          "start": 211.32,
+          "end": 211.74
+        },
+        {
+          "text": "prince",
+          "start": 211.74,
+          "end": 212.14
+        },
+        {
+          "text": "meets",
+          "start": 212.14,
+          "end": 212.48
+        },
+        {
+          "text": "with",
+          "start": 212.48,
+          "end": 212.74
+        },
+        {
+          "text": "a",
+          "start": 212.74,
+          "end": 212.88
+        },
+        {
+          "text": "great",
+          "start": 212.88,
+          "end": 213.16
+        },
+        {
+          "text": "deal",
+          "start": 213.16,
+          "end": 213.38
+        },
+        {
+          "text": "of",
+          "start": 213.38,
+          "end": 213.58
+        },
+        {
+          "text": "difficulty",
+          "start": 213.58,
+          "end": 214.06
+        },
+        {
+          "text": "to",
+          "start": 214.06,
+          "end": 214.64
+        },
+        {
+          "text": "subdue",
+          "start": 214.64,
+          "end": 215.02
+        },
+        {
+          "text": "a",
+          "start": 215.02,
+          "end": 215.22
+        },
+        {
+          "text": "rebel",
+          "start": 215.22,
+          "end": 215.44
+        },
+        {
+          "text": "that",
+          "start": 215.44,
+          "end": 215.68
+        },
+        {
+          "text": "has",
+          "start": 215.68,
+          "end": 215.82
+        },
+        {
+          "text": "found",
+          "start": 215.82,
+          "end": 216.1
+        },
+        {
+          "text": "means",
+          "start": 216.1,
+          "end": 216.5
+        },
+        {
+          "text": "to",
+          "start": 216.5,
+          "end": 216.78
+        },
+        {
+          "text": "fortify",
+          "start": 216.78,
+          "end": 217.3
+        },
+        {
+          "text": "himself,",
+          "start": 217.3,
+          "end": 217.76
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 23,
+      "line": "they are as great heaps of light chaff before the whirlwind;",
+      "start": 236.06,
+      "end": 238.82,
+      "words": [
+        {
+          "text": "they",
+          "start": 236.06,
+          "end": 236.22
+        },
+        {
+          "text": "are",
+          "start": 236.22,
+          "end": 236.36
+        },
+        {
+          "text": "as",
+          "start": 236.36,
+          "end": 236.54
+        },
+        {
+          "text": "great",
+          "start": 236.54,
+          "end": 236.8
+        },
+        {
+          "text": "heaps",
+          "start": 236.8,
+          "end": 237.22
+        },
+        {
+          "text": "of",
+          "start": 237.22,
+          "end": 237.38
+        },
+        {
+          "text": "light",
+          "start": 237.38,
+          "end": 237.62
+        },
+        {
+          "text": "chaff",
+          "start": 237.62,
+          "end": 238
+        },
+        {
+          "text": "before",
+          "start": 238,
+          "end": 238.32
+        },
+        {
+          "text": "the",
+          "start": 238.32,
+          "end": 238.48
+        },
+        {
+          "text": "whirlwind;",
+          "start": 238.48,
+          "end": 238.82
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 24,
+      "line": "so ’tis easy for us to cut or singe a slender thread that any thing hangs by;",
+      "start": 247.9,
+      "end": 253.26,
+      "words": [
+        {
+          "text": "so",
+          "start": 247.9,
+          "end": 248.72
+        },
+        {
+          "text": "’tis",
+          "start": 248.72,
+          "end": 249.1
+        },
+        {
+          "text": "easy",
+          "start": 249.1,
+          "end": 249.34
+        },
+        {
+          "text": "for",
+          "start": 249.34,
+          "end": 249.64
+        },
+        {
+          "text": "us",
+          "start": 249.64,
+          "end": 249.78
+        },
+        {
+          "text": "to",
+          "start": 249.78,
+          "end": 249.96
+        },
+        {
+          "text": "cut",
+          "start": 249.96,
+          "end": 250.22
+        },
+        {
+          "text": "or",
+          "start": 250.22,
+          "end": 250.66
+        },
+        {
+          "text": "singe",
+          "start": 250.66,
+          "end": 251.1
+        },
+        {
+          "text": "a",
+          "start": 251.1,
+          "end": 251.14
+        },
+        {
+          "text": "slender",
+          "start": 251.14,
+          "end": 251.44
+        },
+        {
+          "text": "thread",
+          "start": 251.44,
+          "end": 251.86
+        },
+        {
+          "text": "that",
+          "start": 251.86,
+          "end": 252.12
+        },
+        {
+          "text": "any",
+          "start": 252.12,
+          "end": 252.26
+        },
+        {
+          "text": "thing",
+          "start": 252.26,
+          "end": 252.4
+        },
+        {
+          "text": "hangs",
+          "start": 252.4,
+          "end": 252.84
+        },
+        {
+          "text": "by;",
+          "start": 252.84,
+          "end": 253.26
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 27,
+      "line": "“Cut it down, why cumbereth it the ground?”",
+      "start": 287.44,
+      "end": 289.28,
+      "words": [
+        {
+          "text": "“Cut",
+          "start": 287.44,
+          "end": 287.5
+        },
+        {
+          "text": "it",
+          "start": 287.5,
+          "end": 287.66
+        },
+        {
+          "text": "down,",
+          "start": 287.66,
+          "end": 287.98
+        },
+        {
+          "text": "why",
+          "start": 288.26,
+          "end": 288.4
+        },
+        {
+          "text": "cumbereth",
+          "start": 288.4,
+          "end": 288.64
+        },
+        {
+          "text": "it",
+          "start": 288.64,
+          "end": 288.88
+        },
+        {
+          "text": "the",
+          "start": 288.88,
+          "end": 288.98
+        },
+        {
+          "text": "ground?”",
+          "start": 288.98,
+          "end": 289.28
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 28,
+      "line": "and ’tis nothing but the hand of arbitrary mercy, and God’s mere will, that holds it back.",
+      "start": 296.2,
+      "end": 301.62,
+      "words": [
+        {
+          "text": "and",
+          "start": 296.2,
+          "end": 296.26
+        },
+        {
+          "text": "’tis",
+          "start": 296.26,
+          "end": 296.48
+        },
+        {
+          "text": "nothing",
+          "start": 296.48,
+          "end": 296.72
+        },
+        {
+          "text": "but",
+          "start": 296.72,
+          "end": 297.08
+        },
+        {
+          "text": "the",
+          "start": 297.08,
+          "end": 297.2
+        },
+        {
+          "text": "hand",
+          "start": 297.2,
+          "end": 297.5
+        },
+        {
+          "text": "of",
+          "start": 297.5,
+          "end": 297.68
+        },
+        {
+          "text": "arbitrary",
+          "start": 297.68,
+          "end": 298.18
+        },
+        {
+          "text": "mercy,",
+          "start": 298.18,
+          "end": 298.62
+        },
+        {
+          "text": "and",
+          "start": 299.18,
+          "end": 299.34
+        },
+        {
+          "text": "God’s",
+          "start": 299.34,
+          "end": 299.84
+        },
+        {
+          "text": "mere",
+          "start": 299.84,
+          "end": 300
+        },
+        {
+          "text": "will,",
+          "start": 300,
+          "end": 300.36
+        },
+        {
+          "text": "that",
+          "start": 300.36,
+          "end": 300.92
+        },
+        {
+          "text": "holds",
+          "start": 300.92,
+          "end": 301.14
+        },
+        {
+          "text": "it",
+          "start": 301.14,
+          "end": 301.34
+        },
+        {
+          "text": "back.",
+          "start": 301.34,
+          "end": 301.62
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 37,
+      "line": "the pit is prepared; the fire is made ready; the furnace is now hot, ready to receive them;",
+      "start": 403.26,
+      "end": 409.2,
+      "words": [
+        {
+          "text": "the",
+          "start": 403.26,
+          "end": 403.42
+        },
+        {
+          "text": "pit",
+          "start": 403.42,
+          "end": 403.62
+        },
+        {
+          "text": "is",
+          "start": 403.62,
+          "end": 403.8
+        },
+        {
+          "text": "prepared;",
+          "start": 403.8,
+          "end": 404.24
+        },
+        {
+          "text": "the",
+          "start": 404.66,
+          "end": 404.76
+        },
+        {
+          "text": "fire",
+          "start": 404.76,
+          "end": 405.12
+        },
+        {
+          "text": "is",
+          "start": 405.12,
+          "end": 405.32
+        },
+        {
+          "text": "made",
+          "start": 405.32,
+          "end": 405.58
+        },
+        {
+          "text": "ready;",
+          "start": 405.58,
+          "end": 405.88
+        },
+        {
+          "text": "the",
+          "start": 406.44,
+          "end": 406.62
+        },
+        {
+          "text": "furnace",
+          "start": 406.62,
+          "end": 406.94
+        },
+        {
+          "text": "is",
+          "start": 406.94,
+          "end": 407.22
+        },
+        {
+          "text": "now",
+          "start": 407.22,
+          "end": 407.48
+        },
+        {
+          "text": "hot,",
+          "start": 407.48,
+          "end": 407.84
+        },
+        {
+          "text": "ready",
+          "start": 408.2,
+          "end": 408.3
+        },
+        {
+          "text": "to",
+          "start": 408.3,
+          "end": 408.54
+        },
+        {
+          "text": "receive",
+          "start": 408.54,
+          "end": 408.86
+        },
+        {
+          "text": "them;",
+          "start": 408.86,
+          "end": 409.2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 40,
+      "line": "like greedy hungry lions that see their prey, and expect to have it, but are for the present kept back;",
+      "start": 440.46,
+      "end": 446.4,
+      "words": [
+        {
+          "text": "like",
+          "start": 440.46,
+          "end": 440.58
+        },
+        {
+          "text": "greedy",
+          "start": 440.58,
+          "end": 440.96
+        },
+        {
+          "text": "hungry",
+          "start": 440.96,
+          "end": 441.38
+        },
+        {
+          "text": "lions",
+          "start": 441.38,
+          "end": 441.86
+        },
+        {
+          "text": "that",
+          "start": 441.86,
+          "end": 442.14
+        },
+        {
+          "text": "see",
+          "start": 442.14,
+          "end": 442.4
+        },
+        {
+          "text": "their",
+          "start": 442.4,
+          "end": 442.58
+        },
+        {
+          "text": "prey,",
+          "start": 442.58,
+          "end": 442.92
+        },
+        {
+          "text": "and",
+          "start": 443.36,
+          "end": 443.5
+        },
+        {
+          "text": "expect",
+          "start": 443.5,
+          "end": 443.82
+        },
+        {
+          "text": "to",
+          "start": 443.82,
+          "end": 444.06
+        },
+        {
+          "text": "have",
+          "start": 444.06,
+          "end": 444.28
+        },
+        {
+          "text": "it,",
+          "start": 444.28,
+          "end": 444.56
+        },
+        {
+          "text": "but",
+          "start": 444.78,
+          "end": 444.96
+        },
+        {
+          "text": "are",
+          "start": 444.96,
+          "end": 445.08
+        },
+        {
+          "text": "for",
+          "start": 445.08,
+          "end": 445.24
+        },
+        {
+          "text": "the",
+          "start": 445.24,
+          "end": 445.4
+        },
+        {
+          "text": "present",
+          "start": 445.4,
+          "end": 445.68
+        },
+        {
+          "text": "kept",
+          "start": 445.68,
+          "end": 446
+        },
+        {
+          "text": "back;",
+          "start": 446,
+          "end": 446.4
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 45,
+      "line": "The souls of the wicked are in Scripture compared to the troubled sea,",
+      "start": 506.3,
+      "end": 509.64,
+      "words": [
+        {
+          "text": "The",
+          "start": 506.3,
+          "end": 506.5
+        },
+        {
+          "text": "souls",
+          "start": 506.5,
+          "end": 506.76
+        },
+        {
+          "text": "of",
+          "start": 506.76,
+          "end": 507.02
+        },
+        {
+          "text": "the",
+          "start": 507.02,
+          "end": 507.14
+        },
+        {
+          "text": "wicked",
+          "start": 507.14,
+          "end": 507.38
+        },
+        {
+          "text": "are",
+          "start": 507.38,
+          "end": 507.6
+        },
+        {
+          "text": "in",
+          "start": 507.6,
+          "end": 507.82
+        },
+        {
+          "text": "Scripture",
+          "start": 507.82,
+          "end": 508.12
+        },
+        {
+          "text": "compared",
+          "start": 508.12,
+          "end": 508.66
+        },
+        {
+          "text": "to",
+          "start": 508.66,
+          "end": 508.88
+        },
+        {
+          "text": "the",
+          "start": 508.88,
+          "end": 509.02
+        },
+        {
+          "text": "troubled",
+          "start": 509.02,
+          "end": 509.28
+        },
+        {
+          "text": "sea,",
+          "start": 509.28,
+          "end": 509.64
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 46,
+      "line": "“Hitherto shalt thou come, and no further;”",
+      "start": 520.5,
+      "end": 522.84,
+      "words": [
+        {
+          "text": "“Hitherto",
+          "start": 520.5,
+          "end": 521
+        },
+        {
+          "text": "shalt",
+          "start": 521,
+          "end": 521.26
+        },
+        {
+          "text": "thou",
+          "start": 521.26,
+          "end": 521.54
+        },
+        {
+          "text": "come,",
+          "start": 521.54,
+          "end": 521.88
+        },
+        {
+          "text": "and",
+          "start": 522.16,
+          "end": 522.28
+        },
+        {
+          "text": "no",
+          "start": 522.28,
+          "end": 522.48
+        },
+        {
+          "text": "further;”",
+          "start": 522.48,
+          "end": 522.84
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 48,
+      "line": "it is like fire pent up by God’s restraints,",
+      "start": 547.1,
+      "end": 549.54,
+      "words": [
+        {
+          "text": "it",
+          "start": 547.1,
+          "end": 547.2
+        },
+        {
+          "text": "is",
+          "start": 547.2,
+          "end": 547.32
+        },
+        {
+          "text": "like",
+          "start": 547.32,
+          "end": 547.5
+        },
+        {
+          "text": "fire",
+          "start": 547.5,
+          "end": 547.94
+        },
+        {
+          "text": "pent",
+          "start": 547.94,
+          "end": 548.22
+        },
+        {
+          "text": "up",
+          "start": 548.22,
+          "end": 548.42
+        },
+        {
+          "text": "by",
+          "start": 548.42,
+          "end": 548.68
+        },
+        {
+          "text": "God’s",
+          "start": 548.68,
+          "end": 549.12
+        },
+        {
+          "text": "restraints,",
+          "start": 549.12,
+          "end": 549.54
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 54,
+      "line": "Unconverted men walk over the pit of hell on a rotten covering,",
+      "start": 605.9,
+      "end": 609.22,
+      "words": [
+        {
+          "text": "Unconverted",
+          "start": 605.9,
+          "end": 606.42
+        },
+        {
+          "text": "men",
+          "start": 606.42,
+          "end": 606.76
+        },
+        {
+          "text": "walk",
+          "start": 606.76,
+          "end": 607.16
+        },
+        {
+          "text": "over",
+          "start": 607.16,
+          "end": 607.4
+        },
+        {
+          "text": "the",
+          "start": 607.4,
+          "end": 607.54
+        },
+        {
+          "text": "pit",
+          "start": 607.54,
+          "end": 607.7
+        },
+        {
+          "text": "of",
+          "start": 607.7,
+          "end": 607.86
+        },
+        {
+          "text": "hell",
+          "start": 607.86,
+          "end": 608.06
+        },
+        {
+          "text": "on",
+          "start": 608.06,
+          "end": 608.28
+        },
+        {
+          "text": "a",
+          "start": 608.28,
+          "end": 608.42
+        },
+        {
+          "text": "rotten",
+          "start": 608.42,
+          "end": 608.74
+        },
+        {
+          "text": "covering,",
+          "start": 608.74,
+          "end": 609.22
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 60,
+      "line": "“How dieth the wise man? As the fool.”",
+      "start": 693.94,
+      "end": 696.22,
+      "words": [
+        {
+          "text": "“How",
+          "start": 693.94,
+          "end": 693.975
+        },
+        {
+          "text": "dieth",
+          "start": 693.975,
+          "end": 694.44
+        },
+        {
+          "text": "the",
+          "start": 694.44,
+          "end": 694.52
+        },
+        {
+          "text": "wise",
+          "start": 694.52,
+          "end": 694.76
+        },
+        {
+          "text": "man?",
+          "start": 694.76,
+          "end": 695.14
+        },
+        {
+          "text": "As",
+          "start": 695.14,
+          "end": 695.68
+        },
+        {
+          "text": "the",
+          "start": 695.68,
+          "end": 695.86
+        },
+        {
+          "text": "fool.”",
+          "start": 695.86,
+          "end": 696.22
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 62,
+      "line": "he depends upon himself for his own security, he flatters himself in what he has done,",
+      "start": 712.56,
+      "end": 717.78,
+      "words": [
+        {
+          "text": "he",
+          "start": 712.56,
+          "end": 713.2
+        },
+        {
+          "text": "depends",
+          "start": 713.2,
+          "end": 713.46
+        },
+        {
+          "text": "upon",
+          "start": 713.46,
+          "end": 713.78
+        },
+        {
+          "text": "himself",
+          "start": 713.78,
+          "end": 714.14
+        },
+        {
+          "text": "for",
+          "start": 714.14,
+          "end": 714.42
+        },
+        {
+          "text": "his",
+          "start": 714.42,
+          "end": 714.56
+        },
+        {
+          "text": "own",
+          "start": 714.56,
+          "end": 714.78
+        },
+        {
+          "text": "security,",
+          "start": 714.78,
+          "end": 715.4
+        },
+        {
+          "text": "he",
+          "start": 716,
+          "end": 716.06
+        },
+        {
+          "text": "flatters",
+          "start": 716.06,
+          "end": 716.48
+        },
+        {
+          "text": "himself",
+          "start": 716.48,
+          "end": 716.86
+        },
+        {
+          "text": "in",
+          "start": 716.86,
+          "end": 717.08
+        },
+        {
+          "text": "what",
+          "start": 717.08,
+          "end": 717.22
+        },
+        {
+          "text": "he",
+          "start": 717.22,
+          "end": 717.36
+        },
+        {
+          "text": "has",
+          "start": 717.36,
+          "end": 717.5
+        },
+        {
+          "text": "done,",
+          "start": 717.5,
+          "end": 717.78
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 71,
+      "line": "it came as a thief: death outwitted me: God’s wrath was too quick for me.",
+      "start": 816.847,
+      "end": 821.78,
+      "words": [
+        {
+          "text": "it",
+          "start": 816.847,
+          "end": 817.02
+        },
+        {
+          "text": "came",
+          "start": 817.02,
+          "end": 817.2
+        },
+        {
+          "text": "as",
+          "start": 817.2,
+          "end": 817.38
+        },
+        {
+          "text": "a",
+          "start": 817.38,
+          "end": 817.5
+        },
+        {
+          "text": "thief:",
+          "start": 817.5,
+          "end": 817.74
+        },
+        {
+          "text": "death",
+          "start": 818.42,
+          "end": 818.6
+        },
+        {
+          "text": "outwitted",
+          "start": 818.6,
+          "end": 819.12
+        },
+        {
+          "text": "me:",
+          "start": 819.12,
+          "end": 819.52
+        },
+        {
+          "text": "God’s",
+          "start": 820.16,
+          "end": 820.38
+        },
+        {
+          "text": "wrath",
+          "start": 820.38,
+          "end": 820.56
+        },
+        {
+          "text": "was",
+          "start": 820.56,
+          "end": 820.84
+        },
+        {
+          "text": "too",
+          "start": 820.84,
+          "end": 821.1
+        },
+        {
+          "text": "quick",
+          "start": 821.1,
+          "end": 821.32
+        },
+        {
+          "text": "for",
+          "start": 821.32,
+          "end": 821.5
+        },
+        {
+          "text": "me.",
+          "start": 821.5,
+          "end": 821.78
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 77,
+      "line": "natural men are held in the hand of God over the pit of hell;",
+      "start": 894.5,
+      "end": 897.8,
+      "words": [
+        {
+          "text": "natural",
+          "start": 894.5,
+          "end": 895
+        },
+        {
+          "text": "men",
+          "start": 895,
+          "end": 895.28
+        },
+        {
+          "text": "are",
+          "start": 895.28,
+          "end": 895.52
+        },
+        {
+          "text": "held",
+          "start": 895.52,
+          "end": 895.76
+        },
+        {
+          "text": "in",
+          "start": 895.76,
+          "end": 895.96
+        },
+        {
+          "text": "the",
+          "start": 895.96,
+          "end": 896.1
+        },
+        {
+          "text": "hand",
+          "start": 896.1,
+          "end": 896.34
+        },
+        {
+          "text": "of",
+          "start": 896.34,
+          "end": 896.56
+        },
+        {
+          "text": "God",
+          "start": 896.56,
+          "end": 896.88
+        },
+        {
+          "text": "over",
+          "start": 896.88,
+          "end": 897.18
+        },
+        {
+          "text": "the",
+          "start": 897.18,
+          "end": 897.34
+        },
+        {
+          "text": "pit",
+          "start": 897.34,
+          "end": 897.46
+        },
+        {
+          "text": "of",
+          "start": 897.46,
+          "end": 897.6
+        },
+        {
+          "text": "hell;",
+          "start": 897.6,
+          "end": 897.8
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 84,
+      "line": "There is nothing between you and hell but the air;",
+      "start": 979.28,
+      "end": 981.76,
+      "words": [
+        {
+          "text": "There",
+          "start": 979.28,
+          "end": 979.38
+        },
+        {
+          "text": "is",
+          "start": 979.38,
+          "end": 979.54
+        },
+        {
+          "text": "nothing",
+          "start": 979.54,
+          "end": 979.86
+        },
+        {
+          "text": "between",
+          "start": 979.86,
+          "end": 980.18
+        },
+        {
+          "text": "you",
+          "start": 980.18,
+          "end": 980.54
+        },
+        {
+          "text": "and",
+          "start": 980.54,
+          "end": 980.88
+        },
+        {
+          "text": "hell",
+          "start": 980.88,
+          "end": 981.12
+        },
+        {
+          "text": "but",
+          "start": 981.12,
+          "end": 981.36
+        },
+        {
+          "text": "the",
+          "start": 981.36,
+          "end": 981.5
+        },
+        {
+          "text": "air;",
+          "start": 981.5,
+          "end": 981.76
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 89,
+      "line": "than a spider’s web would have to stop a falling rock.",
+      "start": 1035.2,
+      "end": 1037.88,
+      "words": [
+        {
+          "text": "than",
+          "start": 1035.2,
+          "end": 1035.48
+        },
+        {
+          "text": "a",
+          "start": 1035.48,
+          "end": 1035.58
+        },
+        {
+          "text": "spider’s",
+          "start": 1035.58,
+          "end": 1036.12
+        },
+        {
+          "text": "web",
+          "start": 1036.12,
+          "end": 1036.3
+        },
+        {
+          "text": "would",
+          "start": 1036.3,
+          "end": 1036.54
+        },
+        {
+          "text": "have",
+          "start": 1036.54,
+          "end": 1036.68
+        },
+        {
+          "text": "to",
+          "start": 1036.68,
+          "end": 1036.82
+        },
+        {
+          "text": "stop",
+          "start": 1036.82,
+          "end": 1037.04
+        },
+        {
+          "text": "a",
+          "start": 1037.04,
+          "end": 1037.22
+        },
+        {
+          "text": "falling",
+          "start": 1037.22,
+          "end": 1037.52
+        },
+        {
+          "text": "rock.",
+          "start": 1037.52,
+          "end": 1037.88
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 90,
+      "line": "the creation groans with you;",
+      "start": 1045.54,
+      "end": 1047.38,
+      "words": [
+        {
+          "text": "the",
+          "start": 1045.54,
+          "end": 1045.98
+        },
+        {
+          "text": "creation",
+          "start": 1045.98,
+          "end": 1046.42
+        },
+        {
+          "text": "groans",
+          "start": 1046.42,
+          "end": 1046.9
+        },
+        {
+          "text": "with",
+          "start": 1046.9,
+          "end": 1047.08
+        },
+        {
+          "text": "you;",
+          "start": 1047.08,
+          "end": 1047.38
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 95,
+      "line": "There are the black clouds of God’s wrath now hanging directly over your heads, full of the dreadful storm, and big with thunder;",
+      "start": 1092.78,
+      "end": 1099.82,
+      "words": [
+        {
+          "text": "There",
+          "start": 1092.78,
+          "end": 1092.94
+        },
+        {
+          "text": "are",
+          "start": 1092.94,
+          "end": 1093.06
+        },
+        {
+          "text": "the",
+          "start": 1093.06,
+          "end": 1093.18
+        },
+        {
+          "text": "black",
+          "start": 1093.18,
+          "end": 1093.42
+        },
+        {
+          "text": "clouds",
+          "start": 1093.42,
+          "end": 1093.7
+        },
+        {
+          "text": "of",
+          "start": 1093.7,
+          "end": 1094
+        },
+        {
+          "text": "God’s",
+          "start": 1094,
+          "end": 1094.48
+        },
+        {
+          "text": "wrath",
+          "start": 1094.48,
+          "end": 1094.66
+        },
+        {
+          "text": "now",
+          "start": 1094.66,
+          "end": 1095.02
+        },
+        {
+          "text": "hanging",
+          "start": 1095.02,
+          "end": 1095.36
+        },
+        {
+          "text": "directly",
+          "start": 1095.36,
+          "end": 1095.86
+        },
+        {
+          "text": "over",
+          "start": 1095.86,
+          "end": 1096.16
+        },
+        {
+          "text": "your",
+          "start": 1096.16,
+          "end": 1096.34
+        },
+        {
+          "text": "heads,",
+          "start": 1096.34,
+          "end": 1096.66
+        },
+        {
+          "text": "full",
+          "start": 1097.14,
+          "end": 1097.4
+        },
+        {
+          "text": "of",
+          "start": 1097.4,
+          "end": 1097.62
+        },
+        {
+          "text": "the",
+          "start": 1097.62,
+          "end": 1097.76
+        },
+        {
+          "text": "dreadful",
+          "start": 1097.76,
+          "end": 1098.06
+        },
+        {
+          "text": "storm,",
+          "start": 1098.06,
+          "end": 1098.56
+        },
+        {
+          "text": "and",
+          "start": 1098.56,
+          "end": 1099.1
+        },
+        {
+          "text": "big",
+          "start": 1099.1,
+          "end": 1099.3
+        },
+        {
+          "text": "with",
+          "start": 1099.3,
+          "end": 1099.5
+        },
+        {
+          "text": "thunder;",
+          "start": 1099.5,
+          "end": 1099.82
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 96,
+      "line": "The sovereign pleasure of God, for the present, stays his rough wind;",
+      "start": 1105.76,
+      "end": 1109.52,
+      "words": [
+        {
+          "text": "The",
+          "start": 1105.76,
+          "end": 1105.795
+        },
+        {
+          "text": "sovereign",
+          "start": 1105.795,
+          "end": 1106.22
+        },
+        {
+          "text": "pleasure",
+          "start": 1106.22,
+          "end": 1106.6
+        },
+        {
+          "text": "of",
+          "start": 1106.6,
+          "end": 1106.86
+        },
+        {
+          "text": "God,",
+          "start": 1106.86,
+          "end": 1107.18
+        },
+        {
+          "text": "for",
+          "start": 1107.32,
+          "end": 1107.44
+        },
+        {
+          "text": "the",
+          "start": 1107.44,
+          "end": 1107.56
+        },
+        {
+          "text": "present,",
+          "start": 1107.56,
+          "end": 1107.86
+        },
+        {
+          "text": "stays",
+          "start": 1108.32,
+          "end": 1108.56
+        },
+        {
+          "text": "his",
+          "start": 1108.56,
+          "end": 1108.82
+        },
+        {
+          "text": "rough",
+          "start": 1108.82,
+          "end": 1109.1
+        },
+        {
+          "text": "wind;",
+          "start": 1109.1,
+          "end": 1109.52
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 97,
+      "line": "they increase more and more, and rise higher and higher, till an outlet is given;",
+      "start": 1121.94,
+      "end": 1126.72,
+      "words": [
+        {
+          "text": "they",
+          "start": 1121.94,
+          "end": 1122.1
+        },
+        {
+          "text": "increase",
+          "start": 1122.1,
+          "end": 1122.5
+        },
+        {
+          "text": "more",
+          "start": 1122.5,
+          "end": 1122.92
+        },
+        {
+          "text": "and",
+          "start": 1122.92,
+          "end": 1123.16
+        },
+        {
+          "text": "more,",
+          "start": 1123.16,
+          "end": 1123.4
+        },
+        {
+          "text": "and",
+          "start": 1123.4,
+          "end": 1123.74
+        },
+        {
+          "text": "rise",
+          "start": 1123.74,
+          "end": 1124.04
+        },
+        {
+          "text": "higher",
+          "start": 1124.04,
+          "end": 1124.5
+        },
+        {
+          "text": "and",
+          "start": 1124.5,
+          "end": 1124.76
+        },
+        {
+          "text": "higher,",
+          "start": 1124.76,
+          "end": 1125.2
+        },
+        {
+          "text": "till",
+          "start": 1125.52,
+          "end": 1125.72
+        },
+        {
+          "text": "an",
+          "start": 1125.72,
+          "end": 1125.86
+        },
+        {
+          "text": "outlet",
+          "start": 1125.86,
+          "end": 1126.2
+        },
+        {
+          "text": "is",
+          "start": 1126.2,
+          "end": 1126.44
+        },
+        {
+          "text": "given;",
+          "start": 1126.44,
+          "end": 1126.72
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 100,
+      "line": "If God should only withdraw his hand from the floodgate, it would immediately fly open,",
+      "start": 1160.7,
+      "end": 1165.44,
+      "words": [
+        {
+          "text": "If",
+          "start": 1160.7,
+          "end": 1160.74
+        },
+        {
+          "text": "God",
+          "start": 1160.74,
+          "end": 1160.98
+        },
+        {
+          "text": "should",
+          "start": 1160.98,
+          "end": 1161.22
+        },
+        {
+          "text": "only",
+          "start": 1161.22,
+          "end": 1161.6
+        },
+        {
+          "text": "withdraw",
+          "start": 1161.6,
+          "end": 1162
+        },
+        {
+          "text": "his",
+          "start": 1162,
+          "end": 1162.22
+        },
+        {
+          "text": "hand",
+          "start": 1162.22,
+          "end": 1162.48
+        },
+        {
+          "text": "from",
+          "start": 1162.48,
+          "end": 1162.66
+        },
+        {
+          "text": "the",
+          "start": 1162.66,
+          "end": 1162.82
+        },
+        {
+          "text": "floodgate,",
+          "start": 1162.82,
+          "end": 1163.28
+        },
+        {
+          "text": "it",
+          "start": 1163.74,
+          "end": 1163.92
+        },
+        {
+          "text": "would",
+          "start": 1163.92,
+          "end": 1164.02
+        },
+        {
+          "text": "immediately",
+          "start": 1164.02,
+          "end": 1164.46
+        },
+        {
+          "text": "fly",
+          "start": 1164.46,
+          "end": 1165
+        },
+        {
+          "text": "open,",
+          "start": 1165,
+          "end": 1165.44
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 102,
+      "line": "The bow of God’s wrath is bent, and the arrow made ready on the string,",
+      "start": 1186.88,
+      "end": 1190.88,
+      "words": [
+        {
+          "text": "The",
+          "start": 1186.88,
+          "end": 1186.915
+        },
+        {
+          "text": "bow",
+          "start": 1186.915,
+          "end": 1187.12
+        },
+        {
+          "text": "of",
+          "start": 1187.12,
+          "end": 1187.32
+        },
+        {
+          "text": "God’s",
+          "start": 1187.32,
+          "end": 1187.76
+        },
+        {
+          "text": "wrath",
+          "start": 1187.76,
+          "end": 1187.96
+        },
+        {
+          "text": "is",
+          "start": 1187.96,
+          "end": 1188.22
+        },
+        {
+          "text": "bent,",
+          "start": 1188.22,
+          "end": 1188.52
+        },
+        {
+          "text": "and",
+          "start": 1189.08,
+          "end": 1189.12
+        },
+        {
+          "text": "the",
+          "start": 1189.12,
+          "end": 1189.22
+        },
+        {
+          "text": "arrow",
+          "start": 1189.22,
+          "end": 1189.54
+        },
+        {
+          "text": "made",
+          "start": 1189.54,
+          "end": 1189.84
+        },
+        {
+          "text": "ready",
+          "start": 1189.84,
+          "end": 1190.16
+        },
+        {
+          "text": "on",
+          "start": 1190.16,
+          "end": 1190.38
+        },
+        {
+          "text": "the",
+          "start": 1190.38,
+          "end": 1190.52
+        },
+        {
+          "text": "string,",
+          "start": 1190.52,
+          "end": 1190.88
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 110,
+      "line": "The God that holds you over the pit of hell, much as one holds a spider or some loathsome insect over the fire,",
+      "start": 1272.697,
+      "end": 1279.04,
+      "words": [
+        {
+          "text": "The",
+          "start": 1272.697,
+          "end": 1272.86
+        },
+        {
+          "text": "God",
+          "start": 1272.86,
+          "end": 1273.1
+        },
+        {
+          "text": "that",
+          "start": 1273.1,
+          "end": 1273.32
+        },
+        {
+          "text": "holds",
+          "start": 1273.32,
+          "end": 1273.66
+        },
+        {
+          "text": "you",
+          "start": 1273.66,
+          "end": 1273.9
+        },
+        {
+          "text": "over",
+          "start": 1273.9,
+          "end": 1274.12
+        },
+        {
+          "text": "the",
+          "start": 1274.12,
+          "end": 1274.26
+        },
+        {
+          "text": "pit",
+          "start": 1274.26,
+          "end": 1274.42
+        },
+        {
+          "text": "of",
+          "start": 1274.42,
+          "end": 1274.58
+        },
+        {
+          "text": "hell,",
+          "start": 1274.58,
+          "end": 1274.84
+        },
+        {
+          "text": "much",
+          "start": 1275.22,
+          "end": 1275.4
+        },
+        {
+          "text": "as",
+          "start": 1275.4,
+          "end": 1275.58
+        },
+        {
+          "text": "one",
+          "start": 1275.58,
+          "end": 1275.78
+        },
+        {
+          "text": "holds",
+          "start": 1275.78,
+          "end": 1276.2
+        },
+        {
+          "text": "a",
+          "start": 1276.2,
+          "end": 1276.34
+        },
+        {
+          "text": "spider",
+          "start": 1276.34,
+          "end": 1276.74
+        },
+        {
+          "text": "or",
+          "start": 1276.74,
+          "end": 1277.08
+        },
+        {
+          "text": "some",
+          "start": 1277.08,
+          "end": 1277.34
+        },
+        {
+          "text": "loathsome",
+          "start": 1277.34,
+          "end": 1277.86
+        },
+        {
+          "text": "insect",
+          "start": 1277.86,
+          "end": 1278.26
+        },
+        {
+          "text": "over",
+          "start": 1278.26,
+          "end": 1278.52
+        },
+        {
+          "text": "the",
+          "start": 1278.52,
+          "end": 1278.68
+        },
+        {
+          "text": "fire,",
+          "start": 1278.68,
+          "end": 1279.04
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 113,
+      "line": "’Tis ascribed to nothing else, that you did not go to hell the last night;",
+      "start": 1310.32,
+      "end": 1313.92,
+      "words": [
+        {
+          "text": "’Tis",
+          "start": 1310.32,
+          "end": 1310.48
+        },
+        {
+          "text": "ascribed",
+          "start": 1310.48,
+          "end": 1310.92
+        },
+        {
+          "text": "to",
+          "start": 1310.92,
+          "end": 1311.12
+        },
+        {
+          "text": "nothing",
+          "start": 1311.12,
+          "end": 1311.38
+        },
+        {
+          "text": "else,",
+          "start": 1311.38,
+          "end": 1311.74
+        },
+        {
+          "text": "that",
+          "start": 1312.14,
+          "end": 1312.22
+        },
+        {
+          "text": "you",
+          "start": 1312.22,
+          "end": 1312.36
+        },
+        {
+          "text": "did",
+          "start": 1312.36,
+          "end": 1312.52
+        },
+        {
+          "text": "not",
+          "start": 1312.52,
+          "end": 1312.72
+        },
+        {
+          "text": "go",
+          "start": 1312.72,
+          "end": 1312.88
+        },
+        {
+          "text": "to",
+          "start": 1312.88,
+          "end": 1313.02
+        },
+        {
+          "text": "hell",
+          "start": 1313.02,
+          "end": 1313.14
+        },
+        {
+          "text": "the",
+          "start": 1313.14,
+          "end": 1313.32
+        },
+        {
+          "text": "last",
+          "start": 1313.32,
+          "end": 1313.6
+        },
+        {
+          "text": "night;",
+          "start": 1313.6,
+          "end": 1313.92
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 117,
+      "line": "You hang by a slender thread, with the flames of divine wrath flashing about it,",
+      "start": 1363.5,
+      "end": 1368.24,
+      "words": [
+        {
+          "text": "You",
+          "start": 1363.5,
+          "end": 1363.64
+        },
+        {
+          "text": "hang",
+          "start": 1363.64,
+          "end": 1363.9
+        },
+        {
+          "text": "by",
+          "start": 1363.9,
+          "end": 1364.16
+        },
+        {
+          "text": "a",
+          "start": 1364.16,
+          "end": 1364.34
+        },
+        {
+          "text": "slender",
+          "start": 1364.34,
+          "end": 1364.62
+        },
+        {
+          "text": "thread,",
+          "start": 1364.62,
+          "end": 1365.06
+        },
+        {
+          "text": "with",
+          "start": 1365.56,
+          "end": 1365.7
+        },
+        {
+          "text": "the",
+          "start": 1365.7,
+          "end": 1365.88
+        },
+        {
+          "text": "flames",
+          "start": 1365.88,
+          "end": 1366.18
+        },
+        {
+          "text": "of",
+          "start": 1366.18,
+          "end": 1366.42
+        },
+        {
+          "text": "divine",
+          "start": 1366.42,
+          "end": 1366.82
+        },
+        {
+          "text": "wrath",
+          "start": 1366.82,
+          "end": 1367.18
+        },
+        {
+          "text": "flashing",
+          "start": 1367.18,
+          "end": 1367.66
+        },
+        {
+          "text": "about",
+          "start": 1367.66,
+          "end": 1367.96
+        },
+        {
+          "text": "it,",
+          "start": 1367.96,
+          "end": 1368.24
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "cue": 121,
+      "line": "The wrath of kings is very much dreaded,",
+      "start": 1405.247,
+      "end": 1407.5,
+      "words": [
+        {
+          "text": "The",
+          "start": 1405.247,
+          "end": 1405.4
+        },
+        {
+          "text": "wrath",
+          "start": 1405.4,
+          "end": 1405.66
+        },
+        {
+          "text": "of",
+          "start": 1405.66,
+          "end": 1405.92
+        },
+        {
+          "text": "kings",
+          "start": 1405.92,
+          "end": 1406.14
+        },
+        {
+          "text": "is",
+          "start": 1406.14,
+          "end": 1406.5
+        },
+        {
+          "text": "very",
+          "start": 1406.5,
+          "end": 1406.84
+        },
+        {
+          "text": "much",
+          "start": 1406.84,
+          "end": 1407.08
+        },
+        {
+          "text": "dreaded,",
+          "start": 1407.08,
+          "end": 1407.5
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "cue": 122,
+      "line": "The fear of a king is as the roaring of a lion:",
+      "start": 1418.7,
+      "end": 1421.42,
+      "words": [
+        {
+          "text": "The",
+          "start": 1418.7,
+          "end": 1418.76
+        },
+        {
+          "text": "fear",
+          "start": 1418.76,
+          "end": 1419
+        },
+        {
+          "text": "of",
+          "start": 1419,
+          "end": 1419.2
+        },
+        {
+          "text": "a",
+          "start": 1419.2,
+          "end": 1419.36
+        },
+        {
+          "text": "king",
+          "start": 1419.36,
+          "end": 1419.6
+        },
+        {
+          "text": "is",
+          "start": 1419.6,
+          "end": 1419.98
+        },
+        {
+          "text": "as",
+          "start": 1419.98,
+          "end": 1420.2
+        },
+        {
+          "text": "the",
+          "start": 1420.2,
+          "end": 1420.4
+        },
+        {
+          "text": "roaring",
+          "start": 1420.4,
+          "end": 1420.76
+        },
+        {
+          "text": "of",
+          "start": 1420.76,
+          "end": 1420.98
+        },
+        {
+          "text": "a",
+          "start": 1420.98,
+          "end": 1421.12
+        },
+        {
+          "text": "lion:",
+          "start": 1421.12,
+          "end": 1421.42
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "cue": 124,
+      "line": "All the kings of the earth before God are as grasshoppers;",
+      "start": 1457.44,
+      "end": 1460.4,
+      "words": [
+        {
+          "text": "All",
+          "start": 1457.44,
+          "end": 1457.475
+        },
+        {
+          "text": "the",
+          "start": 1457.475,
+          "end": 1457.64
+        },
+        {
+          "text": "kings",
+          "start": 1457.64,
+          "end": 1457.84
+        },
+        {
+          "text": "of",
+          "start": 1457.84,
+          "end": 1458.06
+        },
+        {
+          "text": "the",
+          "start": 1458.06,
+          "end": 1458.18
+        },
+        {
+          "text": "earth",
+          "start": 1458.18,
+          "end": 1458.44
+        },
+        {
+          "text": "before",
+          "start": 1458.44,
+          "end": 1458.82
+        },
+        {
+          "text": "God",
+          "start": 1458.82,
+          "end": 1459.2
+        },
+        {
+          "text": "are",
+          "start": 1459.2,
+          "end": 1459.48
+        },
+        {
+          "text": "as",
+          "start": 1459.48,
+          "end": 1459.68
+        },
+        {
+          "text": "grasshoppers;",
+          "start": 1459.68,
+          "end": 1460.4
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "cue": 128,
+      "line": "For, behold, the Lord will come with fire, and with his chariots like a whirlwind,",
+      "start": 1507.45,
+      "end": 1512.02,
+      "words": [
+        {
+          "text": "For,",
+          "start": 1507.45,
+          "end": 1508.24
+        },
+        {
+          "text": "behold,",
+          "start": 1508.24,
+          "end": 1508.66
+        },
+        {
+          "text": "the",
+          "start": 1508.66,
+          "end": 1509.06
+        },
+        {
+          "text": "Lord",
+          "start": 1509.06,
+          "end": 1509.28
+        },
+        {
+          "text": "will",
+          "start": 1509.28,
+          "end": 1509.46
+        },
+        {
+          "text": "come",
+          "start": 1509.46,
+          "end": 1509.68
+        },
+        {
+          "text": "with",
+          "start": 1509.68,
+          "end": 1509.84
+        },
+        {
+          "text": "fire,",
+          "start": 1509.84,
+          "end": 1510.2
+        },
+        {
+          "text": "and",
+          "start": 1510.2,
+          "end": 1510.56
+        },
+        {
+          "text": "with",
+          "start": 1510.56,
+          "end": 1510.7
+        },
+        {
+          "text": "his",
+          "start": 1510.7,
+          "end": 1510.84
+        },
+        {
+          "text": "chariots",
+          "start": 1510.84,
+          "end": 1511.28
+        },
+        {
+          "text": "like",
+          "start": 1511.28,
+          "end": 1511.46
+        },
+        {
+          "text": "a",
+          "start": 1511.46,
+          "end": 1511.64
+        },
+        {
+          "text": "whirlwind,",
+          "start": 1511.64,
+          "end": 1512.02
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "cue": 129,
+      "line": "“the wine-press of the fierceness and wrath of Almighty God.”",
+      "start": 1524.26,
+      "end": 1527.78,
+      "words": [
+        {
+          "text": "“the",
+          "start": 1524.26,
+          "end": 1524.62
+        },
+        {
+          "text": "wine-press",
+          "start": 1524.62,
+          "end": 1525.14
+        },
+        {
+          "text": "of",
+          "start": 1525.14,
+          "end": 1525.34
+        },
+        {
+          "text": "the",
+          "start": 1525.34,
+          "end": 1525.48
+        },
+        {
+          "text": "fierceness",
+          "start": 1525.48,
+          "end": 1525.98
+        },
+        {
+          "text": "and",
+          "start": 1525.98,
+          "end": 1526.32
+        },
+        {
+          "text": "wrath",
+          "start": 1526.32,
+          "end": 1526.6
+        },
+        {
+          "text": "of",
+          "start": 1526.6,
+          "end": 1526.96
+        },
+        {
+          "text": "Almighty",
+          "start": 1526.96,
+          "end": 1527.32
+        },
+        {
+          "text": "God.”",
+          "start": 1527.32,
+          "end": 1527.78
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "cue": 150,
+      "line": "Nebuchadnezzar, that mighty and haughty monarch of the Chaldean empire, was willing to show his wrath when enraged with Shadrach, Meshach, and Abednego;",
+      "start": 1785.5,
+      "end": 1795.74,
+      "words": [
+        {
+          "text": "Nebuchadnezzar,",
+          "start": 1785.5,
+          "end": 1786.18
+        },
+        {
+          "text": "that",
+          "start": 1786.54,
+          "end": 1786.7
+        },
+        {
+          "text": "mighty",
+          "start": 1786.7,
+          "end": 1787.12
+        },
+        {
+          "text": "and",
+          "start": 1787.12,
+          "end": 1787.44
+        },
+        {
+          "text": "haughty",
+          "start": 1787.44,
+          "end": 1787.8
+        },
+        {
+          "text": "monarch",
+          "start": 1787.8,
+          "end": 1788.06
+        },
+        {
+          "text": "of",
+          "start": 1788.06,
+          "end": 1788.36
+        },
+        {
+          "text": "the",
+          "start": 1788.36,
+          "end": 1788.48
+        },
+        {
+          "text": "Chaldean",
+          "start": 1788.48,
+          "end": 1788.92
+        },
+        {
+          "text": "empire,",
+          "start": 1788.92,
+          "end": 1789.36
+        },
+        {
+          "text": "was",
+          "start": 1790.06,
+          "end": 1790.14
+        },
+        {
+          "text": "willing",
+          "start": 1790.14,
+          "end": 1790.46
+        },
+        {
+          "text": "to",
+          "start": 1790.46,
+          "end": 1790.7
+        },
+        {
+          "text": "show",
+          "start": 1790.7,
+          "end": 1790.9
+        },
+        {
+          "text": "his",
+          "start": 1790.9,
+          "end": 1791.1
+        },
+        {
+          "text": "wrath",
+          "start": 1791.1,
+          "end": 1791.48
+        },
+        {
+          "text": "when",
+          "start": 1791.48,
+          "end": 1791.7
+        },
+        {
+          "text": "enraged",
+          "start": 1791.7,
+          "end": 1792.22
+        },
+        {
+          "text": "with",
+          "start": 1792.22,
+          "end": 1792.52
+        },
+        {
+          "text": "Shadrach,",
+          "start": 1792.52,
+          "end": 1793.12
+        },
+        {
+          "text": "Meshach,",
+          "start": 1793.7,
+          "end": 1794.06
+        },
+        {
+          "text": "and",
+          "start": 1794.4,
+          "end": 1794.48
+        },
+        {
+          "text": "Abednego;",
+          "start": 1794.48,
+          "end": 1795.74
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "cue": 163,
+      "line": "When you look forward, you shall see a long forever, a boundless duration before you,",
+      "start": 1956.36,
+      "end": 1961.08,
+      "words": [
+        {
+          "text": "When",
+          "start": 1956.36,
+          "end": 1956.48
+        },
+        {
+          "text": "you",
+          "start": 1956.48,
+          "end": 1956.6
+        },
+        {
+          "text": "look",
+          "start": 1956.6,
+          "end": 1956.8
+        },
+        {
+          "text": "forward,",
+          "start": 1956.8,
+          "end": 1957.16
+        },
+        {
+          "text": "you",
+          "start": 1957.48,
+          "end": 1957.54
+        },
+        {
+          "text": "shall",
+          "start": 1957.54,
+          "end": 1957.66
+        },
+        {
+          "text": "see",
+          "start": 1957.66,
+          "end": 1957.92
+        },
+        {
+          "text": "a",
+          "start": 1957.92,
+          "end": 1958.06
+        },
+        {
+          "text": "long",
+          "start": 1958.06,
+          "end": 1958.26
+        },
+        {
+          "text": "forever,",
+          "start": 1958.26,
+          "end": 1958.68
+        },
+        {
+          "text": "a",
+          "start": 1959.16,
+          "end": 1959.3
+        },
+        {
+          "text": "boundless",
+          "start": 1959.3,
+          "end": 1959.8
+        },
+        {
+          "text": "duration",
+          "start": 1959.8,
+          "end": 1960.22
+        },
+        {
+          "text": "before",
+          "start": 1960.22,
+          "end": 1960.72
+        },
+        {
+          "text": "you,",
+          "start": 1960.72,
+          "end": 1961.08
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "cue": 178,
+      "line": "a day wherein Christ has flung the door of mercy wide open, and stands in the door calling and crying with a loud voice to poor sinners;",
+      "start": 2149.2,
+      "end": 2157.1,
+      "words": [
+        {
+          "text": "a",
+          "start": 2149.2,
+          "end": 2149.34
+        },
+        {
+          "text": "day",
+          "start": 2149.34,
+          "end": 2149.52
+        },
+        {
+          "text": "wherein",
+          "start": 2149.52,
+          "end": 2149.8
+        },
+        {
+          "text": "Christ",
+          "start": 2149.8,
+          "end": 2150.14
+        },
+        {
+          "text": "has",
+          "start": 2150.14,
+          "end": 2150.46
+        },
+        {
+          "text": "flung",
+          "start": 2150.46,
+          "end": 2150.72
+        },
+        {
+          "text": "the",
+          "start": 2150.72,
+          "end": 2150.92
+        },
+        {
+          "text": "door",
+          "start": 2150.92,
+          "end": 2151.1
+        },
+        {
+          "text": "of",
+          "start": 2151.1,
+          "end": 2151.28
+        },
+        {
+          "text": "mercy",
+          "start": 2151.28,
+          "end": 2151.68
+        },
+        {
+          "text": "wide",
+          "start": 2151.68,
+          "end": 2152.14
+        },
+        {
+          "text": "open,",
+          "start": 2152.14,
+          "end": 2152.58
+        },
+        {
+          "text": "and",
+          "start": 2153.1,
+          "end": 2153.2
+        },
+        {
+          "text": "stands",
+          "start": 2153.2,
+          "end": 2153.5
+        },
+        {
+          "text": "in",
+          "start": 2153.5,
+          "end": 2153.72
+        },
+        {
+          "text": "the",
+          "start": 2153.72,
+          "end": 2153.82
+        },
+        {
+          "text": "door",
+          "start": 2153.82,
+          "end": 2154.04
+        },
+        {
+          "text": "calling",
+          "start": 2154.04,
+          "end": 2154.52
+        },
+        {
+          "text": "and",
+          "start": 2154.52,
+          "end": 2154.8
+        },
+        {
+          "text": "crying",
+          "start": 2154.8,
+          "end": 2155.22
+        },
+        {
+          "text": "with",
+          "start": 2155.22,
+          "end": 2155.48
+        },
+        {
+          "text": "a",
+          "start": 2155.48,
+          "end": 2155.66
+        },
+        {
+          "text": "loud",
+          "start": 2155.66,
+          "end": 2155.94
+        },
+        {
+          "text": "voice",
+          "start": 2155.94,
+          "end": 2156.32
+        },
+        {
+          "text": "to",
+          "start": 2156.32,
+          "end": 2156.54
+        },
+        {
+          "text": "poor",
+          "start": 2156.54,
+          "end": 2156.72
+        },
+        {
+          "text": "sinners;",
+          "start": 2156.72,
+          "end": 2157.1
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "cue": 179,
+      "line": "many that were very likely in the same miserable condition that you are in are in now a happy state",
+      "start": 2167.14,
+      "end": 2173.04,
+      "words": [
+        {
+          "text": "many",
+          "start": 2167.14,
+          "end": 2167.28
+        },
+        {
+          "text": "that",
+          "start": 2167.28,
+          "end": 2167.52
+        },
+        {
+          "text": "were",
+          "start": 2167.52,
+          "end": 2167.64
+        },
+        {
+          "text": "very",
+          "start": 2167.64,
+          "end": 2167.92
+        },
+        {
+          "text": "likely",
+          "start": 2167.92,
+          "end": 2168.36
+        },
+        {
+          "text": "in",
+          "start": 2168.36,
+          "end": 2168.58
+        },
+        {
+          "text": "the",
+          "start": 2168.58,
+          "end": 2168.74
+        },
+        {
+          "text": "same",
+          "start": 2168.74,
+          "end": 2169.06
+        },
+        {
+          "text": "miserable",
+          "start": 2169.06,
+          "end": 2169.5
+        },
+        {
+          "text": "condition",
+          "start": 2169.5,
+          "end": 2170.08
+        },
+        {
+          "text": "that",
+          "start": 2170.08,
+          "end": 2170.64
+        },
+        {
+          "text": "you",
+          "start": 2170.64,
+          "end": 2170.86
+        },
+        {
+          "text": "are",
+          "start": 2170.86,
+          "end": 2171.08
+        },
+        {
+          "text": "in",
+          "start": 2171.08,
+          "end": 2171.4
+        },
+        {
+          "text": "are",
+          "start": 2171.4,
+          "end": 2171.62
+        },
+        {
+          "text": "in",
+          "start": 2171.62,
+          "end": 2171.86
+        },
+        {
+          "text": "now",
+          "start": 2171.86,
+          "end": 2172.12
+        },
+        {
+          "text": "a",
+          "start": 2172.12,
+          "end": 2172.36
+        },
+        {
+          "text": "happy",
+          "start": 2172.36,
+          "end": 2172.64
+        },
+        {
+          "text": "state",
+          "start": 2172.64,
+          "end": 2173.04
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "cue": 182,
+      "line": "Are not your souls as precious as the souls of the people at Suffield, where they are flocking from day to day to Christ?",
+      "start": 2201.932,
+      "end": 2208.52,
+      "words": [
+        {
+          "text": "Are",
+          "start": 2201.932,
+          "end": 2202.08
+        },
+        {
+          "text": "not",
+          "start": 2202.08,
+          "end": 2202.32
+        },
+        {
+          "text": "your",
+          "start": 2202.32,
+          "end": 2202.54
+        },
+        {
+          "text": "souls",
+          "start": 2202.54,
+          "end": 2202.82
+        },
+        {
+          "text": "as",
+          "start": 2202.82,
+          "end": 2203.12
+        },
+        {
+          "text": "precious",
+          "start": 2203.12,
+          "end": 2203.5
+        },
+        {
+          "text": "as",
+          "start": 2203.5,
+          "end": 2203.9
+        },
+        {
+          "text": "the",
+          "start": 2203.9,
+          "end": 2204.12
+        },
+        {
+          "text": "souls",
+          "start": 2204.12,
+          "end": 2204.32
+        },
+        {
+          "text": "of",
+          "start": 2204.32,
+          "end": 2204.54
+        },
+        {
+          "text": "the",
+          "start": 2204.54,
+          "end": 2204.64
+        },
+        {
+          "text": "people",
+          "start": 2204.64,
+          "end": 2204.88
+        },
+        {
+          "text": "at",
+          "start": 2204.88,
+          "end": 2205.14
+        },
+        {
+          "text": "Suffield,",
+          "start": 2205.14,
+          "end": 2205.96
+        },
+        {
+          "text": "where",
+          "start": 2205.96,
+          "end": 2206.28
+        },
+        {
+          "text": "they",
+          "start": 2206.28,
+          "end": 2206.44
+        },
+        {
+          "text": "are",
+          "start": 2206.44,
+          "end": 2206.58
+        },
+        {
+          "text": "flocking",
+          "start": 2206.58,
+          "end": 2206.96
+        },
+        {
+          "text": "from",
+          "start": 2206.96,
+          "end": 2207.22
+        },
+        {
+          "text": "day",
+          "start": 2207.22,
+          "end": 2207.46
+        },
+        {
+          "text": "to",
+          "start": 2207.46,
+          "end": 2207.64
+        },
+        {
+          "text": "day",
+          "start": 2207.64,
+          "end": 2207.92
+        },
+        {
+          "text": "to",
+          "start": 2207.92,
+          "end": 2208.22
+        },
+        {
+          "text": "Christ?",
+          "start": 2208.22,
+          "end": 2208.52
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "cue": 196,
+      "line": "the axe is in an extraordinary manner laid at the root of the trees,",
+      "start": 2371.1,
+      "end": 2374.88,
+      "words": [
+        {
+          "text": "the",
+          "start": 2371.1,
+          "end": 2371.28
+        },
+        {
+          "text": "axe",
+          "start": 2371.28,
+          "end": 2371.58
+        },
+        {
+          "text": "is",
+          "start": 2371.58,
+          "end": 2371.86
+        },
+        {
+          "text": "in",
+          "start": 2371.86,
+          "end": 2372.02
+        },
+        {
+          "text": "an",
+          "start": 2372.02,
+          "end": 2372.16
+        },
+        {
+          "text": "extraordinary",
+          "start": 2372.16,
+          "end": 2372.82
+        },
+        {
+          "text": "manner",
+          "start": 2372.82,
+          "end": 2373.34
+        },
+        {
+          "text": "laid",
+          "start": 2373.34,
+          "end": 2373.6
+        },
+        {
+          "text": "at",
+          "start": 2373.6,
+          "end": 2373.82
+        },
+        {
+          "text": "the",
+          "start": 2373.82,
+          "end": 2373.96
+        },
+        {
+          "text": "root",
+          "start": 2373.96,
+          "end": 2374.16
+        },
+        {
+          "text": "of",
+          "start": 2374.16,
+          "end": 2374.32
+        },
+        {
+          "text": "the",
+          "start": 2374.32,
+          "end": 2374.44
+        },
+        {
+          "text": "trees,",
+          "start": 2374.44,
+          "end": 2374.88
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "cue": 198,
+      "line": "“Haste and escape for your lives, look not behind you, escape to the mountain, lest ye be consumed.”",
+      "start": 2394.94,
+      "end": 2400.38,
+      "words": [
+        {
+          "text": "“Haste",
+          "start": 2394.94,
+          "end": 2395.16
+        },
+        {
+          "text": "and",
+          "start": 2395.16,
+          "end": 2395.42
+        },
+        {
+          "text": "escape",
+          "start": 2395.42,
+          "end": 2395.72
+        },
+        {
+          "text": "for",
+          "start": 2395.72,
+          "end": 2395.96
+        },
+        {
+          "text": "your",
+          "start": 2395.96,
+          "end": 2396.1
+        },
+        {
+          "text": "lives,",
+          "start": 2396.1,
+          "end": 2396.52
+        },
+        {
+          "text": "look",
+          "start": 2396.96,
+          "end": 2397.06
+        },
+        {
+          "text": "not",
+          "start": 2397.06,
+          "end": 2397.28
+        },
+        {
+          "text": "behind",
+          "start": 2397.28,
+          "end": 2397.64
+        },
+        {
+          "text": "you,",
+          "start": 2397.64,
+          "end": 2397.96
+        },
+        {
+          "text": "escape",
+          "start": 2398.38,
+          "end": 2398.5
+        },
+        {
+          "text": "to",
+          "start": 2398.5,
+          "end": 2398.74
+        },
+        {
+          "text": "the",
+          "start": 2398.74,
+          "end": 2398.84
+        },
+        {
+          "text": "mountain,",
+          "start": 2398.84,
+          "end": 2399.26
+        },
+        {
+          "text": "lest",
+          "start": 2399.54,
+          "end": 2399.72
+        },
+        {
+          "text": "ye",
+          "start": 2399.72,
+          "end": 2399.755
+        },
+        {
+          "text": "be",
+          "start": 2399.755,
+          "end": 2399.96
+        },
+        {
+          "text": "consumed.”",
+          "start": 2399.96,
+          "end": 2400.38
+        }
+      ]
+    }
+  ]
+}

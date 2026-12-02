@@ -26,6 +26,7 @@ import HolySpiritAnimation from './HolySpiritAnimation';
 import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
 import BruisedReedSummaryAnimation from './BruisedReedSummaryAnimation';
 import WayOfSalvationAnimation from './WayOfSalvationAnimation';
+import SinnersAnimation from './SinnersAnimation';
 import ImmutabilityAnimation from './ImmutabilityAnimation';
 import CompelAnimation from './CompelAnimation';
 import FreeGraceAnimation from './FreeGraceAnimation';
@@ -63,6 +64,7 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<strin
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
  ['bruised-reed-summarized-sibbes.m4a',BruisedReedSummaryAnimation],
  ['way-of-salvation-spurgeon.m4a',WayOfSalvationAnimation],
+ ['sinners-in-the-hands-of-an-angry-god-edwards.m4a',SinnersAnimation],
  ['immutability-of-god-spurgeon.m4a',ImmutabilityAnimation],
  ['compel-them-to-come-in-spurgeon.m4a',CompelAnimation],
  ['free-grace-wesley.m4a',FreeGraceAnimation],
