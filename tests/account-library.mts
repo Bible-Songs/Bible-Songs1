@@ -162,7 +162,7 @@ try{
    });
   },seconds);
  };
- const opening=loveAnimation.locator('.sermon-opening');
+ const opening=loveAnimation.locator('figcaption .sermon-opening');
  await seekLove(2);
  await opening.waitFor();
  assert.equal(await opening.locator('strong').innerText(),'Immeasurable Love');

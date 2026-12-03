@@ -1,11 +1,11 @@
 import {useEffect,useRef,useState} from 'react';
-import type {RefObject} from 'react';
+import type {ReactNode,RefObject} from 'react';
 import {captionOpacity,CAPTION_HOLD} from './caption-timeline';
 import type {TimedCaption} from './caption-timeline';
 
-export default function SermonCaptions({captions,audio,time,playing,minimumHold=CAPTION_HOLD,fadeAfterHold=false}:{
+export default function SermonCaptions({captions,audio,time,playing,minimumHold=CAPTION_HOLD,fadeAfterHold=false,opening}:{
  captions:readonly TimedCaption[];audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean;
- minimumHold?:number;fadeAfterHold?:boolean;
+ minimumHold?:number;fadeAfterHold?:boolean;opening?:ReactNode;
 }){
  const box=useRef<HTMLElement>(null),measure=useRef<HTMLSpanElement>(null);
  const [position,setPosition]=useState(time);
@@ -43,6 +43,7 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
  const current=captions.findLastIndex(c=>c.start<=position);
  const visible=captions.filter((caption,index)=>index<=current&&captionOpacity(caption,captions[index+1],position,duration,minimumHold,fadeAfterHold)>0);
  return <figcaption ref={box} className={`prayer-animation-caption sermon-captions${fadeAfterHold?' sermon-captions-single':''}`} aria-label="Spoken captions">
+  {opening}
   <span ref={measure} className="sermon-caption-measure" aria-hidden="true"/>
   {visible.map(caption=>{
    const outgoing=caption!==captions[current];

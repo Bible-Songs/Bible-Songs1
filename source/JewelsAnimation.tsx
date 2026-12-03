@@ -96,7 +96,7 @@ export default function JewelsAnimation({author,audio,time,playing}:{author:stri
  const figure=useRef<HTMLElement>(null),camera=useRef<HTMLDivElement>(null);
  const fallback=useRef<HTMLCanvasElement>(null),depth=useRef<HTMLCanvasElement>(null);
  const videoA=useRef<HTMLVideoElement>(null),videoB=useRef<HTMLVideoElement>(null);
- const air=useRef<HTMLCanvasElement>(null),light=useRef<HTMLDivElement>(null),captionBox=useRef<HTMLElement>(null);
+ const air=useRef<HTMLCanvasElement>(null),light=useRef<HTMLDivElement>(null),captionBox=useRef<HTMLDivElement>(null);
  const state=useRef({audio,time,playing}),wake=useRef<(()=>void)|null>(null);
  useEffect(()=>{state.current={audio,time,playing};wake.current?.();},[audio,time,playing]);
  useEffect(()=>{
@@ -200,8 +200,10 @@ export default function JewelsAnimation({author,audio,time,playing}:{author:stri
    </div>
    <canvas ref={air} width={960} height={640} className="jewels-air" aria-hidden="true"/>
    <div ref={light} className="jewels-light" aria-hidden="true"/>
-   <SermonOpening title="God’s Jewels" author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>
   </div>
-  <figcaption ref={captionBox} className="excellency-captions" aria-label="Spoken captions"/>
+  <figcaption className="excellency-captions" aria-label="Spoken captions">
+   <SermonOpening title="God’s Jewels" author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>
+   <div ref={captionBox}/>
+  </figcaption>
  </figure>;
 }

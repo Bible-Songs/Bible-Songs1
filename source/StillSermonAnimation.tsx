@@ -91,9 +91,8 @@ export function makeStillSermonAnimation(title:string,folder:string,schedule:Sti
   return <figure ref={figure} className="prayer-animation still-sermon" aria-label={title+' animation'}>
    <div className="still-sermon-stage" data-picture={current?.key}>
     {current&&pathname&&<img ref={photo} src={pathname} alt={current.alt} draggable={false}/>}
-    <SermonOpening title={title} author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>
    </div>
-   <SermonCaptions captions={captions} audio={audio} time={time} playing={playing} minimumHold={4} fadeAfterHold/>
+   <SermonCaptions opening={<SermonOpening title={title} author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>} captions={captions} audio={audio} time={time} playing={playing} minimumHold={4} fadeAfterHold/>
   </figure>;
  };
 }

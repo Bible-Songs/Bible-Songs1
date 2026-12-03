@@ -1,17 +1,13 @@
 .sermon-opening {
- position:absolute;
- z-index:2;
- inset:0 0 auto;
+ grid-area:1 / 1;
  display:grid;
  justify-items:center;
- gap:.2rem;
- padding:clamp(.65rem,3.5vw,2.35rem) 6% clamp(1.5rem,7vw,4rem);
- background:linear-gradient(to bottom,rgba(20,16,13,.92),rgba(20,16,13,.68) 60%,transparent);
- color:#fff7e8;
+ gap:.18rem;
+ padding:.1rem 0;
+ color:inherit;
  text-align:center;
- text-shadow:0 1px 3px #17110d;
  pointer-events:none;
 }
 .sermon-opening[hidden]{display:none;}
-.sermon-opening strong{font-family:Georgia,serif;font-size:clamp(1.05rem,4vw,2.4rem);line-height:1.13;}
-.sermon-opening span{font-size:clamp(.75rem,2vw,1.2rem);line-height:1.2;}
+.sermon-opening strong{font-family:Georgia,serif;font-size:clamp(1rem,2.8vw,1.6rem);line-height:1.15;}
+.sermon-opening span{font-size:clamp(.75rem,1.8vw,1rem);line-height:1.2;}
