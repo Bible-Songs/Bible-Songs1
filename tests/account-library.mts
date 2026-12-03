@@ -92,7 +92,7 @@ try{
  assert(await page.getByRole('searchbox',{name:'Title'}).evaluate(input=>input===document.activeElement));
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
- assert.equal(titles.length,15);
+ assert.equal(titles.length,16);
  assert.deepEqual(titles,[...titles].sort((a,b)=>a.localeCompare(b)));
  await page.getByLabel('Sort by').selectOption('Author');
  const authors=await table.locator('tbody tr td:nth-child(3)').allTextContents();
@@ -126,6 +126,9 @@ try{
  const summaryVideo=table.getByRole('link',{name:'Download MP4 for The Bruised Reed — Summarized',exact:true});
  assert.match(await summaryVideo.getAttribute('href')??'',/video-1\.0\.165\/bruised-reed-summarized-sibbes\.mp4/);
  assert.match(await summaryVideo.innerText(),/400\.1 MB/);
+ await page.getByRole('searchbox',{name:'Title'}).fill('The Nature of True Virtue — Summarized');
+ await table.getByRole('button',{name:'Watch animation for The Nature of True Virtue — Summarized',exact:true}).waitFor();
+ assert.match(await table.getByRole('link',{name:'Download MP3 for The Nature of True Virtue — Summarized',exact:true}).getAttribute('href')??'',/audio-1\.0\.176\/true-virtue-summarized-edwards\.mp3/);
  await page.getByRole('searchbox',{name:'Title'}).fill('The Way of Salvation');
  assert.equal(await table.locator('tbody tr').count(),1);
  await table.getByRole('button',{name:'Watch animation for The Way of Salvation',exact:true}).waitFor();
@@ -294,7 +297,7 @@ try{
  await card.getByRole('button',{name:'Pause '+name,exact:true}).waitFor();
  page.once('dialog',dialog=>void dialog.accept());
  await table.getByRole('button',{name:'Remove '+name+' from table',exact:true}).click();
- assert.equal(await table.locator('tbody tr').count(),14);
+ assert.equal(await table.locator('tbody tr').count(),titles.length-1);
  await card.waitFor({state:'detached'});
  await page.getByRole('button',{name:'Recovery centre'}).click();
  await page.getByRole('button',{name:'Restore '+name,exact:true}).click();

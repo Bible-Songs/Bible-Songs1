@@ -7,6 +7,8 @@ import freeGraceCues from './free-grace-cues.json';
 import wayOfSalvationCues from './way-of-salvation-cues.json';
 import bruisedReedCues from './bruised-reed-cues.json';
 import trueVirtueCues from './nature-of-true-virtue-cues.json';
+import trueVirtueSummaryCues from './true-virtue-summary-cues.json';
+import TrueVirtueSummaryAnimation from './TrueVirtueSummaryAnimation';
 import holySpiritCues from './work-of-the-holy-spirit-cues.json';
 import immeasurableLoveCues from './immeasurable-love-cues.json';
 import bruisedReedSummaryCues from './bruised-reed-summarized-cues.json';
@@ -50,6 +52,7 @@ const readings=[
  {title:'The Way of Salvation',author:'C. H. Spurgeon',filename:'way-of-salvation-spurgeon.m4a',cues:wayOfSalvationCues},
  {title:'The Bruised Reed',author:'Richard Sibbes',filename:'bruised-reed-sibbes.m4a',cues:bruisedReedCues},
  {title:'The Nature of True Virtue',author:'Jonathan Edwards',filename:'nature-of-true-virtue-edwards.m4a',cues:trueVirtueCues},
+ {title:'The Nature of True Virtue — Summarized',author:'Jonathan Edwards',filename:'true-virtue-summarized-edwards.m4a',cues:trueVirtueSummaryCues},
  {title:'The Work of the Holy Spirit',author:'C. H. Spurgeon',filename:'work-of-the-holy-spirit-spurgeon.m4a',cues:holySpiritCues},
  {title:'Immeasurable Love',author:'C. H. Spurgeon',filename:'immeasurable-love-spurgeon.m4a',cues:immeasurableLoveCues},
  {title:'The Bruised Reed — Summarized',author:'Richard Sibbes',filename:'bruised-reed-summarized-sibbes.m4a',cues:bruisedReedSummaryCues},
@@ -63,6 +66,7 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<strin
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
  ['bruised-reed-summarized-sibbes.m4a',BruisedReedSummaryAnimation],
+ ['true-virtue-summarized-edwards.m4a',TrueVirtueSummaryAnimation],
  ['way-of-salvation-spurgeon.m4a',WayOfSalvationAnimation],
  ['payday-someday-rg-lee.m4a',PaydayAnimation],
  ['christ-crucified-spurgeon.m4a',ChristCrucifiedAnimation],

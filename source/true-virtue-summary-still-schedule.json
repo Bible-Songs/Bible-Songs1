@@ -1,0 +1,5895 @@
+{
+  "duration": 3419.915964,
+  "cuts": [
+    {
+      "start": 0,
+      "key": "virtue-01",
+      "alt": "Begin inside a warmly lit room and then cut to its place among several homes"
+    },
+    {
+      "start": 42.697,
+      "key": "virtue-01-v2",
+      "alt": "Begin inside a warmly lit room and then cut to its place among several homes"
+    },
+    {
+      "start": 85.393,
+      "key": "virtue-01-v3",
+      "alt": "Begin inside a warmly lit room and then cut to its place among several homes"
+    },
+    {
+      "start": 128.09,
+      "key": "virtue-02",
+      "alt": "Close on a few aligned notes on a harpsichord score"
+    },
+    {
+      "start": 170.59,
+      "key": "virtue-03",
+      "alt": "Overhead still of separate musicians turning toward their leader, with all their desks visible"
+    },
+    {
+      "start": 196.83,
+      "key": "virtue-04",
+      "alt": "A neighbour leaves bread within reach of a woman who cannot repay him"
+    },
+    {
+      "start": 226.403,
+      "key": "virtue-04-v2",
+      "alt": "A neighbour leaves bread within reach of a woman who cannot repay him"
+    },
+    {
+      "start": 255.977,
+      "key": "virtue-04-v3",
+      "alt": "A neighbour leaves bread within reach of a woman who cannot repay him"
+    },
+    {
+      "start": 285.55,
+      "key": "virtue-05",
+      "alt": "View the same bread delivery beyond the original household, across both sides of a narrow street"
+    },
+    {
+      "start": 320.57,
+      "key": "virtue-06",
+      "alt": "One neighbour watches another dress a wound and leaves a clean folded cloth beside them"
+    },
+    {
+      "start": 358.42,
+      "key": "virtue-06-v2",
+      "alt": "One neighbour watches another dress a wound and leaves a clean folded cloth beside them"
+    },
+    {
+      "start": 396.27,
+      "key": "virtue-07",
+      "alt": "Return to the neighbour as he sets out a second cloth at home"
+    },
+    {
+      "start": 422.15,
+      "key": "virtue-07-v2",
+      "alt": "Return to the neighbour as he sets out a second cloth at home"
+    },
+    {
+      "start": 448.03,
+      "key": "virtue-08",
+      "alt": "Set the neighbourhood below the meetinghouse roof in a single composition"
+    },
+    {
+      "start": 481.91,
+      "key": "virtue-09",
+      "alt": "A wide view across the meetinghouse, with an open Bible at the centre and a bowed congregation"
+    },
+    {
+      "start": 509.63,
+      "key": "virtue-09-v2",
+      "alt": "A wide view across the meetinghouse, with an open Bible at the centre and a bowed congregation"
+    },
+    {
+      "start": 537.35,
+      "key": "virtue-10",
+      "alt": "A quiet congregation seen from the rear, then a detail of open hands and Bible"
+    },
+    {
+      "start": 571.348,
+      "key": "virtue-10-v2",
+      "alt": "A quiet congregation seen from the rear, then a detail of open hands and Bible"
+    },
+    {
+      "start": 605.345,
+      "key": "virtue-10-v3",
+      "alt": "A quiet congregation seen from the rear, then a detail of open hands and Bible"
+    },
+    {
+      "start": 639.343,
+      "key": "virtue-11",
+      "alt": "People gather at a recovered neighbour’s door"
+    },
+    {
+      "start": 670.89,
+      "key": "virtue-12",
+      "alt": "Overhead view of a family’s generous table set against a shutter facing a neighbour’s empty yard"
+    },
+    {
+      "start": 713.097,
+      "key": "virtue-12-v2",
+      "alt": "Overhead view of a family’s generous table set against a shutter facing a neighbour’s empty yard"
+    },
+    {
+      "start": 755.303,
+      "key": "virtue-12-v3",
+      "alt": "Overhead view of a family’s generous table set against a shutter facing a neighbour’s empty yard"
+    },
+    {
+      "start": 797.51,
+      "key": "virtue-13",
+      "alt": "Hold a plain communion table with a Bible, bread and cup as the narration turns from created affection to eternal divine love"
+    },
+    {
+      "start": 831.963,
+      "key": "virtue-13-v2",
+      "alt": "Hold a plain communion table with a Bible, bread and cup as the narration turns from created affection to eternal divine love"
+    },
+    {
+      "start": 866.417,
+      "key": "virtue-13-v3",
+      "alt": "Hold a plain communion table with a Bible, bread and cup as the narration turns from created affection to eternal divine love"
+    },
+    {
+      "start": 900.87,
+      "key": "virtue-14",
+      "alt": "Two householders make room for a stranger at the shared table"
+    },
+    {
+      "start": 941.35,
+      "key": "virtue-15",
+      "alt": "A measured still of an evenly spaced window and a well-made bench"
+    },
+    {
+      "start": 991.647,
+      "key": "virtue-16",
+      "alt": "Match two neighbours working together with a separate close still of two window shutters in exact proportion"
+    },
+    {
+      "start": 1027.476,
+      "key": "virtue-16-v2",
+      "alt": "Match two neighbours working together with a separate close still of two window shutters in exact proportion"
+    },
+    {
+      "start": 1063.305,
+      "key": "virtue-16-v3",
+      "alt": "Match two neighbours working together with a separate close still of two window shutters in exact proportion"
+    },
+    {
+      "start": 1099.134,
+      "key": "virtue-17",
+      "alt": "Match two people easing a load together with a second still of evenly spaced workshop tools"
+    },
+    {
+      "start": 1130.722,
+      "key": "virtue-17-v2",
+      "alt": "Match two people easing a load together with a second still of evenly spaced workshop tools"
+    },
+    {
+      "start": 1162.31,
+      "key": "virtue-18",
+      "alt": "Close on a row of matching panes and then on two earnings recorded against equal amounts of work"
+    },
+    {
+      "start": 1189.92,
+      "key": "virtue-18-v2",
+      "alt": "Close on a row of matching panes and then on two earnings recorded against equal amounts of work"
+    },
+    {
+      "start": 1217.53,
+      "key": "virtue-19",
+      "alt": "A merchant carefully returns the exact weight due to a customer"
+    },
+    {
+      "start": 1256.219,
+      "key": "virtue-19-v2",
+      "alt": "A merchant carefully returns the exact weight due to a customer"
+    },
+    {
+      "start": 1294.908,
+      "key": "virtue-19-v3",
+      "alt": "A merchant carefully returns the exact weight due to a customer"
+    },
+    {
+      "start": 1333.597,
+      "key": "virtue-20",
+      "alt": "Return to the musicians"
+    },
+    {
+      "start": 1366.843,
+      "key": "virtue-20-v2",
+      "alt": "Return to the musicians"
+    },
+    {
+      "start": 1400.09,
+      "key": "virtue-21",
+      "alt": "The merchant turns to greet a customer who can bring him business"
+    },
+    {
+      "start": 1425.23,
+      "key": "virtue-22",
+      "alt": "A customer looks over two equally available objects, then rests one hand on the thing he already wants"
+    },
+    {
+      "start": 1453.437,
+      "key": "virtue-22-v2",
+      "alt": "A customer looks over two equally available objects, then rests one hand on the thing he already wants"
+    },
+    {
+      "start": 1481.643,
+      "key": "virtue-22-v3",
+      "alt": "A customer looks over two equally available objects, then rests one hand on the thing he already wants"
+    },
+    {
+      "start": 1509.85,
+      "key": "virtue-23",
+      "alt": "The clerk closes his fingers around his own purse"
+    },
+    {
+      "start": 1524.99,
+      "key": "virtue-24",
+      "alt": "A merchant warmly greets a prosperous customer beside the till"
+    },
+    {
+      "start": 1563.36,
+      "key": "virtue-24-v2",
+      "alt": "A merchant warmly greets a prosperous customer beside the till"
+    },
+    {
+      "start": 1601.731,
+      "key": "virtue-24-v3",
+      "alt": "A merchant warmly greets a prosperous customer beside the till"
+    },
+    {
+      "start": 1640.101,
+      "key": "virtue-24-v4",
+      "alt": "A merchant warmly greets a prosperous customer beside the till"
+    },
+    {
+      "start": 1678.472,
+      "key": "virtue-24-v5",
+      "alt": "A merchant warmly greets a prosperous customer beside the till"
+    },
+    {
+      "start": 1716.842,
+      "key": "virtue-25",
+      "alt": "The merchant and his adult son work at the same counter, passing a ledger between them"
+    },
+    {
+      "start": 1746.23,
+      "key": "virtue-26",
+      "alt": "A bystander warmly praises the shopkeeper who offers him credit"
+    },
+    {
+      "start": 1778.45,
+      "key": "virtue-26-v2",
+      "alt": "A bystander warmly praises the shopkeeper who offers him credit"
+    },
+    {
+      "start": 1810.67,
+      "key": "virtue-27",
+      "alt": "Return to the shop after closing"
+    },
+    {
+      "start": 1853.99,
+      "key": "virtue-28",
+      "alt": "A second view from the customer’s side of the counter reveals his patched coat and empty bag"
+    },
+    {
+      "start": 1893.82,
+      "key": "virtue-28-v2",
+      "alt": "A second view from the customer’s side of the counter reveals his patched coat and empty bag"
+    },
+    {
+      "start": 1933.65,
+      "key": "virtue-29",
+      "alt": "The merchant stands at the same place the customer stood"
+    },
+    {
+      "start": 1966.243,
+      "key": "virtue-29-v2",
+      "alt": "The merchant stands at the same place the customer stood"
+    },
+    {
+      "start": 1998.837,
+      "key": "virtue-29-v3",
+      "alt": "The merchant stands at the same place the customer stood"
+    },
+    {
+      "start": 2031.43,
+      "key": "virtue-30",
+      "alt": "Close on two unlike entries which the merchant notices side by side"
+    },
+    {
+      "start": 2065.72,
+      "key": "virtue-30-v2",
+      "alt": "Close on two unlike entries which the merchant notices side by side"
+    },
+    {
+      "start": 2100.01,
+      "key": "virtue-31",
+      "alt": "The merchant reads alone with his account book still open"
+    },
+    {
+      "start": 2136.81,
+      "key": "virtue-31-v2",
+      "alt": "The merchant reads alone with his account book still open"
+    },
+    {
+      "start": 2173.61,
+      "key": "virtue-31-v3",
+      "alt": "The merchant reads alone with his account book still open"
+    },
+    {
+      "start": 2210.41,
+      "key": "virtue-31-v4",
+      "alt": "The merchant reads alone with his account book still open"
+    },
+    {
+      "start": 2247.21,
+      "key": "virtue-31-v5",
+      "alt": "The merchant reads alone with his account book still open"
+    },
+    {
+      "start": 2284.01,
+      "key": "virtue-32",
+      "alt": "A father draws a coat around his sleeping child, followed by neighbours bringing a blanket to an injured traveller"
+    },
+    {
+      "start": 2323.81,
+      "key": "virtue-33",
+      "alt": "A father covers his sleeping child with his coat"
+    },
+    {
+      "start": 2358.835,
+      "key": "virtue-33-v2",
+      "alt": "A father covers his sleeping child with his coat"
+    },
+    {
+      "start": 2393.86,
+      "key": "virtue-33-v3",
+      "alt": "A father covers his sleeping child with his coat"
+    },
+    {
+      "start": 2428.885,
+      "key": "virtue-33-v4",
+      "alt": "A father covers his sleeping child with his coat"
+    },
+    {
+      "start": 2463.91,
+      "key": "virtue-34",
+      "alt": "The same father stands in the doorway with his child close to him"
+    },
+    {
+      "start": 2489.57,
+      "key": "virtue-34-v2",
+      "alt": "The same father stands in the doorway with his child close to him"
+    },
+    {
+      "start": 2515.23,
+      "key": "virtue-35",
+      "alt": "A passer-by pauses beside an injured traveller whose coat and bandaged arm indicate distress"
+    },
+    {
+      "start": 2541.9,
+      "key": "virtue-35-v2",
+      "alt": "A passer-by pauses beside an injured traveller whose coat and bandaged arm indicate distress"
+    },
+    {
+      "start": 2568.57,
+      "key": "virtue-36",
+      "alt": "Several people bring a blanket and water to the traveller’s bench"
+    },
+    {
+      "start": 2606.11,
+      "key": "virtue-37",
+      "alt": "Four short stills revisit the child, the purchase, the ledger and the scale"
+    },
+    {
+      "start": 2645.37,
+      "key": "virtue-38",
+      "alt": "Return to the same child, customer and injured traveller in separate matching stills"
+    },
+    {
+      "start": 2682.683,
+      "key": "virtue-38-v2",
+      "alt": "Return to the same child, customer and injured traveller in separate matching stills"
+    },
+    {
+      "start": 2719.997,
+      "key": "virtue-38-v3",
+      "alt": "Return to the same child, customer and injured traveller in separate matching stills"
+    },
+    {
+      "start": 2757.31,
+      "key": "virtue-39",
+      "alt": "First show a generous table through a single window"
+    },
+    {
+      "start": 2795.58,
+      "key": "virtue-39-v2",
+      "alt": "First show a generous table through a single window"
+    },
+    {
+      "start": 2833.85,
+      "key": "virtue-40",
+      "alt": "An angry man lowers his hand beside a doorway and backs away"
+    },
+    {
+      "start": 2872.777,
+      "key": "virtue-40-v2",
+      "alt": "An angry man lowers his hand beside a doorway and backs away"
+    },
+    {
+      "start": 2911.703,
+      "key": "virtue-40-v3",
+      "alt": "An angry man lowers his hand beside a doorway and backs away"
+    },
+    {
+      "start": 2950.63,
+      "key": "virtue-41",
+      "alt": "The bystander who intervened stands between the two people at a respectful distance"
+    },
+    {
+      "start": 2977.48,
+      "key": "virtue-41-v2",
+      "alt": "The bystander who intervened stands between the two people at a respectful distance"
+    },
+    {
+      "start": 3004.33,
+      "key": "virtue-42",
+      "alt": "The neighbour listening to a finished piece of music returns"
+    },
+    {
+      "start": 3039.792,
+      "key": "virtue-43",
+      "alt": "Return to the musical score on the opened desk"
+    },
+    {
+      "start": 3070.647,
+      "key": "virtue-43-v2",
+      "alt": "Return to the musical score on the opened desk"
+    },
+    {
+      "start": 3101.501,
+      "key": "virtue-43-v3",
+      "alt": "Return to the musical score on the opened desk"
+    },
+    {
+      "start": 3132.356,
+      "key": "virtue-44",
+      "alt": "Wide still of the neighbourhood assembled in one room, with the merchant, father and traveller recognizable"
+    },
+    {
+      "start": 3155.583,
+      "key": "virtue-44-v2",
+      "alt": "Wide still of the neighbourhood assembled in one room, with the merchant, father and traveller recognizable"
+    },
+    {
+      "start": 3178.81,
+      "key": "virtue-45",
+      "alt": "The merchant puts his account book beside a corrected delivery and looks at the customer"
+    },
+    {
+      "start": 3215.37,
+      "key": "virtue-45-v2",
+      "alt": "The merchant puts his account book beside a corrected delivery and looks at the customer"
+    },
+    {
+      "start": 3251.93,
+      "key": "virtue-45-v3",
+      "alt": "The merchant puts his account book beside a corrected delivery and looks at the customer"
+    },
+    {
+      "start": 3288.49,
+      "key": "virtue-46",
+      "alt": "A reader looks up from the open Bible in steady window light"
+    },
+    {
+      "start": 3322.463,
+      "key": "virtue-46-v2",
+      "alt": "A reader looks up from the open Bible in steady window light"
+    },
+    {
+      "start": 3356.437,
+      "key": "virtue-46-v3",
+      "alt": "A reader looks up from the open Bible in steady window light"
+    },
+    {
+      "start": 3390.41,
+      "key": "virtue-47",
+      "alt": "The closing composition reunites the accurate scale, shared bread and open book in one workshop seen from the street"
+    },
+    {
+      "start": 3405.163,
+      "key": "virtue-47-v2",
+      "alt": "The closing composition reunites the accurate scale, shared bread and open book in one workshop seen from the street"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 5,
+      "line": "A disposition can look admirable within a small circle and still be harmful when its effects on others are taken into account.",
+      "start": 21.52,
+      "end": 28.4,
+      "words": [
+        {
+          "text": "A",
+          "start": 21.52,
+          "end": 21.66
+        },
+        {
+          "text": "disposition",
+          "start": 21.66,
+          "end": 22.1
+        },
+        {
+          "text": "can",
+          "start": 22.1,
+          "end": 22.5
+        },
+        {
+          "text": "look",
+          "start": 22.5,
+          "end": 22.68
+        },
+        {
+          "text": "admirable",
+          "start": 22.68,
+          "end": 23.16
+        },
+        {
+          "text": "within",
+          "start": 23.16,
+          "end": 23.48
+        },
+        {
+          "text": "a",
+          "start": 23.48,
+          "end": 23.64
+        },
+        {
+          "text": "small",
+          "start": 23.64,
+          "end": 23.92
+        },
+        {
+          "text": "circle",
+          "start": 23.92,
+          "end": 24.4
+        },
+        {
+          "text": "and",
+          "start": 24.4,
+          "end": 24.88
+        },
+        {
+          "text": "still",
+          "start": 24.88,
+          "end": 25.16
+        },
+        {
+          "text": "be",
+          "start": 25.16,
+          "end": 25.34
+        },
+        {
+          "text": "harmful",
+          "start": 25.34,
+          "end": 25.72
+        },
+        {
+          "text": "when",
+          "start": 25.72,
+          "end": 26.24
+        },
+        {
+          "text": "its",
+          "start": 26.24,
+          "end": 26.42
+        },
+        {
+          "text": "effects",
+          "start": 26.42,
+          "end": 26.72
+        },
+        {
+          "text": "on",
+          "start": 26.72,
+          "end": 26.96
+        },
+        {
+          "text": "others",
+          "start": 26.96,
+          "end": 27.22
+        },
+        {
+          "text": "are",
+          "start": 27.22,
+          "end": 27.46
+        },
+        {
+          "text": "taken",
+          "start": 27.46,
+          "end": 27.72
+        },
+        {
+          "text": "into",
+          "start": 27.72,
+          "end": 28.0
+        },
+        {
+          "text": "account.",
+          "start": 28.0,
+          "end": 28.4
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 11,
+      "line": "True virtue most essentially consists in benevolence to being in general.",
+      "start": 128.44,
+      "end": 132.78,
+      "words": [
+        {
+          "text": "True",
+          "start": 128.44,
+          "end": 128.6
+        },
+        {
+          "text": "virtue",
+          "start": 128.6,
+          "end": 129.0
+        },
+        {
+          "text": "most",
+          "start": 129.0,
+          "end": 129.56
+        },
+        {
+          "text": "essentially",
+          "start": 129.56,
+          "end": 130.18
+        },
+        {
+          "text": "consists",
+          "start": 130.18,
+          "end": 130.76
+        },
+        {
+          "text": "in",
+          "start": 130.76,
+          "end": 131.1
+        },
+        {
+          "text": "benevolence",
+          "start": 131.1,
+          "end": 131.72
+        },
+        {
+          "text": "to",
+          "start": 131.72,
+          "end": 131.94
+        },
+        {
+          "text": "being",
+          "start": 131.94,
+          "end": 132.18
+        },
+        {
+          "text": "in",
+          "start": 132.18,
+          "end": 132.4
+        },
+        {
+          "text": "general.",
+          "start": 132.4,
+          "end": 132.78
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 15,
+      "line": "Beauty does not consist in discord and dissent, but in consent and agreement.",
+      "start": 170.94,
+      "end": 175.36,
+      "words": [
+        {
+          "text": "Beauty",
+          "start": 170.94,
+          "end": 171.18
+        },
+        {
+          "text": "does",
+          "start": 171.18,
+          "end": 171.44
+        },
+        {
+          "text": "not",
+          "start": 171.44,
+          "end": 171.66
+        },
+        {
+          "text": "consist",
+          "start": 171.66,
+          "end": 172.04
+        },
+        {
+          "text": "in",
+          "start": 172.04,
+          "end": 172.32
+        },
+        {
+          "text": "discord",
+          "start": 172.32,
+          "end": 172.72
+        },
+        {
+          "text": "and",
+          "start": 172.72,
+          "end": 173.0
+        },
+        {
+          "text": "dissent,",
+          "start": 173.0,
+          "end": 173.82
+        },
+        {
+          "text": "but",
+          "start": 173.82,
+          "end": 174.0
+        },
+        {
+          "text": "in",
+          "start": 174.0,
+          "end": 174.16
+        },
+        {
+          "text": "consent",
+          "start": 174.16,
+          "end": 174.64
+        },
+        {
+          "text": "and",
+          "start": 174.64,
+          "end": 174.96
+        },
+        {
+          "text": "agreement.",
+          "start": 174.96,
+          "end": 175.36
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 17,
+      "line": "Love of benevolence is that affection or propensity of the heart to any being, which causes it to incline to its well-being, or disposes it to desire and take pleasure in its happiness.",
+      "start": 197.18,
+      "end": 207.78,
+      "words": [
+        {
+          "text": "Love",
+          "start": 197.18,
+          "end": 197.34
+        },
+        {
+          "text": "of",
+          "start": 197.34,
+          "end": 197.48
+        },
+        {
+          "text": "benevolence",
+          "start": 197.48,
+          "end": 198.08
+        },
+        {
+          "text": "is",
+          "start": 198.08,
+          "end": 198.28
+        },
+        {
+          "text": "that",
+          "start": 198.28,
+          "end": 198.46
+        },
+        {
+          "text": "affection",
+          "start": 198.46,
+          "end": 198.9
+        },
+        {
+          "text": "or",
+          "start": 198.9,
+          "end": 199.4
+        },
+        {
+          "text": "propensity",
+          "start": 199.4,
+          "end": 199.86
+        },
+        {
+          "text": "of",
+          "start": 199.86,
+          "end": 200.24
+        },
+        {
+          "text": "the",
+          "start": 200.24,
+          "end": 200.34
+        },
+        {
+          "text": "heart",
+          "start": 200.34,
+          "end": 200.54
+        },
+        {
+          "text": "to",
+          "start": 200.54,
+          "end": 200.78
+        },
+        {
+          "text": "any",
+          "start": 200.78,
+          "end": 200.98
+        },
+        {
+          "text": "being,",
+          "start": 200.98,
+          "end": 201.3
+        },
+        {
+          "text": "which",
+          "start": 201.78,
+          "end": 201.98
+        },
+        {
+          "text": "causes",
+          "start": 201.98,
+          "end": 202.3
+        },
+        {
+          "text": "it",
+          "start": 202.3,
+          "end": 202.58
+        },
+        {
+          "text": "to",
+          "start": 202.58,
+          "end": 202.72
+        },
+        {
+          "text": "incline",
+          "start": 202.72,
+          "end": 203.24
+        },
+        {
+          "text": "to",
+          "start": 203.24,
+          "end": 203.4
+        },
+        {
+          "text": "its",
+          "start": 203.4,
+          "end": 203.6
+        },
+        {
+          "text": "well-being,",
+          "start": 203.6,
+          "end": 204.12
+        },
+        {
+          "text": "or",
+          "start": 204.12,
+          "end": 204.84
+        },
+        {
+          "text": "disposes",
+          "start": 204.84,
+          "end": 205.34
+        },
+        {
+          "text": "it",
+          "start": 205.34,
+          "end": 205.62
+        },
+        {
+          "text": "to",
+          "start": 205.62,
+          "end": 205.78
+        },
+        {
+          "text": "desire",
+          "start": 205.78,
+          "end": 206.14
+        },
+        {
+          "text": "and",
+          "start": 206.14,
+          "end": 206.48
+        },
+        {
+          "text": "take",
+          "start": 206.48,
+          "end": 206.68
+        },
+        {
+          "text": "pleasure",
+          "start": 206.68,
+          "end": 207.04
+        },
+        {
+          "text": "in",
+          "start": 207.04,
+          "end": 207.28
+        },
+        {
+          "text": "its",
+          "start": 207.28,
+          "end": 207.42
+        },
+        {
+          "text": "happiness.",
+          "start": 207.42,
+          "end": 207.78
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 24,
+      "line": "And it will seek the good of every individual being unless it be conceived as not consistent with the highest good of being in general.",
+      "start": 285.9,
+      "end": 293.16,
+      "words": [
+        {
+          "text": "And",
+          "start": 285.9,
+          "end": 286.02
+        },
+        {
+          "text": "it",
+          "start": 286.02,
+          "end": 286.12
+        },
+        {
+          "text": "will",
+          "start": 286.12,
+          "end": 286.24
+        },
+        {
+          "text": "seek",
+          "start": 286.24,
+          "end": 286.46
+        },
+        {
+          "text": "the",
+          "start": 286.46,
+          "end": 286.66
+        },
+        {
+          "text": "good",
+          "start": 286.66,
+          "end": 286.88
+        },
+        {
+          "text": "of",
+          "start": 286.88,
+          "end": 287.1
+        },
+        {
+          "text": "every",
+          "start": 287.1,
+          "end": 287.42
+        },
+        {
+          "text": "individual",
+          "start": 287.42,
+          "end": 287.96
+        },
+        {
+          "text": "being",
+          "start": 287.96,
+          "end": 288.38
+        },
+        {
+          "text": "unless",
+          "start": 288.78,
+          "end": 289.04
+        },
+        {
+          "text": "it",
+          "start": 289.04,
+          "end": 289.22
+        },
+        {
+          "text": "be",
+          "start": 289.22,
+          "end": 289.34
+        },
+        {
+          "text": "conceived",
+          "start": 289.34,
+          "end": 289.8
+        },
+        {
+          "text": "as",
+          "start": 289.8,
+          "end": 290.12
+        },
+        {
+          "text": "not",
+          "start": 290.12,
+          "end": 290.4
+        },
+        {
+          "text": "consistent",
+          "start": 290.4,
+          "end": 290.88
+        },
+        {
+          "text": "with",
+          "start": 290.88,
+          "end": 291.4
+        },
+        {
+          "text": "the",
+          "start": 291.4,
+          "end": 291.56
+        },
+        {
+          "text": "highest",
+          "start": 291.56,
+          "end": 291.94
+        },
+        {
+          "text": "good",
+          "start": 291.94,
+          "end": 292.22
+        },
+        {
+          "text": "of",
+          "start": 292.22,
+          "end": 292.36
+        },
+        {
+          "text": "being",
+          "start": 292.36,
+          "end": 292.56
+        },
+        {
+          "text": "in",
+          "start": 292.56,
+          "end": 292.8
+        },
+        {
+          "text": "general.",
+          "start": 292.8,
+          "end": 293.16
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 26,
+      "line": "A secondary ground of pure benevolence is virtuous benevolence itself in its object.",
+      "start": 320.92,
+      "end": 326.96,
+      "words": [
+        {
+          "text": "A",
+          "start": 320.92,
+          "end": 321.78
+        },
+        {
+          "text": "secondary",
+          "start": 321.78,
+          "end": 322.2
+        },
+        {
+          "text": "ground",
+          "start": 322.2,
+          "end": 322.66
+        },
+        {
+          "text": "of",
+          "start": 322.66,
+          "end": 322.88
+        },
+        {
+          "text": "pure",
+          "start": 322.88,
+          "end": 323.14
+        },
+        {
+          "text": "benevolence",
+          "start": 323.14,
+          "end": 323.82
+        },
+        {
+          "text": "is",
+          "start": 323.82,
+          "end": 324.24
+        },
+        {
+          "text": "virtuous",
+          "start": 324.24,
+          "end": 324.76
+        },
+        {
+          "text": "benevolence",
+          "start": 324.76,
+          "end": 325.48
+        },
+        {
+          "text": "itself",
+          "start": 325.48,
+          "end": 325.94
+        },
+        {
+          "text": "in",
+          "start": 325.94,
+          "end": 326.36
+        },
+        {
+          "text": "its",
+          "start": 326.36,
+          "end": 326.5
+        },
+        {
+          "text": "object.",
+          "start": 326.5,
+          "end": 326.96
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 32,
+      "line": "It is impossible that any one should truly relish this beauty, consisting in general benevolence, who has not that temper himself.",
+      "start": 396.62,
+      "end": 404.14,
+      "words": [
+        {
+          "text": "It",
+          "start": 396.62,
+          "end": 396.7
+        },
+        {
+          "text": "is",
+          "start": 396.7,
+          "end": 396.82
+        },
+        {
+          "text": "impossible",
+          "start": 396.82,
+          "end": 397.26
+        },
+        {
+          "text": "that",
+          "start": 397.26,
+          "end": 397.74
+        },
+        {
+          "text": "any",
+          "start": 397.74,
+          "end": 397.9
+        },
+        {
+          "text": "one",
+          "start": 397.9,
+          "end": 398.06
+        },
+        {
+          "text": "should",
+          "start": 398.06,
+          "end": 398.36
+        },
+        {
+          "text": "truly",
+          "start": 398.36,
+          "end": 398.86
+        },
+        {
+          "text": "relish",
+          "start": 398.86,
+          "end": 399.34
+        },
+        {
+          "text": "this",
+          "start": 399.34,
+          "end": 399.54
+        },
+        {
+          "text": "beauty,",
+          "start": 399.54,
+          "end": 399.92
+        },
+        {
+          "text": "consisting",
+          "start": 400.44,
+          "end": 400.82
+        },
+        {
+          "text": "in",
+          "start": 400.82,
+          "end": 401.2
+        },
+        {
+          "text": "general",
+          "start": 401.2,
+          "end": 401.6
+        },
+        {
+          "text": "benevolence,",
+          "start": 401.6,
+          "end": 402.26
+        },
+        {
+          "text": "who",
+          "start": 402.26,
+          "end": 402.7
+        },
+        {
+          "text": "has",
+          "start": 402.7,
+          "end": 402.9
+        },
+        {
+          "text": "not",
+          "start": 402.9,
+          "end": 403.16
+        },
+        {
+          "text": "that",
+          "start": 403.16,
+          "end": 403.4
+        },
+        {
+          "text": "temper",
+          "start": 403.4,
+          "end": 403.68
+        },
+        {
+          "text": "himself.",
+          "start": 403.68,
+          "end": 404.14
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 35,
+      "line": "Since God is infinitely greater than all created beings and supremely excellent, a love that takes account of the whole must place him first.",
+      "start": 448.38,
+      "end": 457.9,
+      "words": [
+        {
+          "text": "Since",
+          "start": 448.38,
+          "end": 449.3
+        },
+        {
+          "text": "God",
+          "start": 449.3,
+          "end": 449.68
+        },
+        {
+          "text": "is",
+          "start": 449.68,
+          "end": 449.94
+        },
+        {
+          "text": "infinitely",
+          "start": 449.94,
+          "end": 450.46
+        },
+        {
+          "text": "greater",
+          "start": 450.46,
+          "end": 450.86
+        },
+        {
+          "text": "than",
+          "start": 450.86,
+          "end": 451.2
+        },
+        {
+          "text": "all",
+          "start": 451.2,
+          "end": 451.56
+        },
+        {
+          "text": "created",
+          "start": 451.56,
+          "end": 452.0
+        },
+        {
+          "text": "beings",
+          "start": 452.0,
+          "end": 452.42
+        },
+        {
+          "text": "and",
+          "start": 452.42,
+          "end": 453.06
+        },
+        {
+          "text": "supremely",
+          "start": 453.06,
+          "end": 453.7
+        },
+        {
+          "text": "excellent,",
+          "start": 453.7,
+          "end": 454.18
+        },
+        {
+          "text": "a",
+          "start": 454.74,
+          "end": 454.82
+        },
+        {
+          "text": "love",
+          "start": 454.82,
+          "end": 455.1
+        },
+        {
+          "text": "that",
+          "start": 455.1,
+          "end": 455.34
+        },
+        {
+          "text": "takes",
+          "start": 455.34,
+          "end": 455.54
+        },
+        {
+          "text": "account",
+          "start": 455.54,
+          "end": 456.0
+        },
+        {
+          "text": "of",
+          "start": 456.0,
+          "end": 456.14
+        },
+        {
+          "text": "the",
+          "start": 456.14,
+          "end": 456.26
+        },
+        {
+          "text": "whole",
+          "start": 456.26,
+          "end": 456.58
+        },
+        {
+          "text": "must",
+          "start": 456.58,
+          "end": 456.96
+        },
+        {
+          "text": "place",
+          "start": 456.96,
+          "end": 457.26
+        },
+        {
+          "text": "him",
+          "start": 457.26,
+          "end": 457.48
+        },
+        {
+          "text": "first.",
+          "start": 457.48,
+          "end": 457.9
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 38,
+      "line": "From what has been said, it is evident, that true virtue must chiefly consist in love to god",
+      "start": 482.26,
+      "end": 487.62,
+      "words": [
+        {
+          "text": "From",
+          "start": 482.26,
+          "end": 482.295
+        },
+        {
+          "text": "what",
+          "start": 482.295,
+          "end": 482.42
+        },
+        {
+          "text": "has",
+          "start": 482.42,
+          "end": 482.64
+        },
+        {
+          "text": "been",
+          "start": 482.64,
+          "end": 482.82
+        },
+        {
+          "text": "said,",
+          "start": 482.82,
+          "end": 483.2
+        },
+        {
+          "text": "it",
+          "start": 483.64,
+          "end": 483.675
+        },
+        {
+          "text": "is",
+          "start": 483.675,
+          "end": 483.78
+        },
+        {
+          "text": "evident,",
+          "start": 483.78,
+          "end": 484.2
+        },
+        {
+          "text": "that",
+          "start": 484.2,
+          "end": 484.74
+        },
+        {
+          "text": "true",
+          "start": 484.74,
+          "end": 485.0
+        },
+        {
+          "text": "virtue",
+          "start": 485.0,
+          "end": 485.4
+        },
+        {
+          "text": "must",
+          "start": 485.4,
+          "end": 485.66
+        },
+        {
+          "text": "chiefly",
+          "start": 485.66,
+          "end": 486.1
+        },
+        {
+          "text": "consist",
+          "start": 486.1,
+          "end": 486.62
+        },
+        {
+          "text": "in",
+          "start": 486.62,
+          "end": 486.92
+        },
+        {
+          "text": "love",
+          "start": 486.92,
+          "end": 487.1
+        },
+        {
+          "text": "to",
+          "start": 487.1,
+          "end": 487.3
+        },
+        {
+          "text": "god",
+          "start": 487.3,
+          "end": 487.62
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 42,
+      "line": "God is infinitely the greatest Being, so he is allowed to be infinitely the most beautiful and excellent:",
+      "start": 537.7,
+      "end": 543.5,
+      "words": [
+        {
+          "text": "God",
+          "start": 537.7,
+          "end": 537.96
+        },
+        {
+          "text": "is",
+          "start": 537.96,
+          "end": 538.24
+        },
+        {
+          "text": "infinitely",
+          "start": 538.24,
+          "end": 538.66
+        },
+        {
+          "text": "the",
+          "start": 538.66,
+          "end": 538.98
+        },
+        {
+          "text": "greatest",
+          "start": 538.98,
+          "end": 539.26
+        },
+        {
+          "text": "Being,",
+          "start": 539.26,
+          "end": 539.68
+        },
+        {
+          "text": "so",
+          "start": 540.1,
+          "end": 540.3
+        },
+        {
+          "text": "he",
+          "start": 540.3,
+          "end": 540.44
+        },
+        {
+          "text": "is",
+          "start": 540.44,
+          "end": 540.54
+        },
+        {
+          "text": "allowed",
+          "start": 540.54,
+          "end": 540.82
+        },
+        {
+          "text": "to",
+          "start": 540.82,
+          "end": 541.0
+        },
+        {
+          "text": "be",
+          "start": 541.0,
+          "end": 541.16
+        },
+        {
+          "text": "infinitely",
+          "start": 541.16,
+          "end": 541.58
+        },
+        {
+          "text": "the",
+          "start": 541.58,
+          "end": 541.88
+        },
+        {
+          "text": "most",
+          "start": 541.88,
+          "end": 542.14
+        },
+        {
+          "text": "beautiful",
+          "start": 542.14,
+          "end": 542.64
+        },
+        {
+          "text": "and",
+          "start": 542.64,
+          "end": 543.06
+        },
+        {
+          "text": "excellent:",
+          "start": 543.06,
+          "end": 543.5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 51,
+      "line": "A benevolent propensity of heart is exercised, not only in seeking to promote the happiness of the being towards whom it is exercised, but also in rejoicing in his happiness.",
+      "start": 639.693,
+      "end": 650.48,
+      "words": [
+        {
+          "text": "A",
+          "start": 639.693,
+          "end": 640.06
+        },
+        {
+          "text": "benevolent",
+          "start": 640.06,
+          "end": 640.48
+        },
+        {
+          "text": "propensity",
+          "start": 640.48,
+          "end": 641.08
+        },
+        {
+          "text": "of",
+          "start": 641.08,
+          "end": 641.36
+        },
+        {
+          "text": "heart",
+          "start": 641.36,
+          "end": 641.62
+        },
+        {
+          "text": "is",
+          "start": 641.62,
+          "end": 641.92
+        },
+        {
+          "text": "exercised,",
+          "start": 641.92,
+          "end": 642.62
+        },
+        {
+          "text": "not",
+          "start": 643.5,
+          "end": 643.54
+        },
+        {
+          "text": "only",
+          "start": 643.54,
+          "end": 643.88
+        },
+        {
+          "text": "in",
+          "start": 643.88,
+          "end": 644.06
+        },
+        {
+          "text": "seeking",
+          "start": 644.06,
+          "end": 644.3
+        },
+        {
+          "text": "to",
+          "start": 644.3,
+          "end": 644.6
+        },
+        {
+          "text": "promote",
+          "start": 644.6,
+          "end": 644.9
+        },
+        {
+          "text": "the",
+          "start": 644.9,
+          "end": 645.12
+        },
+        {
+          "text": "happiness",
+          "start": 645.12,
+          "end": 645.44
+        },
+        {
+          "text": "of",
+          "start": 645.44,
+          "end": 645.74
+        },
+        {
+          "text": "the",
+          "start": 645.74,
+          "end": 645.86
+        },
+        {
+          "text": "being",
+          "start": 645.86,
+          "end": 646.04
+        },
+        {
+          "text": "towards",
+          "start": 646.04,
+          "end": 646.4
+        },
+        {
+          "text": "whom",
+          "start": 646.4,
+          "end": 646.74
+        },
+        {
+          "text": "it",
+          "start": 646.74,
+          "end": 646.88
+        },
+        {
+          "text": "is",
+          "start": 646.88,
+          "end": 647.0
+        },
+        {
+          "text": "exercised,",
+          "start": 647.0,
+          "end": 647.66
+        },
+        {
+          "text": "but",
+          "start": 648.32,
+          "end": 648.5
+        },
+        {
+          "text": "also",
+          "start": 648.5,
+          "end": 648.82
+        },
+        {
+          "text": "in",
+          "start": 648.82,
+          "end": 649.1
+        },
+        {
+          "text": "rejoicing",
+          "start": 649.1,
+          "end": 649.78
+        },
+        {
+          "text": "in",
+          "start": 649.78,
+          "end": 649.98
+        },
+        {
+          "text": "his",
+          "start": 649.98,
+          "end": 650.1
+        },
+        {
+          "text": "happiness.",
+          "start": 650.1,
+          "end": 650.48
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 54,
+      "line": "Such a private affection, detached from general benevolence, and independent on it, as the case may be, will be against general benevolence, or of a contrary tendency;",
+      "start": 671.24,
+      "end": 681.04,
+      "words": [
+        {
+          "text": "Such",
+          "start": 671.24,
+          "end": 671.28
+        },
+        {
+          "text": "a",
+          "start": 671.28,
+          "end": 671.44
+        },
+        {
+          "text": "private",
+          "start": 671.44,
+          "end": 671.7
+        },
+        {
+          "text": "affection,",
+          "start": 671.7,
+          "end": 672.3
+        },
+        {
+          "text": "detached",
+          "start": 672.66,
+          "end": 672.96
+        },
+        {
+          "text": "from",
+          "start": 672.96,
+          "end": 673.32
+        },
+        {
+          "text": "general",
+          "start": 673.32,
+          "end": 673.66
+        },
+        {
+          "text": "benevolence,",
+          "start": 673.66,
+          "end": 674.3
+        },
+        {
+          "text": "and",
+          "start": 674.3,
+          "end": 674.62
+        },
+        {
+          "text": "independent",
+          "start": 674.62,
+          "end": 675.16
+        },
+        {
+          "text": "on",
+          "start": 675.16,
+          "end": 675.52
+        },
+        {
+          "text": "it,",
+          "start": 675.52,
+          "end": 675.74
+        },
+        {
+          "text": "as",
+          "start": 676.04,
+          "end": 676.2
+        },
+        {
+          "text": "the",
+          "start": 676.2,
+          "end": 676.36
+        },
+        {
+          "text": "case",
+          "start": 676.36,
+          "end": 676.6
+        },
+        {
+          "text": "may",
+          "start": 676.6,
+          "end": 676.82
+        },
+        {
+          "text": "be,",
+          "start": 676.82,
+          "end": 677.14
+        },
+        {
+          "text": "will",
+          "start": 677.38,
+          "end": 677.6
+        },
+        {
+          "text": "be",
+          "start": 677.6,
+          "end": 677.76
+        },
+        {
+          "text": "against",
+          "start": 677.76,
+          "end": 678.12
+        },
+        {
+          "text": "general",
+          "start": 678.12,
+          "end": 678.54
+        },
+        {
+          "text": "benevolence,",
+          "start": 678.54,
+          "end": 679.24
+        },
+        {
+          "text": "or",
+          "start": 679.24,
+          "end": 679.72
+        },
+        {
+          "text": "of",
+          "start": 679.72,
+          "end": 679.94
+        },
+        {
+          "text": "a",
+          "start": 679.94,
+          "end": 680.08
+        },
+        {
+          "text": "contrary",
+          "start": 680.08,
+          "end": 680.46
+        },
+        {
+          "text": "tendency;",
+          "start": 680.46,
+          "end": 681.04
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 62,
+      "line": "the mutual love and friendship which subsists eternally and necessarily between the several persons in the Godhead, or that infinitely strong propensity there is in these divine persons one to another.",
+      "start": 797.86,
+      "end": 809.54,
+      "words": [
+        {
+          "text": "the",
+          "start": 797.86,
+          "end": 797.98
+        },
+        {
+          "text": "mutual",
+          "start": 797.98,
+          "end": 798.2
+        },
+        {
+          "text": "love",
+          "start": 798.2,
+          "end": 798.64
+        },
+        {
+          "text": "and",
+          "start": 798.64,
+          "end": 798.82
+        },
+        {
+          "text": "friendship",
+          "start": 798.82,
+          "end": 799.26
+        },
+        {
+          "text": "which",
+          "start": 799.26,
+          "end": 799.7
+        },
+        {
+          "text": "subsists",
+          "start": 799.7,
+          "end": 800.28
+        },
+        {
+          "text": "eternally",
+          "start": 800.28,
+          "end": 800.88
+        },
+        {
+          "text": "and",
+          "start": 800.88,
+          "end": 801.26
+        },
+        {
+          "text": "necessarily",
+          "start": 801.26,
+          "end": 801.76
+        },
+        {
+          "text": "between",
+          "start": 801.76,
+          "end": 802.32
+        },
+        {
+          "text": "the",
+          "start": 802.32,
+          "end": 802.5
+        },
+        {
+          "text": "several",
+          "start": 802.5,
+          "end": 802.82
+        },
+        {
+          "text": "persons",
+          "start": 802.82,
+          "end": 803.24
+        },
+        {
+          "text": "in",
+          "start": 803.24,
+          "end": 803.52
+        },
+        {
+          "text": "the",
+          "start": 803.52,
+          "end": 803.64
+        },
+        {
+          "text": "Godhead,",
+          "start": 803.64,
+          "end": 804.1
+        },
+        {
+          "text": "or",
+          "start": 804.1,
+          "end": 804.6
+        },
+        {
+          "text": "that",
+          "start": 804.6,
+          "end": 804.86
+        },
+        {
+          "text": "infinitely",
+          "start": 804.86,
+          "end": 805.32
+        },
+        {
+          "text": "strong",
+          "start": 805.32,
+          "end": 805.74
+        },
+        {
+          "text": "propensity",
+          "start": 805.74,
+          "end": 806.3
+        },
+        {
+          "text": "there",
+          "start": 806.88,
+          "end": 807.06
+        },
+        {
+          "text": "is",
+          "start": 807.06,
+          "end": 807.24
+        },
+        {
+          "text": "in",
+          "start": 807.24,
+          "end": 807.42
+        },
+        {
+          "text": "these",
+          "start": 807.42,
+          "end": 807.64
+        },
+        {
+          "text": "divine",
+          "start": 807.64,
+          "end": 808.06
+        },
+        {
+          "text": "persons",
+          "start": 808.06,
+          "end": 808.54
+        },
+        {
+          "text": "one",
+          "start": 808.54,
+          "end": 809.06
+        },
+        {
+          "text": "to",
+          "start": 809.06,
+          "end": 809.26
+        },
+        {
+          "text": "another.",
+          "start": 809.26,
+          "end": 809.54
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 69,
+      "line": "Therefore, they are good moral agents, whose temper of mind, or propensity of heart, is agreeable to the end for which God made moral agents.",
+      "start": 901.22,
+      "end": 910.06,
+      "words": [
+        {
+          "text": "Therefore,",
+          "start": 901.22,
+          "end": 901.54
+        },
+        {
+          "text": "they",
+          "start": 902.0,
+          "end": 902.08
+        },
+        {
+          "text": "are",
+          "start": 902.08,
+          "end": 902.28
+        },
+        {
+          "text": "good",
+          "start": 902.28,
+          "end": 902.62
+        },
+        {
+          "text": "moral",
+          "start": 902.62,
+          "end": 903.0
+        },
+        {
+          "text": "agents,",
+          "start": 903.0,
+          "end": 903.5
+        },
+        {
+          "text": "whose",
+          "start": 903.98,
+          "end": 904.2
+        },
+        {
+          "text": "temper",
+          "start": 904.2,
+          "end": 904.46
+        },
+        {
+          "text": "of",
+          "start": 904.46,
+          "end": 904.74
+        },
+        {
+          "text": "mind,",
+          "start": 904.74,
+          "end": 905.12
+        },
+        {
+          "text": "or",
+          "start": 905.36,
+          "end": 905.58
+        },
+        {
+          "text": "propensity",
+          "start": 905.58,
+          "end": 906.04
+        },
+        {
+          "text": "of",
+          "start": 906.04,
+          "end": 906.38
+        },
+        {
+          "text": "heart,",
+          "start": 906.38,
+          "end": 906.62
+        },
+        {
+          "text": "is",
+          "start": 906.92,
+          "end": 907.16
+        },
+        {
+          "text": "agreeable",
+          "start": 907.16,
+          "end": 907.46
+        },
+        {
+          "text": "to",
+          "start": 907.46,
+          "end": 907.8
+        },
+        {
+          "text": "the",
+          "start": 907.8,
+          "end": 907.96
+        },
+        {
+          "text": "end",
+          "start": 907.96,
+          "end": 908.16
+        },
+        {
+          "text": "for",
+          "start": 908.16,
+          "end": 908.38
+        },
+        {
+          "text": "which",
+          "start": 908.38,
+          "end": 908.64
+        },
+        {
+          "text": "God",
+          "start": 908.64,
+          "end": 908.94
+        },
+        {
+          "text": "made",
+          "start": 908.94,
+          "end": 909.26
+        },
+        {
+          "text": "moral",
+          "start": 909.26,
+          "end": 909.62
+        },
+        {
+          "text": "agents.",
+          "start": 909.62,
+          "end": 910.06
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 72,
+      "line": "This second kind is real beauty.",
+      "start": 941.7,
+      "end": 944.52,
+      "words": [
+        {
+          "text": "This",
+          "start": 941.7,
+          "end": 942.72
+        },
+        {
+          "text": "second",
+          "start": 942.72,
+          "end": 943.12
+        },
+        {
+          "text": "kind",
+          "start": 943.12,
+          "end": 943.4
+        },
+        {
+          "text": "is",
+          "start": 943.4,
+          "end": 943.72
+        },
+        {
+          "text": "real",
+          "start": 943.72,
+          "end": 944.14
+        },
+        {
+          "text": "beauty.",
+          "start": 944.14,
+          "end": 944.52
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 76,
+      "line": "Yet there is another, inferior, secondary beauty, which is some image of this, and which is not peculiar to spiritual beings, but is found even in inanimate things",
+      "start": 991.997,
+      "end": 1002.08,
+      "words": [
+        {
+          "text": "Yet",
+          "start": 991.997,
+          "end": 992.2
+        },
+        {
+          "text": "there",
+          "start": 992.2,
+          "end": 992.4
+        },
+        {
+          "text": "is",
+          "start": 992.4,
+          "end": 992.6
+        },
+        {
+          "text": "another,",
+          "start": 992.6,
+          "end": 992.96
+        },
+        {
+          "text": "inferior,",
+          "start": 992.96,
+          "end": 994.28
+        },
+        {
+          "text": "secondary",
+          "start": 994.28,
+          "end": 994.58
+        },
+        {
+          "text": "beauty,",
+          "start": 994.58,
+          "end": 995.06
+        },
+        {
+          "text": "which",
+          "start": 995.06,
+          "end": 995.5
+        },
+        {
+          "text": "is",
+          "start": 995.5,
+          "end": 995.68
+        },
+        {
+          "text": "some",
+          "start": 995.68,
+          "end": 995.86
+        },
+        {
+          "text": "image",
+          "start": 995.86,
+          "end": 996.18
+        },
+        {
+          "text": "of",
+          "start": 996.18,
+          "end": 996.38
+        },
+        {
+          "text": "this,",
+          "start": 996.38,
+          "end": 996.68
+        },
+        {
+          "text": "and",
+          "start": 997.14,
+          "end": 997.26
+        },
+        {
+          "text": "which",
+          "start": 997.26,
+          "end": 997.38
+        },
+        {
+          "text": "is",
+          "start": 997.38,
+          "end": 997.56
+        },
+        {
+          "text": "not",
+          "start": 997.56,
+          "end": 997.78
+        },
+        {
+          "text": "peculiar",
+          "start": 997.78,
+          "end": 998.2
+        },
+        {
+          "text": "to",
+          "start": 998.2,
+          "end": 998.48
+        },
+        {
+          "text": "spiritual",
+          "start": 998.48,
+          "end": 998.92
+        },
+        {
+          "text": "beings,",
+          "start": 998.92,
+          "end": 999.36
+        },
+        {
+          "text": "but",
+          "start": 999.9,
+          "end": 1000.08
+        },
+        {
+          "text": "is",
+          "start": 1000.08,
+          "end": 1000.22
+        },
+        {
+          "text": "found",
+          "start": 1000.22,
+          "end": 1000.48
+        },
+        {
+          "text": "even",
+          "start": 1000.48,
+          "end": 1000.94
+        },
+        {
+          "text": "in",
+          "start": 1000.94,
+          "end": 1001.16
+        },
+        {
+          "text": "inanimate",
+          "start": 1001.16,
+          "end": 1001.58
+        },
+        {
+          "text": "things",
+          "start": 1001.58,
+          "end": 1002.08
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 84,
+      "line": "There is a cordial agreement; that consists in concord and union of mind and heart",
+      "start": 1099.484,
+      "end": 1104.88,
+      "words": [
+        {
+          "text": "There",
+          "start": 1099.484,
+          "end": 1099.96
+        },
+        {
+          "text": "is",
+          "start": 1099.96,
+          "end": 1100.12
+        },
+        {
+          "text": "a",
+          "start": 1100.12,
+          "end": 1100.26
+        },
+        {
+          "text": "cordial",
+          "start": 1100.26,
+          "end": 1100.7
+        },
+        {
+          "text": "agreement;",
+          "start": 1100.7,
+          "end": 1101.12
+        },
+        {
+          "text": "that",
+          "start": 1101.12,
+          "end": 1101.82
+        },
+        {
+          "text": "consists",
+          "start": 1101.82,
+          "end": 1102.2
+        },
+        {
+          "text": "in",
+          "start": 1102.2,
+          "end": 1102.54
+        },
+        {
+          "text": "concord",
+          "start": 1102.54,
+          "end": 1103.06
+        },
+        {
+          "text": "and",
+          "start": 1103.06,
+          "end": 1103.32
+        },
+        {
+          "text": "union",
+          "start": 1103.32,
+          "end": 1103.66
+        },
+        {
+          "text": "of",
+          "start": 1103.66,
+          "end": 1103.9
+        },
+        {
+          "text": "mind",
+          "start": 1103.9,
+          "end": 1104.3
+        },
+        {
+          "text": "and",
+          "start": 1104.3,
+          "end": 1104.58
+        },
+        {
+          "text": "heart",
+          "start": 1104.58,
+          "end": 1104.88
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 89,
+      "line": "This secondary kind of beauty, consisting in uniformity and proportion, not only takes place in material and external things, but also in things immaterial;",
+      "start": 1162.66,
+      "end": 1172.02,
+      "words": [
+        {
+          "text": "This",
+          "start": 1162.66,
+          "end": 1162.82
+        },
+        {
+          "text": "secondary",
+          "start": 1162.82,
+          "end": 1163.24
+        },
+        {
+          "text": "kind",
+          "start": 1163.24,
+          "end": 1163.52
+        },
+        {
+          "text": "of",
+          "start": 1163.52,
+          "end": 1163.68
+        },
+        {
+          "text": "beauty,",
+          "start": 1163.68,
+          "end": 1163.98
+        },
+        {
+          "text": "consisting",
+          "start": 1164.26,
+          "end": 1164.7
+        },
+        {
+          "text": "in",
+          "start": 1164.7,
+          "end": 1164.96
+        },
+        {
+          "text": "uniformity",
+          "start": 1164.96,
+          "end": 1165.68
+        },
+        {
+          "text": "and",
+          "start": 1165.68,
+          "end": 1165.86
+        },
+        {
+          "text": "proportion,",
+          "start": 1165.86,
+          "end": 1166.38
+        },
+        {
+          "text": "not",
+          "start": 1167.0,
+          "end": 1167.14
+        },
+        {
+          "text": "only",
+          "start": 1167.14,
+          "end": 1167.42
+        },
+        {
+          "text": "takes",
+          "start": 1167.42,
+          "end": 1167.72
+        },
+        {
+          "text": "place",
+          "start": 1167.72,
+          "end": 1168.0
+        },
+        {
+          "text": "in",
+          "start": 1168.0,
+          "end": 1168.24
+        },
+        {
+          "text": "material",
+          "start": 1168.24,
+          "end": 1168.78
+        },
+        {
+          "text": "and",
+          "start": 1168.78,
+          "end": 1169.06
+        },
+        {
+          "text": "external",
+          "start": 1169.06,
+          "end": 1169.44
+        },
+        {
+          "text": "things,",
+          "start": 1169.44,
+          "end": 1169.88
+        },
+        {
+          "text": "but",
+          "start": 1170.42,
+          "end": 1170.6
+        },
+        {
+          "text": "also",
+          "start": 1170.6,
+          "end": 1170.96
+        },
+        {
+          "text": "in",
+          "start": 1170.96,
+          "end": 1171.2
+        },
+        {
+          "text": "things",
+          "start": 1171.2,
+          "end": 1171.5
+        },
+        {
+          "text": "immaterial;",
+          "start": 1171.5,
+          "end": 1172.02
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 93,
+      "line": "There is a beauty in the virtue called justice, which consists in the agreement of different things, that have relation to one another, in nature, manner, and measure;",
+      "start": 1217.88,
+      "end": 1227.52,
+      "words": [
+        {
+          "text": "There",
+          "start": 1217.88,
+          "end": 1218.04
+        },
+        {
+          "text": "is",
+          "start": 1218.04,
+          "end": 1218.16
+        },
+        {
+          "text": "a",
+          "start": 1218.16,
+          "end": 1218.3
+        },
+        {
+          "text": "beauty",
+          "start": 1218.3,
+          "end": 1218.6
+        },
+        {
+          "text": "in",
+          "start": 1218.6,
+          "end": 1218.88
+        },
+        {
+          "text": "the",
+          "start": 1218.88,
+          "end": 1218.98
+        },
+        {
+          "text": "virtue",
+          "start": 1218.98,
+          "end": 1219.32
+        },
+        {
+          "text": "called",
+          "start": 1219.32,
+          "end": 1219.68
+        },
+        {
+          "text": "justice,",
+          "start": 1219.68,
+          "end": 1220.16
+        },
+        {
+          "text": "which",
+          "start": 1220.7,
+          "end": 1220.92
+        },
+        {
+          "text": "consists",
+          "start": 1220.92,
+          "end": 1221.32
+        },
+        {
+          "text": "in",
+          "start": 1221.32,
+          "end": 1221.68
+        },
+        {
+          "text": "the",
+          "start": 1221.68,
+          "end": 1221.8
+        },
+        {
+          "text": "agreement",
+          "start": 1221.8,
+          "end": 1222.12
+        },
+        {
+          "text": "of",
+          "start": 1222.12,
+          "end": 1222.38
+        },
+        {
+          "text": "different",
+          "start": 1222.38,
+          "end": 1222.68
+        },
+        {
+          "text": "things,",
+          "start": 1222.68,
+          "end": 1223.14
+        },
+        {
+          "text": "that",
+          "start": 1223.14,
+          "end": 1223.66
+        },
+        {
+          "text": "have",
+          "start": 1223.66,
+          "end": 1223.88
+        },
+        {
+          "text": "relation",
+          "start": 1223.88,
+          "end": 1224.3
+        },
+        {
+          "text": "to",
+          "start": 1224.3,
+          "end": 1224.6
+        },
+        {
+          "text": "one",
+          "start": 1224.6,
+          "end": 1224.74
+        },
+        {
+          "text": "another,",
+          "start": 1224.74,
+          "end": 1225.08
+        },
+        {
+          "text": "in",
+          "start": 1225.08,
+          "end": 1225.66
+        },
+        {
+          "text": "nature,",
+          "start": 1225.66,
+          "end": 1226.08
+        },
+        {
+          "text": "manner,",
+          "start": 1226.58,
+          "end": 1226.78
+        },
+        {
+          "text": "and",
+          "start": 1226.78,
+          "end": 1227.2
+        },
+        {
+          "text": "measure;",
+          "start": 1227.2,
+          "end": 1227.52
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 103,
+      "line": "Who will affirm, that a disposition to approve of the harmony of good music, or the beauty of a square, or equilateral triangle, is the same with true holiness, or a truly virtuous disposition of mind?",
+      "start": 1333.947,
+      "end": 1347.06,
+      "words": [
+        {
+          "text": "Who",
+          "start": 1333.947,
+          "end": 1334.12
+        },
+        {
+          "text": "will",
+          "start": 1334.12,
+          "end": 1334.28
+        },
+        {
+          "text": "affirm,",
+          "start": 1334.28,
+          "end": 1334.66
+        },
+        {
+          "text": "that",
+          "start": 1334.66,
+          "end": 1335.32
+        },
+        {
+          "text": "a",
+          "start": 1335.32,
+          "end": 1335.4
+        },
+        {
+          "text": "disposition",
+          "start": 1335.4,
+          "end": 1335.84
+        },
+        {
+          "text": "to",
+          "start": 1335.84,
+          "end": 1336.2
+        },
+        {
+          "text": "approve",
+          "start": 1336.2,
+          "end": 1336.56
+        },
+        {
+          "text": "of",
+          "start": 1336.56,
+          "end": 1336.78
+        },
+        {
+          "text": "the",
+          "start": 1336.78,
+          "end": 1336.9
+        },
+        {
+          "text": "harmony",
+          "start": 1336.9,
+          "end": 1337.24
+        },
+        {
+          "text": "of",
+          "start": 1337.24,
+          "end": 1337.58
+        },
+        {
+          "text": "good",
+          "start": 1337.58,
+          "end": 1337.76
+        },
+        {
+          "text": "music,",
+          "start": 1337.76,
+          "end": 1338.16
+        },
+        {
+          "text": "or",
+          "start": 1338.72,
+          "end": 1338.94
+        },
+        {
+          "text": "the",
+          "start": 1338.94,
+          "end": 1339.12
+        },
+        {
+          "text": "beauty",
+          "start": 1339.12,
+          "end": 1339.38
+        },
+        {
+          "text": "of",
+          "start": 1339.38,
+          "end": 1339.66
+        },
+        {
+          "text": "a",
+          "start": 1339.66,
+          "end": 1339.78
+        },
+        {
+          "text": "square,",
+          "start": 1339.78,
+          "end": 1340.16
+        },
+        {
+          "text": "or",
+          "start": 1340.16,
+          "end": 1340.6
+        },
+        {
+          "text": "equilateral",
+          "start": 1340.6,
+          "end": 1341.2
+        },
+        {
+          "text": "triangle,",
+          "start": 1341.2,
+          "end": 1341.82
+        },
+        {
+          "text": "is",
+          "start": 1342.26,
+          "end": 1342.58
+        },
+        {
+          "text": "the",
+          "start": 1342.58,
+          "end": 1342.76
+        },
+        {
+          "text": "same",
+          "start": 1342.76,
+          "end": 1343.02
+        },
+        {
+          "text": "with",
+          "start": 1343.02,
+          "end": 1343.28
+        },
+        {
+          "text": "true",
+          "start": 1343.28,
+          "end": 1343.56
+        },
+        {
+          "text": "holiness,",
+          "start": 1343.56,
+          "end": 1344.1
+        },
+        {
+          "text": "or",
+          "start": 1344.1,
+          "end": 1344.76
+        },
+        {
+          "text": "a",
+          "start": 1344.76,
+          "end": 1344.96
+        },
+        {
+          "text": "truly",
+          "start": 1344.96,
+          "end": 1345.38
+        },
+        {
+          "text": "virtuous",
+          "start": 1345.38,
+          "end": 1345.92
+        },
+        {
+          "text": "disposition",
+          "start": 1345.92,
+          "end": 1346.5
+        },
+        {
+          "text": "of",
+          "start": 1346.5,
+          "end": 1346.82
+        },
+        {
+          "text": "mind?",
+          "start": 1346.82,
+          "end": 1347.06
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 108,
+      "line": "Private interest does explain much attachment to others.",
+      "start": 1400.44,
+      "end": 1404.22,
+      "words": [
+        {
+          "text": "Private",
+          "start": 1400.44,
+          "end": 1401.48
+        },
+        {
+          "text": "interest",
+          "start": 1401.48,
+          "end": 1402.02
+        },
+        {
+          "text": "does",
+          "start": 1402.02,
+          "end": 1402.36
+        },
+        {
+          "text": "explain",
+          "start": 1402.36,
+          "end": 1402.86
+        },
+        {
+          "text": "much",
+          "start": 1402.86,
+          "end": 1403.14
+        },
+        {
+          "text": "attachment",
+          "start": 1403.14,
+          "end": 1403.68
+        },
+        {
+          "text": "to",
+          "start": 1403.68,
+          "end": 1403.94
+        },
+        {
+          "text": "others.",
+          "start": 1403.94,
+          "end": 1404.22
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 110,
+      "line": "self-love is a man’s liking, and being suited and pleased in that which he likes, and which pleases him;",
+      "start": 1425.58,
+      "end": 1431.4,
+      "words": [
+        {
+          "text": "self-love",
+          "start": 1425.58,
+          "end": 1426.2
+        },
+        {
+          "text": "is",
+          "start": 1426.2,
+          "end": 1426.44
+        },
+        {
+          "text": "a",
+          "start": 1426.44,
+          "end": 1426.56
+        },
+        {
+          "text": "man’s",
+          "start": 1426.56,
+          "end": 1426.88
+        },
+        {
+          "text": "liking,",
+          "start": 1426.88,
+          "end": 1427.24
+        },
+        {
+          "text": "and",
+          "start": 1427.7,
+          "end": 1427.84
+        },
+        {
+          "text": "being",
+          "start": 1427.84,
+          "end": 1428.0
+        },
+        {
+          "text": "suited",
+          "start": 1428.0,
+          "end": 1428.4
+        },
+        {
+          "text": "and",
+          "start": 1428.4,
+          "end": 1428.66
+        },
+        {
+          "text": "pleased",
+          "start": 1428.66,
+          "end": 1429.02
+        },
+        {
+          "text": "in",
+          "start": 1429.02,
+          "end": 1429.24
+        },
+        {
+          "text": "that",
+          "start": 1429.24,
+          "end": 1429.44
+        },
+        {
+          "text": "which",
+          "start": 1429.44,
+          "end": 1429.56
+        },
+        {
+          "text": "he",
+          "start": 1429.56,
+          "end": 1429.72
+        },
+        {
+          "text": "likes,",
+          "start": 1429.72,
+          "end": 1429.98
+        },
+        {
+          "text": "and",
+          "start": 1430.32,
+          "end": 1430.46
+        },
+        {
+          "text": "which",
+          "start": 1430.46,
+          "end": 1430.64
+        },
+        {
+          "text": "pleases",
+          "start": 1430.64,
+          "end": 1431.04
+        },
+        {
+          "text": "him;",
+          "start": 1431.04,
+          "end": 1431.4
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 116,
+      "line": "Self-love, as the phrase is used in common speech, most commonly signifies a man’s regard to his confined private self",
+      "start": 1510.2,
+      "end": 1517.48,
+      "words": [
+        {
+          "text": "Self-love,",
+          "start": 1510.2,
+          "end": 1510.46
+        },
+        {
+          "text": "as",
+          "start": 1510.68,
+          "end": 1510.94
+        },
+        {
+          "text": "the",
+          "start": 1510.94,
+          "end": 1511.12
+        },
+        {
+          "text": "phrase",
+          "start": 1511.12,
+          "end": 1511.42
+        },
+        {
+          "text": "is",
+          "start": 1511.42,
+          "end": 1511.66
+        },
+        {
+          "text": "used",
+          "start": 1511.66,
+          "end": 1511.92
+        },
+        {
+          "text": "in",
+          "start": 1511.92,
+          "end": 1512.12
+        },
+        {
+          "text": "common",
+          "start": 1512.12,
+          "end": 1512.44
+        },
+        {
+          "text": "speech,",
+          "start": 1512.44,
+          "end": 1512.92
+        },
+        {
+          "text": "most",
+          "start": 1513.4,
+          "end": 1513.56
+        },
+        {
+          "text": "commonly",
+          "start": 1513.56,
+          "end": 1514.1
+        },
+        {
+          "text": "signifies",
+          "start": 1514.1,
+          "end": 1514.62
+        },
+        {
+          "text": "a",
+          "start": 1514.62,
+          "end": 1514.94
+        },
+        {
+          "text": "man’s",
+          "start": 1514.94,
+          "end": 1515.4
+        },
+        {
+          "text": "regard",
+          "start": 1515.4,
+          "end": 1515.72
+        },
+        {
+          "text": "to",
+          "start": 1515.72,
+          "end": 1515.98
+        },
+        {
+          "text": "his",
+          "start": 1515.98,
+          "end": 1516.14
+        },
+        {
+          "text": "confined",
+          "start": 1516.14,
+          "end": 1516.66
+        },
+        {
+          "text": "private",
+          "start": 1516.66,
+          "end": 1517.1
+        },
+        {
+          "text": "self",
+          "start": 1517.1,
+          "end": 1517.48
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 117,
+      "line": "so love to some others may truly be the effect of self-love;",
+      "start": 1525.34,
+      "end": 1528.72,
+      "words": [
+        {
+          "text": "so",
+          "start": 1525.34,
+          "end": 1525.38
+        },
+        {
+          "text": "love",
+          "start": 1525.38,
+          "end": 1525.68
+        },
+        {
+          "text": "to",
+          "start": 1525.68,
+          "end": 1525.86
+        },
+        {
+          "text": "some",
+          "start": 1525.86,
+          "end": 1526.06
+        },
+        {
+          "text": "others",
+          "start": 1526.06,
+          "end": 1526.38
+        },
+        {
+          "text": "may",
+          "start": 1526.38,
+          "end": 1526.62
+        },
+        {
+          "text": "truly",
+          "start": 1526.62,
+          "end": 1527.04
+        },
+        {
+          "text": "be",
+          "start": 1527.04,
+          "end": 1527.36
+        },
+        {
+          "text": "the",
+          "start": 1527.36,
+          "end": 1527.5
+        },
+        {
+          "text": "effect",
+          "start": 1527.5,
+          "end": 1527.82
+        },
+        {
+          "text": "of",
+          "start": 1527.82,
+          "end": 1528.02
+        },
+        {
+          "text": "self-love;",
+          "start": 1528.02,
+          "end": 1528.72
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 131,
+      "line": "These the constitution of the world makes to be united in interest, and accordingly to act as one, in innumerable affairs",
+      "start": 1717.192,
+      "end": 1724.04,
+      "words": [
+        {
+          "text": "These",
+          "start": 1717.192,
+          "end": 1717.4
+        },
+        {
+          "text": "the",
+          "start": 1717.4,
+          "end": 1717.64
+        },
+        {
+          "text": "constitution",
+          "start": 1717.64,
+          "end": 1718.18
+        },
+        {
+          "text": "of",
+          "start": 1718.18,
+          "end": 1718.44
+        },
+        {
+          "text": "the",
+          "start": 1718.44,
+          "end": 1718.56
+        },
+        {
+          "text": "world",
+          "start": 1718.56,
+          "end": 1718.82
+        },
+        {
+          "text": "makes",
+          "start": 1718.82,
+          "end": 1719.06
+        },
+        {
+          "text": "to",
+          "start": 1719.06,
+          "end": 1719.28
+        },
+        {
+          "text": "be",
+          "start": 1719.28,
+          "end": 1719.38
+        },
+        {
+          "text": "united",
+          "start": 1719.38,
+          "end": 1719.74
+        },
+        {
+          "text": "in",
+          "start": 1719.74,
+          "end": 1720.02
+        },
+        {
+          "text": "interest,",
+          "start": 1720.02,
+          "end": 1720.44
+        },
+        {
+          "text": "and",
+          "start": 1720.44,
+          "end": 1721.14
+        },
+        {
+          "text": "accordingly",
+          "start": 1721.14,
+          "end": 1721.54
+        },
+        {
+          "text": "to",
+          "start": 1721.54,
+          "end": 1721.88
+        },
+        {
+          "text": "act",
+          "start": 1721.88,
+          "end": 1722.16
+        },
+        {
+          "text": "as",
+          "start": 1722.16,
+          "end": 1722.42
+        },
+        {
+          "text": "one,",
+          "start": 1722.42,
+          "end": 1722.7
+        },
+        {
+          "text": "in",
+          "start": 1723.04,
+          "end": 1723.1
+        },
+        {
+          "text": "innumerable",
+          "start": 1723.1,
+          "end": 1723.52
+        },
+        {
+          "text": "affairs",
+          "start": 1723.52,
+          "end": 1724.04
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 133,
+      "line": "men may approve, and be disposed to commend, a benevolent temper from self-love;",
+      "start": 1746.58,
+      "end": 1750.24,
+      "words": [
+        {
+          "text": "men",
+          "start": 1746.58,
+          "end": 1746.615
+        },
+        {
+          "text": "may",
+          "start": 1746.615,
+          "end": 1746.65
+        },
+        {
+          "text": "approve,",
+          "start": 1746.65,
+          "end": 1746.685
+        },
+        {
+          "text": "and",
+          "start": 1746.685,
+          "end": 1746.72
+        },
+        {
+          "text": "be",
+          "start": 1746.72,
+          "end": 1746.755
+        },
+        {
+          "text": "disposed",
+          "start": 1746.755,
+          "end": 1747.16
+        },
+        {
+          "text": "to",
+          "start": 1747.16,
+          "end": 1747.44
+        },
+        {
+          "text": "commend,",
+          "start": 1747.44,
+          "end": 1747.8
+        },
+        {
+          "text": "a",
+          "start": 1748.46,
+          "end": 1748.495
+        },
+        {
+          "text": "benevolent",
+          "start": 1748.495,
+          "end": 1748.92
+        },
+        {
+          "text": "temper",
+          "start": 1748.92,
+          "end": 1749.38
+        },
+        {
+          "text": "from",
+          "start": 1749.38,
+          "end": 1749.7
+        },
+        {
+          "text": "self-love;",
+          "start": 1749.7,
+          "end": 1750.24
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 138,
+      "line": "Natural conscience makes us judge our own conduct even when it runs against our inclination.",
+      "start": 1811.02,
+      "end": 1816.6,
+      "words": [
+        {
+          "text": "Natural",
+          "start": 1811.02,
+          "end": 1811.7
+        },
+        {
+          "text": "conscience",
+          "start": 1811.7,
+          "end": 1812.16
+        },
+        {
+          "text": "makes",
+          "start": 1812.16,
+          "end": 1812.78
+        },
+        {
+          "text": "us",
+          "start": 1812.78,
+          "end": 1813.04
+        },
+        {
+          "text": "judge",
+          "start": 1813.04,
+          "end": 1813.3
+        },
+        {
+          "text": "our",
+          "start": 1813.3,
+          "end": 1813.5
+        },
+        {
+          "text": "own",
+          "start": 1813.5,
+          "end": 1813.74
+        },
+        {
+          "text": "conduct",
+          "start": 1813.74,
+          "end": 1814.26
+        },
+        {
+          "text": "even",
+          "start": 1814.26,
+          "end": 1814.8
+        },
+        {
+          "text": "when",
+          "start": 1814.8,
+          "end": 1815.0
+        },
+        {
+          "text": "it",
+          "start": 1815.0,
+          "end": 1815.16
+        },
+        {
+          "text": "runs",
+          "start": 1815.16,
+          "end": 1815.46
+        },
+        {
+          "text": "against",
+          "start": 1815.46,
+          "end": 1815.9
+        },
+        {
+          "text": "our",
+          "start": 1815.9,
+          "end": 1816.14
+        },
+        {
+          "text": "inclination.",
+          "start": 1816.14,
+          "end": 1816.6
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 141,
+      "line": "there is an union of the heart with others; a kind of enlargement of the mind, whereby it so extends itself as to take others into a man’s self",
+      "start": 1854.34,
+      "end": 1862.86,
+      "words": [
+        {
+          "text": "there",
+          "start": 1854.34,
+          "end": 1854.94
+        },
+        {
+          "text": "is",
+          "start": 1854.94,
+          "end": 1855.08
+        },
+        {
+          "text": "an",
+          "start": 1855.08,
+          "end": 1855.24
+        },
+        {
+          "text": "union",
+          "start": 1855.24,
+          "end": 1855.54
+        },
+        {
+          "text": "of",
+          "start": 1855.54,
+          "end": 1855.78
+        },
+        {
+          "text": "the",
+          "start": 1855.78,
+          "end": 1855.9
+        },
+        {
+          "text": "heart",
+          "start": 1855.9,
+          "end": 1856.12
+        },
+        {
+          "text": "with",
+          "start": 1856.12,
+          "end": 1856.34
+        },
+        {
+          "text": "others;",
+          "start": 1856.34,
+          "end": 1856.62
+        },
+        {
+          "text": "a",
+          "start": 1857.4,
+          "end": 1857.5
+        },
+        {
+          "text": "kind",
+          "start": 1857.5,
+          "end": 1857.66
+        },
+        {
+          "text": "of",
+          "start": 1857.66,
+          "end": 1857.78
+        },
+        {
+          "text": "enlargement",
+          "start": 1857.78,
+          "end": 1858.3
+        },
+        {
+          "text": "of",
+          "start": 1858.3,
+          "end": 1858.42
+        },
+        {
+          "text": "the",
+          "start": 1858.42,
+          "end": 1858.54
+        },
+        {
+          "text": "mind,",
+          "start": 1858.54,
+          "end": 1858.92
+        },
+        {
+          "text": "whereby",
+          "start": 1859.32,
+          "end": 1859.46
+        },
+        {
+          "text": "it",
+          "start": 1859.46,
+          "end": 1859.74
+        },
+        {
+          "text": "so",
+          "start": 1859.74,
+          "end": 1859.88
+        },
+        {
+          "text": "extends",
+          "start": 1859.88,
+          "end": 1860.34
+        },
+        {
+          "text": "itself",
+          "start": 1860.34,
+          "end": 1860.8
+        },
+        {
+          "text": "as",
+          "start": 1860.8,
+          "end": 1861.08
+        },
+        {
+          "text": "to",
+          "start": 1861.08,
+          "end": 1861.26
+        },
+        {
+          "text": "take",
+          "start": 1861.26,
+          "end": 1861.5
+        },
+        {
+          "text": "others",
+          "start": 1861.5,
+          "end": 1861.76
+        },
+        {
+          "text": "into",
+          "start": 1861.76,
+          "end": 1862.1
+        },
+        {
+          "text": "a",
+          "start": 1862.1,
+          "end": 1862.26
+        },
+        {
+          "text": "man’s",
+          "start": 1862.26,
+          "end": 1862.62
+        },
+        {
+          "text": "self",
+          "start": 1862.62,
+          "end": 1862.86
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 148,
+      "line": "In that disposition to approve or disapprove the moral treatment which passes between us and others, from a determination of the mind to be easy or uneasy, in a consciousness of our being consistent or inconsistent with ourselves.",
+      "start": 1934.0,
+      "end": 1948.82,
+      "words": [
+        {
+          "text": "In",
+          "start": 1934.0,
+          "end": 1934.12
+        },
+        {
+          "text": "that",
+          "start": 1934.12,
+          "end": 1934.3
+        },
+        {
+          "text": "disposition",
+          "start": 1934.3,
+          "end": 1934.82
+        },
+        {
+          "text": "to",
+          "start": 1934.82,
+          "end": 1935.26
+        },
+        {
+          "text": "approve",
+          "start": 1935.26,
+          "end": 1935.64
+        },
+        {
+          "text": "or",
+          "start": 1935.64,
+          "end": 1936.02
+        },
+        {
+          "text": "disapprove",
+          "start": 1936.02,
+          "end": 1936.54
+        },
+        {
+          "text": "the",
+          "start": 1936.54,
+          "end": 1936.8
+        },
+        {
+          "text": "moral",
+          "start": 1936.8,
+          "end": 1937.1
+        },
+        {
+          "text": "treatment",
+          "start": 1937.1,
+          "end": 1937.6
+        },
+        {
+          "text": "which",
+          "start": 1937.6,
+          "end": 1937.86
+        },
+        {
+          "text": "passes",
+          "start": 1937.86,
+          "end": 1938.34
+        },
+        {
+          "text": "between",
+          "start": 1938.34,
+          "end": 1938.72
+        },
+        {
+          "text": "us",
+          "start": 1938.72,
+          "end": 1938.98
+        },
+        {
+          "text": "and",
+          "start": 1938.98,
+          "end": 1939.2
+        },
+        {
+          "text": "others,",
+          "start": 1939.2,
+          "end": 1939.52
+        },
+        {
+          "text": "from",
+          "start": 1940.12,
+          "end": 1940.28
+        },
+        {
+          "text": "a",
+          "start": 1940.28,
+          "end": 1940.42
+        },
+        {
+          "text": "determination",
+          "start": 1940.42,
+          "end": 1940.86
+        },
+        {
+          "text": "of",
+          "start": 1940.86,
+          "end": 1941.3
+        },
+        {
+          "text": "the",
+          "start": 1941.3,
+          "end": 1941.42
+        },
+        {
+          "text": "mind",
+          "start": 1941.42,
+          "end": 1941.76
+        },
+        {
+          "text": "to",
+          "start": 1942.26,
+          "end": 1942.32
+        },
+        {
+          "text": "be",
+          "start": 1942.32,
+          "end": 1942.46
+        },
+        {
+          "text": "easy",
+          "start": 1942.46,
+          "end": 1942.94
+        },
+        {
+          "text": "or",
+          "start": 1942.94,
+          "end": 1943.3
+        },
+        {
+          "text": "uneasy,",
+          "start": 1943.3,
+          "end": 1943.72
+        },
+        {
+          "text": "in",
+          "start": 1944.38,
+          "end": 1944.5
+        },
+        {
+          "text": "a",
+          "start": 1944.5,
+          "end": 1944.68
+        },
+        {
+          "text": "consciousness",
+          "start": 1944.68,
+          "end": 1945.1
+        },
+        {
+          "text": "of",
+          "start": 1945.1,
+          "end": 1945.46
+        },
+        {
+          "text": "our",
+          "start": 1945.46,
+          "end": 1945.66
+        },
+        {
+          "text": "being",
+          "start": 1945.66,
+          "end": 1945.9
+        },
+        {
+          "text": "consistent",
+          "start": 1945.9,
+          "end": 1946.5
+        },
+        {
+          "text": "or",
+          "start": 1946.5,
+          "end": 1947.18
+        },
+        {
+          "text": "inconsistent",
+          "start": 1947.18,
+          "end": 1947.82
+        },
+        {
+          "text": "with",
+          "start": 1947.82,
+          "end": 1948.28
+        },
+        {
+          "text": "ourselves.",
+          "start": 1948.28,
+          "end": 1948.82
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 156,
+      "line": "The other thing which belongs to the approbation or disapprobation of natural conscience, is the sense of desert which was spoken of before;",
+      "start": 2031.78,
+      "end": 2039.7,
+      "words": [
+        {
+          "text": "The",
+          "start": 2031.78,
+          "end": 2031.86
+        },
+        {
+          "text": "other",
+          "start": 2031.86,
+          "end": 2032.1
+        },
+        {
+          "text": "thing",
+          "start": 2032.1,
+          "end": 2032.4
+        },
+        {
+          "text": "which",
+          "start": 2032.4,
+          "end": 2032.6
+        },
+        {
+          "text": "belongs",
+          "start": 2032.6,
+          "end": 2033.04
+        },
+        {
+          "text": "to",
+          "start": 2033.04,
+          "end": 2033.32
+        },
+        {
+          "text": "the",
+          "start": 2033.32,
+          "end": 2033.44
+        },
+        {
+          "text": "approbation",
+          "start": 2033.44,
+          "end": 2034.12
+        },
+        {
+          "text": "or",
+          "start": 2034.12,
+          "end": 2034.62
+        },
+        {
+          "text": "disapprobation",
+          "start": 2034.62,
+          "end": 2035.44
+        },
+        {
+          "text": "of",
+          "start": 2035.44,
+          "end": 2035.64
+        },
+        {
+          "text": "natural",
+          "start": 2035.64,
+          "end": 2036.02
+        },
+        {
+          "text": "conscience,",
+          "start": 2036.02,
+          "end": 2036.5
+        },
+        {
+          "text": "is",
+          "start": 2036.5,
+          "end": 2037.22
+        },
+        {
+          "text": "the",
+          "start": 2037.22,
+          "end": 2037.42
+        },
+        {
+          "text": "sense",
+          "start": 2037.42,
+          "end": 2037.64
+        },
+        {
+          "text": "of",
+          "start": 2037.64,
+          "end": 2037.88
+        },
+        {
+          "text": "desert",
+          "start": 2037.88,
+          "end": 2038.24
+        },
+        {
+          "text": "which",
+          "start": 2038.24,
+          "end": 2038.6
+        },
+        {
+          "text": "was",
+          "start": 2038.6,
+          "end": 2038.76
+        },
+        {
+          "text": "spoken",
+          "start": 2038.76,
+          "end": 2039.04
+        },
+        {
+          "text": "of",
+          "start": 2039.04,
+          "end": 2039.24
+        },
+        {
+          "text": "before;",
+          "start": 2039.24,
+          "end": 2039.7
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "cue": 161,
+      "line": "natural conscience extends to true virtue, consisting in union of heart to being in general, and supreme love to God.",
+      "start": 2100.36,
+      "end": 2108.04,
+      "words": [
+        {
+          "text": "natural",
+          "start": 2100.36,
+          "end": 2100.78
+        },
+        {
+          "text": "conscience",
+          "start": 2100.78,
+          "end": 2101.22
+        },
+        {
+          "text": "extends",
+          "start": 2101.22,
+          "end": 2101.86
+        },
+        {
+          "text": "to",
+          "start": 2101.86,
+          "end": 2102.26
+        },
+        {
+          "text": "true",
+          "start": 2102.26,
+          "end": 2102.48
+        },
+        {
+          "text": "virtue,",
+          "start": 2102.48,
+          "end": 2102.92
+        },
+        {
+          "text": "consisting",
+          "start": 2103.58,
+          "end": 2104.02
+        },
+        {
+          "text": "in",
+          "start": 2104.02,
+          "end": 2104.34
+        },
+        {
+          "text": "union",
+          "start": 2104.34,
+          "end": 2104.64
+        },
+        {
+          "text": "of",
+          "start": 2104.64,
+          "end": 2104.88
+        },
+        {
+          "text": "heart",
+          "start": 2104.88,
+          "end": 2105.1
+        },
+        {
+          "text": "to",
+          "start": 2105.1,
+          "end": 2105.36
+        },
+        {
+          "text": "being",
+          "start": 2105.36,
+          "end": 2105.56
+        },
+        {
+          "text": "in",
+          "start": 2105.56,
+          "end": 2105.76
+        },
+        {
+          "text": "general,",
+          "start": 2105.76,
+          "end": 2106.12
+        },
+        {
+          "text": "and",
+          "start": 2106.54,
+          "end": 2106.7
+        },
+        {
+          "text": "supreme",
+          "start": 2106.7,
+          "end": 2107.14
+        },
+        {
+          "text": "love",
+          "start": 2107.14,
+          "end": 2107.5
+        },
+        {
+          "text": "to",
+          "start": 2107.5,
+          "end": 2107.76
+        },
+        {
+          "text": "God.",
+          "start": 2107.76,
+          "end": 2108.04
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "cue": 177,
+      "line": "Parental tenderness, affection for close relations, and pity are natural inclinations that can lead to real help.",
+      "start": 2284.36,
+      "end": 2291.46,
+      "words": [
+        {
+          "text": "Parental",
+          "start": 2284.36,
+          "end": 2284.56
+        },
+        {
+          "text": "tenderness,",
+          "start": 2284.56,
+          "end": 2285.22
+        },
+        {
+          "text": "affection",
+          "start": 2285.64,
+          "end": 2285.96
+        },
+        {
+          "text": "for",
+          "start": 2285.96,
+          "end": 2286.32
+        },
+        {
+          "text": "close",
+          "start": 2286.32,
+          "end": 2286.6
+        },
+        {
+          "text": "relations,",
+          "start": 2286.6,
+          "end": 2287.16
+        },
+        {
+          "text": "and",
+          "start": 2287.72,
+          "end": 2287.86
+        },
+        {
+          "text": "pity",
+          "start": 2287.86,
+          "end": 2288.2
+        },
+        {
+          "text": "are",
+          "start": 2288.2,
+          "end": 2288.5
+        },
+        {
+          "text": "natural",
+          "start": 2288.5,
+          "end": 2288.96
+        },
+        {
+          "text": "inclinations",
+          "start": 2288.96,
+          "end": 2289.54
+        },
+        {
+          "text": "that",
+          "start": 2289.54,
+          "end": 2290.18
+        },
+        {
+          "text": "can",
+          "start": 2290.18,
+          "end": 2290.32
+        },
+        {
+          "text": "lead",
+          "start": 2290.32,
+          "end": 2290.52
+        },
+        {
+          "text": "to",
+          "start": 2290.52,
+          "end": 2290.78
+        },
+        {
+          "text": "real",
+          "start": 2290.78,
+          "end": 2291.04
+        },
+        {
+          "text": "help.",
+          "start": 2291.04,
+          "end": 2291.46
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "cue": 179,
+      "line": "particularly the love of parents to their children, called natural affection, is by many referred to instinct.",
+      "start": 2324.16,
+      "end": 2331.02,
+      "words": [
+        {
+          "text": "particularly",
+          "start": 2324.16,
+          "end": 2325.28
+        },
+        {
+          "text": "the",
+          "start": 2325.28,
+          "end": 2325.66
+        },
+        {
+          "text": "love",
+          "start": 2325.66,
+          "end": 2325.9
+        },
+        {
+          "text": "of",
+          "start": 2325.9,
+          "end": 2326.08
+        },
+        {
+          "text": "parents",
+          "start": 2326.08,
+          "end": 2326.4
+        },
+        {
+          "text": "to",
+          "start": 2326.4,
+          "end": 2326.62
+        },
+        {
+          "text": "their",
+          "start": 2326.62,
+          "end": 2326.76
+        },
+        {
+          "text": "children,",
+          "start": 2326.76,
+          "end": 2327.22
+        },
+        {
+          "text": "called",
+          "start": 2327.58,
+          "end": 2327.9
+        },
+        {
+          "text": "natural",
+          "start": 2327.9,
+          "end": 2328.38
+        },
+        {
+          "text": "affection,",
+          "start": 2328.38,
+          "end": 2328.88
+        },
+        {
+          "text": "is",
+          "start": 2329.14,
+          "end": 2329.58
+        },
+        {
+          "text": "by",
+          "start": 2329.58,
+          "end": 2329.76
+        },
+        {
+          "text": "many",
+          "start": 2329.76,
+          "end": 2330.0
+        },
+        {
+          "text": "referred",
+          "start": 2330.0,
+          "end": 2330.36
+        },
+        {
+          "text": "to",
+          "start": 2330.36,
+          "end": 2330.6
+        },
+        {
+          "text": "instinct.",
+          "start": 2330.6,
+          "end": 2331.02
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "cue": 189,
+      "line": "These private affections, if they do not arise from general benevolence, and they are not connected with it in their first existence, have no tendency to produce it.",
+      "start": 2464.26,
+      "end": 2473.66,
+      "words": [
+        {
+          "text": "These",
+          "start": 2464.26,
+          "end": 2464.4
+        },
+        {
+          "text": "private",
+          "start": 2464.4,
+          "end": 2464.78
+        },
+        {
+          "text": "affections,",
+          "start": 2464.78,
+          "end": 2465.46
+        },
+        {
+          "text": "if",
+          "start": 2465.92,
+          "end": 2465.98
+        },
+        {
+          "text": "they",
+          "start": 2465.98,
+          "end": 2466.18
+        },
+        {
+          "text": "do",
+          "start": 2466.18,
+          "end": 2466.32
+        },
+        {
+          "text": "not",
+          "start": 2466.32,
+          "end": 2466.56
+        },
+        {
+          "text": "arise",
+          "start": 2466.56,
+          "end": 2466.96
+        },
+        {
+          "text": "from",
+          "start": 2466.96,
+          "end": 2467.28
+        },
+        {
+          "text": "general",
+          "start": 2467.28,
+          "end": 2467.68
+        },
+        {
+          "text": "benevolence,",
+          "start": 2467.68,
+          "end": 2468.34
+        },
+        {
+          "text": "and",
+          "start": 2468.34,
+          "end": 2468.92
+        },
+        {
+          "text": "they",
+          "start": 2468.92,
+          "end": 2469.06
+        },
+        {
+          "text": "are",
+          "start": 2469.06,
+          "end": 2469.22
+        },
+        {
+          "text": "not",
+          "start": 2469.22,
+          "end": 2469.48
+        },
+        {
+          "text": "connected",
+          "start": 2469.48,
+          "end": 2469.9
+        },
+        {
+          "text": "with",
+          "start": 2469.9,
+          "end": 2470.1
+        },
+        {
+          "text": "it",
+          "start": 2470.1,
+          "end": 2470.26
+        },
+        {
+          "text": "in",
+          "start": 2470.26,
+          "end": 2470.38
+        },
+        {
+          "text": "their",
+          "start": 2470.38,
+          "end": 2470.54
+        },
+        {
+          "text": "first",
+          "start": 2470.54,
+          "end": 2470.78
+        },
+        {
+          "text": "existence,",
+          "start": 2470.78,
+          "end": 2471.34
+        },
+        {
+          "text": "have",
+          "start": 2471.78,
+          "end": 2472.02
+        },
+        {
+          "text": "no",
+          "start": 2472.02,
+          "end": 2472.3
+        },
+        {
+          "text": "tendency",
+          "start": 2472.3,
+          "end": 2472.68
+        },
+        {
+          "text": "to",
+          "start": 2472.68,
+          "end": 2473.08
+        },
+        {
+          "text": "produce",
+          "start": 2473.08,
+          "end": 2473.32
+        },
+        {
+          "text": "it.",
+          "start": 2473.32,
+          "end": 2473.66
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "cue": 193,
+      "line": "Another affection which is owing to a particular instinct, is that pity which is natural to mankind when they see others in great distress.",
+      "start": 2515.58,
+      "end": 2523.76,
+      "words": [
+        {
+          "text": "Another",
+          "start": 2515.58,
+          "end": 2515.88
+        },
+        {
+          "text": "affection",
+          "start": 2515.88,
+          "end": 2516.4
+        },
+        {
+          "text": "which",
+          "start": 2516.4,
+          "end": 2516.7
+        },
+        {
+          "text": "is",
+          "start": 2516.7,
+          "end": 2516.86
+        },
+        {
+          "text": "owing",
+          "start": 2516.86,
+          "end": 2517.1
+        },
+        {
+          "text": "to",
+          "start": 2517.1,
+          "end": 2517.34
+        },
+        {
+          "text": "a",
+          "start": 2517.34,
+          "end": 2517.46
+        },
+        {
+          "text": "particular",
+          "start": 2517.46,
+          "end": 2517.92
+        },
+        {
+          "text": "instinct,",
+          "start": 2517.92,
+          "end": 2518.52
+        },
+        {
+          "text": "is",
+          "start": 2518.52,
+          "end": 2519.22
+        },
+        {
+          "text": "that",
+          "start": 2519.22,
+          "end": 2519.44
+        },
+        {
+          "text": "pity",
+          "start": 2519.44,
+          "end": 2519.78
+        },
+        {
+          "text": "which",
+          "start": 2519.78,
+          "end": 2520.08
+        },
+        {
+          "text": "is",
+          "start": 2520.08,
+          "end": 2520.26
+        },
+        {
+          "text": "natural",
+          "start": 2520.26,
+          "end": 2520.72
+        },
+        {
+          "text": "to",
+          "start": 2520.72,
+          "end": 2520.94
+        },
+        {
+          "text": "mankind",
+          "start": 2520.94,
+          "end": 2521.4
+        },
+        {
+          "text": "when",
+          "start": 2521.4,
+          "end": 2522.0
+        },
+        {
+          "text": "they",
+          "start": 2522.0,
+          "end": 2522.2
+        },
+        {
+          "text": "see",
+          "start": 2522.2,
+          "end": 2522.42
+        },
+        {
+          "text": "others",
+          "start": 2522.42,
+          "end": 2522.68
+        },
+        {
+          "text": "in",
+          "start": 2522.68,
+          "end": 2523.04
+        },
+        {
+          "text": "great",
+          "start": 2523.04,
+          "end": 2523.3
+        },
+        {
+          "text": "distress.",
+          "start": 2523.3,
+          "end": 2523.76
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "cue": 197,
+      "line": "The instincts which in some respects resemble a virtuous benevolence, are agreeable to the state that God designed mankind for here, where he intends their preservation and comfortable subsistence.",
+      "start": 2568.92,
+      "end": 2580.64,
+      "words": [
+        {
+          "text": "The",
+          "start": 2568.92,
+          "end": 2569.0
+        },
+        {
+          "text": "instincts",
+          "start": 2569.0,
+          "end": 2569.38
+        },
+        {
+          "text": "which",
+          "start": 2569.38,
+          "end": 2569.68
+        },
+        {
+          "text": "in",
+          "start": 2569.68,
+          "end": 2569.9
+        },
+        {
+          "text": "some",
+          "start": 2569.9,
+          "end": 2570.12
+        },
+        {
+          "text": "respects",
+          "start": 2570.12,
+          "end": 2570.58
+        },
+        {
+          "text": "resemble",
+          "start": 2570.58,
+          "end": 2571.14
+        },
+        {
+          "text": "a",
+          "start": 2571.14,
+          "end": 2571.46
+        },
+        {
+          "text": "virtuous",
+          "start": 2571.46,
+          "end": 2571.96
+        },
+        {
+          "text": "benevolence,",
+          "start": 2571.96,
+          "end": 2572.76
+        },
+        {
+          "text": "are",
+          "start": 2572.76,
+          "end": 2573.34
+        },
+        {
+          "text": "agreeable",
+          "start": 2573.34,
+          "end": 2573.76
+        },
+        {
+          "text": "to",
+          "start": 2573.76,
+          "end": 2574.06
+        },
+        {
+          "text": "the",
+          "start": 2574.06,
+          "end": 2574.2
+        },
+        {
+          "text": "state",
+          "start": 2574.2,
+          "end": 2574.44
+        },
+        {
+          "text": "that",
+          "start": 2574.44,
+          "end": 2574.72
+        },
+        {
+          "text": "God",
+          "start": 2574.72,
+          "end": 2575.04
+        },
+        {
+          "text": "designed",
+          "start": 2575.04,
+          "end": 2575.62
+        },
+        {
+          "text": "mankind",
+          "start": 2575.62,
+          "end": 2576.1
+        },
+        {
+          "text": "for",
+          "start": 2576.1,
+          "end": 2576.44
+        },
+        {
+          "text": "here,",
+          "start": 2576.44,
+          "end": 2576.76
+        },
+        {
+          "text": "where",
+          "start": 2577.12,
+          "end": 2577.38
+        },
+        {
+          "text": "he",
+          "start": 2577.38,
+          "end": 2577.58
+        },
+        {
+          "text": "intends",
+          "start": 2577.58,
+          "end": 2578.0
+        },
+        {
+          "text": "their",
+          "start": 2578.0,
+          "end": 2578.28
+        },
+        {
+          "text": "preservation",
+          "start": 2578.28,
+          "end": 2578.9
+        },
+        {
+          "text": "and",
+          "start": 2578.9,
+          "end": 2579.6
+        },
+        {
+          "text": "comfortable",
+          "start": 2579.6,
+          "end": 2580.12
+        },
+        {
+          "text": "subsistence.",
+          "start": 2580.12,
+          "end": 2580.64
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "cue": 200,
+      "line": "Natural affection, gratitude, conscience, and the love of fitting conduct are especially easy to mistake for virtue because they often produce the same visible acts.",
+      "start": 2606.46,
+      "end": 2617.08,
+      "words": [
+        {
+          "text": "Natural",
+          "start": 2606.46,
+          "end": 2607.02
+        },
+        {
+          "text": "affection,",
+          "start": 2607.02,
+          "end": 2607.46
+        },
+        {
+          "text": "gratitude,",
+          "start": 2608.02,
+          "end": 2608.48
+        },
+        {
+          "text": "conscience,",
+          "start": 2609.02,
+          "end": 2609.32
+        },
+        {
+          "text": "and",
+          "start": 2609.94,
+          "end": 2610.08
+        },
+        {
+          "text": "the",
+          "start": 2610.08,
+          "end": 2610.18
+        },
+        {
+          "text": "love",
+          "start": 2610.18,
+          "end": 2610.42
+        },
+        {
+          "text": "of",
+          "start": 2610.42,
+          "end": 2610.6
+        },
+        {
+          "text": "fitting",
+          "start": 2610.6,
+          "end": 2610.88
+        },
+        {
+          "text": "conduct",
+          "start": 2610.88,
+          "end": 2611.38
+        },
+        {
+          "text": "are",
+          "start": 2611.38,
+          "end": 2611.82
+        },
+        {
+          "text": "especially",
+          "start": 2611.82,
+          "end": 2612.38
+        },
+        {
+          "text": "easy",
+          "start": 2612.38,
+          "end": 2612.56
+        },
+        {
+          "text": "to",
+          "start": 2612.56,
+          "end": 2613.0
+        },
+        {
+          "text": "mistake",
+          "start": 2613.0,
+          "end": 2613.38
+        },
+        {
+          "text": "for",
+          "start": 2613.38,
+          "end": 2613.64
+        },
+        {
+          "text": "virtue",
+          "start": 2613.64,
+          "end": 2614.06
+        },
+        {
+          "text": "because",
+          "start": 2614.06,
+          "end": 2614.8
+        },
+        {
+          "text": "they",
+          "start": 2614.8,
+          "end": 2615.0
+        },
+        {
+          "text": "often",
+          "start": 2615.0,
+          "end": 2615.36
+        },
+        {
+          "text": "produce",
+          "start": 2615.36,
+          "end": 2615.76
+        },
+        {
+          "text": "the",
+          "start": 2615.76,
+          "end": 2616.02
+        },
+        {
+          "text": "same",
+          "start": 2616.02,
+          "end": 2616.32
+        },
+        {
+          "text": "visible",
+          "start": 2616.32,
+          "end": 2616.68
+        },
+        {
+          "text": "acts.",
+          "start": 2616.68,
+          "end": 2617.08
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "cue": 204,
+      "line": "What they are essentially defective in, is, that they are private in their nature;",
+      "start": 2645.72,
+      "end": 2650.22,
+      "words": [
+        {
+          "text": "What",
+          "start": 2645.72,
+          "end": 2645.76
+        },
+        {
+          "text": "they",
+          "start": 2645.76,
+          "end": 2645.94
+        },
+        {
+          "text": "are",
+          "start": 2645.94,
+          "end": 2646.1
+        },
+        {
+          "text": "essentially",
+          "start": 2646.1,
+          "end": 2646.6
+        },
+        {
+          "text": "defective",
+          "start": 2646.6,
+          "end": 2647.16
+        },
+        {
+          "text": "in,",
+          "start": 2647.16,
+          "end": 2647.6
+        },
+        {
+          "text": "is,",
+          "start": 2647.6,
+          "end": 2648.22
+        },
+        {
+          "text": "that",
+          "start": 2648.22,
+          "end": 2648.66
+        },
+        {
+          "text": "they",
+          "start": 2648.66,
+          "end": 2648.84
+        },
+        {
+          "text": "are",
+          "start": 2648.84,
+          "end": 2649.04
+        },
+        {
+          "text": "private",
+          "start": 2649.04,
+          "end": 2649.42
+        },
+        {
+          "text": "in",
+          "start": 2649.42,
+          "end": 2649.68
+        },
+        {
+          "text": "their",
+          "start": 2649.68,
+          "end": 2649.8
+        },
+        {
+          "text": "nature;",
+          "start": 2649.8,
+          "end": 2650.22
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "cue": 213,
+      "line": "we are apt, through the narrowness of our views, in judging of the beauty of affections and actions, to limit our consideration to only a small part of the created system.",
+      "start": 2757.66,
+      "end": 2767.82,
+      "words": [
+        {
+          "text": "we",
+          "start": 2757.66,
+          "end": 2757.82
+        },
+        {
+          "text": "are",
+          "start": 2757.82,
+          "end": 2757.96
+        },
+        {
+          "text": "apt,",
+          "start": 2757.96,
+          "end": 2758.28
+        },
+        {
+          "text": "through",
+          "start": 2758.6,
+          "end": 2758.88
+        },
+        {
+          "text": "the",
+          "start": 2758.88,
+          "end": 2759.06
+        },
+        {
+          "text": "narrowness",
+          "start": 2759.06,
+          "end": 2759.6
+        },
+        {
+          "text": "of",
+          "start": 2759.6,
+          "end": 2759.7
+        },
+        {
+          "text": "our",
+          "start": 2759.7,
+          "end": 2759.82
+        },
+        {
+          "text": "views,",
+          "start": 2759.82,
+          "end": 2760.08
+        },
+        {
+          "text": "in",
+          "start": 2760.66,
+          "end": 2760.82
+        },
+        {
+          "text": "judging",
+          "start": 2760.82,
+          "end": 2761.1
+        },
+        {
+          "text": "of",
+          "start": 2761.1,
+          "end": 2761.38
+        },
+        {
+          "text": "the",
+          "start": 2761.38,
+          "end": 2761.5
+        },
+        {
+          "text": "beauty",
+          "start": 2761.5,
+          "end": 2761.74
+        },
+        {
+          "text": "of",
+          "start": 2761.74,
+          "end": 2762.0
+        },
+        {
+          "text": "affections",
+          "start": 2762.0,
+          "end": 2762.54
+        },
+        {
+          "text": "and",
+          "start": 2762.54,
+          "end": 2762.74
+        },
+        {
+          "text": "actions,",
+          "start": 2762.74,
+          "end": 2763.18
+        },
+        {
+          "text": "to",
+          "start": 2763.7,
+          "end": 2763.9
+        },
+        {
+          "text": "limit",
+          "start": 2763.9,
+          "end": 2764.08
+        },
+        {
+          "text": "our",
+          "start": 2764.08,
+          "end": 2764.3
+        },
+        {
+          "text": "consideration",
+          "start": 2764.3,
+          "end": 2764.84
+        },
+        {
+          "text": "to",
+          "start": 2764.84,
+          "end": 2765.4
+        },
+        {
+          "text": "only",
+          "start": 2765.4,
+          "end": 2765.74
+        },
+        {
+          "text": "a",
+          "start": 2765.74,
+          "end": 2765.94
+        },
+        {
+          "text": "small",
+          "start": 2765.94,
+          "end": 2766.24
+        },
+        {
+          "text": "part",
+          "start": 2766.24,
+          "end": 2766.6
+        },
+        {
+          "text": "of",
+          "start": 2766.6,
+          "end": 2766.88
+        },
+        {
+          "text": "the",
+          "start": 2766.88,
+          "end": 2767.0
+        },
+        {
+          "text": "created",
+          "start": 2767.0,
+          "end": 2767.32
+        },
+        {
+          "text": "system.",
+          "start": 2767.32,
+          "end": 2767.82
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "cue": 218,
+      "line": "By a negative moral goodness, I mean the negation or absence of true moral evil.",
+      "start": 2834.2,
+      "end": 2839.26,
+      "words": [
+        {
+          "text": "By",
+          "start": 2834.2,
+          "end": 2834.3
+        },
+        {
+          "text": "a",
+          "start": 2834.3,
+          "end": 2834.48
+        },
+        {
+          "text": "negative",
+          "start": 2834.48,
+          "end": 2834.88
+        },
+        {
+          "text": "moral",
+          "start": 2834.88,
+          "end": 2835.24
+        },
+        {
+          "text": "goodness,",
+          "start": 2835.24,
+          "end": 2835.68
+        },
+        {
+          "text": "I",
+          "start": 2836.22,
+          "end": 2836.32
+        },
+        {
+          "text": "mean",
+          "start": 2836.32,
+          "end": 2836.5
+        },
+        {
+          "text": "the",
+          "start": 2836.5,
+          "end": 2836.66
+        },
+        {
+          "text": "negation",
+          "start": 2836.66,
+          "end": 2837.16
+        },
+        {
+          "text": "or",
+          "start": 2837.16,
+          "end": 2837.44
+        },
+        {
+          "text": "absence",
+          "start": 2837.44,
+          "end": 2837.88
+        },
+        {
+          "text": "of",
+          "start": 2837.88,
+          "end": 2838.24
+        },
+        {
+          "text": "true",
+          "start": 2838.24,
+          "end": 2838.56
+        },
+        {
+          "text": "moral",
+          "start": 2838.56,
+          "end": 2838.9
+        },
+        {
+          "text": "evil.",
+          "start": 2838.9,
+          "end": 2839.26
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "cue": 228,
+      "line": "they tend several ways to restrain vice, and prevent many acts of wickedness.",
+      "start": 2950.98,
+      "end": 2955.56,
+      "words": [
+        {
+          "text": "they",
+          "start": 2950.98,
+          "end": 2951.16
+        },
+        {
+          "text": "tend",
+          "start": 2951.16,
+          "end": 2951.44
+        },
+        {
+          "text": "several",
+          "start": 2951.44,
+          "end": 2951.94
+        },
+        {
+          "text": "ways",
+          "start": 2951.94,
+          "end": 2952.22
+        },
+        {
+          "text": "to",
+          "start": 2952.22,
+          "end": 2952.5
+        },
+        {
+          "text": "restrain",
+          "start": 2952.5,
+          "end": 2952.96
+        },
+        {
+          "text": "vice,",
+          "start": 2952.96,
+          "end": 2953.28
+        },
+        {
+          "text": "and",
+          "start": 2953.28,
+          "end": 2953.9
+        },
+        {
+          "text": "prevent",
+          "start": 2953.9,
+          "end": 2954.2
+        },
+        {
+          "text": "many",
+          "start": 2954.2,
+          "end": 2954.56
+        },
+        {
+          "text": "acts",
+          "start": 2954.56,
+          "end": 2954.88
+        },
+        {
+          "text": "of",
+          "start": 2954.88,
+          "end": 2955.08
+        },
+        {
+          "text": "wickedness.",
+          "start": 2955.08,
+          "end": 2955.56
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "cue": 232,
+      "line": "Moral beauty must be perceived by a heart capable of taking pleasure in it.",
+      "start": 3004.68,
+      "end": 3009.6,
+      "words": [
+        {
+          "text": "Moral",
+          "start": 3004.68,
+          "end": 3005.62
+        },
+        {
+          "text": "beauty",
+          "start": 3005.62,
+          "end": 3006.04
+        },
+        {
+          "text": "must",
+          "start": 3006.04,
+          "end": 3006.36
+        },
+        {
+          "text": "be",
+          "start": 3006.36,
+          "end": 3006.56
+        },
+        {
+          "text": "perceived",
+          "start": 3006.56,
+          "end": 3007.0
+        },
+        {
+          "text": "by",
+          "start": 3007.0,
+          "end": 3007.28
+        },
+        {
+          "text": "a",
+          "start": 3007.28,
+          "end": 3007.42
+        },
+        {
+          "text": "heart",
+          "start": 3007.42,
+          "end": 3007.66
+        },
+        {
+          "text": "capable",
+          "start": 3007.66,
+          "end": 3008.06
+        },
+        {
+          "text": "of",
+          "start": 3008.06,
+          "end": 3008.44
+        },
+        {
+          "text": "taking",
+          "start": 3008.44,
+          "end": 3008.72
+        },
+        {
+          "text": "pleasure",
+          "start": 3008.72,
+          "end": 3009.02
+        },
+        {
+          "text": "in",
+          "start": 3009.02,
+          "end": 3009.26
+        },
+        {
+          "text": "it.",
+          "start": 3009.26,
+          "end": 3009.6
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "cue": 235,
+      "line": "Virtue is a certain kind of beautiful nature, form or quality.",
+      "start": 3040.142,
+      "end": 3044.26,
+      "words": [
+        {
+          "text": "Virtue",
+          "start": 3040.142,
+          "end": 3040.58
+        },
+        {
+          "text": "is",
+          "start": 3040.58,
+          "end": 3040.8
+        },
+        {
+          "text": "a",
+          "start": 3040.8,
+          "end": 3040.96
+        },
+        {
+          "text": "certain",
+          "start": 3040.96,
+          "end": 3041.28
+        },
+        {
+          "text": "kind",
+          "start": 3041.28,
+          "end": 3041.54
+        },
+        {
+          "text": "of",
+          "start": 3041.54,
+          "end": 3041.76
+        },
+        {
+          "text": "beautiful",
+          "start": 3041.76,
+          "end": 3042.08
+        },
+        {
+          "text": "nature,",
+          "start": 3042.08,
+          "end": 3042.6
+        },
+        {
+          "text": "form",
+          "start": 3043.2,
+          "end": 3043.42
+        },
+        {
+          "text": "or",
+          "start": 3043.42,
+          "end": 3043.8
+        },
+        {
+          "text": "quality.",
+          "start": 3043.8,
+          "end": 3044.26
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "cue": 243,
+      "line": "Virtue, as I have observed, consists in the cordial consent or union of being to being in general.",
+      "start": 3132.706,
+      "end": 3138.82,
+      "words": [
+        {
+          "text": "Virtue,",
+          "start": 3132.706,
+          "end": 3133.14
+        },
+        {
+          "text": "as",
+          "start": 3133.42,
+          "end": 3133.58
+        },
+        {
+          "text": "I",
+          "start": 3133.58,
+          "end": 3133.74
+        },
+        {
+          "text": "have",
+          "start": 3133.74,
+          "end": 3133.86
+        },
+        {
+          "text": "observed,",
+          "start": 3133.86,
+          "end": 3134.36
+        },
+        {
+          "text": "consists",
+          "start": 3135.08,
+          "end": 3135.14
+        },
+        {
+          "text": "in",
+          "start": 3135.14,
+          "end": 3135.46
+        },
+        {
+          "text": "the",
+          "start": 3135.46,
+          "end": 3135.6
+        },
+        {
+          "text": "cordial",
+          "start": 3135.6,
+          "end": 3136.02
+        },
+        {
+          "text": "consent",
+          "start": 3136.02,
+          "end": 3136.48
+        },
+        {
+          "text": "or",
+          "start": 3136.48,
+          "end": 3137.06
+        },
+        {
+          "text": "union",
+          "start": 3137.06,
+          "end": 3137.44
+        },
+        {
+          "text": "of",
+          "start": 3137.44,
+          "end": 3137.72
+        },
+        {
+          "text": "being",
+          "start": 3137.72,
+          "end": 3137.9
+        },
+        {
+          "text": "to",
+          "start": 3137.9,
+          "end": 3138.06
+        },
+        {
+          "text": "being",
+          "start": 3138.06,
+          "end": 3138.28
+        },
+        {
+          "text": "in",
+          "start": 3138.28,
+          "end": 3138.46
+        },
+        {
+          "text": "general.",
+          "start": 3138.46,
+          "end": 3138.82
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "cue": 247,
+      "line": "There is no other temper but this, whereby a man can agree with himself, or be without self-inconsistence",
+      "start": 3179.16,
+      "end": 3185.3,
+      "words": [
+        {
+          "text": "There",
+          "start": 3179.16,
+          "end": 3179.24
+        },
+        {
+          "text": "is",
+          "start": 3179.24,
+          "end": 3179.4
+        },
+        {
+          "text": "no",
+          "start": 3179.4,
+          "end": 3179.62
+        },
+        {
+          "text": "other",
+          "start": 3179.62,
+          "end": 3179.9
+        },
+        {
+          "text": "temper",
+          "start": 3179.9,
+          "end": 3180.18
+        },
+        {
+          "text": "but",
+          "start": 3180.18,
+          "end": 3180.44
+        },
+        {
+          "text": "this,",
+          "start": 3180.44,
+          "end": 3180.8
+        },
+        {
+          "text": "whereby",
+          "start": 3181.18,
+          "end": 3181.42
+        },
+        {
+          "text": "a",
+          "start": 3181.42,
+          "end": 3181.74
+        },
+        {
+          "text": "man",
+          "start": 3181.74,
+          "end": 3181.98
+        },
+        {
+          "text": "can",
+          "start": 3181.98,
+          "end": 3182.2
+        },
+        {
+          "text": "agree",
+          "start": 3182.2,
+          "end": 3182.46
+        },
+        {
+          "text": "with",
+          "start": 3182.46,
+          "end": 3182.64
+        },
+        {
+          "text": "himself,",
+          "start": 3182.64,
+          "end": 3183.0
+        },
+        {
+          "text": "or",
+          "start": 3183.0,
+          "end": 3183.54
+        },
+        {
+          "text": "be",
+          "start": 3183.54,
+          "end": 3183.78
+        },
+        {
+          "text": "without",
+          "start": 3183.78,
+          "end": 3184.12
+        },
+        {
+          "text": "self-inconsistence",
+          "start": 3184.12,
+          "end": 3185.3
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "cue": 255,
+      "line": "that spiritual and divine sense, by which those who are truly virtuous and holy perceive the excellency of true virtue, is in the sacred Scriptures called by the name of light, knowledge, understanding, &c.",
+      "start": 3288.84,
+      "end": 3302.921,
+      "words": [
+        {
+          "text": "that",
+          "start": 3288.84,
+          "end": 3289.1
+        },
+        {
+          "text": "spiritual",
+          "start": 3289.1,
+          "end": 3289.72
+        },
+        {
+          "text": "and",
+          "start": 3289.72,
+          "end": 3290.12
+        },
+        {
+          "text": "divine",
+          "start": 3290.12,
+          "end": 3290.48
+        },
+        {
+          "text": "sense,",
+          "start": 3290.48,
+          "end": 3290.96
+        },
+        {
+          "text": "by",
+          "start": 3291.44,
+          "end": 3291.64
+        },
+        {
+          "text": "which",
+          "start": 3291.64,
+          "end": 3291.9
+        },
+        {
+          "text": "those",
+          "start": 3291.9,
+          "end": 3292.14
+        },
+        {
+          "text": "who",
+          "start": 3292.14,
+          "end": 3292.38
+        },
+        {
+          "text": "are",
+          "start": 3292.38,
+          "end": 3292.54
+        },
+        {
+          "text": "truly",
+          "start": 3292.54,
+          "end": 3293.0
+        },
+        {
+          "text": "virtuous",
+          "start": 3293.0,
+          "end": 3293.6
+        },
+        {
+          "text": "and",
+          "start": 3293.6,
+          "end": 3293.98
+        },
+        {
+          "text": "holy",
+          "start": 3293.98,
+          "end": 3294.34
+        },
+        {
+          "text": "perceive",
+          "start": 3294.34,
+          "end": 3294.74
+        },
+        {
+          "text": "the",
+          "start": 3294.74,
+          "end": 3294.94
+        },
+        {
+          "text": "excellency",
+          "start": 3294.94,
+          "end": 3295.5
+        },
+        {
+          "text": "of",
+          "start": 3295.5,
+          "end": 3295.74
+        },
+        {
+          "text": "true",
+          "start": 3295.74,
+          "end": 3295.96
+        },
+        {
+          "text": "virtue,",
+          "start": 3295.96,
+          "end": 3296.36
+        },
+        {
+          "text": "is",
+          "start": 3296.88,
+          "end": 3297.12
+        },
+        {
+          "text": "in",
+          "start": 3297.12,
+          "end": 3297.24
+        },
+        {
+          "text": "the",
+          "start": 3297.24,
+          "end": 3297.38
+        },
+        {
+          "text": "sacred",
+          "start": 3297.38,
+          "end": 3297.74
+        },
+        {
+          "text": "Scriptures",
+          "start": 3297.74,
+          "end": 3298.28
+        },
+        {
+          "text": "called",
+          "start": 3298.28,
+          "end": 3298.8
+        },
+        {
+          "text": "by",
+          "start": 3298.8,
+          "end": 3299.02
+        },
+        {
+          "text": "the",
+          "start": 3299.02,
+          "end": 3299.12
+        },
+        {
+          "text": "name",
+          "start": 3299.12,
+          "end": 3299.3
+        },
+        {
+          "text": "of",
+          "start": 3299.3,
+          "end": 3299.54
+        },
+        {
+          "text": "light,",
+          "start": 3299.54,
+          "end": 3299.82
+        },
+        {
+          "text": "knowledge,",
+          "start": 3300.4,
+          "end": 3300.64
+        },
+        {
+          "text": "understanding,",
+          "start": 3301.48,
+          "end": 3301.7
+        },
+        {
+          "text": "&c.",
+          "start": 3301.7,
+          "end": 3302.921
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "cue": 264,
+      "line": "this moral sense consists in approving the uniformity and natural agreement there is between one thing and another.",
+      "start": 3390.76,
+      "end": 3397.18,
+      "words": [
+        {
+          "text": "this",
+          "start": 3390.76,
+          "end": 3390.98
+        },
+        {
+          "text": "moral",
+          "start": 3390.98,
+          "end": 3391.32
+        },
+        {
+          "text": "sense",
+          "start": 3391.32,
+          "end": 3391.7
+        },
+        {
+          "text": "consists",
+          "start": 3391.7,
+          "end": 3392.16
+        },
+        {
+          "text": "in",
+          "start": 3392.16,
+          "end": 3392.5
+        },
+        {
+          "text": "approving",
+          "start": 3392.5,
+          "end": 3392.88
+        },
+        {
+          "text": "the",
+          "start": 3392.88,
+          "end": 3393.14
+        },
+        {
+          "text": "uniformity",
+          "start": 3393.14,
+          "end": 3393.86
+        },
+        {
+          "text": "and",
+          "start": 3393.86,
+          "end": 3394.04
+        },
+        {
+          "text": "natural",
+          "start": 3394.04,
+          "end": 3394.42
+        },
+        {
+          "text": "agreement",
+          "start": 3394.42,
+          "end": 3394.88
+        },
+        {
+          "text": "there",
+          "start": 3394.88,
+          "end": 3395.46
+        },
+        {
+          "text": "is",
+          "start": 3395.46,
+          "end": 3395.62
+        },
+        {
+          "text": "between",
+          "start": 3395.62,
+          "end": 3395.92
+        },
+        {
+          "text": "one",
+          "start": 3395.92,
+          "end": 3396.24
+        },
+        {
+          "text": "thing",
+          "start": 3396.24,
+          "end": 3396.52
+        },
+        {
+          "text": "and",
+          "start": 3396.52,
+          "end": 3396.84
+        },
+        {
+          "text": "another.",
+          "start": 3396.84,
+          "end": 3397.18
+        }
+      ]
+    }
+  ]
+}

@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.175 |
+| Release | 1.0.176 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized |
-| Latest change | Removed the original Bruised Reed Watch button |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | The Nature of True Virtue — Summarized |
 | Previous release | 1.0.173 / `5fa17c0` |
+
+## 1.0.176 The Nature of True Virtue — Summarized
+
+- Added the reviewed eight-chapter abridgment of Jonathan Edwards’s treatise as its own Listening Library entry. It includes about 57 minutes of single-voice Kokoro narration, MP3 and M4A on release `audio-1.0.176`, and 14-page Word and PDF transcripts.
+- Added synchronized still-frame playback with 101 paintings and 47 timed, verbatim excerpts. Caption 23 was shortened within its original excerpt to preserve reading time before the next caption.
+- Verified the production build, Chrome regression and library suites, Pixel 7 playback, and the audio asset sizes and checksums.
 
 ## 1.0.175 The Bruised Reed listening controls
 
