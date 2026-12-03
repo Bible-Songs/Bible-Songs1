@@ -162,7 +162,23 @@ try{
    });
   },seconds);
  };
- const firstCaption=loveAnimation.locator('[data-caption-id="0"]');
+ const opening=loveAnimation.locator('.sermon-opening');
+ await seekLove(2);
+ await opening.waitFor();
+ assert.equal(await opening.locator('strong').innerText(),'Immeasurable Love');
+ assert.equal(await opening.locator('span').innerText(),'C. H. Spurgeon');
+ await seekLove(15.8);
+ await opening.waitFor();
+ assert(await opening.evaluate(node=>{const value=Number(getComputedStyle(node).opacity);return value>0&&value<1;}));
+ await seekLove(16.2);
+ await opening.waitFor({state:'hidden'});
+ assert.equal(await loveAnimation.locator('[data-caption-id]').count(),0);
+ await seekLove(18);
+ await loveAnimation.locator('[data-picture="john-3-bible"]').waitFor();
+ const scriptureOpening=loveAnimation.locator('[data-caption-id="0"]');
+ await scriptureOpening.waitFor();
+ assert.match(await scriptureOpening.textContent()??'',/^“For God so loved the world/);
+ const firstCaption=loveAnimation.locator('[data-caption-id="1"]');
  await seekLove(52);
  await firstCaption.waitFor();
  assert.match(await firstCaption.textContent()??'',/^It has been my one and only business/);
@@ -174,11 +190,11 @@ try{
  await firstCaption.waitFor({state:'hidden'});
  assert.equal(await loveAnimation.locator('[data-caption-id]:not([hidden])').count(),0);
  await seekLove(101);
- await loveAnimation.locator('[data-caption-id="1"]').waitFor();
+ await loveAnimation.locator('[data-caption-id="2"]').waitFor();
  await page.setViewportSize({width:390,height:844});
  await page.emulateMedia({reducedMotion:'reduce'});
  await seekLove(1310);
- await loveAnimation.locator('[data-caption-id="22"]').waitFor();
+ await loveAnimation.locator('[data-caption-id="23"]').waitFor();
  await loveAnimation.locator('[data-picture="hands-gift"]').waitFor();
  assert(await loveAnimation.evaluate(figure=>{
   const picture=figure.querySelector('.still-sermon-stage')?.getBoundingClientRect();
@@ -186,7 +202,7 @@ try{
   return picture&&caption&&picture.width>0&&picture.width<=innerWidth&&caption.top>=picture.bottom-1;
  }));
  await seekLove(2429);
- await loveAnimation.locator('[data-caption-id="44"]').waitFor();
+ await loveAnimation.locator('[data-caption-id="45"]').waitFor();
  assert.equal(await loveAudio.evaluate(audio=>audio instanceof HTMLAudioElement&&audio.paused),true);
  const loveVideo=page.getByRole('article').filter({hasText:'Immeasurable Love'}).getByRole('link',{name:/Download MP4/});
  assert.match(await loveVideo.getAttribute('href')??'',/video-1\.0\.163\/immeasurable-love-spurgeon\.mp4/);

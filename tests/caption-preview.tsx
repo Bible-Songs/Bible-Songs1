@@ -16,6 +16,6 @@ window.captionPreview={render:(sermon,time)=>{
  if(!Number.isFinite(time)||time<0)throw new Error('Invalid preview clock');
  position=time;duration=sermon==='prayer'?1674.976236:sermon==='jewels'?1665.960998:5483.96;
  const Animation=sermon==='prayer'?PrayerAnimation:sermon==='jewels'?JewelsAnimation:ExcellencyAnimation;
- flushSync(()=>root.render(<Animation key={sermon} audio={reference} time={time} playing={false}/>));
+ flushSync(()=>root.render(<Animation key={sermon} author={sermon==='excellency'?'Jonathan Edwards':'C. H. Spurgeon'} audio={reference} time={time} playing={false}/>));
 }};
 window.captionPreview.render('prayer',0);

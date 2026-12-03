@@ -58,7 +58,7 @@ const readings=[
  {title:'The Bruised Reed — Summarized',author:'Richard Sibbes',filename:'bruised-reed-summarized-sibbes.m4a',cues:bruisedReedSummaryCues},
 ] as const;
 export const libraryTitles=readings.map(({title,filename})=>({title,filename}));
-type AnimationProps={audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
+type AnimationProps={author:string;audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
 // Sermons with an optional Canvas animation (drawn by the browser from the audio clock and cue timings).
 const ExcellencyAnimation=lazy(()=>import('./ExcellencyAnimation'));
 const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<string,ComponentType<AnimationProps>>([
@@ -201,7 +201,7 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
       }}>{watching&&reading===selected?'Hide animation':'Watch with animation'}</button>
      {watching&&reading===selected&&mini.supported&&<button className="document-upload prayer-animation-control" type="button"
       aria-pressed={mini.active} onClick={()=>{void mini.open();}}>Mini player</button>}
-     {watching&&reading===selected&&(()=>{const Animation=animations.get(reading.filename);return Animation?<Suspense fallback={<p role="status">Loading animation…</p>}><Animation audio={audio} time={time} playing={playing}/></Suspense>:null;})()}
+     {watching&&reading===selected&&(()=>{const Animation=animations.get(reading.filename);return Animation?<Suspense fallback={<p role="status">Loading animation…</p>}><Animation author={reading.author} audio={audio} time={time} playing={playing}/></Suspense>:null;})()}
     </>}
    </PublishedReading></div>):<p>{readings.every(reading=>hiddenReadings.includes(reading.filename))?'Your library is empty. Restore a reading in Recovery centre.':'No readings match your search.'}</p>}
   </section>

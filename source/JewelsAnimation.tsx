@@ -5,6 +5,7 @@ import type {RefObject} from 'react';
 import cues from './gods-jewels-cues.json';
 import schedule from './jewels-video.json';
 import {makeExcellencyTimeline,captionExit} from './excellency-kinetic';
+import SermonOpening from './SermonOpening';
 import {paintAtmosphere} from './jewels-atmosphere';
 import type {Atmosphere} from './jewels-atmosphere';
 import {createPlatePlayer} from './jewels-plates';
@@ -89,7 +90,7 @@ function cameraMove(index:number,cut:Cut,since:number,length:number,gentle:boole
  return `translate(${x.toFixed(3)}%,${y.toFixed(3)}%) scale(${scale.toFixed(4)})`;
 }
 
-export default function JewelsAnimation({audio,time,playing}:{
+export default function JewelsAnimation({author,audio,time,playing}:{author:string;
  audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean;
 }){
  const figure=useRef<HTMLElement>(null),camera=useRef<HTMLDivElement>(null);
@@ -199,6 +200,7 @@ export default function JewelsAnimation({audio,time,playing}:{
    </div>
    <canvas ref={air} width={960} height={640} className="jewels-air" aria-hidden="true"/>
    <div ref={light} className="jewels-light" aria-hidden="true"/>
+   <SermonOpening title="God’s Jewels" author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>
   </div>
   <figcaption ref={captionBox} className="excellency-captions" aria-label="Spoken captions"/>
  </figure>;

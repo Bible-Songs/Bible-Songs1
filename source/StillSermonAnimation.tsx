@@ -2,6 +2,7 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
 import type {RefObject} from 'react';
 import SermonCaptions from './SermonCaptions';
+import SermonOpening from './SermonOpening';
 import type {TimedCaption} from './caption-timeline';
 import './prayer-animation.css';
 import './still-sermon.css';
@@ -12,7 +13,7 @@ export type StillSchedule={
  readonly captions:readonly (TimedCaption&{cue:number})[];
 };
 type Cue={text:string};
-type Props={audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
+type Props={author:string;audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
 
 export function makeStillSermonAnimation(title:string,folder:string,schedule:StillSchedule,cues:readonly Cue[]){
  if(!Number.isFinite(schedule.duration)||schedule.duration<=0||!schedule.cuts.length||!schedule.captions.length
@@ -33,7 +34,7 @@ export function makeStillSermonAnimation(title:string,folder:string,schedule:Sti
     ||(j>0&&word.start<(caption.words[j-1]?.end??Infinity))))throw Error('Invalid caption '+i);
  }
  const source=(key:string)=>import.meta.env.BASE_URL+'animation/'+folder+'/'+key+'.webp';
- return function StillSermonAnimation({audio,time,playing}:Props){
+ return function StillSermonAnimation({author,audio,time,playing}:Props){
   const figure=useRef<HTMLElement>(null),photo=useRef<HTMLImageElement>(null);
   const [picture,setPicture]=useState(0);
   const [ready,setReady]=useState<number|null>(null);
@@ -90,6 +91,7 @@ export function makeStillSermonAnimation(title:string,folder:string,schedule:Sti
   return <figure ref={figure} className="prayer-animation still-sermon" aria-label={title+' animation'}>
    <div className="still-sermon-stage" data-picture={current?.key}>
     {current&&pathname&&<img ref={photo} src={pathname} alt={current.alt} draggable={false}/>}
+    <SermonOpening title={title} author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>
    </div>
    <SermonCaptions captions={captions} audio={audio} time={time} playing={playing} minimumHold={4} fadeAfterHold/>
   </figure>;

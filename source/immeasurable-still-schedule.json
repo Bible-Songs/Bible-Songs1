@@ -7,6 +7,11 @@
       "alt": "chapel dusk"
     },
     {
+      "key": "john-3-bible",
+      "start": 16.9,
+      "alt": "An open Bible on a wooden pulpit"
+    },
+    {
       "key": "pulpit-bible",
       "start": 48.5,
       "alt": "pulpit bible"
@@ -415,6 +420,140 @@
   "captions": [
     {
       "id": 0,
+      "cue": 4,
+      "line": "“For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”",
+      "start": 17.04,
+      "end": 25.42,
+      "words": [
+        {
+          "text": "“For",
+          "start": 17.04,
+          "end": 17.12
+        },
+        {
+          "text": "God",
+          "start": 17.12,
+          "end": 17.42
+        },
+        {
+          "text": "so",
+          "start": 17.42,
+          "end": 17.82
+        },
+        {
+          "text": "loved",
+          "start": 17.82,
+          "end": 18.16
+        },
+        {
+          "text": "the",
+          "start": 18.16,
+          "end": 18.36
+        },
+        {
+          "text": "world,",
+          "start": 18.36,
+          "end": 18.68
+        },
+        {
+          "text": "that",
+          "start": 18.96,
+          "end": 19.06
+        },
+        {
+          "text": "he",
+          "start": 19.06,
+          "end": 19.18
+        },
+        {
+          "text": "gave",
+          "start": 19.18,
+          "end": 19.36
+        },
+        {
+          "text": "his",
+          "start": 19.36,
+          "end": 19.54
+        },
+        {
+          "text": "only",
+          "start": 19.54,
+          "end": 19.9
+        },
+        {
+          "text": "begotten",
+          "start": 19.9,
+          "end": 20.38
+        },
+        {
+          "text": "Son,",
+          "start": 20.38,
+          "end": 20.68
+        },
+        {
+          "text": "that",
+          "start": 21.22,
+          "end": 21.32
+        },
+        {
+          "text": "whosoever",
+          "start": 21.32,
+          "end": 21.9
+        },
+        {
+          "text": "believeth",
+          "start": 21.9,
+          "end": 22.4
+        },
+        {
+          "text": "in",
+          "start": 22.4,
+          "end": 22.54
+        },
+        {
+          "text": "him",
+          "start": 22.54,
+          "end": 22.74
+        },
+        {
+          "text": "should",
+          "start": 22.74,
+          "end": 22.9
+        },
+        {
+          "text": "not",
+          "start": 22.9,
+          "end": 23.16
+        },
+        {
+          "text": "perish,",
+          "start": 23.16,
+          "end": 23.56
+        },
+        {
+          "text": "but",
+          "start": 23.56,
+          "end": 24.12
+        },
+        {
+          "text": "have",
+          "start": 24.12,
+          "end": 24.32
+        },
+        {
+          "text": "everlasting",
+          "start": 24.32,
+          "end": 24.92
+        },
+        {
+          "text": "life.”",
+          "start": 24.92,
+          "end": 25.42
+        }
+      ]
+    },
+    {
+      "id": 1,
       "cue": 6,
       "line": "It has been my one and only business to set forth the love of God to men in Christ Jesus.",
       "start": 49,
@@ -523,7 +662,7 @@
       ]
     },
     {
-      "id": 1,
+      "id": 2,
       "cue": 10,
       "line": "The gospel is the fair white linen cloth which covers the table on which the Communion Feast is set.",
       "start": 100.28,
@@ -627,7 +766,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 3,
       "cue": 16,
       "line": "It is a good thing for us all to return at times to our starting place, and make sure that we are in the way everlasting.",
       "start": 170.384,
@@ -766,7 +905,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "cue": 18,
       "line": "There we learned to look, and live, and love; and there would we repeat the lesson till we rehearse it perfectly in glory.",
       "start": 196.7,
@@ -890,7 +1029,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "cue": 22,
       "line": "but so greatly, so divinely, did he love it that he gave his Son, his only Son, to redeem the world from perishing, and to gather out of it a people to his praise.",
       "start": 244.22,
@@ -1069,7 +1208,7 @@
       ]
     },
     {
-      "id": 5,
+      "id": 6,
       "cue": 28,
       "line": "and therefore the Holy Spirit gave us that great little word SO, and left us to attempt the measurement, according as we perceive more and more of love divine.",
       "start": 314.58,
@@ -1223,7 +1362,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 7,
       "cue": 37,
       "line": "so when love inscribes the cross upon the jet tablet of our sin, even blind eyes must see that “herein is love.”",
       "start": 428.1,
@@ -1342,7 +1481,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 8,
       "cue": 40,
       "line": "Little love forgets to bring water for the feet, but great love breaks its box of alabaster and lavishes its precious ointment.",
       "start": 471.12,
@@ -1461,7 +1600,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "cue": 46,
       "line": "There was no higher proof of Abraham’s love to God than when he did not withhold from God his son, his only son, his Isaac whom he loved;",
       "start": 540.699,
@@ -1610,7 +1749,7 @@
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "cue": 51,
       "line": "and as for the fourth, he was their Benjamin, their last, their darling, and they could not part with him.",
       "start": 617.36,
@@ -1719,7 +1858,7 @@
       ]
     },
     {
-      "id": 10,
+      "id": 11,
       "cue": 53,
       "line": "Yet God so loved us that, to put it very strongly, he seemed to love us better than his only Son, and did not spare him that he might spare us.",
       "start": 632.64,
@@ -1883,7 +2022,7 @@
       ]
     },
     {
-      "id": 11,
+      "id": 12,
       "cue": 55,
       "line": "The Lord God sent the heir of all things to toil in a carpenter’s shop: to drive the nail, and push the plane, and use the saw.",
       "start": 674.96,
@@ -2027,7 +2166,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 13,
       "cue": 58,
       "line": "Behold that cross and see the anguish of him that dies upon it, and mark how the Father has so given him, that he hides his face from him, and seems as if he would not own him!",
       "start": 711.2,
@@ -2226,7 +2365,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 14,
       "cue": 62,
       "line": "but could you think of parting with them to die a felon’s death, upon a gibbet, execrated by those whom they sought to bless, stripped naked in body and deserted in mind?",
       "start": 754.874,
@@ -2395,7 +2534,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 15,
       "cue": 65,
       "line": "Oh, wondrous stretch of love, that Jesus Christ should die!",
       "start": 800.3,
@@ -2454,7 +2593,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 16,
       "cue": 69,
       "line": "On the spot where our ruin was accomplished, a Deliverer was bestowed whose heel should be bruised, but who should break the serpent’s head beneath his foot.",
       "start": 848.06,
@@ -2598,7 +2737,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 17,
       "cue": 75,
       "line": "but suppose that she were credibly informed that on such a day her boy must die, and thus had from year to year to look upon him as one dead",
       "start": 916.167,
@@ -2757,7 +2896,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 18,
       "cue": 79,
       "line": "The Lord is giving Christ away to-night. Oh, that thousands of you may gladly accept the gift unspeakable!",
       "start": 975.12,
@@ -2856,7 +2995,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 19,
       "cue": 82,
       "line": "The fountain is eternal, but the stream from it is as fresh as when first the fountain was opened. There is no exhausting this gift.",
       "start": 1012.42,
@@ -2990,7 +3129,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 20,
       "cue": 91,
       "line": "Faith, however slender, saves the soul. Trust in Christ is the certain way of eternal happiness.",
       "start": 1120.06,
@@ -3079,7 +3218,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 21,
       "cue": 96,
       "line": "it is a fact that God was in Christ reconciling the world unto himself, not imputing their trespasses unto them.",
       "start": 1182.64,
@@ -3188,7 +3327,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 22,
       "cue": 100,
       "line": "In Christ mercy is sustained by justice, and justice satisfied by an act of mercy.",
       "start": 1239.56,
@@ -3272,7 +3411,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 23,
       "cue": 107,
       "line": "Jesus has offered an atonement, and that atonement becomes yours when you accept it by putting your trust in him.",
       "start": 1305.94,
@@ -3381,7 +3520,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 24,
       "cue": 111,
       "line": "Fling away every other confidence of every sort, save confidence in Jesus.",
       "start": 1352.513,
@@ -3450,7 +3589,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 25,
       "cue": 114,
       "line": "Thou canst not sigh; thou canst not cry; thou canst not melt thy stony heart; but canst thou not believe that Jesus died for thee, and that he can change that heart of thine and make thee a new creature?",
       "start": 1390.46,
@@ -3659,7 +3798,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 26,
       "cue": 120,
       "line": "Here is the compass of the love: while every unbeliever is excluded, every believer is included.",
       "start": 1481.04,
@@ -3748,7 +3887,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 27,
       "cue": 127,
       "line": "O man, if thou wilt believe in Jesus as the Christ, however horrible thy past sins have been they shall be blotted out;",
       "start": 1563.214,
@@ -3872,7 +4011,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "cue": 129,
       "line": "That comprehends all of us, provided we believe in the Lord Jesus Christ.",
       "start": 1605.96,
@@ -3946,7 +4085,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "cue": 137,
       "line": "“Has he come to me? Then I will not cast him out for all his blasphemies.”",
       "start": 1643.52,
@@ -4035,7 +4174,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "cue": 143,
       "line": "The Lord can see within that mustard seed a tree among whose branches the birds of the air shall make their nests.",
       "start": 1708.12,
@@ -4154,7 +4293,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "cue": 149,
       "line": "but whoever you may be, you are still within the range of this mighty word, that “whosoever believeth in Him should not perish, but have eternal life.”",
       "start": 1768.88,
@@ -4298,7 +4437,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "cue": 152,
       "line": "I understand that word to mean that whosoever believes in the Lord Jesus Christ shall not perish, though he is ready to perish.",
       "start": 1801.633,
@@ -4422,7 +4561,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "cue": 158,
       "line": "This proves the final perseverance of the saints; for if the believer ceased to be a believer he would perish; and as he cannot perish, it is clear that he will continue a believer.",
       "start": 1845.92,
@@ -4601,7 +4740,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "cue": 161,
       "line": "Whosoever with his heart believeth in Christ is a saved man, not for to-night only, but for all the nights that ever shall be",
       "start": 1886.64,
@@ -4730,7 +4869,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "cue": 165,
       "line": "If thou believest, thou mayest doubt and fear as to thy state, as a man on board a ship may be tossed about; but thou hast gotten on board a ship that never can be wrecked.",
       "start": 1934.88,
@@ -4919,7 +5058,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "cue": 168,
       "line": "and as long as our Head is above water, up yonder in the eternal sunshine, the least limb of his body can never be destroyed.",
       "start": 1976,
@@ -5053,7 +5192,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "cue": 171,
       "line": "I feel that I have a grand gospel to preach to you when I read that whosoever believeth in Jesus shall not perish.",
       "start": 2003.92,
@@ -5177,7 +5316,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "cue": 177,
       "line": "Will God begin to build and not finish? Will he commence a warfare and end it before he has won the victory?",
       "start": 2083.76,
@@ -5296,7 +5435,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "cue": 181,
       "line": "The moment thou believest there trembles into thy bosom a vital spark of heavenly flame which never shall be quenched.",
       "start": 2130.365,
@@ -5405,7 +5544,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "cue": 184,
       "line": "I looked to Jesus, and he looked on me; and we were one for ever.",
       "start": 2178.38,
@@ -5489,7 +5628,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 41,
       "cue": 189,
       "line": "What but divine grace could produce such a sighing and crying after deliverance from indwelling sin?",
       "start": 2244.22,
@@ -5578,7 +5717,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 42,
       "cue": 192,
       "line": "each victory over sin reveals another army of evil tendencies, and I am never able to sheathe my sword, nor cease from prayer and watchfulness.",
       "start": 2286.68,
@@ -5712,7 +5851,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 43,
       "cue": 196,
       "line": "The only religion which will save you is one that you cannot leave, because it possesses you, and will not leave you.",
       "start": 2328.06,
@@ -5831,7 +5970,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 44,
       "cue": 200,
       "line": "To have Christ living in you, and the truth ingrained in your very nature—O sirs, this is the thing that saves the soul, and nothing short of it.",
       "start": 2361.12,
@@ -5980,7 +6119,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 45,
       "cue": 205,
       "line": "as long as there is a Christ, you shall live in his love; and as long as there is an eternity, you shall continue to fill it with delight.",
       "start": 2419.9,

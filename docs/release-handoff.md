@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.176 |
+| Release | 1.0.177 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | The Nature of True Virtue — Summarized |
+| Latest change | Sermon Watch openings and earlier Scripture captions |
 | Previous release | 1.0.173 / `5fa17c0` |
+
+## 1.0.177 Sermon Watch openings
+
+- All 14 browser Watch editions now identify the sermon and author over the first still. The audio-clock fade ends one second before the first spoken caption.
+- Added opening excerpts from Galatians 3:3 at 14.60 s for The Work of the Holy Spirit and John 3:16 at 17.04 s for Immeasurable Love. The latter opens its Scripture caption over a new Bible close-up. Previous captions retain their wording and timestamps.
+- Verified type checking, production build, and Chrome playback, including the title, fade, blank interval and new Scripture caption.
 
 ## 1.0.176 The Nature of True Virtue — Summarized
 
