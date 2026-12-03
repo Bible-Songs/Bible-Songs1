@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.179 |
+| Release | 1.0.180 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | The Source of Power for Christian Missions |
-| Previous release | 1.0.173 / `5fa17c0` |
+| Latest change | Taylor sermon MP4 |
+| Previous release | 1.0.179 / `7e928f8` |
+
+## 1.0.180 Taylor sermon MP4
+
+- Added the 1080p, 24 fps MP4 for The Source of Power for Christian Missions. The opening title and author share the caption band and fade before the first caption.
+- Verified 11,960 frames, decoded narration SHA-256 equality, representative rendered frames, the remote MP4 checksum and byte-range response, the production build and Chrome download-link regression.
 
 ## 1.0.179 The Source of Power for Christian Missions
 

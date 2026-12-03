@@ -93,6 +93,9 @@ try{
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
  assert.equal(titles.length,17);
+ const taylorVideo=table.getByRole('link',{name:'Download MP4 for The Source of Power for Christian Missions',exact:true});
+ assert.match(await taylorVideo.getAttribute('href')??'',/video-1\.0\.180\/source-of-power-for-christian-missions-taylor\.mp4/);
+ assert.match(await taylorVideo.innerText(),/76\.7 MB/);
  assert.deepEqual(titles,[...titles].sort((a,b)=>a.localeCompare(b)));
  await page.getByLabel('Sort by').selectOption('Author');
  const authors=await table.locator('tbody tr td:nth-child(3)').allTextContents();
