@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.180 |
+| Release | 1.0.181 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Taylor sermon MP4 |
-| Previous release | 1.0.179 / `7e928f8` |
+| Latest change | Sermon artwork corrections |
+| Previous release | 1.0.180 / `ab21afd` |
+
+## 1.0.181 Sermon artwork corrections
+
+- Replaced the lion and lamb stills in The Excellency of Christ and the Ahab still in Payday Someday. Existing audio, captions and cut timings are preserved.
+
+- Verified strict checks, production build, desktop and Pixel 7 scene playback and framing, and the full Chrome regression suite.
 
 ## 1.0.180 Taylor sermon MP4
 
