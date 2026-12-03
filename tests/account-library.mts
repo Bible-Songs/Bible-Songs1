@@ -92,7 +92,7 @@ try{
  assert(await page.getByRole('searchbox',{name:'Title'}).evaluate(input=>input===document.activeElement));
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
- assert.equal(titles.length,16);
+ assert.equal(titles.length,17);
  assert.deepEqual(titles,[...titles].sort((a,b)=>a.localeCompare(b)));
  await page.getByLabel('Sort by').selectOption('Author');
  const authors=await table.locator('tbody tr td:nth-child(3)').allTextContents();

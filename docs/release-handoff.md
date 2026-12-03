@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.178 |
+| Release | 1.0.179 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Sermon titles and authors in the caption area |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | The Source of Power for Christian Missions |
 | Previous release | 1.0.173 / `5fa17c0` |
+
+## 1.0.179 The Source of Power for Christian Missions
+
+- Added J. Hudson Taylor’s address from the July 1900 published abridgment, with single-voice narration, a synchronized transcript, MP3 and M4A on audio-1.0.179, and PDF and Word documents.
+- The browser Watch edition uses historical and present-day Singapore illustrations with gentle camera motion and nine verbatim captions. The opening identification fades in the caption area before the first caption at 16.12 seconds.
+
+- Verified strict checks, production build, Chrome regression, desktop and Pixel 7 playback and seeking, and both remote audio checksums and byte-range responses.
 
 ## 1.0.178 Sermon opening placement
 
