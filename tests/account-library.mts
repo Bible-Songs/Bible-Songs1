@@ -110,6 +110,11 @@ try{
  const holySpiritVideo=page.getByRole('article').filter({hasText:'The Work of the Holy Spirit'}).getByRole('link',{name:/Download MP4/});
  assert.match(await holySpiritVideo.getAttribute('href')??'',/video-1\.0\.159\/work-of-the-holy-spirit-spurgeon\.mp4/);
  assert.match(await holySpiritVideo.innerText(),/251\.5 MB/);
+ await page.getByRole('searchbox',{name:'Title'}).fill('The Bruised Reed');
+ await table.getByRole('button',{name:'Play audio for The Bruised Reed',exact:true}).waitFor();
+ await table.getByRole('link',{name:'Download MP3 for The Bruised Reed',exact:true}).waitFor();
+ await table.getByRole('link',{name:'Download PDF for The Bruised Reed',exact:true}).waitFor();
+ assert.equal(await table.getByRole('button',{name:'Watch animation for The Bruised Reed',exact:true}).count(),0);
  await page.getByRole('searchbox',{name:'Title'}).fill('The Bruised Reed — Summarized');
  assert.equal(await table.locator('tbody tr').count(),1);
  assert.match(await table.getByRole('link',{name:'Download MP3 for The Bruised Reed — Summarized',exact:true}).getAttribute('href')??'',/audio-1\.0\.164\/bruised-reed-summarized-sibbes\.mp3/);

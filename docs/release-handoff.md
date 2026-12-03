@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.174 |
+| Release | 1.0.175 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Bruised Reed — Summarized |
-| Latest change | The Excellency of Christ: two clearer Lamb pictures |
+| Latest change | Removed the original Bruised Reed Watch button |
 | Previous release | 1.0.173 / `5fa17c0` |
+
+## 1.0.175 The Bruised Reed listening controls
+
+- Removed the original entry's Watch button. Audio playback and the MP3, M4A, PDF and Word downloads are available. The summarized edition retains its Watch button and MP4.
+- Strict checks, production build and Chrome account and library tests passed.
 
 ## 1.0.174 The Excellency of Christ Lamb pictures
 

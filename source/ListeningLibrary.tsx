@@ -21,7 +21,6 @@ import immutabilityCues from './immutability-cues.json';
 import PublishedReading from './PublishedReading';
 import PrayerAnimation from './PrayerAnimation';
 import JewelsAnimation from './JewelsAnimation';
-import BruisedReedAnimation from './BruisedReedAnimation';
 import HolySpiritAnimation from './HolySpiritAnimation';
 import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
 import BruisedReedSummaryAnimation from './BruisedReedSummaryAnimation';
@@ -61,7 +60,6 @@ type AnimationProps={audio:RefObject<HTMLAudioElement|null>;time:number;playing:
 const ExcellencyAnimation=lazy(()=>import('./ExcellencyAnimation'));
 const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<string,ComponentType<AnimationProps>>([
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
- ['bruised-reed-sibbes.m4a',BruisedReedAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
  ['bruised-reed-summarized-sibbes.m4a',BruisedReedSummaryAnimation],
