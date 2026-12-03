@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.181 |
+| Release | 1.0.182 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Sermon artwork corrections |
-| Previous release | 1.0.180 / `ab21afd` |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Child in the Midst, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | The Child in the Midst by George MacDonald |
+| Previous release | 1.0.181 / `e950687` |
+
+## 1.0.182 The Child in the Midst
+
+- Added George MacDonald’s sermon from Unspoken Sermons, First Series (1867): 4,941 words, 31 minutes 18 seconds. Michael narrates; Fenrir voices Jesus’s quoted words, Heart voices Peter’s protest, the objector and Job, and Bella voices the two prayers. The CCEL and Project Gutenberg texts agree word for word; the only correction is CCEL’s “presence—chamber”, which is “presence-chamber”. MP3 and M4A are on audio-1.0.182, with PDF, Word and a synchronized transcript.
+- The browser Watch edition has 50 illustrated cuts (longest 58.7 seconds), 30 verbatim captions aligned to the recording with Whisper (five of 488 caption words interpolated), and the title and author fading in the caption area before the first caption at 13.3 seconds. No MP4 was exported.
+- Local ComfyUI SDXL Lightning stills were reviewed at contact-sheet and Pixel 7 crop size; pictures with modern clothing or furniture, a church tower, or a missing embrace were regenerated. No duplicated limbs or merged figures were seen.
+- Verified strict checks, production build, the Chrome account/library suite, the 72-download library check with audio on the expected releases, the Excellency check, and desktop and Pixel 7 playback and seeking through every cut.
 
 ## 1.0.181 Sermon artwork corrections
 

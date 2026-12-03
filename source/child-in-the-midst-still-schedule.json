@@ -1,0 +1,2967 @@
+{
+  "duration": 1877.904717,
+  "cuts": [
+    {
+      "start": 0.0,
+      "key": "child-01",
+      "alt": "Capernaum doorway, Jesus seated and disciples falling quiet"
+    },
+    {
+      "start": 27.06,
+      "key": "child-02",
+      "alt": "Foreground empty seat while a disciple makes room for others"
+    },
+    {
+      "start": 51.75,
+      "key": "child-02-bridge",
+      "alt": "Alternate view: Foreground empty seat while a disciple makes room for others"
+    },
+    {
+      "start": 76.44,
+      "key": "embrace-a",
+      "alt": "Jesus welcomes the child, with the adults gathered at a respectful distance"
+    },
+    {
+      "start": 113.25,
+      "key": "child-03-bridge",
+      "alt": "Alternate view: Jesus welcomes the child, with the adults gathered at a respectful distance"
+    },
+    {
+      "start": 150.06,
+      "key": "child-04",
+      "alt": "An adult and child at a market stall weighing coins, ordinary and plainly dressed"
+    },
+    {
+      "start": 205.995,
+      "key": "child-04-bridge",
+      "alt": "Alternate view: An adult and child at a market stall weighing coins, ordinary and plainly dressed"
+    },
+    {
+      "start": 261.931,
+      "key": "child-05",
+      "alt": "A weary child at a doorway with a neighbour holding it open"
+    },
+    {
+      "start": 291.44,
+      "key": "child-06",
+      "alt": "A single lost sheep on a stony hillside and a shepherd approaching from a distance"
+    },
+    {
+      "start": 319.092,
+      "key": "child-06-bridge",
+      "alt": "Alternate view: A single lost sheep on a stony hillside and a shepherd approaching from a distance"
+    },
+    {
+      "start": 346.745,
+      "key": "child-07",
+      "alt": "Quiet portrait of a child in plain clothes, looking level at an adult listener"
+    },
+    {
+      "start": 369.502,
+      "key": "child-07-bridge",
+      "alt": "Alternate view: Quiet portrait of a child in plain clothes, looking level at an adult listener"
+    },
+    {
+      "start": 392.26,
+      "key": "child-08",
+      "alt": "A child receiving a cup of water, hands kept clearly separate"
+    },
+    {
+      "start": 445.407,
+      "key": "child-08-bridge",
+      "alt": "Alternate view: A child receiving a cup of water, hands kept clearly separate"
+    },
+    {
+      "start": 498.553,
+      "key": "extra-1",
+      "alt": "Jesus and his disciples talking together in a Capernaum courtyard"
+    },
+    {
+      "start": 551.7,
+      "key": "child-09",
+      "alt": "Wider view of the Capernaum room, with the child at the centre"
+    },
+    {
+      "start": 575.346,
+      "key": "child-10",
+      "alt": "An adult lowers himself to a child’s eye level"
+    },
+    {
+      "start": 606.233,
+      "key": "child-10-bridge",
+      "alt": "Alternate view: An adult lowers himself to a child’s eye level"
+    },
+    {
+      "start": 637.12,
+      "key": "child-11",
+      "alt": "Move from the listening disciples toward Jesus in the same room"
+    },
+    {
+      "start": 664.855,
+      "key": "child-11-bridge",
+      "alt": "Alternate view: Move from the listening disciples toward Jesus in the same room"
+    },
+    {
+      "start": 692.59,
+      "key": "child-12",
+      "alt": "A child welcoming another child to a low table"
+    },
+    {
+      "start": 734.714,
+      "key": "child-12-bridge",
+      "alt": "Alternate view: A child welcoming another child to a low table"
+    },
+    {
+      "start": 776.838,
+      "key": "child-13",
+      "alt": "A two-shot of Jesus and the child with a clear separation between silhouettes"
+    },
+    {
+      "start": 818.778,
+      "key": "embrace-f",
+      "alt": "Adults look on as Jesus embraces the child, with the embrace seen clearly"
+    },
+    {
+      "start": 866.615,
+      "key": "child-14-bridge",
+      "alt": "Alternate view: Adults look on as Jesus embraces the child, with the embrace seen clearly"
+    },
+    {
+      "start": 914.453,
+      "key": "child-15",
+      "alt": "Jesus in prayer before dawn, shown alone"
+    },
+    {
+      "start": 958.913,
+      "key": "child-16",
+      "alt": "A steady return to the open doorway as the child comes inside"
+    },
+    {
+      "start": 985.963,
+      "key": "child-17",
+      "alt": "Jesus kneels beside a basin in an illustrative cutaway to the foot washing"
+    },
+    {
+      "start": 1023.376,
+      "key": "child-17-bridge",
+      "alt": "Alternate view: Jesus kneels beside a basin in an illustrative cutaway to the foot washing"
+    },
+    {
+      "start": 1060.79,
+      "key": "child-18",
+      "alt": "A brief court still followed by a return to Jesus holding the child as the quoted contrast unfolds"
+    },
+    {
+      "start": 1105.31,
+      "key": "child-19",
+      "alt": "An unobserved helper places bread by an empty seat"
+    },
+    {
+      "start": 1148.298,
+      "key": "child-19-bridge",
+      "alt": "Alternate view: An unobserved helper places bread by an empty seat"
+    },
+    {
+      "start": 1191.285,
+      "key": "embrace-b",
+      "alt": "Quiet close view of the child resting in Christ’s arms"
+    },
+    {
+      "start": 1223.65,
+      "key": "child-21",
+      "alt": "First light enters a quiet room where someone sits in prayer"
+    },
+    {
+      "start": 1241.682,
+      "key": "child-22",
+      "alt": "Return to the Gospel scene, with the child and Jesus at its centre"
+    },
+    {
+      "start": 1300.346,
+      "key": "child-22-bridge",
+      "alt": "Alternate view: Return to the Gospel scene, with the child and Jesus at its centre"
+    },
+    {
+      "start": 1359.01,
+      "key": "child-23",
+      "alt": "Mary with the young Jesus in a modest home"
+    },
+    {
+      "start": 1389.216,
+      "key": "child-24",
+      "alt": "Jesus listening and praying in stillness before an image of practical service"
+    },
+    {
+      "start": 1410.79,
+      "key": "child-25",
+      "alt": "An intimate parent-and-child scene with their faces turned toward each other"
+    },
+    {
+      "start": 1449.72,
+      "key": "child-25-bridge",
+      "alt": "Alternate view: An intimate parent-and-child scene with their faces turned toward each other"
+    },
+    {
+      "start": 1488.65,
+      "key": "child-26",
+      "alt": "Neighbours quietly bringing food to a household in need"
+    },
+    {
+      "start": 1528.797,
+      "key": "child-26-bridge",
+      "alt": "Alternate view: Neighbours quietly bringing food to a household in need"
+    },
+    {
+      "start": 1568.943,
+      "key": "extra-2",
+      "alt": "A father and his son sitting together on a stone step"
+    },
+    {
+      "start": 1609.09,
+      "key": "child-27",
+      "alt": "Jesus at the level of children gathered near him"
+    },
+    {
+      "start": 1650.389,
+      "key": "child-27-bridge",
+      "alt": "Alternate view: Jesus at the level of children gathered near him"
+    },
+    {
+      "start": 1691.687,
+      "key": "child-28",
+      "alt": "Wide view of mountains and sea, then a child holding a parent’s hand"
+    },
+    {
+      "start": 1738.114,
+      "key": "child-28-bridge",
+      "alt": "Alternate view: Wide view of mountains and sea, then a child holding a parent’s hand"
+    },
+    {
+      "start": 1784.541,
+      "key": "child-29",
+      "alt": "A tired traveller enters a warmly lit doorway"
+    },
+    {
+      "start": 1829.495,
+      "key": "child-29-bridge",
+      "alt": "Alternate view: A tired traveller enters a warmly lit doorway"
+    },
+    {
+      "start": 1874.45,
+      "key": "child-30",
+      "alt": "A steady hearth flame in a dark room, gently fading at the end"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 2,
+      "line": "What was it that ye disputed among yourselves by the way?",
+      "start": 13.28,
+      "end": 16.58,
+      "words": [
+        {
+          "text": "What",
+          "start": 13.28,
+          "end": 13.46
+        },
+        {
+          "text": "was",
+          "start": 13.46,
+          "end": 13.68
+        },
+        {
+          "text": "it",
+          "start": 13.68,
+          "end": 13.86
+        },
+        {
+          "text": "that",
+          "start": 13.86,
+          "end": 14.04
+        },
+        {
+          "text": "ye",
+          "start": 14.04,
+          "end": 14.24
+        },
+        {
+          "text": "disputed",
+          "start": 14.24,
+          "end": 14.8
+        },
+        {
+          "text": "among",
+          "start": 14.8,
+          "end": 15.16
+        },
+        {
+          "text": "yourselves",
+          "start": 15.16,
+          "end": 15.76
+        },
+        {
+          "text": "by",
+          "start": 15.76,
+          "end": 16.14
+        },
+        {
+          "text": "the",
+          "start": 16.14,
+          "end": 16.34
+        },
+        {
+          "text": "way?",
+          "start": 16.34,
+          "end": 16.58
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 4,
+      "line": "If any man desire to be first, the same shall be last of all, and servant of all.",
+      "start": 27.56,
+      "end": 33.5,
+      "words": [
+        {
+          "text": "If",
+          "start": 27.56,
+          "end": 27.98
+        },
+        {
+          "text": "any",
+          "start": 27.98,
+          "end": 28.2
+        },
+        {
+          "text": "man",
+          "start": 28.2,
+          "end": 28.58
+        },
+        {
+          "text": "desire",
+          "start": 28.58,
+          "end": 28.98
+        },
+        {
+          "text": "to",
+          "start": 28.98,
+          "end": 29.26
+        },
+        {
+          "text": "be",
+          "start": 29.26,
+          "end": 29.4
+        },
+        {
+          "text": "first,",
+          "start": 29.4,
+          "end": 29.82
+        },
+        {
+          "text": "the",
+          "start": 30.26,
+          "end": 30.46
+        },
+        {
+          "text": "same",
+          "start": 30.46,
+          "end": 30.8
+        },
+        {
+          "text": "shall",
+          "start": 30.8,
+          "end": 30.98
+        },
+        {
+          "text": "be",
+          "start": 30.98,
+          "end": 31.18
+        },
+        {
+          "text": "last",
+          "start": 31.18,
+          "end": 31.48
+        },
+        {
+          "text": "of",
+          "start": 31.48,
+          "end": 31.68
+        },
+        {
+          "text": "all,",
+          "start": 31.68,
+          "end": 32.02
+        },
+        {
+          "text": "and",
+          "start": 32.32,
+          "end": 32.5
+        },
+        {
+          "text": "servant",
+          "start": 32.5,
+          "end": 32.86
+        },
+        {
+          "text": "of",
+          "start": 32.86,
+          "end": 33.14
+        },
+        {
+          "text": "all.",
+          "start": 33.14,
+          "end": 33.5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 8,
+      "line": "Whosoever shall humble himself as this little child, the same is greatest in the kingdom of heaven.",
+      "start": 76.94,
+      "end": 82.62,
+      "words": [
+        {
+          "text": "Whosoever",
+          "start": 76.94,
+          "end": 77.5
+        },
+        {
+          "text": "shall",
+          "start": 77.5,
+          "end": 77.78
+        },
+        {
+          "text": "humble",
+          "start": 77.78,
+          "end": 78.18
+        },
+        {
+          "text": "himself",
+          "start": 78.18,
+          "end": 78.62
+        },
+        {
+          "text": "as",
+          "start": 78.62,
+          "end": 78.94
+        },
+        {
+          "text": "this",
+          "start": 78.94,
+          "end": 79.16
+        },
+        {
+          "text": "little",
+          "start": 79.16,
+          "end": 79.4
+        },
+        {
+          "text": "child,",
+          "start": 79.4,
+          "end": 79.88
+        },
+        {
+          "text": "the",
+          "start": 79.88,
+          "end": 80.26
+        },
+        {
+          "text": "same",
+          "start": 80.26,
+          "end": 80.6
+        },
+        {
+          "text": "is",
+          "start": 80.6,
+          "end": 80.9
+        },
+        {
+          "text": "greatest",
+          "start": 80.9,
+          "end": 81.28
+        },
+        {
+          "text": "in",
+          "start": 81.28,
+          "end": 81.64
+        },
+        {
+          "text": "the",
+          "start": 81.64,
+          "end": 81.8
+        },
+        {
+          "text": "kingdom",
+          "start": 81.8,
+          "end": 82.04
+        },
+        {
+          "text": "of",
+          "start": 82.04,
+          "end": 82.32
+        },
+        {
+          "text": "heaven.",
+          "start": 82.32,
+          "end": 82.62
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 14,
+      "line": "For it must be confessed that there are children who are not childlike.",
+      "start": 150.14,
+      "end": 154.3,
+      "words": [
+        {
+          "text": "For",
+          "start": 150.14,
+          "end": 150.38
+        },
+        {
+          "text": "it",
+          "start": 150.38,
+          "end": 150.52
+        },
+        {
+          "text": "must",
+          "start": 150.52,
+          "end": 150.7
+        },
+        {
+          "text": "be",
+          "start": 150.7,
+          "end": 150.92
+        },
+        {
+          "text": "confessed",
+          "start": 150.92,
+          "end": 151.36
+        },
+        {
+          "text": "that",
+          "start": 151.36,
+          "end": 151.76
+        },
+        {
+          "text": "there",
+          "start": 151.76,
+          "end": 152.2
+        },
+        {
+          "text": "are",
+          "start": 152.2,
+          "end": 152.36
+        },
+        {
+          "text": "children",
+          "start": 152.36,
+          "end": 152.74
+        },
+        {
+          "text": "who",
+          "start": 152.74,
+          "end": 153.1
+        },
+        {
+          "text": "are",
+          "start": 153.1,
+          "end": 153.24
+        },
+        {
+          "text": "not",
+          "start": 153.24,
+          "end": 153.48
+        },
+        {
+          "text": "childlike.",
+          "start": 153.48,
+          "end": 154.3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 23,
+      "line": "Would it not be the evil-faced child, because he needed it most?",
+      "start": 262.12,
+      "end": 265.36,
+      "words": [
+        {
+          "text": "Would",
+          "start": 262.12,
+          "end": 262.24
+        },
+        {
+          "text": "it",
+          "start": 262.24,
+          "end": 262.36
+        },
+        {
+          "text": "not",
+          "start": 262.36,
+          "end": 262.58
+        },
+        {
+          "text": "be",
+          "start": 262.58,
+          "end": 262.78
+        },
+        {
+          "text": "the",
+          "start": 262.78,
+          "end": 262.96
+        },
+        {
+          "text": "evil-faced",
+          "start": 262.96,
+          "end": 263.56
+        },
+        {
+          "text": "child,",
+          "start": 263.56,
+          "end": 264.08
+        },
+        {
+          "text": "because",
+          "start": 264.08,
+          "end": 264.44
+        },
+        {
+          "text": "he",
+          "start": 264.44,
+          "end": 264.6
+        },
+        {
+          "text": "needed",
+          "start": 264.6,
+          "end": 264.84
+        },
+        {
+          "text": "it",
+          "start": 264.84,
+          "end": 265.06
+        },
+        {
+          "text": "most?",
+          "start": 265.06,
+          "end": 265.36
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 25,
+      "line": "But the rejoicing in heaven is greatest over the sheep that has wandered the farthest",
+      "start": 291.94,
+      "end": 296.58,
+      "words": [
+        {
+          "text": "But",
+          "start": 291.94,
+          "end": 292.1
+        },
+        {
+          "text": "the",
+          "start": 292.1,
+          "end": 292.26
+        },
+        {
+          "text": "rejoicing",
+          "start": 292.26,
+          "end": 292.98
+        },
+        {
+          "text": "in",
+          "start": 292.98,
+          "end": 293.26
+        },
+        {
+          "text": "heaven",
+          "start": 293.26,
+          "end": 293.54
+        },
+        {
+          "text": "is",
+          "start": 293.54,
+          "end": 293.86
+        },
+        {
+          "text": "greatest",
+          "start": 293.86,
+          "end": 294.26
+        },
+        {
+          "text": "over",
+          "start": 294.26,
+          "end": 294.64
+        },
+        {
+          "text": "the",
+          "start": 294.64,
+          "end": 294.86
+        },
+        {
+          "text": "sheep",
+          "start": 294.86,
+          "end": 295.18
+        },
+        {
+          "text": "that",
+          "start": 295.18,
+          "end": 295.4
+        },
+        {
+          "text": "has",
+          "start": 295.4,
+          "end": 295.54
+        },
+        {
+          "text": "wandered",
+          "start": 295.54,
+          "end": 296.0
+        },
+        {
+          "text": "the",
+          "start": 296.0,
+          "end": 296.3
+        },
+        {
+          "text": "farthest",
+          "start": 296.3,
+          "end": 296.58
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 30,
+      "line": "It is the essential of which God speaks, the real by which he judges, the undying of which he is the God.",
+      "start": 346.92,
+      "end": 354.38,
+      "words": [
+        {
+          "text": "It",
+          "start": 346.92,
+          "end": 347.1
+        },
+        {
+          "text": "is",
+          "start": 347.1,
+          "end": 347.22
+        },
+        {
+          "text": "the",
+          "start": 347.22,
+          "end": 347.42
+        },
+        {
+          "text": "essential",
+          "start": 347.42,
+          "end": 347.86
+        },
+        {
+          "text": "of",
+          "start": 347.86,
+          "end": 348.18
+        },
+        {
+          "text": "which",
+          "start": 348.18,
+          "end": 348.42
+        },
+        {
+          "text": "God",
+          "start": 348.42,
+          "end": 348.76
+        },
+        {
+          "text": "speaks,",
+          "start": 348.76,
+          "end": 349.2
+        },
+        {
+          "text": "the",
+          "start": 349.84,
+          "end": 349.98
+        },
+        {
+          "text": "real",
+          "start": 349.98,
+          "end": 350.32
+        },
+        {
+          "text": "by",
+          "start": 350.32,
+          "end": 350.6
+        },
+        {
+          "text": "which",
+          "start": 350.6,
+          "end": 350.82
+        },
+        {
+          "text": "he",
+          "start": 350.82,
+          "end": 351.0
+        },
+        {
+          "text": "judges,",
+          "start": 351.0,
+          "end": 351.34
+        },
+        {
+          "text": "the",
+          "start": 352.02,
+          "end": 352.2
+        },
+        {
+          "text": "undying",
+          "start": 352.2,
+          "end": 352.86
+        },
+        {
+          "text": "of",
+          "start": 352.86,
+          "end": 353.14
+        },
+        {
+          "text": "which",
+          "start": 353.14,
+          "end": 353.38
+        },
+        {
+          "text": "he",
+          "start": 353.38,
+          "end": 353.62
+        },
+        {
+          "text": "is",
+          "start": 353.62,
+          "end": 353.78
+        },
+        {
+          "text": "the",
+          "start": 353.78,
+          "end": 353.98
+        },
+        {
+          "text": "God.",
+          "start": 353.98,
+          "end": 354.38
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 33,
+      "line": "To do as God does, is to receive God; to do a service to one of his children is to receive the Father.",
+      "start": 392.76,
+      "end": 399.92,
+      "words": [
+        {
+          "text": "To",
+          "start": 392.76,
+          "end": 392.92
+        },
+        {
+          "text": "do",
+          "start": 392.92,
+          "end": 393.14
+        },
+        {
+          "text": "as",
+          "start": 393.14,
+          "end": 393.34
+        },
+        {
+          "text": "God",
+          "start": 393.34,
+          "end": 393.68
+        },
+        {
+          "text": "does,",
+          "start": 393.68,
+          "end": 394.18
+        },
+        {
+          "text": "is",
+          "start": 394.18,
+          "end": 394.66
+        },
+        {
+          "text": "to",
+          "start": 394.66,
+          "end": 394.86
+        },
+        {
+          "text": "receive",
+          "start": 394.86,
+          "end": 395.26
+        },
+        {
+          "text": "God;",
+          "start": 395.26,
+          "end": 395.74
+        },
+        {
+          "text": "to",
+          "start": 396.46,
+          "end": 396.54
+        },
+        {
+          "text": "do",
+          "start": 396.54,
+          "end": 396.7
+        },
+        {
+          "text": "a",
+          "start": 396.7,
+          "end": 396.88
+        },
+        {
+          "text": "service",
+          "start": 396.88,
+          "end": 397.22
+        },
+        {
+          "text": "to",
+          "start": 397.22,
+          "end": 397.5
+        },
+        {
+          "text": "one",
+          "start": 397.5,
+          "end": 397.64
+        },
+        {
+          "text": "of",
+          "start": 397.64,
+          "end": 397.76
+        },
+        {
+          "text": "his",
+          "start": 397.76,
+          "end": 397.88
+        },
+        {
+          "text": "children",
+          "start": 397.88,
+          "end": 398.26
+        },
+        {
+          "text": "is",
+          "start": 398.26,
+          "end": 398.66
+        },
+        {
+          "text": "to",
+          "start": 398.66,
+          "end": 398.88
+        },
+        {
+          "text": "receive",
+          "start": 398.88,
+          "end": 399.28
+        },
+        {
+          "text": "the",
+          "start": 399.28,
+          "end": 399.5
+        },
+        {
+          "text": "Father.",
+          "start": 399.5,
+          "end": 399.92
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 44,
+      "line": "Therefore, as a specimen of his subjects, he took a child and set him before them.",
+      "start": 552.2,
+      "end": 558.74,
+      "words": [
+        {
+          "text": "Therefore,",
+          "start": 552.2,
+          "end": 553.7
+        },
+        {
+          "text": "as",
+          "start": 553.7,
+          "end": 554.28
+        },
+        {
+          "text": "a",
+          "start": 554.28,
+          "end": 554.44
+        },
+        {
+          "text": "specimen",
+          "start": 554.44,
+          "end": 554.86
+        },
+        {
+          "text": "of",
+          "start": 554.86,
+          "end": 555.14
+        },
+        {
+          "text": "his",
+          "start": 555.14,
+          "end": 555.28
+        },
+        {
+          "text": "subjects,",
+          "start": 555.28,
+          "end": 555.82
+        },
+        {
+          "text": "he",
+          "start": 556.28,
+          "end": 556.54
+        },
+        {
+          "text": "took",
+          "start": 556.54,
+          "end": 556.68
+        },
+        {
+          "text": "a",
+          "start": 556.68,
+          "end": 556.88
+        },
+        {
+          "text": "child",
+          "start": 556.88,
+          "end": 557.32
+        },
+        {
+          "text": "and",
+          "start": 557.32,
+          "end": 557.56
+        },
+        {
+          "text": "set",
+          "start": 557.56,
+          "end": 557.8
+        },
+        {
+          "text": "him",
+          "start": 557.8,
+          "end": 557.98
+        },
+        {
+          "text": "before",
+          "start": 557.98,
+          "end": 558.36
+        },
+        {
+          "text": "them.",
+          "start": 558.36,
+          "end": 558.74
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 46,
+      "line": "He told them they could not enter into the kingdom save by becoming little children—by humbling themselves.",
+      "start": 575.346,
+      "end": 581.76,
+      "words": [
+        {
+          "text": "He",
+          "start": 575.346,
+          "end": 575.6
+        },
+        {
+          "text": "told",
+          "start": 575.6,
+          "end": 575.84
+        },
+        {
+          "text": "them",
+          "start": 575.84,
+          "end": 576.14
+        },
+        {
+          "text": "they",
+          "start": 576.14,
+          "end": 576.4
+        },
+        {
+          "text": "could",
+          "start": 576.4,
+          "end": 576.54
+        },
+        {
+          "text": "not",
+          "start": 576.54,
+          "end": 576.8
+        },
+        {
+          "text": "enter",
+          "start": 576.8,
+          "end": 577.22
+        },
+        {
+          "text": "into",
+          "start": 577.22,
+          "end": 577.44
+        },
+        {
+          "text": "the",
+          "start": 577.44,
+          "end": 577.64
+        },
+        {
+          "text": "kingdom",
+          "start": 577.64,
+          "end": 577.92
+        },
+        {
+          "text": "save",
+          "start": 577.92,
+          "end": 578.32
+        },
+        {
+          "text": "by",
+          "start": 578.32,
+          "end": 578.7
+        },
+        {
+          "text": "becoming",
+          "start": 578.7,
+          "end": 579.1
+        },
+        {
+          "text": "little",
+          "start": 579.1,
+          "end": 579.42
+        },
+        {
+          "text": "children—by",
+          "start": 579.42,
+          "end": 580.76
+        },
+        {
+          "text": "humbling",
+          "start": 580.76,
+          "end": 581.18
+        },
+        {
+          "text": "themselves.",
+          "start": 581.18,
+          "end": 581.76
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 49,
+      "line": "It is because God is perfect that we are required to be perfect.",
+      "start": 637.62,
+      "end": 641.82,
+      "words": [
+        {
+          "text": "It",
+          "start": 637.62,
+          "end": 637.76
+        },
+        {
+          "text": "is",
+          "start": 637.76,
+          "end": 637.88
+        },
+        {
+          "text": "because",
+          "start": 637.88,
+          "end": 638.26
+        },
+        {
+          "text": "God",
+          "start": 638.26,
+          "end": 638.94
+        },
+        {
+          "text": "is",
+          "start": 638.94,
+          "end": 639.18
+        },
+        {
+          "text": "perfect",
+          "start": 639.18,
+          "end": 639.68
+        },
+        {
+          "text": "that",
+          "start": 639.68,
+          "end": 639.96
+        },
+        {
+          "text": "we",
+          "start": 639.96,
+          "end": 640.18
+        },
+        {
+          "text": "are",
+          "start": 640.18,
+          "end": 640.36
+        },
+        {
+          "text": "required",
+          "start": 640.36,
+          "end": 640.92
+        },
+        {
+          "text": "to",
+          "start": 640.92,
+          "end": 641.16
+        },
+        {
+          "text": "be",
+          "start": 641.16,
+          "end": 641.3
+        },
+        {
+          "text": "perfect.",
+          "start": 641.3,
+          "end": 641.82
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 52,
+      "line": "This means as representing me; and, therefore, as being like me.",
+      "start": 693.09,
+      "end": 697.41,
+      "words": [
+        {
+          "text": "This",
+          "start": 693.09,
+          "end": 693.25
+        },
+        {
+          "text": "means",
+          "start": 693.25,
+          "end": 693.55
+        },
+        {
+          "text": "as",
+          "start": 693.55,
+          "end": 693.79
+        },
+        {
+          "text": "representing",
+          "start": 693.79,
+          "end": 694.39
+        },
+        {
+          "text": "me;",
+          "start": 694.39,
+          "end": 694.77
+        },
+        {
+          "text": "and,",
+          "start": 695.21,
+          "end": 695.37
+        },
+        {
+          "text": "therefore,",
+          "start": 695.37,
+          "end": 695.85
+        },
+        {
+          "text": "as",
+          "start": 695.85,
+          "end": 696.53
+        },
+        {
+          "text": "being",
+          "start": 696.53,
+          "end": 696.77
+        },
+        {
+          "text": "like",
+          "start": 696.77,
+          "end": 697.05
+        },
+        {
+          "text": "me.",
+          "start": 697.05,
+          "end": 697.41
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 57,
+      "line": "He who receives a child, then, in the name of Jesus, does so, perceiving wherein Jesus and the child are one, what is common to them.",
+      "start": 776.97,
+      "end": 786.27,
+      "words": [
+        {
+          "text": "He",
+          "start": 776.97,
+          "end": 777.19
+        },
+        {
+          "text": "who",
+          "start": 777.19,
+          "end": 777.37
+        },
+        {
+          "text": "receives",
+          "start": 777.37,
+          "end": 777.71
+        },
+        {
+          "text": "a",
+          "start": 777.71,
+          "end": 777.93
+        },
+        {
+          "text": "child,",
+          "start": 777.93,
+          "end": 778.51
+        },
+        {
+          "text": "then,",
+          "start": 778.77,
+          "end": 779.09
+        },
+        {
+          "text": "in",
+          "start": 779.09,
+          "end": 779.37
+        },
+        {
+          "text": "the",
+          "start": 779.37,
+          "end": 779.51
+        },
+        {
+          "text": "name",
+          "start": 779.51,
+          "end": 779.67
+        },
+        {
+          "text": "of",
+          "start": 779.67,
+          "end": 779.87
+        },
+        {
+          "text": "Jesus,",
+          "start": 779.87,
+          "end": 780.27
+        },
+        {
+          "text": "does",
+          "start": 780.53,
+          "end": 780.73
+        },
+        {
+          "text": "so,",
+          "start": 780.73,
+          "end": 781.17
+        },
+        {
+          "text": "perceiving",
+          "start": 781.83,
+          "end": 782.25
+        },
+        {
+          "text": "wherein",
+          "start": 782.25,
+          "end": 782.57
+        },
+        {
+          "text": "Jesus",
+          "start": 782.57,
+          "end": 783.05
+        },
+        {
+          "text": "and",
+          "start": 783.05,
+          "end": 783.45
+        },
+        {
+          "text": "the",
+          "start": 783.45,
+          "end": 783.59
+        },
+        {
+          "text": "child",
+          "start": 783.59,
+          "end": 784.01
+        },
+        {
+          "text": "are",
+          "start": 784.01,
+          "end": 784.29
+        },
+        {
+          "text": "one,",
+          "start": 784.29,
+          "end": 784.59
+        },
+        {
+          "text": "what",
+          "start": 785.01,
+          "end": 785.23
+        },
+        {
+          "text": "is",
+          "start": 785.23,
+          "end": 785.39
+        },
+        {
+          "text": "common",
+          "start": 785.39,
+          "end": 785.73
+        },
+        {
+          "text": "to",
+          "start": 785.73,
+          "end": 785.99
+        },
+        {
+          "text": "them.",
+          "start": 785.99,
+          "end": 786.27
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 60,
+      "line": "But a special sense, a lofty knowledge of blessedness, belongs to the act of embracing a child as the visible likeness of the Lord himself.",
+      "start": 818.91,
+      "end": 828.53,
+      "words": [
+        {
+          "text": "But",
+          "start": 818.91,
+          "end": 818.97
+        },
+        {
+          "text": "a",
+          "start": 818.97,
+          "end": 819.09
+        },
+        {
+          "text": "special",
+          "start": 819.09,
+          "end": 819.49
+        },
+        {
+          "text": "sense,",
+          "start": 819.49,
+          "end": 820.01
+        },
+        {
+          "text": "a",
+          "start": 820.57,
+          "end": 820.67
+        },
+        {
+          "text": "lofty",
+          "start": 820.67,
+          "end": 821.13
+        },
+        {
+          "text": "knowledge",
+          "start": 821.13,
+          "end": 821.67
+        },
+        {
+          "text": "of",
+          "start": 821.67,
+          "end": 821.95
+        },
+        {
+          "text": "blessedness,",
+          "start": 821.95,
+          "end": 822.89
+        },
+        {
+          "text": "belongs",
+          "start": 823.17,
+          "end": 823.57
+        },
+        {
+          "text": "to",
+          "start": 823.57,
+          "end": 823.89
+        },
+        {
+          "text": "the",
+          "start": 823.89,
+          "end": 824.03
+        },
+        {
+          "text": "act",
+          "start": 824.03,
+          "end": 824.35
+        },
+        {
+          "text": "of",
+          "start": 824.35,
+          "end": 824.59
+        },
+        {
+          "text": "embracing",
+          "start": 824.59,
+          "end": 825.09
+        },
+        {
+          "text": "a",
+          "start": 825.09,
+          "end": 825.41
+        },
+        {
+          "text": "child",
+          "start": 825.41,
+          "end": 825.85
+        },
+        {
+          "text": "as",
+          "start": 825.85,
+          "end": 826.15
+        },
+        {
+          "text": "the",
+          "start": 826.15,
+          "end": 826.37
+        },
+        {
+          "text": "visible",
+          "start": 826.37,
+          "end": 826.75
+        },
+        {
+          "text": "likeness",
+          "start": 826.75,
+          "end": 827.19
+        },
+        {
+          "text": "of",
+          "start": 827.19,
+          "end": 827.59
+        },
+        {
+          "text": "the",
+          "start": 827.59,
+          "end": 827.79
+        },
+        {
+          "text": "Lord",
+          "start": 827.79,
+          "end": 828.01
+        },
+        {
+          "text": "himself.",
+          "start": 828.01,
+          "end": 828.53
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 68,
+      "line": "Because the Son is as the Father",
+      "start": 914.55,
+      "end": 916.41,
+      "words": [
+        {
+          "text": "Because",
+          "start": 914.55,
+          "end": 914.77
+        },
+        {
+          "text": "the",
+          "start": 914.77,
+          "end": 915.01
+        },
+        {
+          "text": "Son",
+          "start": 915.01,
+          "end": 915.31
+        },
+        {
+          "text": "is",
+          "start": 915.31,
+          "end": 915.59
+        },
+        {
+          "text": "as",
+          "start": 915.59,
+          "end": 915.79
+        },
+        {
+          "text": "the",
+          "start": 915.79,
+          "end": 915.99
+        },
+        {
+          "text": "Father",
+          "start": 915.99,
+          "end": 916.41
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 71,
+      "line": "Then to receive a child in the name of Jesus is to receive Jesus; to receive Jesus is to receive God; therefore to receive the child is to receive God himself.",
+      "start": 959.09,
+      "end": 971.19,
+      "words": [
+        {
+          "text": "Then",
+          "start": 959.09,
+          "end": 959.25
+        },
+        {
+          "text": "to",
+          "start": 959.25,
+          "end": 959.45
+        },
+        {
+          "text": "receive",
+          "start": 959.45,
+          "end": 959.83
+        },
+        {
+          "text": "a",
+          "start": 959.83,
+          "end": 960.01
+        },
+        {
+          "text": "child",
+          "start": 960.01,
+          "end": 960.49
+        },
+        {
+          "text": "in",
+          "start": 960.49,
+          "end": 960.71
+        },
+        {
+          "text": "the",
+          "start": 960.71,
+          "end": 960.83
+        },
+        {
+          "text": "name",
+          "start": 960.83,
+          "end": 960.99
+        },
+        {
+          "text": "of",
+          "start": 960.99,
+          "end": 961.21
+        },
+        {
+          "text": "Jesus",
+          "start": 961.21,
+          "end": 961.69
+        },
+        {
+          "text": "is",
+          "start": 961.69,
+          "end": 962.27
+        },
+        {
+          "text": "to",
+          "start": 962.27,
+          "end": 962.45
+        },
+        {
+          "text": "receive",
+          "start": 962.45,
+          "end": 962.89
+        },
+        {
+          "text": "Jesus;",
+          "start": 962.89,
+          "end": 963.49
+        },
+        {
+          "text": "to",
+          "start": 964.25,
+          "end": 964.33
+        },
+        {
+          "text": "receive",
+          "start": 964.33,
+          "end": 964.81
+        },
+        {
+          "text": "Jesus",
+          "start": 964.81,
+          "end": 965.39
+        },
+        {
+          "text": "is",
+          "start": 965.39,
+          "end": 965.79
+        },
+        {
+          "text": "to",
+          "start": 965.79,
+          "end": 965.97
+        },
+        {
+          "text": "receive",
+          "start": 965.97,
+          "end": 966.39
+        },
+        {
+          "text": "God;",
+          "start": 966.39,
+          "end": 966.81
+        },
+        {
+          "text": "therefore",
+          "start": 967.59,
+          "end": 967.83
+        },
+        {
+          "text": "to",
+          "start": 967.83,
+          "end": 968.19
+        },
+        {
+          "text": "receive",
+          "start": 968.19,
+          "end": 968.63
+        },
+        {
+          "text": "the",
+          "start": 968.63,
+          "end": 968.83
+        },
+        {
+          "text": "child",
+          "start": 968.83,
+          "end": 969.37
+        },
+        {
+          "text": "is",
+          "start": 969.37,
+          "end": 969.63
+        },
+        {
+          "text": "to",
+          "start": 969.63,
+          "end": 969.83
+        },
+        {
+          "text": "receive",
+          "start": 969.83,
+          "end": 970.27
+        },
+        {
+          "text": "God",
+          "start": 970.27,
+          "end": 970.65
+        },
+        {
+          "text": "himself.",
+          "start": 970.65,
+          "end": 971.19
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 73,
+      "line": "What is the kingdom of Christ? A rule of love, of truth—a rule of service. The king is the chief servant in it.",
+      "start": 985.963,
+      "end": 994.49,
+      "words": [
+        {
+          "text": "What",
+          "start": 985.963,
+          "end": 986.29
+        },
+        {
+          "text": "is",
+          "start": 986.29,
+          "end": 986.45
+        },
+        {
+          "text": "the",
+          "start": 986.45,
+          "end": 986.63
+        },
+        {
+          "text": "kingdom",
+          "start": 986.63,
+          "end": 986.83
+        },
+        {
+          "text": "of",
+          "start": 986.83,
+          "end": 987.11
+        },
+        {
+          "text": "Christ?",
+          "start": 987.11,
+          "end": 987.51
+        },
+        {
+          "text": "A",
+          "start": 987.51,
+          "end": 988.33
+        },
+        {
+          "text": "rule",
+          "start": 988.33,
+          "end": 988.61
+        },
+        {
+          "text": "of",
+          "start": 988.61,
+          "end": 988.89
+        },
+        {
+          "text": "love,",
+          "start": 988.89,
+          "end": 989.29
+        },
+        {
+          "text": "of",
+          "start": 989.29,
+          "end": 989.55
+        },
+        {
+          "text": "truth—a",
+          "start": 989.55,
+          "end": 990.59
+        },
+        {
+          "text": "rule",
+          "start": 990.59,
+          "end": 990.89
+        },
+        {
+          "text": "of",
+          "start": 990.89,
+          "end": 991.15
+        },
+        {
+          "text": "service.",
+          "start": 991.15,
+          "end": 991.65
+        },
+        {
+          "text": "The",
+          "start": 992.09,
+          "end": 992.41
+        },
+        {
+          "text": "king",
+          "start": 992.41,
+          "end": 992.65
+        },
+        {
+          "text": "is",
+          "start": 992.65,
+          "end": 992.95
+        },
+        {
+          "text": "the",
+          "start": 992.95,
+          "end": 993.11
+        },
+        {
+          "text": "chief",
+          "start": 993.11,
+          "end": 993.43
+        },
+        {
+          "text": "servant",
+          "start": 993.43,
+          "end": 993.87
+        },
+        {
+          "text": "in",
+          "start": 993.87,
+          "end": 994.09
+        },
+        {
+          "text": "it.",
+          "start": 994.09,
+          "end": 994.49
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 81,
+      "line": "The subject kneels in homage to the kings of the earth: the heavenly king takes his subject in his arms.",
+      "start": 1061.29,
+      "end": 1069.23,
+      "words": [
+        {
+          "text": "The",
+          "start": 1061.29,
+          "end": 1062.33
+        },
+        {
+          "text": "subject",
+          "start": 1062.33,
+          "end": 1062.77
+        },
+        {
+          "text": "kneels",
+          "start": 1062.77,
+          "end": 1063.51
+        },
+        {
+          "text": "in",
+          "start": 1063.51,
+          "end": 1063.71
+        },
+        {
+          "text": "homage",
+          "start": 1063.71,
+          "end": 1064.15
+        },
+        {
+          "text": "to",
+          "start": 1064.15,
+          "end": 1064.45
+        },
+        {
+          "text": "the",
+          "start": 1064.45,
+          "end": 1064.61
+        },
+        {
+          "text": "kings",
+          "start": 1064.61,
+          "end": 1064.83
+        },
+        {
+          "text": "of",
+          "start": 1064.83,
+          "end": 1065.13
+        },
+        {
+          "text": "the",
+          "start": 1065.13,
+          "end": 1065.29
+        },
+        {
+          "text": "earth:",
+          "start": 1065.29,
+          "end": 1065.65
+        },
+        {
+          "text": "the",
+          "start": 1066.49,
+          "end": 1066.525
+        },
+        {
+          "text": "heavenly",
+          "start": 1066.525,
+          "end": 1066.91
+        },
+        {
+          "text": "king",
+          "start": 1066.91,
+          "end": 1067.29
+        },
+        {
+          "text": "takes",
+          "start": 1067.29,
+          "end": 1067.69
+        },
+        {
+          "text": "his",
+          "start": 1067.69,
+          "end": 1067.95
+        },
+        {
+          "text": "subject",
+          "start": 1067.95,
+          "end": 1068.37
+        },
+        {
+          "text": "in",
+          "start": 1068.37,
+          "end": 1068.61
+        },
+        {
+          "text": "his",
+          "start": 1068.61,
+          "end": 1068.75
+        },
+        {
+          "text": "arms.",
+          "start": 1068.75,
+          "end": 1069.23
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 84,
+      "line": "As soon as even service is done for the honour and not for the service-sake, the doer is that moment outside the kingdom.",
+      "start": 1105.81,
+      "end": 1113.31,
+      "words": [
+        {
+          "text": "As",
+          "start": 1105.81,
+          "end": 1105.95
+        },
+        {
+          "text": "soon",
+          "start": 1105.95,
+          "end": 1106.23
+        },
+        {
+          "text": "as",
+          "start": 1106.23,
+          "end": 1106.43
+        },
+        {
+          "text": "even",
+          "start": 1106.43,
+          "end": 1106.75
+        },
+        {
+          "text": "service",
+          "start": 1106.75,
+          "end": 1107.17
+        },
+        {
+          "text": "is",
+          "start": 1107.17,
+          "end": 1107.51
+        },
+        {
+          "text": "done",
+          "start": 1107.51,
+          "end": 1107.75
+        },
+        {
+          "text": "for",
+          "start": 1107.75,
+          "end": 1108.03
+        },
+        {
+          "text": "the",
+          "start": 1108.03,
+          "end": 1108.21
+        },
+        {
+          "text": "honour",
+          "start": 1108.21,
+          "end": 1108.57
+        },
+        {
+          "text": "and",
+          "start": 1108.57,
+          "end": 1108.83
+        },
+        {
+          "text": "not",
+          "start": 1108.83,
+          "end": 1109.07
+        },
+        {
+          "text": "for",
+          "start": 1109.07,
+          "end": 1109.27
+        },
+        {
+          "text": "the",
+          "start": 1109.27,
+          "end": 1109.41
+        },
+        {
+          "text": "service-sake,",
+          "start": 1109.41,
+          "end": 1110.17
+        },
+        {
+          "text": "the",
+          "start": 1110.59,
+          "end": 1110.87
+        },
+        {
+          "text": "doer",
+          "start": 1110.87,
+          "end": 1111.27
+        },
+        {
+          "text": "is",
+          "start": 1111.27,
+          "end": 1111.47
+        },
+        {
+          "text": "that",
+          "start": 1111.47,
+          "end": 1111.71
+        },
+        {
+          "text": "moment",
+          "start": 1111.71,
+          "end": 1112.13
+        },
+        {
+          "text": "outside",
+          "start": 1112.13,
+          "end": 1112.73
+        },
+        {
+          "text": "the",
+          "start": 1112.73,
+          "end": 1112.99
+        },
+        {
+          "text": "kingdom.",
+          "start": 1112.99,
+          "end": 1113.31
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 90,
+      "line": "Verily, O Lord, this childhood is life.",
+      "start": 1191.45,
+      "end": 1194.27,
+      "words": [
+        {
+          "text": "Verily,",
+          "start": 1191.45,
+          "end": 1191.91
+        },
+        {
+          "text": "O",
+          "start": 1192.19,
+          "end": 1192.27
+        },
+        {
+          "text": "Lord,",
+          "start": 1192.27,
+          "end": 1192.67
+        },
+        {
+          "text": "this",
+          "start": 1192.97,
+          "end": 1193.11
+        },
+        {
+          "text": "childhood",
+          "start": 1193.11,
+          "end": 1193.61
+        },
+        {
+          "text": "is",
+          "start": 1193.61,
+          "end": 1193.91
+        },
+        {
+          "text": "life.",
+          "start": 1193.91,
+          "end": 1194.27
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 93,
+      "line": "To know him is to have him in us.",
+      "start": 1224.15,
+      "end": 1226.21,
+      "words": [
+        {
+          "text": "To",
+          "start": 1224.15,
+          "end": 1224.27
+        },
+        {
+          "text": "know",
+          "start": 1224.27,
+          "end": 1224.53
+        },
+        {
+          "text": "him",
+          "start": 1224.53,
+          "end": 1224.83
+        },
+        {
+          "text": "is",
+          "start": 1224.83,
+          "end": 1225.09
+        },
+        {
+          "text": "to",
+          "start": 1225.09,
+          "end": 1225.27
+        },
+        {
+          "text": "have",
+          "start": 1225.27,
+          "end": 1225.53
+        },
+        {
+          "text": "him",
+          "start": 1225.53,
+          "end": 1225.73
+        },
+        {
+          "text": "in",
+          "start": 1225.73,
+          "end": 1225.89
+        },
+        {
+          "text": "us.",
+          "start": 1225.89,
+          "end": 1226.21
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 95,
+      "line": "God is represented in Jesus, for that God is like Jesus: Jesus is represented in the child, for that Jesus is like the child.",
+      "start": 1241.87,
+      "end": 1251.07,
+      "words": [
+        {
+          "text": "God",
+          "start": 1241.87,
+          "end": 1242.13
+        },
+        {
+          "text": "is",
+          "start": 1242.13,
+          "end": 1242.39
+        },
+        {
+          "text": "represented",
+          "start": 1242.39,
+          "end": 1242.89
+        },
+        {
+          "text": "in",
+          "start": 1242.89,
+          "end": 1243.21
+        },
+        {
+          "text": "Jesus,",
+          "start": 1243.21,
+          "end": 1243.75
+        },
+        {
+          "text": "for",
+          "start": 1244.13,
+          "end": 1244.23
+        },
+        {
+          "text": "that",
+          "start": 1244.23,
+          "end": 1244.43
+        },
+        {
+          "text": "God",
+          "start": 1244.43,
+          "end": 1244.83
+        },
+        {
+          "text": "is",
+          "start": 1244.83,
+          "end": 1245.11
+        },
+        {
+          "text": "like",
+          "start": 1245.11,
+          "end": 1245.33
+        },
+        {
+          "text": "Jesus:",
+          "start": 1245.33,
+          "end": 1245.89
+        },
+        {
+          "text": "Jesus",
+          "start": 1246.55,
+          "end": 1247.01
+        },
+        {
+          "text": "is",
+          "start": 1247.01,
+          "end": 1247.33
+        },
+        {
+          "text": "represented",
+          "start": 1247.33,
+          "end": 1247.89
+        },
+        {
+          "text": "in",
+          "start": 1247.89,
+          "end": 1248.15
+        },
+        {
+          "text": "the",
+          "start": 1248.15,
+          "end": 1248.33
+        },
+        {
+          "text": "child,",
+          "start": 1248.33,
+          "end": 1248.79
+        },
+        {
+          "text": "for",
+          "start": 1249.01,
+          "end": 1249.17
+        },
+        {
+          "text": "that",
+          "start": 1249.17,
+          "end": 1249.37
+        },
+        {
+          "text": "Jesus",
+          "start": 1249.37,
+          "end": 1249.79
+        },
+        {
+          "text": "is",
+          "start": 1249.79,
+          "end": 1250.17
+        },
+        {
+          "text": "like",
+          "start": 1250.17,
+          "end": 1250.39
+        },
+        {
+          "text": "the",
+          "start": 1250.39,
+          "end": 1250.59
+        },
+        {
+          "text": "child.",
+          "start": 1250.59,
+          "end": 1251.07
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 106,
+      "line": "I say he was a child, whatever more he might be.",
+      "start": 1359.51,
+      "end": 1362.87,
+      "words": [
+        {
+          "text": "I",
+          "start": 1359.51,
+          "end": 1360.03
+        },
+        {
+          "text": "say",
+          "start": 1360.03,
+          "end": 1360.27
+        },
+        {
+          "text": "he",
+          "start": 1360.27,
+          "end": 1360.45
+        },
+        {
+          "text": "was",
+          "start": 1360.45,
+          "end": 1360.57
+        },
+        {
+          "text": "a",
+          "start": 1360.57,
+          "end": 1360.77
+        },
+        {
+          "text": "child,",
+          "start": 1360.77,
+          "end": 1361.27
+        },
+        {
+          "text": "whatever",
+          "start": 1361.27,
+          "end": 1361.67
+        },
+        {
+          "text": "more",
+          "start": 1361.67,
+          "end": 1361.99
+        },
+        {
+          "text": "he",
+          "start": 1361.99,
+          "end": 1362.17
+        },
+        {
+          "text": "might",
+          "start": 1362.17,
+          "end": 1362.35
+        },
+        {
+          "text": "be.",
+          "start": 1362.35,
+          "end": 1362.87
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 108,
+      "line": "Obedience, then, is as divine as Will, Service as divine as Rule.",
+      "start": 1389.57,
+      "end": 1394.55,
+      "words": [
+        {
+          "text": "Obedience,",
+          "start": 1389.57,
+          "end": 1390.03
+        },
+        {
+          "text": "then,",
+          "start": 1390.03,
+          "end": 1390.49
+        },
+        {
+          "text": "is",
+          "start": 1390.49,
+          "end": 1390.85
+        },
+        {
+          "text": "as",
+          "start": 1390.85,
+          "end": 1391.07
+        },
+        {
+          "text": "divine",
+          "start": 1391.07,
+          "end": 1391.59
+        },
+        {
+          "text": "as",
+          "start": 1391.59,
+          "end": 1391.91
+        },
+        {
+          "text": "Will,",
+          "start": 1391.91,
+          "end": 1392.29
+        },
+        {
+          "text": "Service",
+          "start": 1392.75,
+          "end": 1392.91
+        },
+        {
+          "text": "as",
+          "start": 1392.91,
+          "end": 1393.29
+        },
+        {
+          "text": "divine",
+          "start": 1393.29,
+          "end": 1393.81
+        },
+        {
+          "text": "as",
+          "start": 1393.81,
+          "end": 1394.11
+        },
+        {
+          "text": "Rule.",
+          "start": 1394.11,
+          "end": 1394.55
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 109,
+      "line": "Love is all. And God is all in all.",
+      "start": 1411.29,
+      "end": 1414.03,
+      "words": [
+        {
+          "text": "Love",
+          "start": 1411.29,
+          "end": 1411.41
+        },
+        {
+          "text": "is",
+          "start": 1411.41,
+          "end": 1411.61
+        },
+        {
+          "text": "all.",
+          "start": 1411.61,
+          "end": 1411.99
+        },
+        {
+          "text": "And",
+          "start": 1412.47,
+          "end": 1412.71
+        },
+        {
+          "text": "God",
+          "start": 1412.71,
+          "end": 1413.01
+        },
+        {
+          "text": "is",
+          "start": 1413.01,
+          "end": 1413.29
+        },
+        {
+          "text": "all",
+          "start": 1413.29,
+          "end": 1413.59
+        },
+        {
+          "text": "in",
+          "start": 1413.59,
+          "end": 1413.75
+        },
+        {
+          "text": "all.",
+          "start": 1413.75,
+          "end": 1414.03
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 117,
+      "line": "He gives himself to us—shall not we give ourselves to him? Shall we not give ourselves to each other whom he loves?",
+      "start": 1489.15,
+      "end": 1496.09,
+      "words": [
+        {
+          "text": "He",
+          "start": 1489.15,
+          "end": 1489.25
+        },
+        {
+          "text": "gives",
+          "start": 1489.25,
+          "end": 1489.45
+        },
+        {
+          "text": "himself",
+          "start": 1489.45,
+          "end": 1489.81
+        },
+        {
+          "text": "to",
+          "start": 1489.81,
+          "end": 1490.15
+        },
+        {
+          "text": "us—shall",
+          "start": 1490.15,
+          "end": 1491.07
+        },
+        {
+          "text": "not",
+          "start": 1491.07,
+          "end": 1491.33
+        },
+        {
+          "text": "we",
+          "start": 1491.33,
+          "end": 1491.51
+        },
+        {
+          "text": "give",
+          "start": 1491.51,
+          "end": 1491.71
+        },
+        {
+          "text": "ourselves",
+          "start": 1491.71,
+          "end": 1492.17
+        },
+        {
+          "text": "to",
+          "start": 1492.17,
+          "end": 1492.45
+        },
+        {
+          "text": "him?",
+          "start": 1492.45,
+          "end": 1492.73
+        },
+        {
+          "text": "Shall",
+          "start": 1493.25,
+          "end": 1493.39
+        },
+        {
+          "text": "we",
+          "start": 1493.39,
+          "end": 1493.53
+        },
+        {
+          "text": "not",
+          "start": 1493.53,
+          "end": 1493.75
+        },
+        {
+          "text": "give",
+          "start": 1493.75,
+          "end": 1493.97
+        },
+        {
+          "text": "ourselves",
+          "start": 1493.97,
+          "end": 1494.49
+        },
+        {
+          "text": "to",
+          "start": 1494.49,
+          "end": 1494.79
+        },
+        {
+          "text": "each",
+          "start": 1494.79,
+          "end": 1495.03
+        },
+        {
+          "text": "other",
+          "start": 1495.03,
+          "end": 1495.25
+        },
+        {
+          "text": "whom",
+          "start": 1495.25,
+          "end": 1495.49
+        },
+        {
+          "text": "he",
+          "start": 1495.49,
+          "end": 1495.71
+        },
+        {
+          "text": "loves?",
+          "start": 1495.71,
+          "end": 1496.09
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 126,
+      "line": "Brothers, have you found our king? There he is, kissing little children and saying they are like God.",
+      "start": 1609.59,
+      "end": 1616.43,
+      "words": [
+        {
+          "text": "Brothers,",
+          "start": 1609.59,
+          "end": 1610.93
+        },
+        {
+          "text": "have",
+          "start": 1610.93,
+          "end": 1611.01
+        },
+        {
+          "text": "you",
+          "start": 1611.01,
+          "end": 1611.17
+        },
+        {
+          "text": "found",
+          "start": 1611.17,
+          "end": 1611.41
+        },
+        {
+          "text": "our",
+          "start": 1611.41,
+          "end": 1611.65
+        },
+        {
+          "text": "king?",
+          "start": 1611.65,
+          "end": 1611.93
+        },
+        {
+          "text": "There",
+          "start": 1612.65,
+          "end": 1612.79
+        },
+        {
+          "text": "he",
+          "start": 1612.79,
+          "end": 1612.99
+        },
+        {
+          "text": "is,",
+          "start": 1612.99,
+          "end": 1613.37
+        },
+        {
+          "text": "kissing",
+          "start": 1613.63,
+          "end": 1613.91
+        },
+        {
+          "text": "little",
+          "start": 1613.91,
+          "end": 1614.21
+        },
+        {
+          "text": "children",
+          "start": 1614.21,
+          "end": 1614.71
+        },
+        {
+          "text": "and",
+          "start": 1614.71,
+          "end": 1615.03
+        },
+        {
+          "text": "saying",
+          "start": 1615.03,
+          "end": 1615.35
+        },
+        {
+          "text": "they",
+          "start": 1615.35,
+          "end": 1615.63
+        },
+        {
+          "text": "are",
+          "start": 1615.63,
+          "end": 1615.77
+        },
+        {
+          "text": "like",
+          "start": 1615.77,
+          "end": 1615.99
+        },
+        {
+          "text": "God.",
+          "start": 1615.99,
+          "end": 1616.43
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 132,
+      "line": "this God is the God of little children, and he alone can be perfectly, abandonedly simple and devoted.",
+      "start": 1691.87,
+      "end": 1699.33,
+      "words": [
+        {
+          "text": "this",
+          "start": 1691.87,
+          "end": 1692.09
+        },
+        {
+          "text": "God",
+          "start": 1692.09,
+          "end": 1692.43
+        },
+        {
+          "text": "is",
+          "start": 1692.43,
+          "end": 1692.67
+        },
+        {
+          "text": "the",
+          "start": 1692.67,
+          "end": 1692.83
+        },
+        {
+          "text": "God",
+          "start": 1692.83,
+          "end": 1693.15
+        },
+        {
+          "text": "of",
+          "start": 1693.15,
+          "end": 1693.37
+        },
+        {
+          "text": "little",
+          "start": 1693.37,
+          "end": 1693.59
+        },
+        {
+          "text": "children,",
+          "start": 1693.59,
+          "end": 1694.11
+        },
+        {
+          "text": "and",
+          "start": 1694.69,
+          "end": 1694.83
+        },
+        {
+          "text": "he",
+          "start": 1694.83,
+          "end": 1695.03
+        },
+        {
+          "text": "alone",
+          "start": 1695.03,
+          "end": 1695.39
+        },
+        {
+          "text": "can",
+          "start": 1695.39,
+          "end": 1695.69
+        },
+        {
+          "text": "be",
+          "start": 1695.69,
+          "end": 1695.89
+        },
+        {
+          "text": "perfectly,",
+          "start": 1695.89,
+          "end": 1696.53
+        },
+        {
+          "text": "abandonedly",
+          "start": 1696.53,
+          "end": 1697.95
+        },
+        {
+          "text": "simple",
+          "start": 1697.95,
+          "end": 1698.45
+        },
+        {
+          "text": "and",
+          "start": 1698.45,
+          "end": 1698.85
+        },
+        {
+          "text": "devoted.",
+          "start": 1698.85,
+          "end": 1699.33
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 139,
+      "line": "Thou art my refuge, because thou art my home.",
+      "start": 1784.77,
+      "end": 1787.57,
+      "words": [
+        {
+          "text": "Thou",
+          "start": 1784.77,
+          "end": 1784.805
+        },
+        {
+          "text": "art",
+          "start": 1784.805,
+          "end": 1785.03
+        },
+        {
+          "text": "my",
+          "start": 1785.03,
+          "end": 1785.27
+        },
+        {
+          "text": "refuge,",
+          "start": 1785.27,
+          "end": 1785.71
+        },
+        {
+          "text": "because",
+          "start": 1786.21,
+          "end": 1786.43
+        },
+        {
+          "text": "thou",
+          "start": 1786.43,
+          "end": 1786.69
+        },
+        {
+          "text": "art",
+          "start": 1786.69,
+          "end": 1786.95
+        },
+        {
+          "text": "my",
+          "start": 1786.95,
+          "end": 1787.17
+        },
+        {
+          "text": "home.",
+          "start": 1787.17,
+          "end": 1787.57
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 146,
+      "line": "Our God is a consuming fire.",
+      "start": 1874.95,
+      "end": 1877.51,
+      "words": [
+        {
+          "text": "Our",
+          "start": 1874.95,
+          "end": 1875.65
+        },
+        {
+          "text": "God",
+          "start": 1875.65,
+          "end": 1876.01
+        },
+        {
+          "text": "is",
+          "start": 1876.01,
+          "end": 1876.31
+        },
+        {
+          "text": "a",
+          "start": 1876.31,
+          "end": 1876.47
+        },
+        {
+          "text": "consuming",
+          "start": 1876.47,
+          "end": 1876.93
+        },
+        {
+          "text": "fire.",
+          "start": 1876.93,
+          "end": 1877.51
+        }
+      ]
+    }
+  ]
+}
