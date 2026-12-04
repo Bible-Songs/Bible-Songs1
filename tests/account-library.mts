@@ -92,7 +92,8 @@ try{
  assert(await page.getByRole('searchbox',{name:'Title'}).evaluate(input=>input===document.activeElement));
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
- assert.equal(titles.length,20);
+ assert.equal(titles.length,21);
+ assert(titles.includes('The Dying Thief in a New Light'));
  assert(titles.includes('How to Become Fishers of Men'));
  assert(titles.includes('The Prodigal’s Return'));
  assert(titles.includes('Jesus and the Children'));

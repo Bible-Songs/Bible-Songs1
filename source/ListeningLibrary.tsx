@@ -1,3 +1,5 @@
+import dyingThiefCues from './dying-thief-cues.json';
+import DyingThiefAnimation from './DyingThiefAnimation';
 import fishersOfMenCues from './fishers-of-men-cues.json';
 import FishersOfMenAnimation from './FishersOfMenAnimation';
 import prodigalsReturnCues from './prodigals-return-cues.json';
@@ -48,6 +50,7 @@ import {mediaUrl} from './mediaUrl';
 import {APP_VERSION} from './version';
 
 const readings=[
+ {title:'The Dying Thief in a New Light',author:'C. H. Spurgeon',filename:'the-dying-thief-in-a-new-light-spurgeon.m4a',cues:dyingThiefCues},
  {title:'How to Become Fishers of Men',author:'C. H. Spurgeon',filename:'how-to-become-fishers-of-men-spurgeon.m4a',cues:fishersOfMenCues},
  {title:'The Prodigal’s Return',author:'C. H. Spurgeon',filename:'the-prodigals-return-spurgeon.m4a',cues:prodigalsReturnCues},
  {title:'Jesus and the Children',author:'C. H. Spurgeon',filename:'jesus-and-the-children-spurgeon.m4a',cues:jesusAndTheChildrenCues},
@@ -76,6 +79,7 @@ const ExcellencyAnimation=lazy(()=>import('./ExcellencyAnimation'));
 const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<string,ComponentType<AnimationProps>>([
  ['source-of-power-for-christian-missions-taylor.m4a',HudsonTaylorAnimation],
  ['jesus-and-the-children-spurgeon.m4a',JesusAndTheChildrenAnimation],
+ ['the-dying-thief-in-a-new-light-spurgeon.m4a',DyingThiefAnimation],
  ['how-to-become-fishers-of-men-spurgeon.m4a',FishersOfMenAnimation],
  ['the-prodigals-return-spurgeon.m4a',ProdigalsReturnAnimation],
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],

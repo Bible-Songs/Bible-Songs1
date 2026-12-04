@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.186 |
+| Release | 1.0.187 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | How to Become Fishers of Men by C. H. Spurgeon |
-| Previous release | 1.0.185 / 0680ad3 |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | The Dying Thief in a New Light by C. H. Spurgeon |
+| Previous release | 1.0.186 / 28a0c4f |
+
+## 1.0.187 The Dying Thief in a New Light
+
+- Added C. H. Spurgeon's sermon on Luke 23:40-42 (Metropolitan Tabernacle Pulpit, No. 1881) with a synchronized transcript, MP3 and M4A downloads on audio-1.0.187, and PDF and Word transcripts. The text follows the Spurgeon Library edition; a few typographical slips (a lost apostrophe, a stray quotation mark, a missing quotation mark, one truncated word) were corrected in the narrated text.
+- The Watch edition uses 69 cuts from 69 stills and 40 verbatim captions of 26-39 words, with the first caption (the verse) at 6.4 seconds. The narration lasts 39 minutes and 34 seconds; Heart narrates, with six quoted sayings of Jesus voiced separately.
+- Verification: strict check, production build, full Chrome regression, focused Watch check (desktop and Pixel 7 reduced motion), and the library and Excellency checks all passed. Stills were inspected for anatomy and lettering; six were regenerated (stray signature-like marks, an odd window frame, a crowded line of soldiers, an ambiguous figure). The alignment pilot check was made generic after it failed on words specific to an earlier sermon.
+- Updated the library and Excellency checks for the new download count (84) and the audio-1.0.187 release.
 
 ## 1.0.186 How to Become Fishers of Men
 
