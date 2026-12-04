@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.185 |
+| Release | 1.0.186 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | The Prodigal’s Return by C. H. Spurgeon |
-| Previous release | 1.0.184 / d280d83 |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | How to Become Fishers of Men by C. H. Spurgeon |
+| Previous release | 1.0.185 / 0680ad3 |
+
+## 1.0.186 How to Become Fishers of Men
+
+- Added C. H. Spurgeon’s sermon on fishing for souls with a synchronized transcript, MP3 and M4A downloads on audio-1.0.186, and PDF and Word transcripts. The text was compared with the Spurgeon Library and CCEL editions and a printed scan.
+- The Watch edition uses 58 cuts from 77 stills and 37 verbatim captions of 26–39 words, with the first caption at 10.3 seconds. The narration lasts 39 minutes and 29 seconds; Heart narrates, with six rhetorical quotations voiced separately.
+- Verification: strict check, production build, full Chrome regression, focused Watch check (desktop and Pixel 7 reduced motion), and the library and Excellency checks all passed. Audio assets verified by SHA-256 after upload.
+- Updated the library check for the newer releases and removed its entry for the withdrawn MacDonald title.
 
 ## 1.0.185 The Prodigal’s Return
 
