@@ -4,11 +4,15 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.182 |
+| Release | 1.0.183 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Child in the Midst, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | The Child in the Midst by George MacDonald |
-| Previous release | 1.0.181 / `e950687` |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | Removed The Child in the Midst |
+| Previous release | 1.0.182 / f23bcd1 |
+
+## 1.0.183 Listening Library removal
+
+- Removed The Child in the Midst and its Watch and download entries from the app. Prior release archives are retained. The strict production build and Chrome library regression passed, including the removal check.
 
 ## 1.0.182 The Child in the Midst
 
