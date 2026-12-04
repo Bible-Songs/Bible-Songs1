@@ -92,7 +92,8 @@ try{
  assert(await page.getByRole('searchbox',{name:'Title'}).evaluate(input=>input===document.activeElement));
  const table=page.getByRole('table',{name:'Published readings — quick actions'});
  const titles=await table.locator('tbody th').allTextContents();
- assert.equal(titles.length,17);
+ assert.equal(titles.length,18);
+ assert(titles.includes('Jesus and the Children'));
  assert(!titles.includes('The Child in the Midst'));
  const taylorVideo=table.getByRole('link',{name:'Download MP4 for The Source of Power for Christian Missions',exact:true});
  assert.match(await taylorVideo.getAttribute('href')??'',/video-1\.0\.180\/source-of-power-for-christian-missions-taylor\.mp4/);

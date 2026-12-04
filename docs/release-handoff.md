@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.183 |
+| Release | 1.0.184 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
-| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Removed The Child in the Midst |
-| Previous release | 1.0.182 / f23bcd1 |
+| Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
+| Latest change | Jesus and the Children by C. H. Spurgeon |
+| Previous release | 1.0.183 / f0dbf9d |
+
+## 1.0.184 Jesus and the Children
+
+- Added C. H. Spurgeon's 1886 sermon on Mark 10:13–16 with approximately 38 minutes of Heart narration, a synchronized transcript, MP3 and M4A on audio-1.0.184, and PDF and Word downloads.
+- The browser Watch edition uses illustrated stills with gentle camera motion and 30 approved verbatim captions. The title and author fade in the caption area before the first caption at 12.46 seconds.
+
+- Verified strict production build, Chrome regression, focused desktop and Pixel 7 reduced-motion Watch playback, transcript layout, and remote audio hashes and byte ranges.
 
 ## 1.0.183 Listening Library removal
 

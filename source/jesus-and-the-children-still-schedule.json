@@ -1,0 +1,5482 @@
+{
+  "duration": 2303.45,
+  "cuts": [
+    {
+      "start": 0,
+      "key": "scene-01",
+      "alt": "Jesus welcomes approaching families"
+    },
+    {
+      "start": 36.71,
+      "key": "scene-01-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 73.42,
+      "key": "scene-02",
+      "alt": "A fork in the road with one route obstructed"
+    },
+    {
+      "start": 87.8,
+      "key": "scene-03",
+      "alt": "A parent making room for a child at an open Bible"
+    },
+    {
+      "start": 114.64,
+      "key": "scene-03-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 141.48,
+      "key": "scene-04",
+      "alt": "Pan along beads threaded on the same cord"
+    },
+    {
+      "start": 170.35,
+      "key": "scene-04-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 199.22,
+      "key": "scene-05",
+      "alt": "A worker falls silent as a colleague scoffs"
+    },
+    {
+      "start": 235.84,
+      "key": "scene-05-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 272.46,
+      "key": "scene-05-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 309.08,
+      "key": "scene-06",
+      "alt": "A young listener seated at the edge of a group, unsure whether to speak"
+    },
+    {
+      "start": 346.541,
+      "key": "scene-06-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 384.003,
+      "key": "scene-06-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 421.464,
+      "key": "scene-07",
+      "alt": "Fresh clay receiving the impression of a simple seal"
+    },
+    {
+      "start": 450.38,
+      "key": "scene-08",
+      "alt": "A preacher pauses over his notes before an evening service"
+    },
+    {
+      "start": 501.198,
+      "key": "scene-08-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 552.016,
+      "key": "scene-08-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 602.834,
+      "key": "scene-09",
+      "alt": "A church teacher moves to sit among children"
+    },
+    {
+      "start": 651.14,
+      "key": "scene-10",
+      "alt": "A disciple steps into the path of a mother and child"
+    },
+    {
+      "start": 690.373,
+      "key": "scene-10-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 729.607,
+      "key": "scene-10-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 768.84,
+      "key": "scene-11",
+      "alt": "A church member welcomes a youth and an older visitor through the same door"
+    },
+    {
+      "start": 816.514,
+      "key": "scene-11-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 864.188,
+      "key": "scene-12",
+      "alt": "A parent and child pray at a simple table"
+    },
+    {
+      "start": 908.406,
+      "key": "scene-12-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 952.625,
+      "key": "scene-12-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 996.843,
+      "key": "scene-12-bridge-3",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1041.062,
+      "key": "scene-12-bridge-4",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1085.28,
+      "key": "scene-13",
+      "alt": "A parent with a child walks towards Jesus"
+    },
+    {
+      "start": 1112.764,
+      "key": "scene-13-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1140.249,
+      "key": "scene-14",
+      "alt": "An older listener listens attentively to a young believer"
+    },
+    {
+      "start": 1177.999,
+      "key": "scene-14-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1215.75,
+      "key": "scene-14-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1253.5,
+      "key": "scene-15",
+      "alt": "Young shoots in loose soil, with an older tree in the distance"
+    },
+    {
+      "start": 1282.78,
+      "key": "scene-16",
+      "alt": "Portraits of a child and an older adult, separately framed with equal space"
+    },
+    {
+      "start": 1321.61,
+      "key": "scene-16-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1360.44,
+      "key": "scene-17",
+      "alt": "A family walks along a clear path towards a gathering"
+    },
+    {
+      "start": 1395.36,
+      "key": "scene-17-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1430.28,
+      "key": "scene-17-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1465.2,
+      "key": "scene-18",
+      "alt": "A low-angle view from a child’s seat as the preacher addresses the congregation"
+    },
+    {
+      "start": 1493.13,
+      "key": "scene-18-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1521.06,
+      "key": "scene-19",
+      "alt": "An adult helps a child follow a line in an open Bible"
+    },
+    {
+      "start": 1565.23,
+      "key": "scene-19-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1609.4,
+      "key": "scene-20",
+      "alt": "A child taking part in a small prayer meeting"
+    },
+    {
+      "start": 1651.6,
+      "key": "scene-20-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1693.8,
+      "key": "scene-21",
+      "alt": "Children playing bat and ball in a schoolyard"
+    },
+    {
+      "start": 1733.325,
+      "key": "scene-21-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1772.85,
+      "key": "scene-22",
+      "alt": "An adult pauses and listens to a child at eye level"
+    },
+    {
+      "start": 1819.823,
+      "key": "scene-22-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1866.797,
+      "key": "scene-22-bridge-2",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 1913.77,
+      "key": "scene-23",
+      "alt": "Jesus looks towards the disciples as a family waits"
+    },
+    {
+      "start": 1932.81,
+      "key": "scene-24",
+      "alt": "The path opens as a disciple steps aside"
+    },
+    {
+      "start": 1983.46,
+      "key": "scene-24-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 2034.11,
+      "key": "scene-26",
+      "alt": "Jesus blesses a child"
+    },
+    {
+      "start": 2082.91,
+      "key": "scene-25",
+      "alt": "A child approaches Jesus with open hands"
+    },
+    {
+      "start": 2115.574,
+      "key": "scene-27",
+      "alt": "A child listens intently to a teacher"
+    },
+    {
+      "start": 2153.222,
+      "key": "scene-27-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 2190.87,
+      "key": "scene-28",
+      "alt": "An adult listener comes forward along the path used in the opening"
+    },
+    {
+      "start": 2231.465,
+      "key": "scene-28-bridge-1",
+      "alt": "Illustration accompanying the sermon"
+    },
+    {
+      "start": 2272.06,
+      "key": "scene-29",
+      "alt": "Return to the blessing from a wider viewpoint"
+    },
+    {
+      "start": 2292.84,
+      "key": "scene-30",
+      "alt": "A final still of the welcoming scene, held as the sermon ends"
+    }
+  ],
+  "captions": [
+    {
+      "id": 0,
+      "cue": 4,
+      "line": "But when Jesus saw it, he was much displeased, and said unto them, Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of God.",
+      "start": 12.46,
+      "end": 21.9,
+      "words": [
+        {
+          "text": "But",
+          "start": 12.46,
+          "end": 12.56
+        },
+        {
+          "text": "when",
+          "start": 12.56,
+          "end": 12.74
+        },
+        {
+          "text": "Jesus",
+          "start": 12.74,
+          "end": 13.08
+        },
+        {
+          "text": "saw",
+          "start": 13.08,
+          "end": 13.44
+        },
+        {
+          "text": "it,",
+          "start": 13.44,
+          "end": 13.68
+        },
+        {
+          "text": "he",
+          "start": 13.96,
+          "end": 13.995
+        },
+        {
+          "text": "was",
+          "start": 13.995,
+          "end": 14.1
+        },
+        {
+          "text": "much",
+          "start": 14.1,
+          "end": 14.38
+        },
+        {
+          "text": "displeased,",
+          "start": 14.38,
+          "end": 15.1
+        },
+        {
+          "text": "and",
+          "start": 15.1,
+          "end": 15.36
+        },
+        {
+          "text": "said",
+          "start": 15.36,
+          "end": 15.58
+        },
+        {
+          "text": "unto",
+          "start": 15.58,
+          "end": 15.84
+        },
+        {
+          "text": "them,",
+          "start": 15.84,
+          "end": 16.14
+        },
+        {
+          "text": "Suffer",
+          "start": 16.6,
+          "end": 16.74
+        },
+        {
+          "text": "the",
+          "start": 16.74,
+          "end": 16.96
+        },
+        {
+          "text": "little",
+          "start": 16.96,
+          "end": 17.14
+        },
+        {
+          "text": "children",
+          "start": 17.14,
+          "end": 17.44
+        },
+        {
+          "text": "to",
+          "start": 17.44,
+          "end": 17.74
+        },
+        {
+          "text": "come",
+          "start": 17.74,
+          "end": 17.9
+        },
+        {
+          "text": "unto",
+          "start": 17.9,
+          "end": 18.08
+        },
+        {
+          "text": "me,",
+          "start": 18.08,
+          "end": 18.34
+        },
+        {
+          "text": "and",
+          "start": 18.34,
+          "end": 18.68
+        },
+        {
+          "text": "forbid",
+          "start": 18.68,
+          "end": 18.98
+        },
+        {
+          "text": "them",
+          "start": 18.98,
+          "end": 19.16
+        },
+        {
+          "text": "not:",
+          "start": 19.16,
+          "end": 19.52
+        },
+        {
+          "text": "for",
+          "start": 20.14,
+          "end": 20.24
+        },
+        {
+          "text": "of",
+          "start": 20.24,
+          "end": 20.4
+        },
+        {
+          "text": "such",
+          "start": 20.4,
+          "end": 20.66
+        },
+        {
+          "text": "is",
+          "start": 20.66,
+          "end": 20.9
+        },
+        {
+          "text": "the",
+          "start": 20.9,
+          "end": 21.06
+        },
+        {
+          "text": "kingdom",
+          "start": 21.06,
+          "end": 21.24
+        },
+        {
+          "text": "of",
+          "start": 21.24,
+          "end": 21.56
+        },
+        {
+          "text": "God.",
+          "start": 21.56,
+          "end": 21.9
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "cue": 9,
+      "line": "May we not have hindered others from repentance and faith? It is a sad suspicion; but I am afraid that many of us have done so.",
+      "start": 73.82,
+      "end": 81.0,
+      "words": [
+        {
+          "text": "May",
+          "start": 73.82,
+          "end": 73.98
+        },
+        {
+          "text": "we",
+          "start": 73.98,
+          "end": 74.12
+        },
+        {
+          "text": "not",
+          "start": 74.12,
+          "end": 74.32
+        },
+        {
+          "text": "have",
+          "start": 74.32,
+          "end": 74.48
+        },
+        {
+          "text": "hindered",
+          "start": 74.48,
+          "end": 74.7
+        },
+        {
+          "text": "others",
+          "start": 74.7,
+          "end": 75.1
+        },
+        {
+          "text": "from",
+          "start": 75.1,
+          "end": 75.34
+        },
+        {
+          "text": "repentance",
+          "start": 75.34,
+          "end": 75.74
+        },
+        {
+          "text": "and",
+          "start": 75.74,
+          "end": 76.16
+        },
+        {
+          "text": "faith?",
+          "start": 76.16,
+          "end": 76.46
+        },
+        {
+          "text": "It",
+          "start": 76.9,
+          "end": 77.08
+        },
+        {
+          "text": "is",
+          "start": 77.08,
+          "end": 77.2
+        },
+        {
+          "text": "a",
+          "start": 77.2,
+          "end": 77.38
+        },
+        {
+          "text": "sad",
+          "start": 77.38,
+          "end": 77.66
+        },
+        {
+          "text": "suspicion;",
+          "start": 77.66,
+          "end": 78.26
+        },
+        {
+          "text": "but",
+          "start": 78.66,
+          "end": 78.92
+        },
+        {
+          "text": "I",
+          "start": 78.92,
+          "end": 79.04
+        },
+        {
+          "text": "am",
+          "start": 79.04,
+          "end": 79.14
+        },
+        {
+          "text": "afraid",
+          "start": 79.14,
+          "end": 79.5
+        },
+        {
+          "text": "that",
+          "start": 79.5,
+          "end": 79.76
+        },
+        {
+          "text": "many",
+          "start": 79.76,
+          "end": 80.02
+        },
+        {
+          "text": "of",
+          "start": 80.02,
+          "end": 80.24
+        },
+        {
+          "text": "us",
+          "start": 80.24,
+          "end": 80.38
+        },
+        {
+          "text": "have",
+          "start": 80.38,
+          "end": 80.54
+        },
+        {
+          "text": "done",
+          "start": 80.54,
+          "end": 80.72
+        },
+        {
+          "text": "so.",
+          "start": 80.72,
+          "end": 81.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cue": 11,
+      "line": "The force of example, whether for good or bad, is very powerful, and especially is it so with parents upon their children, superiors upon their underlings, and teachers upon their pupils.",
+      "start": 88.2,
+      "end": 99.42,
+      "words": [
+        {
+          "text": "The",
+          "start": 88.2,
+          "end": 88.235
+        },
+        {
+          "text": "force",
+          "start": 88.235,
+          "end": 88.44
+        },
+        {
+          "text": "of",
+          "start": 88.44,
+          "end": 88.6
+        },
+        {
+          "text": "example,",
+          "start": 88.6,
+          "end": 89.04
+        },
+        {
+          "text": "whether",
+          "start": 89.4,
+          "end": 89.5
+        },
+        {
+          "text": "for",
+          "start": 89.5,
+          "end": 89.78
+        },
+        {
+          "text": "good",
+          "start": 89.78,
+          "end": 90.06
+        },
+        {
+          "text": "or",
+          "start": 90.06,
+          "end": 90.26
+        },
+        {
+          "text": "bad,",
+          "start": 90.26,
+          "end": 90.56
+        },
+        {
+          "text": "is",
+          "start": 90.88,
+          "end": 91.06
+        },
+        {
+          "text": "very",
+          "start": 91.06,
+          "end": 91.42
+        },
+        {
+          "text": "powerful,",
+          "start": 91.42,
+          "end": 91.96
+        },
+        {
+          "text": "and",
+          "start": 91.96,
+          "end": 92.68
+        },
+        {
+          "text": "especially",
+          "start": 92.68,
+          "end": 93.14
+        },
+        {
+          "text": "is",
+          "start": 93.14,
+          "end": 93.44
+        },
+        {
+          "text": "it",
+          "start": 93.44,
+          "end": 93.58
+        },
+        {
+          "text": "so",
+          "start": 93.58,
+          "end": 93.84
+        },
+        {
+          "text": "with",
+          "start": 93.84,
+          "end": 94.04
+        },
+        {
+          "text": "parents",
+          "start": 94.04,
+          "end": 94.4
+        },
+        {
+          "text": "upon",
+          "start": 94.4,
+          "end": 94.72
+        },
+        {
+          "text": "their",
+          "start": 94.72,
+          "end": 94.92
+        },
+        {
+          "text": "children,",
+          "start": 94.92,
+          "end": 95.36
+        },
+        {
+          "text": "superiors",
+          "start": 95.94,
+          "end": 96.36
+        },
+        {
+          "text": "upon",
+          "start": 96.36,
+          "end": 96.86
+        },
+        {
+          "text": "their",
+          "start": 96.86,
+          "end": 97.04
+        },
+        {
+          "text": "underlings,",
+          "start": 97.04,
+          "end": 97.5
+        },
+        {
+          "text": "and",
+          "start": 97.92,
+          "end": 98.12
+        },
+        {
+          "text": "teachers",
+          "start": 98.12,
+          "end": 98.54
+        },
+        {
+          "text": "upon",
+          "start": 98.54,
+          "end": 98.94
+        },
+        {
+          "text": "their",
+          "start": 98.94,
+          "end": 99.14
+        },
+        {
+          "text": "pupils.",
+          "start": 99.14,
+          "end": 99.42
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cue": 15,
+      "line": "If we could fling our souls away as solitary stones out of the sling, this were woe enough; but since we are all threaded beads upon the string of common life, where one goes many go with him.",
+      "start": 141.88,
+      "end": 152.86,
+      "words": [
+        {
+          "text": "If",
+          "start": 141.88,
+          "end": 142.0
+        },
+        {
+          "text": "we",
+          "start": 142.0,
+          "end": 142.12
+        },
+        {
+          "text": "could",
+          "start": 142.12,
+          "end": 142.28
+        },
+        {
+          "text": "fling",
+          "start": 142.28,
+          "end": 142.54
+        },
+        {
+          "text": "our",
+          "start": 142.54,
+          "end": 142.7
+        },
+        {
+          "text": "souls",
+          "start": 142.7,
+          "end": 143.02
+        },
+        {
+          "text": "away",
+          "start": 143.02,
+          "end": 143.4
+        },
+        {
+          "text": "as",
+          "start": 143.4,
+          "end": 143.72
+        },
+        {
+          "text": "solitary",
+          "start": 143.72,
+          "end": 144.22
+        },
+        {
+          "text": "stones",
+          "start": 144.22,
+          "end": 144.7
+        },
+        {
+          "text": "out",
+          "start": 144.7,
+          "end": 144.96
+        },
+        {
+          "text": "of",
+          "start": 144.96,
+          "end": 145.06
+        },
+        {
+          "text": "the",
+          "start": 145.06,
+          "end": 145.18
+        },
+        {
+          "text": "sling,",
+          "start": 145.18,
+          "end": 145.42
+        },
+        {
+          "text": "this",
+          "start": 145.86,
+          "end": 146.12
+        },
+        {
+          "text": "were",
+          "start": 146.12,
+          "end": 146.32
+        },
+        {
+          "text": "woe",
+          "start": 146.32,
+          "end": 146.52
+        },
+        {
+          "text": "enough;",
+          "start": 146.52,
+          "end": 146.84
+        },
+        {
+          "text": "but",
+          "start": 147.46,
+          "end": 147.62
+        },
+        {
+          "text": "since",
+          "start": 147.62,
+          "end": 147.82
+        },
+        {
+          "text": "we",
+          "start": 147.82,
+          "end": 147.98
+        },
+        {
+          "text": "are",
+          "start": 147.98,
+          "end": 148.12
+        },
+        {
+          "text": "all",
+          "start": 148.12,
+          "end": 148.38
+        },
+        {
+          "text": "threaded",
+          "start": 148.38,
+          "end": 148.74
+        },
+        {
+          "text": "beads",
+          "start": 148.74,
+          "end": 149.16
+        },
+        {
+          "text": "upon",
+          "start": 149.16,
+          "end": 149.6
+        },
+        {
+          "text": "the",
+          "start": 149.6,
+          "end": 149.78
+        },
+        {
+          "text": "string",
+          "start": 149.78,
+          "end": 150.04
+        },
+        {
+          "text": "of",
+          "start": 150.04,
+          "end": 150.2
+        },
+        {
+          "text": "common",
+          "start": 150.2,
+          "end": 150.5
+        },
+        {
+          "text": "life,",
+          "start": 150.5,
+          "end": 150.86
+        },
+        {
+          "text": "where",
+          "start": 151.24,
+          "end": 151.42
+        },
+        {
+          "text": "one",
+          "start": 151.42,
+          "end": 151.68
+        },
+        {
+          "text": "goes",
+          "start": 151.68,
+          "end": 151.92
+        },
+        {
+          "text": "many",
+          "start": 151.92,
+          "end": 152.14
+        },
+        {
+          "text": "go",
+          "start": 152.14,
+          "end": 152.38
+        },
+        {
+          "text": "with",
+          "start": 152.38,
+          "end": 152.58
+        },
+        {
+          "text": "him.",
+          "start": 152.58,
+          "end": 152.86
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cue": 19,
+      "line": "Do not some persons go further than their example, and hinder others from coming to Christ by discouraging speeches? They dishearten those who are hoping for better things.",
+      "start": 199.62,
+      "end": 209.18,
+      "words": [
+        {
+          "text": "Do",
+          "start": 199.62,
+          "end": 199.72
+        },
+        {
+          "text": "not",
+          "start": 199.72,
+          "end": 199.96
+        },
+        {
+          "text": "some",
+          "start": 199.96,
+          "end": 200.22
+        },
+        {
+          "text": "persons",
+          "start": 200.22,
+          "end": 200.62
+        },
+        {
+          "text": "go",
+          "start": 200.62,
+          "end": 200.96
+        },
+        {
+          "text": "further",
+          "start": 200.96,
+          "end": 201.24
+        },
+        {
+          "text": "than",
+          "start": 201.24,
+          "end": 201.52
+        },
+        {
+          "text": "their",
+          "start": 201.52,
+          "end": 201.68
+        },
+        {
+          "text": "example,",
+          "start": 201.68,
+          "end": 202.12
+        },
+        {
+          "text": "and",
+          "start": 202.6,
+          "end": 202.76
+        },
+        {
+          "text": "hinder",
+          "start": 202.76,
+          "end": 203.0
+        },
+        {
+          "text": "others",
+          "start": 203.0,
+          "end": 203.34
+        },
+        {
+          "text": "from",
+          "start": 203.34,
+          "end": 203.66
+        },
+        {
+          "text": "coming",
+          "start": 203.66,
+          "end": 203.94
+        },
+        {
+          "text": "to",
+          "start": 203.94,
+          "end": 204.18
+        },
+        {
+          "text": "Christ",
+          "start": 204.18,
+          "end": 204.52
+        },
+        {
+          "text": "by",
+          "start": 204.52,
+          "end": 204.88
+        },
+        {
+          "text": "discouraging",
+          "start": 204.88,
+          "end": 205.46
+        },
+        {
+          "text": "speeches?",
+          "start": 205.46,
+          "end": 205.94
+        },
+        {
+          "text": "They",
+          "start": 206.76,
+          "end": 206.88
+        },
+        {
+          "text": "dishearten",
+          "start": 206.88,
+          "end": 207.42
+        },
+        {
+          "text": "those",
+          "start": 207.42,
+          "end": 207.64
+        },
+        {
+          "text": "who",
+          "start": 207.64,
+          "end": 207.84
+        },
+        {
+          "text": "are",
+          "start": 207.84,
+          "end": 207.96
+        },
+        {
+          "text": "hoping",
+          "start": 207.96,
+          "end": 208.26
+        },
+        {
+          "text": "for",
+          "start": 208.26,
+          "end": 208.52
+        },
+        {
+          "text": "better",
+          "start": 208.52,
+          "end": 208.74
+        },
+        {
+          "text": "things.",
+          "start": 208.74,
+          "end": 209.18
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cue": 27,
+      "line": "By their captious questions they stagger young minds. By their evil teaching they dry up the springs of repentance, and paralyze the strength of faith. Fierce as Pharaoh, they would throw all new-born faith into the river of doubt.",
+      "start": 309.48,
+      "end": 323.18,
+      "words": [
+        {
+          "text": "By",
+          "start": 309.48,
+          "end": 309.56
+        },
+        {
+          "text": "their",
+          "start": 309.56,
+          "end": 309.74
+        },
+        {
+          "text": "captious",
+          "start": 309.74,
+          "end": 310.18
+        },
+        {
+          "text": "questions",
+          "start": 310.18,
+          "end": 310.64
+        },
+        {
+          "text": "they",
+          "start": 310.98,
+          "end": 311.12
+        },
+        {
+          "text": "stagger",
+          "start": 311.12,
+          "end": 311.5
+        },
+        {
+          "text": "young",
+          "start": 311.5,
+          "end": 311.76
+        },
+        {
+          "text": "minds.",
+          "start": 311.76,
+          "end": 312.24
+        },
+        {
+          "text": "By",
+          "start": 312.8,
+          "end": 312.9
+        },
+        {
+          "text": "their",
+          "start": 312.9,
+          "end": 313.08
+        },
+        {
+          "text": "evil",
+          "start": 313.08,
+          "end": 313.4
+        },
+        {
+          "text": "teaching",
+          "start": 313.4,
+          "end": 313.86
+        },
+        {
+          "text": "they",
+          "start": 314.02,
+          "end": 314.12
+        },
+        {
+          "text": "dry",
+          "start": 314.12,
+          "end": 314.38
+        },
+        {
+          "text": "up",
+          "start": 314.38,
+          "end": 314.56
+        },
+        {
+          "text": "the",
+          "start": 314.56,
+          "end": 314.72
+        },
+        {
+          "text": "springs",
+          "start": 314.72,
+          "end": 315.0
+        },
+        {
+          "text": "of",
+          "start": 315.0,
+          "end": 315.24
+        },
+        {
+          "text": "repentance,",
+          "start": 315.24,
+          "end": 315.6
+        },
+        {
+          "text": "and",
+          "start": 315.6,
+          "end": 316.4
+        },
+        {
+          "text": "paralyze",
+          "start": 316.4,
+          "end": 317.06
+        },
+        {
+          "text": "the",
+          "start": 317.06,
+          "end": 317.2
+        },
+        {
+          "text": "strength",
+          "start": 317.2,
+          "end": 317.5
+        },
+        {
+          "text": "of",
+          "start": 317.5,
+          "end": 317.72
+        },
+        {
+          "text": "faith.",
+          "start": 317.72,
+          "end": 318.02
+        },
+        {
+          "text": "Fierce",
+          "start": 318.96,
+          "end": 319.08
+        },
+        {
+          "text": "as",
+          "start": 319.08,
+          "end": 319.38
+        },
+        {
+          "text": "Pharaoh,",
+          "start": 319.38,
+          "end": 319.68
+        },
+        {
+          "text": "they",
+          "start": 320.2,
+          "end": 320.28
+        },
+        {
+          "text": "would",
+          "start": 320.28,
+          "end": 320.4
+        },
+        {
+          "text": "throw",
+          "start": 320.4,
+          "end": 320.68
+        },
+        {
+          "text": "all",
+          "start": 320.68,
+          "end": 321.06
+        },
+        {
+          "text": "new-born",
+          "start": 321.06,
+          "end": 321.5
+        },
+        {
+          "text": "faith",
+          "start": 321.5,
+          "end": 322.02
+        },
+        {
+          "text": "into",
+          "start": 322.02,
+          "end": 322.28
+        },
+        {
+          "text": "the",
+          "start": 322.28,
+          "end": 322.44
+        },
+        {
+          "text": "river",
+          "start": 322.44,
+          "end": 322.64
+        },
+        {
+          "text": "of",
+          "start": 322.64,
+          "end": 322.9
+        },
+        {
+          "text": "doubt.",
+          "start": 322.9,
+          "end": 323.18
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cue": 36,
+      "line": "The first seven years of our being often shape all the rest: at any rate, give to godly teaching the first twelve years of any child, and it will be difficult to erase the writing.",
+      "start": 421.864,
+      "end": 432.06,
+      "words": [
+        {
+          "text": "The",
+          "start": 421.864,
+          "end": 422.02
+        },
+        {
+          "text": "first",
+          "start": 422.02,
+          "end": 422.32
+        },
+        {
+          "text": "seven",
+          "start": 422.32,
+          "end": 422.68
+        },
+        {
+          "text": "years",
+          "start": 422.68,
+          "end": 422.92
+        },
+        {
+          "text": "of",
+          "start": 422.92,
+          "end": 423.12
+        },
+        {
+          "text": "our",
+          "start": 423.12,
+          "end": 423.26
+        },
+        {
+          "text": "being",
+          "start": 423.26,
+          "end": 423.48
+        },
+        {
+          "text": "often",
+          "start": 423.48,
+          "end": 423.84
+        },
+        {
+          "text": "shape",
+          "start": 423.84,
+          "end": 424.22
+        },
+        {
+          "text": "all",
+          "start": 424.22,
+          "end": 424.48
+        },
+        {
+          "text": "the",
+          "start": 424.48,
+          "end": 424.6
+        },
+        {
+          "text": "rest:",
+          "start": 424.6,
+          "end": 424.9
+        },
+        {
+          "text": "at",
+          "start": 425.62,
+          "end": 425.8
+        },
+        {
+          "text": "any",
+          "start": 425.8,
+          "end": 425.98
+        },
+        {
+          "text": "rate,",
+          "start": 425.98,
+          "end": 426.3
+        },
+        {
+          "text": "give",
+          "start": 426.64,
+          "end": 426.88
+        },
+        {
+          "text": "to",
+          "start": 426.88,
+          "end": 427.08
+        },
+        {
+          "text": "godly",
+          "start": 427.08,
+          "end": 427.48
+        },
+        {
+          "text": "teaching",
+          "start": 427.48,
+          "end": 427.82
+        },
+        {
+          "text": "the",
+          "start": 427.82,
+          "end": 428.06
+        },
+        {
+          "text": "first",
+          "start": 428.06,
+          "end": 428.34
+        },
+        {
+          "text": "twelve",
+          "start": 428.34,
+          "end": 428.62
+        },
+        {
+          "text": "years",
+          "start": 428.62,
+          "end": 428.9
+        },
+        {
+          "text": "of",
+          "start": 428.9,
+          "end": 429.12
+        },
+        {
+          "text": "any",
+          "start": 429.12,
+          "end": 429.28
+        },
+        {
+          "text": "child,",
+          "start": 429.28,
+          "end": 429.7
+        },
+        {
+          "text": "and",
+          "start": 430.06,
+          "end": 430.3
+        },
+        {
+          "text": "it",
+          "start": 430.3,
+          "end": 430.38
+        },
+        {
+          "text": "will",
+          "start": 430.38,
+          "end": 430.46
+        },
+        {
+          "text": "be",
+          "start": 430.46,
+          "end": 430.6
+        },
+        {
+          "text": "difficult",
+          "start": 430.6,
+          "end": 430.9
+        },
+        {
+          "text": "to",
+          "start": 430.9,
+          "end": 431.14
+        },
+        {
+          "text": "erase",
+          "start": 431.14,
+          "end": 431.56
+        },
+        {
+          "text": "the",
+          "start": 431.56,
+          "end": 431.78
+        },
+        {
+          "text": "writing.",
+          "start": 431.78,
+          "end": 432.06
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cue": 38,
+      "line": "God save us from hindering a single soul from coming to Christ and heaven. I cannot help trembling sometimes lest a cold and chilly sermon of mine should wither young buds of promise",
+      "start": 450.78,
+      "end": 462.0,
+      "words": [
+        {
+          "text": "God",
+          "start": 450.78,
+          "end": 450.96
+        },
+        {
+          "text": "save",
+          "start": 450.96,
+          "end": 451.24
+        },
+        {
+          "text": "us",
+          "start": 451.24,
+          "end": 451.46
+        },
+        {
+          "text": "from",
+          "start": 451.46,
+          "end": 451.66
+        },
+        {
+          "text": "hindering",
+          "start": 451.66,
+          "end": 452.08
+        },
+        {
+          "text": "a",
+          "start": 452.08,
+          "end": 452.26
+        },
+        {
+          "text": "single",
+          "start": 452.26,
+          "end": 452.6
+        },
+        {
+          "text": "soul",
+          "start": 452.6,
+          "end": 452.98
+        },
+        {
+          "text": "from",
+          "start": 452.98,
+          "end": 453.48
+        },
+        {
+          "text": "coming",
+          "start": 453.48,
+          "end": 453.72
+        },
+        {
+          "text": "to",
+          "start": 453.72,
+          "end": 453.98
+        },
+        {
+          "text": "Christ",
+          "start": 453.98,
+          "end": 454.32
+        },
+        {
+          "text": "and",
+          "start": 454.32,
+          "end": 454.76
+        },
+        {
+          "text": "heaven.",
+          "start": 454.76,
+          "end": 455.04
+        },
+        {
+          "text": "I",
+          "start": 455.64,
+          "end": 455.675
+        },
+        {
+          "text": "cannot",
+          "start": 455.675,
+          "end": 455.86
+        },
+        {
+          "text": "help",
+          "start": 455.86,
+          "end": 456.22
+        },
+        {
+          "text": "trembling",
+          "start": 456.22,
+          "end": 456.6
+        },
+        {
+          "text": "sometimes",
+          "start": 456.6,
+          "end": 457.36
+        },
+        {
+          "text": "lest",
+          "start": 457.36,
+          "end": 457.68
+        },
+        {
+          "text": "a",
+          "start": 457.68,
+          "end": 457.88
+        },
+        {
+          "text": "cold",
+          "start": 457.88,
+          "end": 458.34
+        },
+        {
+          "text": "and",
+          "start": 458.34,
+          "end": 458.9
+        },
+        {
+          "text": "chilly",
+          "start": 458.9,
+          "end": 459.22
+        },
+        {
+          "text": "sermon",
+          "start": 459.22,
+          "end": 459.56
+        },
+        {
+          "text": "of",
+          "start": 459.56,
+          "end": 459.74
+        },
+        {
+          "text": "mine",
+          "start": 459.74,
+          "end": 460.06
+        },
+        {
+          "text": "should",
+          "start": 460.06,
+          "end": 460.52
+        },
+        {
+          "text": "wither",
+          "start": 460.52,
+          "end": 460.74
+        },
+        {
+          "text": "young",
+          "start": 460.74,
+          "end": 461.12
+        },
+        {
+          "text": "buds",
+          "start": 461.12,
+          "end": 461.42
+        },
+        {
+          "text": "of",
+          "start": 461.42,
+          "end": 461.64
+        },
+        {
+          "text": "promise",
+          "start": 461.64,
+          "end": 462.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cue": 49,
+      "line": "Have we laid ourselves out for the conversion of children, as much as we have done for the conversion of grown-up folks? What? Do you think me sarcastic? Do you not lay yourselves out for anybody’s conversion?",
+      "start": 603.234,
+      "end": 615.24,
+      "words": [
+        {
+          "text": "Have",
+          "start": 603.234,
+          "end": 603.42
+        },
+        {
+          "text": "we",
+          "start": 603.42,
+          "end": 603.56
+        },
+        {
+          "text": "laid",
+          "start": 603.56,
+          "end": 603.76
+        },
+        {
+          "text": "ourselves",
+          "start": 603.76,
+          "end": 604.18
+        },
+        {
+          "text": "out",
+          "start": 604.18,
+          "end": 604.54
+        },
+        {
+          "text": "for",
+          "start": 604.54,
+          "end": 604.76
+        },
+        {
+          "text": "the",
+          "start": 604.76,
+          "end": 604.88
+        },
+        {
+          "text": "conversion",
+          "start": 604.88,
+          "end": 605.3
+        },
+        {
+          "text": "of",
+          "start": 605.3,
+          "end": 605.56
+        },
+        {
+          "text": "children,",
+          "start": 605.56,
+          "end": 606.0
+        },
+        {
+          "text": "as",
+          "start": 606.48,
+          "end": 606.66
+        },
+        {
+          "text": "much",
+          "start": 606.66,
+          "end": 606.82
+        },
+        {
+          "text": "as",
+          "start": 606.82,
+          "end": 607.02
+        },
+        {
+          "text": "we",
+          "start": 607.02,
+          "end": 607.18
+        },
+        {
+          "text": "have",
+          "start": 607.18,
+          "end": 607.32
+        },
+        {
+          "text": "done",
+          "start": 607.32,
+          "end": 607.54
+        },
+        {
+          "text": "for",
+          "start": 607.54,
+          "end": 607.78
+        },
+        {
+          "text": "the",
+          "start": 607.78,
+          "end": 607.92
+        },
+        {
+          "text": "conversion",
+          "start": 607.92,
+          "end": 608.38
+        },
+        {
+          "text": "of",
+          "start": 608.38,
+          "end": 608.68
+        },
+        {
+          "text": "grown-up",
+          "start": 608.68,
+          "end": 609.12
+        },
+        {
+          "text": "folks?",
+          "start": 609.12,
+          "end": 609.42
+        },
+        {
+          "text": "What?",
+          "start": 610.14,
+          "end": 610.4
+        },
+        {
+          "text": "Do",
+          "start": 610.84,
+          "end": 611.02
+        },
+        {
+          "text": "you",
+          "start": 611.02,
+          "end": 611.14
+        },
+        {
+          "text": "think",
+          "start": 611.14,
+          "end": 611.28
+        },
+        {
+          "text": "me",
+          "start": 611.28,
+          "end": 611.48
+        },
+        {
+          "text": "sarcastic?",
+          "start": 611.48,
+          "end": 611.9
+        },
+        {
+          "text": "Do",
+          "start": 612.66,
+          "end": 612.82
+        },
+        {
+          "text": "you",
+          "start": 612.82,
+          "end": 612.94
+        },
+        {
+          "text": "not",
+          "start": 612.94,
+          "end": 613.1
+        },
+        {
+          "text": "lay",
+          "start": 613.1,
+          "end": 613.3
+        },
+        {
+          "text": "yourselves",
+          "start": 613.3,
+          "end": 613.66
+        },
+        {
+          "text": "out",
+          "start": 613.66,
+          "end": 614.0
+        },
+        {
+          "text": "for",
+          "start": 614.0,
+          "end": 614.18
+        },
+        {
+          "text": "anybody’s",
+          "start": 614.18,
+          "end": 614.82
+        },
+        {
+          "text": "conversion?",
+          "start": 614.82,
+          "end": 615.24
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cue": 53,
+      "line": "These good men thought that the bringing of children to the Saviour would cause an interruption: he was engaged in much better work: he had been confounding the Pharisees, instructing the masses, and healing the sick.",
+      "start": 651.54,
+      "end": 663.22,
+      "words": [
+        {
+          "text": "These",
+          "start": 651.54,
+          "end": 651.74
+        },
+        {
+          "text": "good",
+          "start": 651.74,
+          "end": 651.96
+        },
+        {
+          "text": "men",
+          "start": 651.96,
+          "end": 652.16
+        },
+        {
+          "text": "thought",
+          "start": 652.16,
+          "end": 652.48
+        },
+        {
+          "text": "that",
+          "start": 652.48,
+          "end": 652.74
+        },
+        {
+          "text": "the",
+          "start": 652.74,
+          "end": 652.88
+        },
+        {
+          "text": "bringing",
+          "start": 652.88,
+          "end": 653.1
+        },
+        {
+          "text": "of",
+          "start": 653.1,
+          "end": 653.38
+        },
+        {
+          "text": "children",
+          "start": 653.38,
+          "end": 653.64
+        },
+        {
+          "text": "to",
+          "start": 653.64,
+          "end": 653.94
+        },
+        {
+          "text": "the",
+          "start": 653.94,
+          "end": 654.12
+        },
+        {
+          "text": "Saviour",
+          "start": 654.12,
+          "end": 654.46
+        },
+        {
+          "text": "would",
+          "start": 654.46,
+          "end": 654.76
+        },
+        {
+          "text": "cause",
+          "start": 654.76,
+          "end": 655.12
+        },
+        {
+          "text": "an",
+          "start": 655.12,
+          "end": 655.28
+        },
+        {
+          "text": "interruption:",
+          "start": 655.28,
+          "end": 655.7
+        },
+        {
+          "text": "he",
+          "start": 656.38,
+          "end": 656.52
+        },
+        {
+          "text": "was",
+          "start": 656.52,
+          "end": 656.62
+        },
+        {
+          "text": "engaged",
+          "start": 656.62,
+          "end": 657.06
+        },
+        {
+          "text": "in",
+          "start": 657.06,
+          "end": 657.38
+        },
+        {
+          "text": "much",
+          "start": 657.38,
+          "end": 657.58
+        },
+        {
+          "text": "better",
+          "start": 657.58,
+          "end": 657.88
+        },
+        {
+          "text": "work:",
+          "start": 657.88,
+          "end": 658.18
+        },
+        {
+          "text": "he",
+          "start": 658.18,
+          "end": 658.8
+        },
+        {
+          "text": "had",
+          "start": 658.8,
+          "end": 658.9
+        },
+        {
+          "text": "been",
+          "start": 658.9,
+          "end": 659.08
+        },
+        {
+          "text": "confounding",
+          "start": 659.08,
+          "end": 659.58
+        },
+        {
+          "text": "the",
+          "start": 659.58,
+          "end": 659.82
+        },
+        {
+          "text": "Pharisees,",
+          "start": 659.82,
+          "end": 660.5
+        },
+        {
+          "text": "instructing",
+          "start": 660.78,
+          "end": 661.36
+        },
+        {
+          "text": "the",
+          "start": 661.36,
+          "end": 661.48
+        },
+        {
+          "text": "masses,",
+          "start": 661.48,
+          "end": 661.78
+        },
+        {
+          "text": "and",
+          "start": 662.32,
+          "end": 662.4
+        },
+        {
+          "text": "healing",
+          "start": 662.4,
+          "end": 662.7
+        },
+        {
+          "text": "the",
+          "start": 662.7,
+          "end": 662.96
+        },
+        {
+          "text": "sick.",
+          "start": 662.96,
+          "end": 663.22
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cue": 62,
+      "line": "We will receive none who fail to yield evidence of the new birth, however old they may be; but we will shut out no believers, however young they may be.",
+      "start": 769.24,
+      "end": 778.32,
+      "words": [
+        {
+          "text": "We",
+          "start": 769.24,
+          "end": 769.38
+        },
+        {
+          "text": "will",
+          "start": 769.38,
+          "end": 769.56
+        },
+        {
+          "text": "receive",
+          "start": 769.56,
+          "end": 769.96
+        },
+        {
+          "text": "none",
+          "start": 769.96,
+          "end": 770.22
+        },
+        {
+          "text": "who",
+          "start": 770.22,
+          "end": 770.52
+        },
+        {
+          "text": "fail",
+          "start": 770.52,
+          "end": 770.76
+        },
+        {
+          "text": "to",
+          "start": 770.76,
+          "end": 771.0
+        },
+        {
+          "text": "yield",
+          "start": 771.0,
+          "end": 771.34
+        },
+        {
+          "text": "evidence",
+          "start": 771.34,
+          "end": 771.8
+        },
+        {
+          "text": "of",
+          "start": 771.8,
+          "end": 772.06
+        },
+        {
+          "text": "the",
+          "start": 772.06,
+          "end": 772.16
+        },
+        {
+          "text": "new",
+          "start": 772.16,
+          "end": 772.32
+        },
+        {
+          "text": "birth,",
+          "start": 772.32,
+          "end": 772.66
+        },
+        {
+          "text": "however",
+          "start": 773.1,
+          "end": 773.3
+        },
+        {
+          "text": "old",
+          "start": 773.3,
+          "end": 773.74
+        },
+        {
+          "text": "they",
+          "start": 773.74,
+          "end": 773.92
+        },
+        {
+          "text": "may",
+          "start": 773.92,
+          "end": 774.12
+        },
+        {
+          "text": "be;",
+          "start": 774.12,
+          "end": 774.38
+        },
+        {
+          "text": "but",
+          "start": 774.92,
+          "end": 775.06
+        },
+        {
+          "text": "we",
+          "start": 775.06,
+          "end": 775.16
+        },
+        {
+          "text": "will",
+          "start": 775.16,
+          "end": 775.34
+        },
+        {
+          "text": "shut",
+          "start": 775.34,
+          "end": 775.54
+        },
+        {
+          "text": "out",
+          "start": 775.54,
+          "end": 775.74
+        },
+        {
+          "text": "no",
+          "start": 775.74,
+          "end": 776.04
+        },
+        {
+          "text": "believers,",
+          "start": 776.04,
+          "end": 776.54
+        },
+        {
+          "text": "however",
+          "start": 777.02,
+          "end": 777.22
+        },
+        {
+          "text": "young",
+          "start": 777.22,
+          "end": 777.56
+        },
+        {
+          "text": "they",
+          "start": 777.56,
+          "end": 777.8
+        },
+        {
+          "text": "may",
+          "start": 777.8,
+          "end": 778.0
+        },
+        {
+          "text": "be.",
+          "start": 778.0,
+          "end": 778.32
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cue": 70,
+      "line": "Believe me, brethren, your children need the Spirit of God to give them new hearts and right spirits, or else they will go astray as other children do.",
+      "start": 864.588,
+      "end": 873.16,
+      "words": [
+        {
+          "text": "Believe",
+          "start": 864.588,
+          "end": 864.9
+        },
+        {
+          "text": "me,",
+          "start": 864.9,
+          "end": 865.22
+        },
+        {
+          "text": "brethren,",
+          "start": 865.32,
+          "end": 865.5
+        },
+        {
+          "text": "your",
+          "start": 866.14,
+          "end": 866.26
+        },
+        {
+          "text": "children",
+          "start": 866.26,
+          "end": 866.64
+        },
+        {
+          "text": "need",
+          "start": 866.64,
+          "end": 866.92
+        },
+        {
+          "text": "the",
+          "start": 866.92,
+          "end": 867.14
+        },
+        {
+          "text": "Spirit",
+          "start": 867.14,
+          "end": 867.42
+        },
+        {
+          "text": "of",
+          "start": 867.42,
+          "end": 867.64
+        },
+        {
+          "text": "God",
+          "start": 867.64,
+          "end": 867.92
+        },
+        {
+          "text": "to",
+          "start": 867.92,
+          "end": 868.18
+        },
+        {
+          "text": "give",
+          "start": 868.18,
+          "end": 868.3
+        },
+        {
+          "text": "them",
+          "start": 868.3,
+          "end": 868.46
+        },
+        {
+          "text": "new",
+          "start": 868.46,
+          "end": 868.64
+        },
+        {
+          "text": "hearts",
+          "start": 868.64,
+          "end": 868.96
+        },
+        {
+          "text": "and",
+          "start": 868.96,
+          "end": 869.24
+        },
+        {
+          "text": "right",
+          "start": 869.24,
+          "end": 869.48
+        },
+        {
+          "text": "spirits,",
+          "start": 869.48,
+          "end": 870.02
+        },
+        {
+          "text": "or",
+          "start": 870.38,
+          "end": 870.74
+        },
+        {
+          "text": "else",
+          "start": 870.74,
+          "end": 871.02
+        },
+        {
+          "text": "they",
+          "start": 871.02,
+          "end": 871.18
+        },
+        {
+          "text": "will",
+          "start": 871.18,
+          "end": 871.3
+        },
+        {
+          "text": "go",
+          "start": 871.3,
+          "end": 871.46
+        },
+        {
+          "text": "astray",
+          "start": 871.46,
+          "end": 871.92
+        },
+        {
+          "text": "as",
+          "start": 871.92,
+          "end": 872.22
+        },
+        {
+          "text": "other",
+          "start": 872.22,
+          "end": 872.48
+        },
+        {
+          "text": "children",
+          "start": 872.48,
+          "end": 872.76
+        },
+        {
+          "text": "do.",
+          "start": 872.76,
+          "end": 873.16
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cue": 88,
+      "line": "a reason why they should be brought as speedily as possible in the arms of your prayer and faith to him who is able to renew them.",
+      "start": 1085.68,
+      "end": 1092.78,
+      "words": [
+        {
+          "text": "a",
+          "start": 1085.68,
+          "end": 1085.78
+        },
+        {
+          "text": "reason",
+          "start": 1085.78,
+          "end": 1086.04
+        },
+        {
+          "text": "why",
+          "start": 1086.04,
+          "end": 1086.38
+        },
+        {
+          "text": "they",
+          "start": 1086.38,
+          "end": 1086.56
+        },
+        {
+          "text": "should",
+          "start": 1086.56,
+          "end": 1086.7
+        },
+        {
+          "text": "be",
+          "start": 1086.7,
+          "end": 1086.84
+        },
+        {
+          "text": "brought",
+          "start": 1086.84,
+          "end": 1087.08
+        },
+        {
+          "text": "as",
+          "start": 1087.08,
+          "end": 1087.32
+        },
+        {
+          "text": "speedily",
+          "start": 1087.32,
+          "end": 1087.84
+        },
+        {
+          "text": "as",
+          "start": 1087.84,
+          "end": 1088.12
+        },
+        {
+          "text": "possible",
+          "start": 1088.12,
+          "end": 1088.64
+        },
+        {
+          "text": "in",
+          "start": 1088.64,
+          "end": 1088.98
+        },
+        {
+          "text": "the",
+          "start": 1088.98,
+          "end": 1089.1
+        },
+        {
+          "text": "arms",
+          "start": 1089.1,
+          "end": 1089.38
+        },
+        {
+          "text": "of",
+          "start": 1089.38,
+          "end": 1089.54
+        },
+        {
+          "text": "your",
+          "start": 1089.54,
+          "end": 1089.66
+        },
+        {
+          "text": "prayer",
+          "start": 1089.66,
+          "end": 1089.98
+        },
+        {
+          "text": "and",
+          "start": 1089.98,
+          "end": 1090.28
+        },
+        {
+          "text": "faith",
+          "start": 1090.28,
+          "end": 1090.46
+        },
+        {
+          "text": "to",
+          "start": 1090.46,
+          "end": 1090.72
+        },
+        {
+          "text": "him",
+          "start": 1090.72,
+          "end": 1090.98
+        },
+        {
+          "text": "who",
+          "start": 1090.98,
+          "end": 1091.52
+        },
+        {
+          "text": "is",
+          "start": 1091.52,
+          "end": 1091.66
+        },
+        {
+          "text": "able",
+          "start": 1091.66,
+          "end": 1091.92
+        },
+        {
+          "text": "to",
+          "start": 1091.92,
+          "end": 1092.2
+        },
+        {
+          "text": "renew",
+          "start": 1092.2,
+          "end": 1092.44
+        },
+        {
+          "text": "them.",
+          "start": 1092.44,
+          "end": 1092.78
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cue": 93,
+      "line": "I will even astonish you still more by saying that I have sometimes met with a deeper spiritual experience in children of ten and twelve than I have in certain persons of fifty and sixty.",
+      "start": 1140.649,
+      "end": 1152.0,
+      "words": [
+        {
+          "text": "I",
+          "start": 1140.649,
+          "end": 1140.8
+        },
+        {
+          "text": "will",
+          "start": 1140.8,
+          "end": 1140.94
+        },
+        {
+          "text": "even",
+          "start": 1140.94,
+          "end": 1141.24
+        },
+        {
+          "text": "astonish",
+          "start": 1141.24,
+          "end": 1141.74
+        },
+        {
+          "text": "you",
+          "start": 1141.74,
+          "end": 1141.9
+        },
+        {
+          "text": "still",
+          "start": 1141.9,
+          "end": 1142.14
+        },
+        {
+          "text": "more",
+          "start": 1142.14,
+          "end": 1142.5
+        },
+        {
+          "text": "by",
+          "start": 1142.5,
+          "end": 1142.84
+        },
+        {
+          "text": "saying",
+          "start": 1142.84,
+          "end": 1143.2
+        },
+        {
+          "text": "that",
+          "start": 1143.2,
+          "end": 1143.38
+        },
+        {
+          "text": "I",
+          "start": 1143.38,
+          "end": 1143.5
+        },
+        {
+          "text": "have",
+          "start": 1143.5,
+          "end": 1143.66
+        },
+        {
+          "text": "sometimes",
+          "start": 1143.66,
+          "end": 1144.12
+        },
+        {
+          "text": "met",
+          "start": 1144.12,
+          "end": 1144.46
+        },
+        {
+          "text": "with",
+          "start": 1144.46,
+          "end": 1144.66
+        },
+        {
+          "text": "a",
+          "start": 1144.66,
+          "end": 1144.8
+        },
+        {
+          "text": "deeper",
+          "start": 1144.8,
+          "end": 1145.1
+        },
+        {
+          "text": "spiritual",
+          "start": 1145.1,
+          "end": 1145.7
+        },
+        {
+          "text": "experience",
+          "start": 1145.7,
+          "end": 1146.4
+        },
+        {
+          "text": "in",
+          "start": 1146.4,
+          "end": 1146.92
+        },
+        {
+          "text": "children",
+          "start": 1146.92,
+          "end": 1147.24
+        },
+        {
+          "text": "of",
+          "start": 1147.24,
+          "end": 1147.5
+        },
+        {
+          "text": "ten",
+          "start": 1147.5,
+          "end": 1147.86
+        },
+        {
+          "text": "and",
+          "start": 1147.86,
+          "end": 1148.14
+        },
+        {
+          "text": "twelve",
+          "start": 1148.14,
+          "end": 1148.68
+        },
+        {
+          "text": "than",
+          "start": 1148.68,
+          "end": 1149.22
+        },
+        {
+          "text": "I",
+          "start": 1149.22,
+          "end": 1149.36
+        },
+        {
+          "text": "have",
+          "start": 1149.36,
+          "end": 1149.62
+        },
+        {
+          "text": "in",
+          "start": 1149.62,
+          "end": 1149.76
+        },
+        {
+          "text": "certain",
+          "start": 1149.76,
+          "end": 1150.06
+        },
+        {
+          "text": "persons",
+          "start": 1150.06,
+          "end": 1150.52
+        },
+        {
+          "text": "of",
+          "start": 1150.52,
+          "end": 1150.76
+        },
+        {
+          "text": "fifty",
+          "start": 1150.76,
+          "end": 1151.16
+        },
+        {
+          "text": "and",
+          "start": 1151.16,
+          "end": 1151.52
+        },
+        {
+          "text": "sixty.",
+          "start": 1151.52,
+          "end": 1152.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cue": 102,
+      "line": "No ground is more prepared for the good seed than that which as yet has not been trodden down as the highway, nor has been as yet overgrown with thorns.",
+      "start": 1253.9,
+      "end": 1262.52,
+      "words": [
+        {
+          "text": "No",
+          "start": 1253.9,
+          "end": 1254.04
+        },
+        {
+          "text": "ground",
+          "start": 1254.04,
+          "end": 1254.44
+        },
+        {
+          "text": "is",
+          "start": 1254.44,
+          "end": 1254.68
+        },
+        {
+          "text": "more",
+          "start": 1254.68,
+          "end": 1254.9
+        },
+        {
+          "text": "prepared",
+          "start": 1254.9,
+          "end": 1255.32
+        },
+        {
+          "text": "for",
+          "start": 1255.32,
+          "end": 1255.6
+        },
+        {
+          "text": "the",
+          "start": 1255.6,
+          "end": 1255.72
+        },
+        {
+          "text": "good",
+          "start": 1255.72,
+          "end": 1255.88
+        },
+        {
+          "text": "seed",
+          "start": 1255.88,
+          "end": 1256.24
+        },
+        {
+          "text": "than",
+          "start": 1256.24,
+          "end": 1256.84
+        },
+        {
+          "text": "that",
+          "start": 1256.84,
+          "end": 1257.04
+        },
+        {
+          "text": "which",
+          "start": 1257.04,
+          "end": 1257.18
+        },
+        {
+          "text": "as",
+          "start": 1257.18,
+          "end": 1257.38
+        },
+        {
+          "text": "yet",
+          "start": 1257.38,
+          "end": 1257.62
+        },
+        {
+          "text": "has",
+          "start": 1257.62,
+          "end": 1257.86
+        },
+        {
+          "text": "not",
+          "start": 1257.86,
+          "end": 1258.06
+        },
+        {
+          "text": "been",
+          "start": 1258.06,
+          "end": 1258.24
+        },
+        {
+          "text": "trodden",
+          "start": 1258.24,
+          "end": 1258.56
+        },
+        {
+          "text": "down",
+          "start": 1258.56,
+          "end": 1258.88
+        },
+        {
+          "text": "as",
+          "start": 1258.88,
+          "end": 1259.1
+        },
+        {
+          "text": "the",
+          "start": 1259.1,
+          "end": 1259.24
+        },
+        {
+          "text": "highway,",
+          "start": 1259.24,
+          "end": 1259.64
+        },
+        {
+          "text": "nor",
+          "start": 1260.12,
+          "end": 1260.4
+        },
+        {
+          "text": "has",
+          "start": 1260.4,
+          "end": 1260.7
+        },
+        {
+          "text": "been",
+          "start": 1260.7,
+          "end": 1260.94
+        },
+        {
+          "text": "as",
+          "start": 1260.94,
+          "end": 1261.16
+        },
+        {
+          "text": "yet",
+          "start": 1261.16,
+          "end": 1261.38
+        },
+        {
+          "text": "overgrown",
+          "start": 1261.38,
+          "end": 1261.88
+        },
+        {
+          "text": "with",
+          "start": 1261.88,
+          "end": 1262.16
+        },
+        {
+          "text": "thorns.",
+          "start": 1262.16,
+          "end": 1262.52
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cue": 105,
+      "line": "Some, too, have hindered the children because they have been forgetful of the child’s value. The soul’s price does not depend upon its years. “Oh, it is only a child!”",
+      "start": 1283.18,
+      "end": 1292.96,
+      "words": [
+        {
+          "text": "Some,",
+          "start": 1283.18,
+          "end": 1283.36
+        },
+        {
+          "text": "too,",
+          "start": 1283.36,
+          "end": 1283.78
+        },
+        {
+          "text": "have",
+          "start": 1283.78,
+          "end": 1284.04
+        },
+        {
+          "text": "hindered",
+          "start": 1284.04,
+          "end": 1284.32
+        },
+        {
+          "text": "the",
+          "start": 1284.32,
+          "end": 1284.52
+        },
+        {
+          "text": "children",
+          "start": 1284.52,
+          "end": 1284.86
+        },
+        {
+          "text": "because",
+          "start": 1284.86,
+          "end": 1285.18
+        },
+        {
+          "text": "they",
+          "start": 1285.18,
+          "end": 1285.4
+        },
+        {
+          "text": "have",
+          "start": 1285.4,
+          "end": 1285.54
+        },
+        {
+          "text": "been",
+          "start": 1285.54,
+          "end": 1285.7
+        },
+        {
+          "text": "forgetful",
+          "start": 1285.7,
+          "end": 1286.24
+        },
+        {
+          "text": "of",
+          "start": 1286.24,
+          "end": 1286.42
+        },
+        {
+          "text": "the",
+          "start": 1286.42,
+          "end": 1286.54
+        },
+        {
+          "text": "child’s",
+          "start": 1286.54,
+          "end": 1286.98
+        },
+        {
+          "text": "value.",
+          "start": 1286.98,
+          "end": 1287.34
+        },
+        {
+          "text": "The",
+          "start": 1288.08,
+          "end": 1288.24
+        },
+        {
+          "text": "soul’s",
+          "start": 1288.24,
+          "end": 1288.7
+        },
+        {
+          "text": "price",
+          "start": 1288.7,
+          "end": 1288.96
+        },
+        {
+          "text": "does",
+          "start": 1288.96,
+          "end": 1289.24
+        },
+        {
+          "text": "not",
+          "start": 1289.24,
+          "end": 1289.52
+        },
+        {
+          "text": "depend",
+          "start": 1289.52,
+          "end": 1289.88
+        },
+        {
+          "text": "upon",
+          "start": 1289.88,
+          "end": 1290.18
+        },
+        {
+          "text": "its",
+          "start": 1290.18,
+          "end": 1290.38
+        },
+        {
+          "text": "years.",
+          "start": 1290.38,
+          "end": 1290.66
+        },
+        {
+          "text": "“Oh,",
+          "start": 1290.66,
+          "end": 1291.5
+        },
+        {
+          "text": "it",
+          "start": 1291.78,
+          "end": 1291.92
+        },
+        {
+          "text": "is",
+          "start": 1291.92,
+          "end": 1292.06
+        },
+        {
+          "text": "only",
+          "start": 1292.06,
+          "end": 1292.32
+        },
+        {
+          "text": "a",
+          "start": 1292.32,
+          "end": 1292.56
+        },
+        {
+          "text": "child!”",
+          "start": 1292.56,
+          "end": 1292.96
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cue": 110,
+      "line": "Oh, brethren and sisters, let us estimate children at their true valuation, and we shall not keep them back, but we shall be eager to lead them to Jesus at once.",
+      "start": 1360.84,
+      "end": 1370.58,
+      "words": [
+        {
+          "text": "Oh,",
+          "start": 1360.84,
+          "end": 1361.2
+        },
+        {
+          "text": "brethren",
+          "start": 1361.62,
+          "end": 1361.74
+        },
+        {
+          "text": "and",
+          "start": 1361.74,
+          "end": 1362.1
+        },
+        {
+          "text": "sisters,",
+          "start": 1362.1,
+          "end": 1362.46
+        },
+        {
+          "text": "let",
+          "start": 1362.94,
+          "end": 1363.16
+        },
+        {
+          "text": "us",
+          "start": 1363.16,
+          "end": 1363.34
+        },
+        {
+          "text": "estimate",
+          "start": 1363.34,
+          "end": 1363.78
+        },
+        {
+          "text": "children",
+          "start": 1363.78,
+          "end": 1364.12
+        },
+        {
+          "text": "at",
+          "start": 1364.12,
+          "end": 1364.44
+        },
+        {
+          "text": "their",
+          "start": 1364.44,
+          "end": 1364.62
+        },
+        {
+          "text": "true",
+          "start": 1364.62,
+          "end": 1364.92
+        },
+        {
+          "text": "valuation,",
+          "start": 1364.92,
+          "end": 1365.58
+        },
+        {
+          "text": "and",
+          "start": 1366.16,
+          "end": 1366.34
+        },
+        {
+          "text": "we",
+          "start": 1366.34,
+          "end": 1366.46
+        },
+        {
+          "text": "shall",
+          "start": 1366.46,
+          "end": 1366.58
+        },
+        {
+          "text": "not",
+          "start": 1366.58,
+          "end": 1366.82
+        },
+        {
+          "text": "keep",
+          "start": 1366.82,
+          "end": 1367.02
+        },
+        {
+          "text": "them",
+          "start": 1367.02,
+          "end": 1367.24
+        },
+        {
+          "text": "back,",
+          "start": 1367.24,
+          "end": 1367.56
+        },
+        {
+          "text": "but",
+          "start": 1367.94,
+          "end": 1368.14
+        },
+        {
+          "text": "we",
+          "start": 1368.14,
+          "end": 1368.26
+        },
+        {
+          "text": "shall",
+          "start": 1368.26,
+          "end": 1368.38
+        },
+        {
+          "text": "be",
+          "start": 1368.38,
+          "end": 1368.52
+        },
+        {
+          "text": "eager",
+          "start": 1368.52,
+          "end": 1368.8
+        },
+        {
+          "text": "to",
+          "start": 1368.8,
+          "end": 1369.04
+        },
+        {
+          "text": "lead",
+          "start": 1369.04,
+          "end": 1369.2
+        },
+        {
+          "text": "them",
+          "start": 1369.2,
+          "end": 1369.4
+        },
+        {
+          "text": "to",
+          "start": 1369.4,
+          "end": 1369.6
+        },
+        {
+          "text": "Jesus",
+          "start": 1369.6,
+          "end": 1369.84
+        },
+        {
+          "text": "at",
+          "start": 1369.84,
+          "end": 1370.16
+        },
+        {
+          "text": "once.",
+          "start": 1370.16,
+          "end": 1370.58
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cue": 118,
+      "line": "Sirs, I tell you that in God’s sight he is no preacher who does not care for the children. There should be at least a part of every sermon and service that will suit the little ones.",
+      "start": 1465.6,
+      "end": 1474.9,
+      "words": [
+        {
+          "text": "Sirs,",
+          "start": 1465.6,
+          "end": 1465.92
+        },
+        {
+          "text": "I",
+          "start": 1466.2,
+          "end": 1466.32
+        },
+        {
+          "text": "tell",
+          "start": 1466.32,
+          "end": 1466.54
+        },
+        {
+          "text": "you",
+          "start": 1466.54,
+          "end": 1466.74
+        },
+        {
+          "text": "that",
+          "start": 1466.74,
+          "end": 1466.86
+        },
+        {
+          "text": "in",
+          "start": 1466.86,
+          "end": 1467.02
+        },
+        {
+          "text": "God’s",
+          "start": 1467.02,
+          "end": 1467.44
+        },
+        {
+          "text": "sight",
+          "start": 1467.44,
+          "end": 1467.66
+        },
+        {
+          "text": "he",
+          "start": 1467.66,
+          "end": 1467.92
+        },
+        {
+          "text": "is",
+          "start": 1467.92,
+          "end": 1468.04
+        },
+        {
+          "text": "no",
+          "start": 1468.04,
+          "end": 1468.26
+        },
+        {
+          "text": "preacher",
+          "start": 1468.26,
+          "end": 1468.66
+        },
+        {
+          "text": "who",
+          "start": 1468.66,
+          "end": 1468.98
+        },
+        {
+          "text": "does",
+          "start": 1468.98,
+          "end": 1469.16
+        },
+        {
+          "text": "not",
+          "start": 1469.16,
+          "end": 1469.44
+        },
+        {
+          "text": "care",
+          "start": 1469.44,
+          "end": 1469.64
+        },
+        {
+          "text": "for",
+          "start": 1469.64,
+          "end": 1469.84
+        },
+        {
+          "text": "the",
+          "start": 1469.84,
+          "end": 1469.96
+        },
+        {
+          "text": "children.",
+          "start": 1469.96,
+          "end": 1470.2
+        },
+        {
+          "text": "There",
+          "start": 1470.9,
+          "end": 1471.0
+        },
+        {
+          "text": "should",
+          "start": 1471.0,
+          "end": 1471.18
+        },
+        {
+          "text": "be",
+          "start": 1471.18,
+          "end": 1471.3
+        },
+        {
+          "text": "at",
+          "start": 1471.3,
+          "end": 1471.42
+        },
+        {
+          "text": "least",
+          "start": 1471.42,
+          "end": 1471.6
+        },
+        {
+          "text": "a",
+          "start": 1471.6,
+          "end": 1471.8
+        },
+        {
+          "text": "part",
+          "start": 1471.8,
+          "end": 1472.0
+        },
+        {
+          "text": "of",
+          "start": 1472.0,
+          "end": 1472.2
+        },
+        {
+          "text": "every",
+          "start": 1472.2,
+          "end": 1472.52
+        },
+        {
+          "text": "sermon",
+          "start": 1472.52,
+          "end": 1472.92
+        },
+        {
+          "text": "and",
+          "start": 1472.92,
+          "end": 1473.24
+        },
+        {
+          "text": "service",
+          "start": 1473.24,
+          "end": 1473.62
+        },
+        {
+          "text": "that",
+          "start": 1473.62,
+          "end": 1473.94
+        },
+        {
+          "text": "will",
+          "start": 1473.94,
+          "end": 1474.06
+        },
+        {
+          "text": "suit",
+          "start": 1474.06,
+          "end": 1474.32
+        },
+        {
+          "text": "the",
+          "start": 1474.32,
+          "end": 1474.46
+        },
+        {
+          "text": "little",
+          "start": 1474.46,
+          "end": 1474.6
+        },
+        {
+          "text": "ones.",
+          "start": 1474.6,
+          "end": 1474.9
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cue": 121,
+      "line": "Let us expect our children to know the Lord. Let us from the beginning mingle the name of Jesus with their A B C. Let them read their first lessons from the Bible.",
+      "start": 1521.46,
+      "end": 1530.66,
+      "words": [
+        {
+          "text": "Let",
+          "start": 1521.46,
+          "end": 1521.56
+        },
+        {
+          "text": "us",
+          "start": 1521.56,
+          "end": 1521.7
+        },
+        {
+          "text": "expect",
+          "start": 1521.7,
+          "end": 1522.1
+        },
+        {
+          "text": "our",
+          "start": 1522.1,
+          "end": 1522.32
+        },
+        {
+          "text": "children",
+          "start": 1522.32,
+          "end": 1522.56
+        },
+        {
+          "text": "to",
+          "start": 1522.56,
+          "end": 1522.92
+        },
+        {
+          "text": "know",
+          "start": 1522.92,
+          "end": 1523.1
+        },
+        {
+          "text": "the",
+          "start": 1523.1,
+          "end": 1523.28
+        },
+        {
+          "text": "Lord.",
+          "start": 1523.28,
+          "end": 1523.5
+        },
+        {
+          "text": "Let",
+          "start": 1524.12,
+          "end": 1524.28
+        },
+        {
+          "text": "us",
+          "start": 1524.28,
+          "end": 1524.46
+        },
+        {
+          "text": "from",
+          "start": 1524.46,
+          "end": 1524.6
+        },
+        {
+          "text": "the",
+          "start": 1524.6,
+          "end": 1524.74
+        },
+        {
+          "text": "beginning",
+          "start": 1524.74,
+          "end": 1525.08
+        },
+        {
+          "text": "mingle",
+          "start": 1525.08,
+          "end": 1525.48
+        },
+        {
+          "text": "the",
+          "start": 1525.48,
+          "end": 1525.88
+        },
+        {
+          "text": "name",
+          "start": 1525.88,
+          "end": 1526.04
+        },
+        {
+          "text": "of",
+          "start": 1526.04,
+          "end": 1526.22
+        },
+        {
+          "text": "Jesus",
+          "start": 1526.22,
+          "end": 1526.64
+        },
+        {
+          "text": "with",
+          "start": 1526.64,
+          "end": 1527.1
+        },
+        {
+          "text": "their",
+          "start": 1527.1,
+          "end": 1527.32
+        },
+        {
+          "text": "A",
+          "start": 1527.32,
+          "end": 1527.733
+        },
+        {
+          "text": "B",
+          "start": 1527.733,
+          "end": 1528.147
+        },
+        {
+          "text": "C.",
+          "start": 1528.147,
+          "end": 1528.56
+        },
+        {
+          "text": "Let",
+          "start": 1528.56,
+          "end": 1528.72
+        },
+        {
+          "text": "them",
+          "start": 1528.72,
+          "end": 1528.94
+        },
+        {
+          "text": "read",
+          "start": 1528.94,
+          "end": 1529.14
+        },
+        {
+          "text": "their",
+          "start": 1529.14,
+          "end": 1529.34
+        },
+        {
+          "text": "first",
+          "start": 1529.34,
+          "end": 1529.6
+        },
+        {
+          "text": "lessons",
+          "start": 1529.6,
+          "end": 1530.0
+        },
+        {
+          "text": "from",
+          "start": 1530.0,
+          "end": 1530.28
+        },
+        {
+          "text": "the",
+          "start": 1530.28,
+          "end": 1530.42
+        },
+        {
+          "text": "Bible.",
+          "start": 1530.42,
+          "end": 1530.66
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cue": 129,
+      "line": "Happy church which is adorned and blessed by prayers of dear children who early learn to cry to the great Father for the hallowing of his name and the coming of his kingdom!",
+      "start": 1609.8,
+      "end": 1618.86,
+      "words": [
+        {
+          "text": "Happy",
+          "start": 1609.8,
+          "end": 1610.0
+        },
+        {
+          "text": "church",
+          "start": 1610.0,
+          "end": 1610.34
+        },
+        {
+          "text": "which",
+          "start": 1610.54,
+          "end": 1610.62
+        },
+        {
+          "text": "is",
+          "start": 1610.62,
+          "end": 1610.8
+        },
+        {
+          "text": "adorned",
+          "start": 1610.8,
+          "end": 1611.3
+        },
+        {
+          "text": "and",
+          "start": 1611.3,
+          "end": 1611.68
+        },
+        {
+          "text": "blessed",
+          "start": 1611.68,
+          "end": 1611.96
+        },
+        {
+          "text": "by",
+          "start": 1611.96,
+          "end": 1612.28
+        },
+        {
+          "text": "prayers",
+          "start": 1612.28,
+          "end": 1612.62
+        },
+        {
+          "text": "of",
+          "start": 1612.62,
+          "end": 1612.86
+        },
+        {
+          "text": "dear",
+          "start": 1612.86,
+          "end": 1613.06
+        },
+        {
+          "text": "children",
+          "start": 1613.06,
+          "end": 1613.56
+        },
+        {
+          "text": "who",
+          "start": 1613.72,
+          "end": 1614.06
+        },
+        {
+          "text": "early",
+          "start": 1614.06,
+          "end": 1614.38
+        },
+        {
+          "text": "learn",
+          "start": 1614.38,
+          "end": 1614.6
+        },
+        {
+          "text": "to",
+          "start": 1614.6,
+          "end": 1614.8
+        },
+        {
+          "text": "cry",
+          "start": 1614.8,
+          "end": 1615.02
+        },
+        {
+          "text": "to",
+          "start": 1615.02,
+          "end": 1615.22
+        },
+        {
+          "text": "the",
+          "start": 1615.22,
+          "end": 1615.34
+        },
+        {
+          "text": "great",
+          "start": 1615.34,
+          "end": 1615.56
+        },
+        {
+          "text": "Father",
+          "start": 1615.56,
+          "end": 1615.9
+        },
+        {
+          "text": "for",
+          "start": 1615.9,
+          "end": 1616.18
+        },
+        {
+          "text": "the",
+          "start": 1616.18,
+          "end": 1616.32
+        },
+        {
+          "text": "hallowing",
+          "start": 1616.32,
+          "end": 1616.72
+        },
+        {
+          "text": "of",
+          "start": 1616.72,
+          "end": 1616.86
+        },
+        {
+          "text": "his",
+          "start": 1616.86,
+          "end": 1617.0
+        },
+        {
+          "text": "name",
+          "start": 1617.0,
+          "end": 1617.3
+        },
+        {
+          "text": "and",
+          "start": 1617.3,
+          "end": 1617.88
+        },
+        {
+          "text": "the",
+          "start": 1617.88,
+          "end": 1618.0
+        },
+        {
+          "text": "coming",
+          "start": 1618.0,
+          "end": 1618.22
+        },
+        {
+          "text": "of",
+          "start": 1618.22,
+          "end": 1618.4
+        },
+        {
+          "text": "his",
+          "start": 1618.4,
+          "end": 1618.54
+        },
+        {
+          "text": "kingdom!",
+          "start": 1618.54,
+          "end": 1618.86
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cue": 136,
+      "line": "Surely it is not necessary to kill the child to make the saint. It is thought by the more severe that a converted child must become twenty years older in a minute.",
+      "start": 1694.2,
+      "end": 1703.58,
+      "words": [
+        {
+          "text": "Surely",
+          "start": 1694.2,
+          "end": 1694.38
+        },
+        {
+          "text": "it",
+          "start": 1694.38,
+          "end": 1694.78
+        },
+        {
+          "text": "is",
+          "start": 1694.78,
+          "end": 1694.9
+        },
+        {
+          "text": "not",
+          "start": 1694.9,
+          "end": 1695.16
+        },
+        {
+          "text": "necessary",
+          "start": 1695.16,
+          "end": 1695.68
+        },
+        {
+          "text": "to",
+          "start": 1695.68,
+          "end": 1696.02
+        },
+        {
+          "text": "kill",
+          "start": 1696.02,
+          "end": 1696.22
+        },
+        {
+          "text": "the",
+          "start": 1696.22,
+          "end": 1696.38
+        },
+        {
+          "text": "child",
+          "start": 1696.38,
+          "end": 1696.68
+        },
+        {
+          "text": "to",
+          "start": 1696.68,
+          "end": 1696.96
+        },
+        {
+          "text": "make",
+          "start": 1696.96,
+          "end": 1697.12
+        },
+        {
+          "text": "the",
+          "start": 1697.12,
+          "end": 1697.3
+        },
+        {
+          "text": "saint.",
+          "start": 1697.3,
+          "end": 1697.54
+        },
+        {
+          "text": "It",
+          "start": 1698.22,
+          "end": 1698.4
+        },
+        {
+          "text": "is",
+          "start": 1698.4,
+          "end": 1698.52
+        },
+        {
+          "text": "thought",
+          "start": 1698.52,
+          "end": 1698.8
+        },
+        {
+          "text": "by",
+          "start": 1698.8,
+          "end": 1699.04
+        },
+        {
+          "text": "the",
+          "start": 1699.04,
+          "end": 1699.14
+        },
+        {
+          "text": "more",
+          "start": 1699.14,
+          "end": 1699.36
+        },
+        {
+          "text": "severe",
+          "start": 1699.36,
+          "end": 1699.8
+        },
+        {
+          "text": "that",
+          "start": 1699.8,
+          "end": 1700.26
+        },
+        {
+          "text": "a",
+          "start": 1700.26,
+          "end": 1700.32
+        },
+        {
+          "text": "converted",
+          "start": 1700.32,
+          "end": 1700.76
+        },
+        {
+          "text": "child",
+          "start": 1700.76,
+          "end": 1701.3
+        },
+        {
+          "text": "must",
+          "start": 1701.3,
+          "end": 1701.72
+        },
+        {
+          "text": "become",
+          "start": 1701.72,
+          "end": 1702.1
+        },
+        {
+          "text": "twenty",
+          "start": 1702.1,
+          "end": 1702.44
+        },
+        {
+          "text": "years",
+          "start": 1702.44,
+          "end": 1702.74
+        },
+        {
+          "text": "older",
+          "start": 1702.74,
+          "end": 1703.06
+        },
+        {
+          "text": "in",
+          "start": 1703.06,
+          "end": 1703.22
+        },
+        {
+          "text": "a",
+          "start": 1703.22,
+          "end": 1703.32
+        },
+        {
+          "text": "minute.",
+          "start": 1703.32,
+          "end": 1703.58
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cue": 143,
+      "line": "and I charge you who follow your Lord in all things to show a like tenderness to the little ones of the divine family. I will not say more on that point.",
+      "start": 1773.25,
+      "end": 1781.59,
+      "words": [
+        {
+          "text": "and",
+          "start": 1773.25,
+          "end": 1773.35
+        },
+        {
+          "text": "I",
+          "start": 1773.35,
+          "end": 1773.51
+        },
+        {
+          "text": "charge",
+          "start": 1773.51,
+          "end": 1773.83
+        },
+        {
+          "text": "you",
+          "start": 1773.83,
+          "end": 1774.09
+        },
+        {
+          "text": "who",
+          "start": 1774.09,
+          "end": 1774.29
+        },
+        {
+          "text": "follow",
+          "start": 1774.29,
+          "end": 1774.63
+        },
+        {
+          "text": "your",
+          "start": 1774.63,
+          "end": 1774.89
+        },
+        {
+          "text": "Lord",
+          "start": 1774.89,
+          "end": 1775.11
+        },
+        {
+          "text": "in",
+          "start": 1775.11,
+          "end": 1775.35
+        },
+        {
+          "text": "all",
+          "start": 1775.35,
+          "end": 1775.59
+        },
+        {
+          "text": "things",
+          "start": 1775.59,
+          "end": 1775.91
+        },
+        {
+          "text": "to",
+          "start": 1775.91,
+          "end": 1776.21
+        },
+        {
+          "text": "show",
+          "start": 1776.21,
+          "end": 1776.45
+        },
+        {
+          "text": "a",
+          "start": 1776.45,
+          "end": 1776.6
+        },
+        {
+          "text": "like",
+          "start": 1776.6,
+          "end": 1776.75
+        },
+        {
+          "text": "tenderness",
+          "start": 1776.75,
+          "end": 1777.41
+        },
+        {
+          "text": "to",
+          "start": 1777.41,
+          "end": 1777.65
+        },
+        {
+          "text": "the",
+          "start": 1777.65,
+          "end": 1777.77
+        },
+        {
+          "text": "little",
+          "start": 1777.77,
+          "end": 1777.97
+        },
+        {
+          "text": "ones",
+          "start": 1777.97,
+          "end": 1778.21
+        },
+        {
+          "text": "of",
+          "start": 1778.21,
+          "end": 1778.39
+        },
+        {
+          "text": "the",
+          "start": 1778.39,
+          "end": 1778.53
+        },
+        {
+          "text": "divine",
+          "start": 1778.53,
+          "end": 1778.85
+        },
+        {
+          "text": "family.",
+          "start": 1778.85,
+          "end": 1779.29
+        },
+        {
+          "text": "I",
+          "start": 1779.29,
+          "end": 1779.97
+        },
+        {
+          "text": "will",
+          "start": 1779.97,
+          "end": 1780.29
+        },
+        {
+          "text": "not",
+          "start": 1780.29,
+          "end": 1780.49
+        },
+        {
+          "text": "say",
+          "start": 1780.49,
+          "end": 1780.75
+        },
+        {
+          "text": "more",
+          "start": 1780.75,
+          "end": 1780.97
+        },
+        {
+          "text": "on",
+          "start": 1780.97,
+          "end": 1781.13
+        },
+        {
+          "text": "that",
+          "start": 1781.13,
+          "end": 1781.31
+        },
+        {
+          "text": "point.",
+          "start": 1781.31,
+          "end": 1781.59
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cue": 155,
+      "line": "Therefore, grieved at the triple evil which wounded the mothers, the children, and himself, he was sore displeased. Anything we do to hinder a dear child from coming to Jesus greatly displeases our dear Lord.",
+      "start": 1914.17,
+      "end": 1926.61,
+      "words": [
+        {
+          "text": "Therefore,",
+          "start": 1914.17,
+          "end": 1915.81
+        },
+        {
+          "text": "grieved",
+          "start": 1915.81,
+          "end": 1916.03
+        },
+        {
+          "text": "at",
+          "start": 1916.03,
+          "end": 1916.19
+        },
+        {
+          "text": "the",
+          "start": 1916.19,
+          "end": 1916.31
+        },
+        {
+          "text": "triple",
+          "start": 1916.31,
+          "end": 1916.57
+        },
+        {
+          "text": "evil",
+          "start": 1916.57,
+          "end": 1916.91
+        },
+        {
+          "text": "which",
+          "start": 1916.91,
+          "end": 1917.19
+        },
+        {
+          "text": "wounded",
+          "start": 1917.19,
+          "end": 1917.55
+        },
+        {
+          "text": "the",
+          "start": 1917.55,
+          "end": 1917.75
+        },
+        {
+          "text": "mothers,",
+          "start": 1917.75,
+          "end": 1917.99
+        },
+        {
+          "text": "the",
+          "start": 1918.45,
+          "end": 1918.51
+        },
+        {
+          "text": "children,",
+          "start": 1918.51,
+          "end": 1918.79
+        },
+        {
+          "text": "and",
+          "start": 1919.07,
+          "end": 1919.17
+        },
+        {
+          "text": "himself,",
+          "start": 1919.17,
+          "end": 1919.67
+        },
+        {
+          "text": "he",
+          "start": 1920.17,
+          "end": 1920.23
+        },
+        {
+          "text": "was",
+          "start": 1920.23,
+          "end": 1920.37
+        },
+        {
+          "text": "sore",
+          "start": 1920.37,
+          "end": 1920.59
+        },
+        {
+          "text": "displeased.",
+          "start": 1920.59,
+          "end": 1921.33
+        },
+        {
+          "text": "Anything",
+          "start": 1921.89,
+          "end": 1922.09
+        },
+        {
+          "text": "we",
+          "start": 1922.09,
+          "end": 1922.41
+        },
+        {
+          "text": "do",
+          "start": 1922.41,
+          "end": 1922.53
+        },
+        {
+          "text": "to",
+          "start": 1922.53,
+          "end": 1922.67
+        },
+        {
+          "text": "hinder",
+          "start": 1922.67,
+          "end": 1922.83
+        },
+        {
+          "text": "a",
+          "start": 1922.83,
+          "end": 1923.03
+        },
+        {
+          "text": "dear",
+          "start": 1923.03,
+          "end": 1923.17
+        },
+        {
+          "text": "child",
+          "start": 1923.17,
+          "end": 1923.51
+        },
+        {
+          "text": "from",
+          "start": 1923.51,
+          "end": 1923.77
+        },
+        {
+          "text": "coming",
+          "start": 1923.77,
+          "end": 1924.01
+        },
+        {
+          "text": "to",
+          "start": 1924.01,
+          "end": 1924.21
+        },
+        {
+          "text": "Jesus",
+          "start": 1924.21,
+          "end": 1924.59
+        },
+        {
+          "text": "greatly",
+          "start": 1924.59,
+          "end": 1925.27
+        },
+        {
+          "text": "displeases",
+          "start": 1925.27,
+          "end": 1925.97
+        },
+        {
+          "text": "our",
+          "start": 1925.97,
+          "end": 1926.19
+        },
+        {
+          "text": "dear",
+          "start": 1926.19,
+          "end": 1926.35
+        },
+        {
+          "text": "Lord.",
+          "start": 1926.35,
+          "end": 1926.61
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cue": 156,
+      "line": "Dear grey-headed friend, who are so strict and good, I must get you to stand back a bit, and suffer that child to come to Jesus; for I do not wish the Lord to be displeased with you.",
+      "start": 1933.21,
+      "end": 1943.77,
+      "words": [
+        {
+          "text": "Dear",
+          "start": 1933.21,
+          "end": 1933.65
+        },
+        {
+          "text": "grey-headed",
+          "start": 1934.01,
+          "end": 1934.23
+        },
+        {
+          "text": "friend,",
+          "start": 1934.23,
+          "end": 1934.65
+        },
+        {
+          "text": "who",
+          "start": 1934.97,
+          "end": 1935.07
+        },
+        {
+          "text": "are",
+          "start": 1935.07,
+          "end": 1935.17
+        },
+        {
+          "text": "so",
+          "start": 1935.17,
+          "end": 1935.41
+        },
+        {
+          "text": "strict",
+          "start": 1935.41,
+          "end": 1935.81
+        },
+        {
+          "text": "and",
+          "start": 1935.81,
+          "end": 1936.05
+        },
+        {
+          "text": "good,",
+          "start": 1936.05,
+          "end": 1936.33
+        },
+        {
+          "text": "I",
+          "start": 1936.85,
+          "end": 1936.95
+        },
+        {
+          "text": "must",
+          "start": 1936.95,
+          "end": 1937.15
+        },
+        {
+          "text": "get",
+          "start": 1937.15,
+          "end": 1937.33
+        },
+        {
+          "text": "you",
+          "start": 1937.33,
+          "end": 1937.49
+        },
+        {
+          "text": "to",
+          "start": 1937.49,
+          "end": 1937.65
+        },
+        {
+          "text": "stand",
+          "start": 1937.65,
+          "end": 1937.87
+        },
+        {
+          "text": "back",
+          "start": 1937.87,
+          "end": 1938.15
+        },
+        {
+          "text": "a",
+          "start": 1938.15,
+          "end": 1938.31
+        },
+        {
+          "text": "bit,",
+          "start": 1938.31,
+          "end": 1938.47
+        },
+        {
+          "text": "and",
+          "start": 1938.47,
+          "end": 1938.93
+        },
+        {
+          "text": "suffer",
+          "start": 1938.93,
+          "end": 1939.21
+        },
+        {
+          "text": "that",
+          "start": 1939.21,
+          "end": 1939.51
+        },
+        {
+          "text": "child",
+          "start": 1939.51,
+          "end": 1939.81
+        },
+        {
+          "text": "to",
+          "start": 1939.81,
+          "end": 1940.03
+        },
+        {
+          "text": "come",
+          "start": 1940.03,
+          "end": 1940.19
+        },
+        {
+          "text": "to",
+          "start": 1940.19,
+          "end": 1940.39
+        },
+        {
+          "text": "Jesus;",
+          "start": 1940.39,
+          "end": 1940.71
+        },
+        {
+          "text": "for",
+          "start": 1941.27,
+          "end": 1941.39
+        },
+        {
+          "text": "I",
+          "start": 1941.39,
+          "end": 1941.55
+        },
+        {
+          "text": "do",
+          "start": 1941.55,
+          "end": 1941.67
+        },
+        {
+          "text": "not",
+          "start": 1941.67,
+          "end": 1941.89
+        },
+        {
+          "text": "wish",
+          "start": 1941.89,
+          "end": 1942.11
+        },
+        {
+          "text": "the",
+          "start": 1942.11,
+          "end": 1942.35
+        },
+        {
+          "text": "Lord",
+          "start": 1942.35,
+          "end": 1942.55
+        },
+        {
+          "text": "to",
+          "start": 1942.55,
+          "end": 1942.75
+        },
+        {
+          "text": "be",
+          "start": 1942.75,
+          "end": 1942.87
+        },
+        {
+          "text": "displeased",
+          "start": 1942.87,
+          "end": 1943.39
+        },
+        {
+          "text": "with",
+          "start": 1943.39,
+          "end": 1943.53
+        },
+        {
+          "text": "you.",
+          "start": 1943.53,
+          "end": 1943.77
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cue": 164,
+      "line": "he took them up in his arms, put his hands upon them, and blessed them.” All his life long there is nothing in him like rejection and refusing.",
+      "start": 2034.51,
+      "end": 2042.61,
+      "words": [
+        {
+          "text": "he",
+          "start": 2034.51,
+          "end": 2034.67
+        },
+        {
+          "text": "took",
+          "start": 2034.67,
+          "end": 2034.79
+        },
+        {
+          "text": "them",
+          "start": 2034.79,
+          "end": 2034.95
+        },
+        {
+          "text": "up",
+          "start": 2034.95,
+          "end": 2035.11
+        },
+        {
+          "text": "in",
+          "start": 2035.11,
+          "end": 2035.21
+        },
+        {
+          "text": "his",
+          "start": 2035.21,
+          "end": 2035.35
+        },
+        {
+          "text": "arms,",
+          "start": 2035.35,
+          "end": 2035.73
+        },
+        {
+          "text": "put",
+          "start": 2036.13,
+          "end": 2036.21
+        },
+        {
+          "text": "his",
+          "start": 2036.21,
+          "end": 2036.35
+        },
+        {
+          "text": "hands",
+          "start": 2036.35,
+          "end": 2036.59
+        },
+        {
+          "text": "upon",
+          "start": 2036.59,
+          "end": 2036.85
+        },
+        {
+          "text": "them,",
+          "start": 2036.85,
+          "end": 2037.09
+        },
+        {
+          "text": "and",
+          "start": 2037.23,
+          "end": 2037.43
+        },
+        {
+          "text": "blessed",
+          "start": 2037.43,
+          "end": 2037.61
+        },
+        {
+          "text": "them.”",
+          "start": 2037.61,
+          "end": 2037.97
+        },
+        {
+          "text": "All",
+          "start": 2038.63,
+          "end": 2038.91
+        },
+        {
+          "text": "his",
+          "start": 2038.91,
+          "end": 2039.05
+        },
+        {
+          "text": "life",
+          "start": 2039.05,
+          "end": 2039.31
+        },
+        {
+          "text": "long",
+          "start": 2039.31,
+          "end": 2039.65
+        },
+        {
+          "text": "there",
+          "start": 2039.65,
+          "end": 2039.93
+        },
+        {
+          "text": "is",
+          "start": 2039.93,
+          "end": 2040.11
+        },
+        {
+          "text": "nothing",
+          "start": 2040.11,
+          "end": 2040.39
+        },
+        {
+          "text": "in",
+          "start": 2040.39,
+          "end": 2040.65
+        },
+        {
+          "text": "him",
+          "start": 2040.65,
+          "end": 2040.91
+        },
+        {
+          "text": "like",
+          "start": 2040.91,
+          "end": 2041.17
+        },
+        {
+          "text": "rejection",
+          "start": 2041.17,
+          "end": 2041.75
+        },
+        {
+          "text": "and",
+          "start": 2041.75,
+          "end": 2042.19
+        },
+        {
+          "text": "refusing.",
+          "start": 2042.19,
+          "end": 2042.61
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cue": 168,
+      "line": "Whosoever shall not receive the kingdom of God as a little child, he shall not enter therein.” How I wish that all my congregation would come and receive Christ as a little child receives him!",
+      "start": 2083.31,
+      "end": 2094.61,
+      "words": [
+        {
+          "text": "Whosoever",
+          "start": 2083.31,
+          "end": 2083.87
+        },
+        {
+          "text": "shall",
+          "start": 2083.87,
+          "end": 2084.13
+        },
+        {
+          "text": "not",
+          "start": 2084.13,
+          "end": 2084.41
+        },
+        {
+          "text": "receive",
+          "start": 2084.41,
+          "end": 2084.75
+        },
+        {
+          "text": "the",
+          "start": 2084.75,
+          "end": 2084.97
+        },
+        {
+          "text": "kingdom",
+          "start": 2084.97,
+          "end": 2085.13
+        },
+        {
+          "text": "of",
+          "start": 2085.13,
+          "end": 2085.39
+        },
+        {
+          "text": "God",
+          "start": 2085.39,
+          "end": 2085.69
+        },
+        {
+          "text": "as",
+          "start": 2085.69,
+          "end": 2085.95
+        },
+        {
+          "text": "a",
+          "start": 2085.95,
+          "end": 2086.05
+        },
+        {
+          "text": "little",
+          "start": 2086.05,
+          "end": 2086.19
+        },
+        {
+          "text": "child,",
+          "start": 2086.19,
+          "end": 2086.67
+        },
+        {
+          "text": "he",
+          "start": 2087.05,
+          "end": 2087.23
+        },
+        {
+          "text": "shall",
+          "start": 2087.23,
+          "end": 2087.35
+        },
+        {
+          "text": "not",
+          "start": 2087.35,
+          "end": 2087.63
+        },
+        {
+          "text": "enter",
+          "start": 2087.63,
+          "end": 2087.95
+        },
+        {
+          "text": "therein.”",
+          "start": 2087.95,
+          "end": 2088.29
+        },
+        {
+          "text": "How",
+          "start": 2089.09,
+          "end": 2089.29
+        },
+        {
+          "text": "I",
+          "start": 2089.29,
+          "end": 2089.51
+        },
+        {
+          "text": "wish",
+          "start": 2089.51,
+          "end": 2089.73
+        },
+        {
+          "text": "that",
+          "start": 2089.73,
+          "end": 2089.99
+        },
+        {
+          "text": "all",
+          "start": 2089.99,
+          "end": 2090.23
+        },
+        {
+          "text": "my",
+          "start": 2090.23,
+          "end": 2090.41
+        },
+        {
+          "text": "congregation",
+          "start": 2090.41,
+          "end": 2090.95
+        },
+        {
+          "text": "would",
+          "start": 2090.95,
+          "end": 2091.37
+        },
+        {
+          "text": "come",
+          "start": 2091.37,
+          "end": 2091.67
+        },
+        {
+          "text": "and",
+          "start": 2091.67,
+          "end": 2092.15
+        },
+        {
+          "text": "receive",
+          "start": 2092.15,
+          "end": 2092.51
+        },
+        {
+          "text": "Christ",
+          "start": 2092.51,
+          "end": 2092.91
+        },
+        {
+          "text": "as",
+          "start": 2092.91,
+          "end": 2093.33
+        },
+        {
+          "text": "a",
+          "start": 2093.33,
+          "end": 2093.45
+        },
+        {
+          "text": "little",
+          "start": 2093.45,
+          "end": 2093.57
+        },
+        {
+          "text": "child",
+          "start": 2093.57,
+          "end": 2093.93
+        },
+        {
+          "text": "receives",
+          "start": 2093.93,
+          "end": 2094.33
+        },
+        {
+          "text": "him!",
+          "start": 2094.33,
+          "end": 2094.61
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cue": 171,
+      "line": "A little child believes with an unquestioning faith which makes everything vivid and real. Believe just so! The child believes in all humility, looking up to its teacher, and receiving its teacher’s word as decisive.",
+      "start": 2115.974,
+      "end": 2129.49,
+      "words": [
+        {
+          "text": "A",
+          "start": 2115.974,
+          "end": 2116.13
+        },
+        {
+          "text": "little",
+          "start": 2116.13,
+          "end": 2116.29
+        },
+        {
+          "text": "child",
+          "start": 2116.29,
+          "end": 2116.69
+        },
+        {
+          "text": "believes",
+          "start": 2116.69,
+          "end": 2117.15
+        },
+        {
+          "text": "with",
+          "start": 2117.15,
+          "end": 2117.47
+        },
+        {
+          "text": "an",
+          "start": 2117.47,
+          "end": 2117.59
+        },
+        {
+          "text": "unquestioning",
+          "start": 2117.59,
+          "end": 2118.33
+        },
+        {
+          "text": "faith",
+          "start": 2118.33,
+          "end": 2118.61
+        },
+        {
+          "text": "which",
+          "start": 2118.61,
+          "end": 2118.91
+        },
+        {
+          "text": "makes",
+          "start": 2118.91,
+          "end": 2119.15
+        },
+        {
+          "text": "everything",
+          "start": 2119.15,
+          "end": 2119.67
+        },
+        {
+          "text": "vivid",
+          "start": 2119.67,
+          "end": 2120.05
+        },
+        {
+          "text": "and",
+          "start": 2120.05,
+          "end": 2120.39
+        },
+        {
+          "text": "real.",
+          "start": 2120.39,
+          "end": 2120.93
+        },
+        {
+          "text": "Believe",
+          "start": 2120.93,
+          "end": 2121.73
+        },
+        {
+          "text": "just",
+          "start": 2121.73,
+          "end": 2122.03
+        },
+        {
+          "text": "so!",
+          "start": 2122.03,
+          "end": 2122.41
+        },
+        {
+          "text": "The",
+          "start": 2122.41,
+          "end": 2123.05
+        },
+        {
+          "text": "child",
+          "start": 2123.05,
+          "end": 2123.41
+        },
+        {
+          "text": "believes",
+          "start": 2123.41,
+          "end": 2123.87
+        },
+        {
+          "text": "in",
+          "start": 2123.87,
+          "end": 2124.11
+        },
+        {
+          "text": "all",
+          "start": 2124.11,
+          "end": 2124.35
+        },
+        {
+          "text": "humility,",
+          "start": 2124.35,
+          "end": 2124.91
+        },
+        {
+          "text": "looking",
+          "start": 2124.91,
+          "end": 2125.49
+        },
+        {
+          "text": "up",
+          "start": 2125.49,
+          "end": 2125.73
+        },
+        {
+          "text": "to",
+          "start": 2125.73,
+          "end": 2125.89
+        },
+        {
+          "text": "its",
+          "start": 2125.89,
+          "end": 2126.07
+        },
+        {
+          "text": "teacher,",
+          "start": 2126.07,
+          "end": 2126.51
+        },
+        {
+          "text": "and",
+          "start": 2126.51,
+          "end": 2127.13
+        },
+        {
+          "text": "receiving",
+          "start": 2127.13,
+          "end": 2127.47
+        },
+        {
+          "text": "its",
+          "start": 2127.47,
+          "end": 2127.81
+        },
+        {
+          "text": "teacher’s",
+          "start": 2127.81,
+          "end": 2128.25
+        },
+        {
+          "text": "word",
+          "start": 2128.25,
+          "end": 2128.59
+        },
+        {
+          "text": "as",
+          "start": 2128.59,
+          "end": 2128.83
+        },
+        {
+          "text": "decisive.",
+          "start": 2128.83,
+          "end": 2129.49
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cue": 177,
+      "line": "come to Jesus as you are, and believe what Jesus says because Jesus says it. Take Christ at his word, and trust him: that is the way to be saved.",
+      "start": 2191.27,
+      "end": 2200.73,
+      "words": [
+        {
+          "text": "come",
+          "start": 2191.27,
+          "end": 2191.77
+        },
+        {
+          "text": "to",
+          "start": 2191.77,
+          "end": 2191.99
+        },
+        {
+          "text": "Jesus",
+          "start": 2191.99,
+          "end": 2192.37
+        },
+        {
+          "text": "as",
+          "start": 2192.37,
+          "end": 2192.69
+        },
+        {
+          "text": "you",
+          "start": 2192.69,
+          "end": 2192.87
+        },
+        {
+          "text": "are,",
+          "start": 2192.87,
+          "end": 2193.19
+        },
+        {
+          "text": "and",
+          "start": 2193.19,
+          "end": 2193.75
+        },
+        {
+          "text": "believe",
+          "start": 2193.75,
+          "end": 2194.03
+        },
+        {
+          "text": "what",
+          "start": 2194.03,
+          "end": 2194.29
+        },
+        {
+          "text": "Jesus",
+          "start": 2194.29,
+          "end": 2194.61
+        },
+        {
+          "text": "says",
+          "start": 2194.61,
+          "end": 2195.01
+        },
+        {
+          "text": "because",
+          "start": 2195.01,
+          "end": 2195.39
+        },
+        {
+          "text": "Jesus",
+          "start": 2195.39,
+          "end": 2195.77
+        },
+        {
+          "text": "says",
+          "start": 2195.77,
+          "end": 2196.09
+        },
+        {
+          "text": "it.",
+          "start": 2196.09,
+          "end": 2196.43
+        },
+        {
+          "text": "Take",
+          "start": 2196.43,
+          "end": 2197.21
+        },
+        {
+          "text": "Christ",
+          "start": 2197.21,
+          "end": 2197.55
+        },
+        {
+          "text": "at",
+          "start": 2197.55,
+          "end": 2197.77
+        },
+        {
+          "text": "his",
+          "start": 2197.77,
+          "end": 2197.89
+        },
+        {
+          "text": "word,",
+          "start": 2197.89,
+          "end": 2198.13
+        },
+        {
+          "text": "and",
+          "start": 2198.13,
+          "end": 2198.41
+        },
+        {
+          "text": "trust",
+          "start": 2198.41,
+          "end": 2198.63
+        },
+        {
+          "text": "him:",
+          "start": 2198.63,
+          "end": 2198.95
+        },
+        {
+          "text": "that",
+          "start": 2198.95,
+          "end": 2199.51
+        },
+        {
+          "text": "is",
+          "start": 2199.51,
+          "end": 2199.67
+        },
+        {
+          "text": "the",
+          "start": 2199.67,
+          "end": 2199.81
+        },
+        {
+          "text": "way",
+          "start": 2199.81,
+          "end": 2199.97
+        },
+        {
+          "text": "to",
+          "start": 2199.97,
+          "end": 2200.13
+        },
+        {
+          "text": "be",
+          "start": 2200.13,
+          "end": 2200.29
+        },
+        {
+          "text": "saved.",
+          "start": 2200.29,
+          "end": 2200.73
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cue": 183,
+      "line": "I long, I pine, I cry before God, that he may bless this feeble word of mine to your conversion, and to the conversion of many dear children.",
+      "start": 2272.46,
+      "end": 2280.98,
+      "words": [
+        {
+          "text": "I",
+          "start": 2272.46,
+          "end": 2272.56
+        },
+        {
+          "text": "long,",
+          "start": 2272.56,
+          "end": 2272.86
+        },
+        {
+          "text": "I",
+          "start": 2273.22,
+          "end": 2273.34
+        },
+        {
+          "text": "pine,",
+          "start": 2273.34,
+          "end": 2273.7
+        },
+        {
+          "text": "I",
+          "start": 2274.02,
+          "end": 2274.18
+        },
+        {
+          "text": "cry",
+          "start": 2274.18,
+          "end": 2274.44
+        },
+        {
+          "text": "before",
+          "start": 2274.44,
+          "end": 2274.74
+        },
+        {
+          "text": "God,",
+          "start": 2274.74,
+          "end": 2275.1
+        },
+        {
+          "text": "that",
+          "start": 2275.48,
+          "end": 2275.72
+        },
+        {
+          "text": "he",
+          "start": 2275.72,
+          "end": 2275.84
+        },
+        {
+          "text": "may",
+          "start": 2275.84,
+          "end": 2276.0
+        },
+        {
+          "text": "bless",
+          "start": 2276.0,
+          "end": 2276.24
+        },
+        {
+          "text": "this",
+          "start": 2276.24,
+          "end": 2276.5
+        },
+        {
+          "text": "feeble",
+          "start": 2276.5,
+          "end": 2276.8
+        },
+        {
+          "text": "word",
+          "start": 2276.8,
+          "end": 2277.1
+        },
+        {
+          "text": "of",
+          "start": 2277.1,
+          "end": 2277.24
+        },
+        {
+          "text": "mine",
+          "start": 2277.24,
+          "end": 2277.52
+        },
+        {
+          "text": "to",
+          "start": 2277.52,
+          "end": 2277.74
+        },
+        {
+          "text": "your",
+          "start": 2277.74,
+          "end": 2277.86
+        },
+        {
+          "text": "conversion,",
+          "start": 2277.86,
+          "end": 2278.38
+        },
+        {
+          "text": "and",
+          "start": 2278.38,
+          "end": 2279.14
+        },
+        {
+          "text": "to",
+          "start": 2279.14,
+          "end": 2279.3
+        },
+        {
+          "text": "the",
+          "start": 2279.3,
+          "end": 2279.4
+        },
+        {
+          "text": "conversion",
+          "start": 2279.4,
+          "end": 2279.82
+        },
+        {
+          "text": "of",
+          "start": 2279.82,
+          "end": 2280.1
+        },
+        {
+          "text": "many",
+          "start": 2280.1,
+          "end": 2280.28
+        },
+        {
+          "text": "dear",
+          "start": 2280.28,
+          "end": 2280.56
+        },
+        {
+          "text": "children.",
+          "start": 2280.56,
+          "end": 2280.98
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cue": 184,
+      "line": "Do you half wish you could be a child again? You can be. He can give you a child’s heart, and you can be in his kingdom newly-born. May it be so, for his name’s sake! Amen.",
+      "start": 2293.24,
+      "end": 2302.9,
+      "words": [
+        {
+          "text": "Do",
+          "start": 2293.24,
+          "end": 2293.4
+        },
+        {
+          "text": "you",
+          "start": 2293.4,
+          "end": 2293.5
+        },
+        {
+          "text": "half",
+          "start": 2293.5,
+          "end": 2293.72
+        },
+        {
+          "text": "wish",
+          "start": 2293.72,
+          "end": 2293.9
+        },
+        {
+          "text": "you",
+          "start": 2293.9,
+          "end": 2294.08
+        },
+        {
+          "text": "could",
+          "start": 2294.08,
+          "end": 2294.2
+        },
+        {
+          "text": "be",
+          "start": 2294.2,
+          "end": 2294.3
+        },
+        {
+          "text": "a",
+          "start": 2294.3,
+          "end": 2294.42
+        },
+        {
+          "text": "child",
+          "start": 2294.42,
+          "end": 2294.64
+        },
+        {
+          "text": "again?",
+          "start": 2294.64,
+          "end": 2294.94
+        },
+        {
+          "text": "You",
+          "start": 2294.94,
+          "end": 2295.44
+        },
+        {
+          "text": "can",
+          "start": 2295.44,
+          "end": 2295.62
+        },
+        {
+          "text": "be.",
+          "start": 2295.62,
+          "end": 2295.86
+        },
+        {
+          "text": "He",
+          "start": 2295.86,
+          "end": 2296.48
+        },
+        {
+          "text": "can",
+          "start": 2296.48,
+          "end": 2296.62
+        },
+        {
+          "text": "give",
+          "start": 2296.62,
+          "end": 2296.8
+        },
+        {
+          "text": "you",
+          "start": 2296.8,
+          "end": 2296.92
+        },
+        {
+          "text": "a",
+          "start": 2296.92,
+          "end": 2297.04
+        },
+        {
+          "text": "child’s",
+          "start": 2297.04,
+          "end": 2297.5
+        },
+        {
+          "text": "heart,",
+          "start": 2297.5,
+          "end": 2297.72
+        },
+        {
+          "text": "and",
+          "start": 2297.72,
+          "end": 2298.26
+        },
+        {
+          "text": "you",
+          "start": 2298.26,
+          "end": 2298.38
+        },
+        {
+          "text": "can",
+          "start": 2298.38,
+          "end": 2298.54
+        },
+        {
+          "text": "be",
+          "start": 2298.54,
+          "end": 2298.7
+        },
+        {
+          "text": "in",
+          "start": 2298.7,
+          "end": 2298.8
+        },
+        {
+          "text": "his",
+          "start": 2298.8,
+          "end": 2298.96
+        },
+        {
+          "text": "kingdom",
+          "start": 2298.96,
+          "end": 2299.26
+        },
+        {
+          "text": "newly-born.",
+          "start": 2299.26,
+          "end": 2300.06
+        },
+        {
+          "text": "May",
+          "start": 2300.06,
+          "end": 2300.86
+        },
+        {
+          "text": "it",
+          "start": 2300.86,
+          "end": 2300.98
+        },
+        {
+          "text": "be",
+          "start": 2300.98,
+          "end": 2301.1
+        },
+        {
+          "text": "so,",
+          "start": 2301.1,
+          "end": 2301.36
+        },
+        {
+          "text": "for",
+          "start": 2301.36,
+          "end": 2301.62
+        },
+        {
+          "text": "his",
+          "start": 2301.62,
+          "end": 2301.78
+        },
+        {
+          "text": "name’s",
+          "start": 2301.78,
+          "end": 2302.12
+        },
+        {
+          "text": "sake!",
+          "start": 2302.12,
+          "end": 2302.46
+        },
+        {
+          "text": "Amen.",
+          "start": 2302.46,
+          "end": 2302.9
+        }
+      ]
+    }
+  ]
+}

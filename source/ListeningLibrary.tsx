@@ -1,3 +1,5 @@
+import jesusAndTheChildrenCues from './jesus-and-the-children-cues.json';
+import JesusAndTheChildrenAnimation from './JesusAndTheChildrenAnimation';
 import hudsonTaylorCues from './hudson-taylor-cues.json';
 import HudsonTaylorAnimation from './HudsonTaylorAnimation';
 import edwardsCues from './edwards-cues.json';
@@ -42,6 +44,7 @@ import {mediaUrl} from './mediaUrl';
 import {APP_VERSION} from './version';
 
 const readings=[
+ {title:'Jesus and the Children',author:'C. H. Spurgeon',filename:'jesus-and-the-children-spurgeon.m4a',cues:jesusAndTheChildrenCues},
  {title:'The Source of Power for Christian Missions',author:'J. Hudson Taylor',filename:'source-of-power-for-christian-missions-taylor.m4a',cues:hudsonTaylorCues},
  {title:'God’s Jewels',author:'C. H. Spurgeon',filename:'gods-jewels-spurgeon.m4a',cues:sermonCues},
  {title:'The Immutability of God',author:'C. H. Spurgeon',filename:'immutability-of-god-spurgeon.m4a',cues:immutabilityCues},
@@ -66,6 +69,7 @@ type AnimationProps={author:string;audio:RefObject<HTMLAudioElement|null>;time:n
 const ExcellencyAnimation=lazy(()=>import('./ExcellencyAnimation'));
 const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<string,ComponentType<AnimationProps>>([
  ['source-of-power-for-christian-missions-taylor.m4a',HudsonTaylorAnimation],
+ ['jesus-and-the-children-spurgeon.m4a',JesusAndTheChildrenAnimation],
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
