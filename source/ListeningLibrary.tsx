@@ -1,3 +1,5 @@
+import prodigalsReturnCues from './prodigals-return-cues.json';
+import ProdigalsReturnAnimation from './ProdigalsReturnAnimation';
 import jesusAndTheChildrenCues from './jesus-and-the-children-cues.json';
 import JesusAndTheChildrenAnimation from './JesusAndTheChildrenAnimation';
 import hudsonTaylorCues from './hudson-taylor-cues.json';
@@ -44,6 +46,7 @@ import {mediaUrl} from './mediaUrl';
 import {APP_VERSION} from './version';
 
 const readings=[
+ {title:'The Prodigal’s Return',author:'C. H. Spurgeon',filename:'the-prodigals-return-spurgeon.m4a',cues:prodigalsReturnCues},
  {title:'Jesus and the Children',author:'C. H. Spurgeon',filename:'jesus-and-the-children-spurgeon.m4a',cues:jesusAndTheChildrenCues},
  {title:'The Source of Power for Christian Missions',author:'J. Hudson Taylor',filename:'source-of-power-for-christian-missions-taylor.m4a',cues:hudsonTaylorCues},
  {title:'God’s Jewels',author:'C. H. Spurgeon',filename:'gods-jewels-spurgeon.m4a',cues:sermonCues},
@@ -70,6 +73,7 @@ const ExcellencyAnimation=lazy(()=>import('./ExcellencyAnimation'));
 const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<string,ComponentType<AnimationProps>>([
  ['source-of-power-for-christian-missions-taylor.m4a',HudsonTaylorAnimation],
  ['jesus-and-the-children-spurgeon.m4a',JesusAndTheChildrenAnimation],
+ ['the-prodigals-return-spurgeon.m4a',ProdigalsReturnAnimation],
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
