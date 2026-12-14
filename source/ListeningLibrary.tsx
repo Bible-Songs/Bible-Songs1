@@ -2,6 +2,8 @@ import dyingThiefCues from './dying-thief-cues.json';
 import DyingThiefAnimation from './DyingThiefAnimation';
 import fishersOfMenCues from './fishers-of-men-cues.json';
 import FishersOfMenAnimation from './FishersOfMenAnimation';
+import tombOfJesusCues from './tomb-of-jesus-cues.json';
+import TombOfJesusAnimation from './TombOfJesusAnimation';
 import prodigalsReturnCues from './prodigals-return-cues.json';
 import ProdigalsReturnAnimation from './ProdigalsReturnAnimation';
 import jesusAndTheChildrenCues from './jesus-and-the-children-cues.json';
@@ -50,6 +52,7 @@ import {mediaUrl} from './mediaUrl';
 import {APP_VERSION} from './version';
 
 const readings=[
+ {title:'The Tomb of Jesus',author:'C. H. Spurgeon',filename:'the-tomb-of-jesus-spurgeon.m4a',cues:tombOfJesusCues},
  {title:'The Dying Thief in a New Light',author:'C. H. Spurgeon',filename:'the-dying-thief-in-a-new-light-spurgeon.m4a',cues:dyingThiefCues},
  {title:'How to Become Fishers of Men',author:'C. H. Spurgeon',filename:'how-to-become-fishers-of-men-spurgeon.m4a',cues:fishersOfMenCues},
  {title:'The Prodigal’s Return',author:'C. H. Spurgeon',filename:'the-prodigals-return-spurgeon.m4a',cues:prodigalsReturnCues},
@@ -81,6 +84,7 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<strin
  ['jesus-and-the-children-spurgeon.m4a',JesusAndTheChildrenAnimation],
  ['the-dying-thief-in-a-new-light-spurgeon.m4a',DyingThiefAnimation],
  ['how-to-become-fishers-of-men-spurgeon.m4a',FishersOfMenAnimation],
+ ['the-tomb-of-jesus-spurgeon.m4a',TombOfJesusAnimation],
  ['the-prodigals-return-spurgeon.m4a',ProdigalsReturnAnimation],
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],

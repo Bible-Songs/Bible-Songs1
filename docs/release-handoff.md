@@ -10,6 +10,12 @@ Check GitHub main for the actual latest commit and version before acting.
 | Latest change | The Dying Thief in a New Light by C. H. Spurgeon |
 | Previous release | 1.0.186 / 28a0c4f |
 
+## 1.0.188 The Tomb of Jesus
+
+- Added C. H. Spurgeon's sermon The Tomb of Jesus (Matthew 28:6) with Watch edition, synchronized transcript, MP3 and M4A on audio-1.0.188, and PDF and Word downloads. 41 verbatim captions; Heart narrates and Michael voices two attributed sayings.
+- All stills were opened at full size; ten were replaced before release.
+- Verified so far: strict check and production build. Audio and caption alignment checked by speech recognition. Browser and Watch tests on the final pictures are still to be run.
+
 ## 1.0.187 The Dying Thief in a New Light
 
 - Added C. H. Spurgeon's sermon on Luke 23:40-42 (Metropolitan Tabernacle Pulpit, No. 1881) with a synchronized transcript, MP3 and M4A downloads on audio-1.0.187, and PDF and Word transcripts. The text follows the Spurgeon Library edition; a few typographical slips (a lost apostrophe, a stray quotation mark, a missing quotation mark, one truncated word) were corrected in the narrated text.

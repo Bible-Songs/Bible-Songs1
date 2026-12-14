@@ -21,6 +21,7 @@ const libraryReleases:readonly (readonly [string,readonly string[]])[]=[
  ['audio-1.0.185',['the-prodigals-return-spurgeon']],
  ['audio-1.0.186',['how-to-become-fishers-of-men-spurgeon']],
  ['audio-1.0.187',['the-dying-thief-in-a-new-light-spurgeon']],
+ ['audio-1.0.188',['the-tomb-of-jesus-spurgeon']],
 ];
 const revisedLibraryAudio:ReadonlyMap<string,string>=new Map(libraryReleases.flatMap(([tag,stems])=>
  stems.flatMap(stem=>['m4a','mp3'].map(ext=>[`${stem}.${ext}`,releases+tag+'/'] as const))));
