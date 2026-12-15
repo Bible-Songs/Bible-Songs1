@@ -27,6 +27,21 @@ const libraryReleases:readonly (readonly [string,readonly string[]])[]=[
 const revisedLibraryAudio:ReadonlyMap<string,string>=new Map(libraryReleases.flatMap(([tag,stems])=>
  stems.flatMap(stem=>['m4a','mp3'].map(ext=>[`${stem}.${ext}`,releases+tag+'/'] as const))));
 
+// M4A files re-encoded with Apple's encoder: iPhone and Mac Safari would not play the FFmpeg-made
+// ones from GitHub. The MP3 files stay in their original releases.
+const appleM4a:ReadonlySet<string>=new Set([
+ 'bruised-reed-summarized-sibbes.m4a',
+ 'how-to-become-fishers-of-men-spurgeon.m4a',
+ 'immeasurable-love-spurgeon.m4a',
+ 'jesus-and-the-children-spurgeon.m4a',
+ 'source-of-power-for-christian-missions-taylor.m4a',
+ 'the-dying-thief-in-a-new-light-spurgeon.m4a',
+ 'the-prodigals-return-spurgeon.m4a',
+ 'the-tomb-of-jesus-spurgeon.m4a',
+ 'true-virtue-summarized-edwards.m4a',
+ 'work-of-the-holy-spirit-spurgeon.m4a'
+]);
+
 const libraryVideoReleases:ReadonlyMap<string,string>=new Map([
  ['library/source-of-power-for-christian-missions-taylor.mp4','video-1.0.180'],
  ['library/prayer-the-cure-for-care-spurgeon.mp4','video-1.0.158'],
@@ -43,7 +58,7 @@ export function mediaUrl(path:string){
  const url=videoRelease
   ?releases+videoRelease+'/'+encodeURIComponent(path.slice('library/'.length))
   :libraryAudio
-  ?(revisedLibraryAudio.get(path.slice('library/'.length))??audioRelease)+encodeURIComponent(path.slice('library/'.length))
+  ?(appleM4a.has(path.slice('library/'.length))?releases+'audio-1.0.191/':revisedLibraryAudio.get(path.slice('library/'.length))??audioRelease)+encodeURIComponent(path.slice('library/'.length))
   :bibleAudio
    ?audioRelease+encodeURIComponent(path.replaceAll('/','--'))
    :import.meta.env.BASE_URL+path;
