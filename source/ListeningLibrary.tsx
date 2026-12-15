@@ -26,7 +26,7 @@ import immeasurableLoveCues from './immeasurable-love-cues.json';
 import bruisedReedSummaryCues from './bruised-reed-summarized-cues.json';
 import downloadSizes from './library-download-sizes.json';
 import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
-import {Pause,Play,Volume2} from 'lucide-react';
+import {Pause,Play,Volume2,ChevronUp,ChevronDown} from 'lucide-react';
 import BackToTop from './BackToTop';
 import {clearMediaSession,useMediaSession} from './media-session';
 import {useMiniPlayer} from './mini-player';
@@ -135,6 +135,8 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
  const [time,setTime]=useState(0),[duration,setDuration]=useState(0),[playing,setPlaying]=useState(false);
  const [volume,setVolume]=useState(.75),[message,setMessage]=useState('');
  const [watching,setWatching]=useState(false);
+ // Phones only: the bottom player starts as a slim bar so it does not cover the reading.
+ const [playerOpen,setPlayerOpen]=useState(false);
  const audio=useRef<HTMLAudioElement>(null);
  const selectedHidden=hiddenReadings.includes(selected.filename);
  useEffect(()=>{
@@ -163,6 +165,14 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
   void player.play().then(()=>setMessage('')).catch(error=>{
    if(error?.name!=='AbortError')setMessage('The audio could not start. Please try again.');
   });
+ }
+ // Resuming after scrolling up (for example with the back-to-top arrow) returns to the running animation.
+ function returnToAnimation(){
+  if(!watching)return;
+  const figure=cards.current.get(selected.filename)?.querySelector('figure');
+  if(!figure)return;
+  const {top,bottom}=figure.getBoundingClientRect();
+  if(top>window.innerHeight*.4||bottom<window.innerHeight*.2)figure.scrollIntoView({block:'start',behavior:'smooth'});
  }
  function jump(reading:typeof selected){
   const card=cards.current.get(reading.filename);
@@ -211,7 +221,6 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
     </table>
    </div>
    {filtered.length?filtered.map(reading=><div key={reading.filename} className="library-reading-target" tabIndex={-1} ref={element=>{if(element)cards.current.set(reading.filename,element);else cards.current.delete(reading.filename);}}><PublishedReading key={reading.filename} title={reading.title} author={reading.author}
-    onRemove={()=>remove(reading)}
     downloads={readingDownloads(reading.filename)}
     cues={reading.cues}
     followAnimation={watching&&reading===selected&&animations.has(reading.filename)}
@@ -233,9 +242,13 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
   <audio ref={audio} preload="metadata" src={initialSource.current}
    onLoadedMetadata={event=>{const player=event.currentTarget;setDuration(player.duration);player.playbackRate=speed;}}
    onTimeUpdate={event=>setTime(event.currentTarget.currentTime)}
+   onPlay={returnToAnimation}
    onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
   {message&&<p role="status">{message}</p>}
-  <div className="player original-player">
+  <div className={playerOpen?'player original-player library-player expanded':'player original-player library-player'}>
+   <button type="button" className="player-toggle" aria-expanded={playerOpen} aria-label={playerOpen?'Collapse player':'Expand player'} onClick={()=>setPlayerOpen(open=>!open)}>
+    {playerOpen?<ChevronDown size={22}/>:<ChevronUp size={22}/>}
+   </button>
    <div className="now-playing"><div><strong>{selected.title}</strong><span>{selected.author}</span></div><span className="player-version">Version {APP_VERSION}</span><BackToTop/></div>
    <div className="player-center">
     <div className="transport">
