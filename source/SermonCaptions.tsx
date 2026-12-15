@@ -75,7 +75,9 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
     {caption.words.map((word,index)=>{
      const start=Math.min(word.start,finish-.01),end=Math.min(word.end,finish);
      const progress=reduced?Number(position>=start):Math.min(1,Math.max(0,(position-start)/(end-start)));
-     return <span key={index} aria-hidden="true">{index>0&&' '}<span className="prayer-animation-word"
+     // Gold while this is the word being spoken; white once the next word starts.
+     const spoken=position>=start&&position<Math.min(caption.words[index+1]?.start??end,finish);
+     return <span key={index} aria-hidden="true">{index>0&&' '}<span className={spoken?'prayer-animation-word caption-word-now':'prayer-animation-word'}
       data-reveal-start={start} data-reveal-end={end} style={{clipPath:`inset(0 ${(1-progress)*100}% 0 0)`}}>{word.text}</span></span>;
     })}
    </span>;

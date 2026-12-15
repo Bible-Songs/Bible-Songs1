@@ -262,8 +262,9 @@
 .player.library-player:not(.expanded) .back-to-top{background:#294e42;color:#f8e9cb}
 .player.library-player:not(.expanded) .transport{display:flex;gap:8px;align-items:center}
 .player.library-player:not(.expanded) .caption-cc{width:38px;height:38px;box-shadow:0 2px 8px #0006}
-/* Captions start as two rows over the foot of the picture and grow downward. */
-.prayer-animation>.sermon-captions.sermon-captions-single,.prayer-animation>.sermon-captions{z-index:2;box-sizing:border-box;margin-top:calc(-2.7em - .8rem);min-height:calc(2.7em + .8rem);overflow:hidden;align-content:start;grid-template-rows:auto;row-gap:0;padding:.4rem .7rem;font-size:14px;line-height:1.35;background:linear-gradient(transparent,#0e1a1dd9 .5rem);text-shadow:0 1px 3px #000}
+/* Captions sit under the picture: two rows to start, growing downward. */
+.prayer-animation>.sermon-captions.sermon-captions-single,.prayer-animation>.sermon-captions{box-sizing:border-box;min-height:calc(2.7em + .8rem);overflow:hidden;align-content:start;grid-template-rows:auto;row-gap:0;padding:.4rem .7rem;font-size:14px;line-height:1.35}
+.prayer-animation.jewels-remake>.excellency-captions{font-size:14px;line-height:1.35}
 .prayer-animation>.sermon-captions[hidden]{display:none}
 .prayer-animation>.sermon-captions .sermon-caption-current{grid-area:1/1}
 .prayer-animation>.sermon-captions .sermon-caption-measure{display:none}
@@ -279,15 +280,13 @@
 @media(max-width:760px){.prayer-animation>.sermon-captions .sermon-caption-outgoing{display:none}}
 /* Phones: the reading takes the rest of the screen under the picture. */
 @media(max-width:760px){
-.document-preview.animation-transcript{height:max(var(--transcript-fit,0px),calc(100dvh - 60vw - 20px))}
-.animation-transcript::after{min-height:max(var(--transcript-fit,0px),calc(100dvh - 60vw - 20px))}
+.document-preview.animation-transcript{height:max(var(--transcript-fit,0px),calc(100dvh - 60vw - 110px))}
+.animation-transcript::after{min-height:max(var(--transcript-fit,0px),calc(100dvh - 60vw - 110px))}
 }
 @media(max-width:760px){
-.prayer-animation.jewels-remake{display:grid}
-.prayer-animation.jewels-remake>*{grid-area:1/1}
-.prayer-animation.jewels-remake>.jewels-stage{width:100%}
-.prayer-animation.jewels-remake>.excellency-captions{align-self:end;z-index:2;min-height:0;padding:1.4rem .7rem .45rem;font-size:14px;line-height:1.35;color:#f8e9cb;background:linear-gradient(transparent,#0e1a1dd9 40%);text-shadow:0 1px 3px #000}
 }
 .excellency-captions[hidden]{display:none!important}
 .caption-cc{width:34px;height:34px;flex-shrink:0;padding:0;border-radius:50%;border:1px solid #76a78c;background:#294e42;color:#f8e9cb;font-size:12px;font-weight:700;cursor:pointer}
 .caption-cc[aria-pressed=false]{background:#fcfdf9;color:#294e42;text-decoration:line-through;text-decoration-thickness:2px}
+.sermon-captions .prayer-animation-word{color:#fff}
+.sermon-captions .prayer-animation-word.caption-word-now{color:#ffd382}
