@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
+import {useCaptionsShown} from './caption-preference';
 import type {ReactNode,RefObject} from 'react';
 import {captionOpacity,CAPTION_HOLD} from './caption-timeline';
 import type {TimedCaption} from './caption-timeline';
@@ -11,16 +12,12 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
  const [position,setPosition]=useState(time);
  const [reduced,setReduced]=useState(false);
  const [compact,setCompact]=useState(()=>window.matchMedia('(max-width:760px)').matches);
- const [shown,setShown]=useState(()=>localStorage.getItem('bible-songs-captions')!=='off');
+ const shown=useCaptionsShown();
  useEffect(()=>{
   const media=window.matchMedia('(max-width:760px)');
   const change=()=>setCompact(media.matches);change();
   media.addEventListener('change',change);return ()=>media.removeEventListener('change',change);
  },[]);
- function toggle(){
-  localStorage.setItem('bible-songs-captions',shown?'off':'on');
-  setShown(!shown);
- }
  useEffect(()=>{
   const media=window.matchMedia('(prefers-reduced-motion: reduce)');
   const change=()=>setReduced(media.matches);change();
@@ -66,9 +63,7 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
  const duration=audio.current?.duration??Infinity;
  const current=captions.findLastIndex(c=>c.start<=position);
  const visible=captions.filter((caption,index)=>index<=current&&captionOpacity(caption,captions[index+1],position,duration,minimumHold,fadeAfterHold)>0);
- return <>
- <button type="button" className="caption-toggle" aria-pressed={shown} aria-label={shown?'Turn captions off':'Turn captions on'} onClick={toggle}>{shown?'Captions on':'Captions off'}</button>
- <figcaption hidden={!shown} ref={box} className={`prayer-animation-caption sermon-captions${fadeAfterHold?' sermon-captions-single':''}`} aria-label="Spoken captions">
+ return  <figcaption hidden={!shown} ref={box} className={`prayer-animation-caption sermon-captions${fadeAfterHold?' sermon-captions-single':''}`} aria-label="Spoken captions">
   {opening}
   <span ref={measure} className="sermon-caption-measure" aria-hidden="true"/>
   {visible.map(caption=>{
@@ -85,6 +80,5 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
     })}
    </span>;
   })}
- </figcaption>
- </>;
+ </figcaption>;
 }

@@ -28,6 +28,7 @@ import downloadSizes from './library-download-sizes.json';
 import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Pause,Play,Volume2,ChevronUp,ChevronDown} from 'lucide-react';
 import BackToTop from './BackToTop';
+import {toggleCaptions,useCaptionsShown} from './caption-preference';
 import {clearMediaSession,useMediaSession} from './media-session';
 import {useMiniPlayer} from './mini-player';
 import compelCues from './compel-cues.json';
@@ -137,6 +138,7 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
  const [watching,setWatching]=useState(false);
  // Phones only: the bottom player starts as a slim bar so it does not cover the reading.
  const [playerOpen,setPlayerOpen]=useState(false);
+ const captionsShown=useCaptionsShown();
  // The opened player closes itself as soon as the page moves.
  useEffect(()=>{
   if(!playerOpen)return;
@@ -261,6 +263,7 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
    <div className="now-playing"><div><strong>{selected.title}</strong><span>{selected.author}</span></div><span className="player-version">Version {APP_VERSION}</span><BackToTop/></div>
    <div className="player-center">
     <div className="transport">
+     {watching&&<button type="button" className="caption-cc" aria-pressed={captionsShown} aria-label={captionsShown?'Turn captions off':'Turn captions on'} onClick={toggleCaptions}>CC</button>}
      <button className="main-play" aria-label={playing?'Pause audio':'Play audio'} disabled={selectedHidden} onClick={()=>playing?audio.current?.pause():play(selected)}>
       {playing?<Pause size={20} fill="currentColor"/>:<Play size={20} fill="currentColor"/>}
      </button>
