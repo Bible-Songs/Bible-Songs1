@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.195 |
+| Release | 1.0.196 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Collapsible phone player in the Listening Library |
-| Previous release | 1.0.194 / 96e0f14 |
+| Latest change | Phone layout gives the reading more room |
+| Previous release | 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.196 Phone layout for reading
+
+- On phones the captions lie over the foot of the picture, shown a sentence or clause at a time, with a Captions on/off button (all sermon animations).
+- The closed player is three floating buttons (top, expand, play). The open player closes on scroll, top or resume.
+- The animation transcript fills the rest of the screen.
 
 ## 1.0.195 Listening Library on phones
 

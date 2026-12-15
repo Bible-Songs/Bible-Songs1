@@ -1,6 +1,6 @@
 /// <reference types="vite/client" />
 import {APP_VERSION} from './version';
-import {useEffect,useRef} from 'react';
+import {useEffect,useRef,useState} from 'react';
 import type {RefObject} from 'react';
 import cues from './gods-jewels-cues.json';
 import schedule from './jewels-video.json';
@@ -93,6 +93,11 @@ function cameraMove(index:number,cut:Cut,since:number,length:number,gentle:boole
 export default function JewelsAnimation({author,audio,time,playing}:{author:string;
  audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean;
 }){
+  const [shown,setShown]=useState(()=>localStorage.getItem('bible-songs-captions')!=='off');
+  function toggle(){
+   localStorage.setItem('bible-songs-captions',shown?'off':'on');
+   setShown(!shown);
+  }
  const figure=useRef<HTMLElement>(null),camera=useRef<HTMLDivElement>(null);
  const fallback=useRef<HTMLCanvasElement>(null),depth=useRef<HTMLCanvasElement>(null);
  const videoA=useRef<HTMLVideoElement>(null),videoB=useRef<HTMLVideoElement>(null);
@@ -201,7 +206,8 @@ export default function JewelsAnimation({author,audio,time,playing}:{author:stri
    <canvas ref={air} width={960} height={640} className="jewels-air" aria-hidden="true"/>
    <div ref={light} className="jewels-light" aria-hidden="true"/>
   </div>
-  <figcaption className="excellency-captions" aria-label="Spoken captions">
+  <button type="button" className="caption-toggle" aria-pressed={shown} aria-label={shown?'Turn captions off':'Turn captions on'} onClick={toggle}>{shown?'Captions on':'Captions off'}</button>
+  <figcaption hidden={!shown} className="excellency-captions" aria-label="Spoken captions">
    <SermonOpening title="God’s Jewels" author={author} audio={audio} time={time} playing={playing} firstCaptionStart={captions[0]?.start??0}/>
    <div ref={captionBox}/>
   </figcaption>

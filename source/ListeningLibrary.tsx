@@ -137,6 +137,13 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
  const [watching,setWatching]=useState(false);
  // Phones only: the bottom player starts as a slim bar so it does not cover the reading.
  const [playerOpen,setPlayerOpen]=useState(false);
+ // The opened player closes itself as soon as the page moves.
+ useEffect(()=>{
+  if(!playerOpen)return;
+  const close=()=>setPlayerOpen(false);
+  window.addEventListener('scroll',close,{passive:true});
+  return ()=>window.removeEventListener('scroll',close);
+ },[playerOpen]);
  const audio=useRef<HTMLAudioElement>(null);
  const selectedHidden=hiddenReadings.includes(selected.filename);
  useEffect(()=>{
@@ -168,6 +175,7 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
  }
  // Resuming after scrolling up (for example with the back-to-top arrow) returns to the running animation.
  function returnToAnimation(){
+  setPlayerOpen(false);
   if(!watching)return;
   const figure=cards.current.get(selected.filename)?.querySelector('figure');
   if(!figure)return;
@@ -245,7 +253,8 @@ export default function ListeningLibrary({speed,onSpeed,hiddenReadings,onRemove}
    onPlay={returnToAnimation}
    onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
   {message&&<p role="status">{message}</p>}
-  <div className={playerOpen?'player original-player library-player expanded':'player original-player library-player'}>
+  <div className={playerOpen?'player original-player library-player expanded':'player original-player library-player'}
+   onClick={event=>{if(event.target instanceof Element&&event.target.closest('.back-to-top'))setPlayerOpen(false);}}>
    <button type="button" className="player-toggle" aria-expanded={playerOpen} aria-label={playerOpen?'Collapse player':'Expand player'} onClick={()=>setPlayerOpen(open=>!open)}>
     {playerOpen?<ChevronDown size={22}/>:<ChevronUp size={22}/>}
    </button>

@@ -36,3 +36,16 @@ export function captionOpacity(caption:TimedCaption,next:TimedCaption|undefined,
  const fadeAt=fadeAfterHold?Math.max(held,next.start-CAPTION_GAP-CAPTION_FADE):Math.max(next.start,held);
  return Math.max(0,1-Math.max(0,position-fadeAt)/CAPTION_FADE);
 }
+
+// Phones show a caption over the picture a sentence or clause at a time, so it covers little of it.
+export function captionChunks(words:readonly CaptionWord[]):readonly (readonly [number,number])[]{
+ const chunks:[number,number][]=[];
+ let from=0;
+ words.forEach((word,index)=>{
+  const length=index+1-from;
+  if(index===words.length-1||length>=14||(length>=7&&/[.,;:!?”—]$/.test(word.text))){chunks.push([from,index+1]);from=index+1;}
+ });
+ const last=chunks.at(-1),before=chunks.at(-2);
+ if(last&&before&&last[1]-last[0]<4){chunks.splice(-2,2,[before[0],last[1]]);}
+ return chunks;
+}

@@ -241,15 +241,45 @@
 @media(max-width:760px){.player .back-to-top{width:32px;height:32px}}
 .mini-player-source{position:fixed;left:0;bottom:0;width:1px;height:1px;opacity:0;pointer-events:none}
 .player-toggle{display:none}
+.prayer-animation{position:relative}
+.caption-toggle{position:absolute;top:6px;right:6px;z-index:3;padding:3px 9px;font-size:11px;line-height:1.4;border:1px solid #ffffff66;border-radius:999px;background:#0e1a1dbf;color:#f8e9cb;cursor:pointer}
 @media(max-width:760px){
-.player.library-player .player-toggle{display:flex;position:absolute;left:50%;top:0;transform:translateX(-50%);z-index:1;align-items:center;justify-content:center;width:88px;height:32px;border:0;background:transparent;color:inherit;cursor:pointer}
+.player.library-player .player-toggle{display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;cursor:pointer}
+.player.library-player.expanded .player-toggle{position:absolute;left:50%;top:0;transform:translateX(-50%);width:88px;height:32px}
 .player.library-player.expanded{height:auto;min-height:0;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:8px;padding:32px 18px calc(12px + env(safe-area-inset-bottom))}
 .player.library-player.expanded .now-playing{flex:0 0 auto}
 .player.library-player.expanded .player-center{width:100%;max-width:none;display:flex;flex-direction:column;align-items:center;gap:8px}
 .player.library-player.expanded .progress{position:static;width:100%;margin:0}
-.player.library-player:not(.expanded){height:auto;min-height:0;padding:4px 12px calc(4px + env(safe-area-inset-bottom));justify-content:flex-end;flex-wrap:nowrap}
-.player.library-player:not(.expanded) .player-toggle{top:50%;transform:translate(-50%,-50%);height:100%}
-.player.library-player:not(.expanded) :is(.now-playing,.progress,.transport>:not(.main-play)){display:none}
-.player.library-player:not(.expanded) .player-center{width:auto;flex:0 0 auto}
-.player.library-player:not(.expanded) .main-play{width:36px;height:36px}
+/* Closed: no bar, only three small buttons floating over the page. */
+.player.library-player:not(.expanded){left:auto;height:auto;min-height:0;padding:0;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));background:transparent;border:0;gap:8px;flex-wrap:nowrap;justify-content:flex-end}
+.player.library-player:not(.expanded) .now-playing{display:contents}
+.player.library-player:not(.expanded) .now-playing>:not(.back-to-top){display:none}
+.player.library-player:not(.expanded) :is(.progress,.transport>:not(.main-play)){display:none}
+.player.library-player:not(.expanded) .player-center{width:auto;flex:0 0 auto;order:3}
+.player.library-player:not(.expanded) .player-toggle{order:2}
+.player.library-player:not(.expanded) :is(.back-to-top,.player-toggle,.main-play){order:1;width:38px;height:38px;margin:0;padding:0;border-radius:50%;box-shadow:0 2px 8px #0006}
+.player.library-player:not(.expanded) .player-toggle{order:2;background:#294e42;color:#f8e9cb}
+.player.library-player:not(.expanded) .back-to-top{background:#294e42;color:#f8e9cb}
+/* Captions lie over the foot of the picture. */
+.prayer-animation:has(>.sermon-captions){display:grid}
+.prayer-animation:has(>.sermon-captions)>*{grid-area:1/1}
+.prayer-animation>.caption-toggle{position:static;justify-self:end;align-self:start;margin:6px}
+.prayer-animation>.sermon-captions.sermon-captions-single,.prayer-animation>.sermon-captions{align-self:end;z-index:2;grid-template-rows:auto;row-gap:0;padding:1.4rem .7rem .45rem;font-size:14px;line-height:1.35;background:linear-gradient(transparent,#0e1a1dd9 40%);text-shadow:0 1px 3px #000}
+.prayer-animation>.sermon-captions[hidden]{display:none}
+.prayer-animation>.sermon-captions .sermon-caption-outgoing,.prayer-animation>.sermon-captions .sermon-caption-current{grid-area:1/1}
+.prayer-animation>.sermon-captions .sermon-caption-measure{display:none}
 }
+.sermon-captions[hidden]{display:none}
+@media(max-width:760px){.prayer-animation>.sermon-captions .sermon-caption-outgoing{display:none}}
+/* Phones: the reading takes the rest of the screen under the picture. */
+@media(max-width:760px){
+.document-preview.animation-transcript{height:max(var(--transcript-fit,0px),calc(100dvh - 60vw - 20px))}
+.animation-transcript::after{min-height:max(var(--transcript-fit,0px),calc(100dvh - 60vw - 20px))}
+}
+@media(max-width:760px){
+.prayer-animation.jewels-remake{display:grid}
+.prayer-animation.jewels-remake>*{grid-area:1/1}
+.prayer-animation.jewels-remake>.jewels-stage{width:100%}
+.prayer-animation.jewels-remake>.excellency-captions{align-self:end;z-index:2;min-height:0;padding:1.4rem .7rem .45rem;font-size:14px;line-height:1.35;color:#f8e9cb;background:linear-gradient(transparent,#0e1a1dd9 40%);text-shadow:0 1px 3px #000}
+}
+.excellency-captions[hidden]{display:none!important}

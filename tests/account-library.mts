@@ -208,7 +208,7 @@ try{
  assert(await loveAnimation.evaluate(figure=>{
   const picture=figure.querySelector('.still-sermon-stage')?.getBoundingClientRect();
   const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
-  return picture&&caption&&picture.width>0&&picture.width<=innerWidth&&caption.top>=picture.bottom-1;
+  return picture&&caption&&picture.width>0&&picture.width<=innerWidth&&caption.top>=picture.top-1&&caption.bottom<=picture.bottom+1;
  }));
  await seekLove(2429);
  await loveAnimation.locator('[data-caption-id="45"]').waitFor();
@@ -281,7 +281,7 @@ try{
  assert(await jewels.evaluate(figure=>{
   const art=figure.querySelector('.jewels-stage')?.getBoundingClientRect();
   const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
-  return art&&caption&&art.width>0&&art.width<=innerWidth&&caption.top>=art.bottom-1;
+  return art&&caption&&art.width>0&&art.width<=innerWidth&&caption.top>=art.top-1&&caption.bottom<=art.bottom+1;
  }));
  if(jewelsWebGL){
   const canLose=await jewels.locator('canvas.jewels-depth').evaluate(canvas=>{
@@ -390,7 +390,7 @@ try{
  assert(await animation.evaluate(figure=>{
   const picture=figure.querySelector('.still-sermon-stage')?.getBoundingClientRect();
   const caption=figure.querySelector('figcaption')?.getBoundingClientRect();
-  return picture&&caption&&picture.width<=innerWidth&&caption.top>=picture.bottom-1;
+  return picture&&caption&&picture.width<=innerWidth&&caption.top>=picture.top-1&&caption.bottom<=picture.bottom+1;
  }));
  await seekExcellency(5483);
  await animation.locator('[data-caption-id="82"]').waitFor();
