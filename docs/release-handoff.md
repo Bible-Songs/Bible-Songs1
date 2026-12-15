@@ -4,11 +4,16 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.189 |
+| Release | 1.0.190 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Four playback diagnostic clips |
-| Previous release | 1.0.188 / ea44d23 |
+| Latest change | Apple-encoded test copy of The Tomb of Jesus |
+| Previous release | 1.0.189 / b662339 |
+
+## 1.0.190 Playback diagnostic, full sermon
+
+- On an iPhone the two Apple-encoded 1.0.189 clips played from GitHub and the two FFmpeg-encoded clips failed. The released M4A files from audio-1.0.141 and 1.0.145 to 1.0.188 carry FFmpeg brands; earlier ones carry Apple brands.
+- Added a fifth player on test-sermons.html: The Tomb of Jesus re-encoded with Apple afconvert (audio-1.0.190). The published sermon is unchanged. Next: if it plays on iPhone, re-encode the ten affected sermons the same way and publish them under a new release.
 
 ## 1.0.189 Playback diagnostics
 
