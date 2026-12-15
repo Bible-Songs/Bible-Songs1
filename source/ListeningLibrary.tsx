@@ -36,7 +36,6 @@ import PublishedReading from './PublishedReading';
 import PrayerAnimation from './PrayerAnimation';
 import JewelsAnimation from './JewelsAnimation';
 import HolySpiritAnimation from './HolySpiritAnimation';
-import TestSermonAnimation from './TestSermonAnimation';
 import ImmeasurableLoveAnimation from './ImmeasurableLoveAnimation';
 import BruisedReedSummaryAnimation from './BruisedReedSummaryAnimation';
 import WayOfSalvationAnimation from './WayOfSalvationAnimation';
@@ -75,10 +74,6 @@ const readings=[
  {title:'The Work of the Holy Spirit',author:'C. H. Spurgeon',filename:'work-of-the-holy-spirit-spurgeon.m4a',cues:holySpiritCues},
  {title:'Immeasurable Love',author:'C. H. Spurgeon',filename:'immeasurable-love-spurgeon.m4a',cues:immeasurableLoveCues},
  {title:'The Bruised Reed — Summarized',author:'Richard Sibbes',filename:'bruised-reed-summarized-sibbes.m4a',cues:bruisedReedSummaryCues},
- {title:'Test Sermon',author:'Playback diagnostic',filename:'test-sermon.m4a',cues:[] as {start:number;text:string}[]},
- {title:'Test Sermon 2',author:'Playback diagnostic',filename:'test-sermon-2.m4a',cues:[] as {start:number;text:string}[]},
- {title:'Test Sermon 3',author:'Playback diagnostic',filename:'test-sermon-3.m4a',cues:[] as {start:number;text:string}[]},
- {title:'Test Sermon 4',author:'Playback diagnostic',filename:'test-sermon-4.m4a',cues:[] as {start:number;text:string}[]},
 ] as const;
 export const libraryTitles=readings.map(({title,filename})=>({title,filename}));
 type AnimationProps={author:string;audio:RefObject<HTMLAudioElement|null>;time:number;playing:boolean};
@@ -93,10 +88,6 @@ const animations:ReadonlyMap<string,ComponentType<AnimationProps>>=new Map<strin
  ['the-prodigals-return-spurgeon.m4a',ProdigalsReturnAnimation],
  ['gods-jewels-spurgeon.m4a',JewelsAnimation],
  ['work-of-the-holy-spirit-spurgeon.m4a',HolySpiritAnimation],
- ['test-sermon.m4a',TestSermonAnimation],
- ['test-sermon-2.m4a',TestSermonAnimation],
- ['test-sermon-3.m4a',HolySpiritAnimation],
- ['test-sermon-4.m4a',HolySpiritAnimation],
  ['immeasurable-love-spurgeon.m4a',ImmeasurableLoveAnimation],
  ['bruised-reed-summarized-sibbes.m4a',BruisedReedSummaryAnimation],
  ['true-virtue-summarized-edwards.m4a',TrueVirtueSummaryAnimation],
@@ -121,11 +112,9 @@ function readingDownloads(filename:ReadingFile){
   const size=bytes<1_000_000?`${(bytes/1_000).toFixed(1)} KB`:`${(bytes/1_000_000).toFixed(1)} MB`;
   return {format,name,url:source(name),size};
  };
- const downloads=[];
- if('MP3' in sizes)downloads.push(formatDownload('MP3',sizes.MP3));
+ const downloads=[formatDownload('MP3',sizes.MP3)];
  if('M4A' in sizes)downloads.push(formatDownload('M4A',sizes.M4A));
- if('PDF' in sizes)downloads.push(formatDownload('PDF',sizes.PDF));
- if('Word' in sizes)downloads.push(formatDownload('Word',sizes.Word));
+ downloads.push(formatDownload('PDF',sizes.PDF),formatDownload('Word',sizes.Word));
  if('MP4' in sizes)downloads.push(formatDownload('MP4',sizes.MP4));
  return downloads;
 }
