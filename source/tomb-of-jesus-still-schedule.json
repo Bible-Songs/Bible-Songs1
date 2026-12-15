@@ -668,180 +668,150 @@
     },
     {
       "id": 2,
-      "cue": 10,
-      "line": "and we trust we shall hear some truth-speaking voice coming from its hollow bosom which will comfort and instruct us, so that we may say of the grave of Jesus when we go away,",
-      "start": 101.72,
-      "end": 111.36,
+      "cue": 11,
+      "line": "I shall commence my remarks this morning, by inviting all Christians to come with me to the tomb of Jesus. “Come, see the place where the Lord lay.”",
+      "start": 122.48,
+      "end": 131.16,
       "words": [
         {
-          "text": "and",
-          "start": 101.72,
-          "end": 101.82
-        },
-        {
-          "text": "we",
-          "start": 101.82,
-          "end": 101.96
-        },
-        {
-          "text": "trust",
-          "start": 101.96,
-          "end": 102.24
-        },
-        {
-          "text": "we",
-          "start": 102.24,
-          "end": 102.5
+          "text": "I",
+          "start": 122.48,
+          "end": 122.66
         },
         {
           "text": "shall",
-          "start": 102.5,
-          "end": 102.66
+          "start": 122.66,
+          "end": 122.82
         },
         {
-          "text": "hear",
-          "start": 102.66,
-          "end": 102.86
+          "text": "commence",
+          "start": 122.82,
+          "end": 123.14
         },
         {
-          "text": "some",
-          "start": 102.86,
-          "end": 103.12
+          "text": "my",
+          "start": 123.14,
+          "end": 123.42
         },
         {
-          "text": "truth-speaking",
-          "start": 103.12,
-          "end": 103.82
+          "text": "remarks",
+          "start": 123.42,
+          "end": 123.84
         },
         {
-          "text": "voice",
-          "start": 103.82,
-          "end": 104.26
+          "text": "this",
+          "start": 123.84,
+          "end": 124.14
         },
         {
-          "text": "coming",
-          "start": 104.26,
-          "end": 104.7
+          "text": "morning,",
+          "start": 124.14,
+          "end": 124.46
         },
         {
-          "text": "from",
-          "start": 104.7,
-          "end": 104.92
+          "text": "by",
+          "start": 124.46,
+          "end": 125.08
         },
         {
-          "text": "its",
-          "start": 104.92,
-          "end": 105.08
+          "text": "inviting",
+          "start": 125.08,
+          "end": 125.62
         },
         {
-          "text": "hollow",
-          "start": 105.08,
-          "end": 105.5
+          "text": "all",
+          "start": 125.62,
+          "end": 126.0
         },
         {
-          "text": "bosom",
-          "start": 105.5,
-          "end": 106.02
+          "text": "Christians",
+          "start": 126.0,
+          "end": 126.34
         },
         {
-          "text": "which",
-          "start": 106.02,
-          "end": 106.3
+          "text": "to",
+          "start": 126.34,
+          "end": 126.76
         },
         {
-          "text": "will",
-          "start": 106.3,
-          "end": 106.48
+          "text": "come",
+          "start": 126.76,
+          "end": 126.92
         },
         {
-          "text": "comfort",
-          "start": 106.48,
-          "end": 106.86
+          "text": "with",
+          "start": 126.92,
+          "end": 127.08
         },
         {
-          "text": "and",
-          "start": 106.86,
-          "end": 107.2
+          "text": "me",
+          "start": 127.08,
+          "end": 127.24
         },
         {
-          "text": "instruct",
-          "start": 107.2,
-          "end": 107.6
-        },
-        {
-          "text": "us,",
-          "start": 107.6,
-          "end": 108
-        },
-        {
-          "text": "so",
-          "start": 108.34,
-          "end": 108.56
-        },
-        {
-          "text": "that",
-          "start": 108.56,
-          "end": 108.68
-        },
-        {
-          "text": "we",
-          "start": 108.68,
-          "end": 108.8
-        },
-        {
-          "text": "may",
-          "start": 108.8,
-          "end": 108.98
-        },
-        {
-          "text": "say",
-          "start": 108.98,
-          "end": 109.24
-        },
-        {
-          "text": "of",
-          "start": 109.24,
-          "end": 109.46
+          "text": "to",
+          "start": 127.24,
+          "end": 127.4
         },
         {
           "text": "the",
-          "start": 109.46,
-          "end": 109.6
+          "start": 127.4,
+          "end": 127.52
         },
         {
-          "text": "grave",
-          "start": 109.6,
-          "end": 109.84
+          "text": "tomb",
+          "start": 127.52,
+          "end": 127.68
         },
         {
           "text": "of",
-          "start": 109.84,
-          "end": 110.04
+          "start": 127.68,
+          "end": 127.86
         },
         {
-          "text": "Jesus",
-          "start": 110.04,
-          "end": 110.4
+          "text": "Jesus.",
+          "start": 127.86,
+          "end": 128.2
         },
         {
-          "text": "when",
-          "start": 110.4,
-          "end": 110.68
+          "text": "“Come,",
+          "start": 129.06,
+          "end": 129.28
         },
         {
-          "text": "we",
-          "start": 110.68,
-          "end": 110.84
+          "text": "see",
+          "start": 129.6,
+          "end": 129.86
         },
         {
-          "text": "go",
-          "start": 110.84,
-          "end": 111
+          "text": "the",
+          "start": 129.86,
+          "end": 130.02
         },
         {
-          "text": "away,",
-          "start": 111,
-          "end": 111.36
+          "text": "place",
+          "start": 130.02,
+          "end": 130.24
+        },
+        {
+          "text": "where",
+          "start": 130.24,
+          "end": 130.48
+        },
+        {
+          "text": "the",
+          "start": 130.48,
+          "end": 130.64
+        },
+        {
+          "text": "Lord",
+          "start": 130.64,
+          "end": 130.84
+        },
+        {
+          "text": "lay.”",
+          "start": 130.84,
+          "end": 131.16
         }
       ]
     },

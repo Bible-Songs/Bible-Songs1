@@ -4,11 +4,15 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.192 |
+| Release | 1.0.193 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Playback test sermons removed |
-| Previous release | 1.0.191 / 5526cb5 |
+| Latest change | One Tomb of Jesus caption replaced |
+| Previous release | 1.0.192 / 966cde2 |
+
+## 1.0.193 Tomb of Jesus caption
+
+- Replaced a caption that began and ended mid-sentence with the complete invitation from the next paragraph (28 words, 122.5 to 131.2 seconds).
 
 ## 1.0.192 Test sermons removed
 
