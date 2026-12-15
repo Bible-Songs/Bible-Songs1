@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import type {ReactNode,RefObject} from 'react';
-import {captionChunks,captionOpacity,CAPTION_HOLD} from './caption-timeline';
+import {captionOpacity,CAPTION_HOLD} from './caption-timeline';
 import type {TimedCaption} from './caption-timeline';
 
 export default function SermonCaptions({captions,audio,time,playing,minimumHold=CAPTION_HOLD,fadeAfterHold=false,opening}:{
@@ -50,6 +50,19 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
   resize();const observer=new ResizeObserver(resize);observer.observe(container);
   return ()=>observer.disconnect();
  },[captions,fadeAfterHold]);
+ // Phones: two rows lie over the picture; the box then grows downward a row at a time as words are spoken,
+ // so the whole caption is there when it ends. Words keep their final places, so nothing reflows.
+ useEffect(()=>{
+  const container=box.current;if(!container)return;
+  const words=[...container.querySelectorAll<HTMLElement>('.sermon-caption-current .prayer-animation-word')];
+  if(!compact||!words.length){container.style.height='';return;}
+  const style=getComputedStyle(container);
+  const top=parseFloat(style.paddingTop),bottom=parseFloat(style.paddingBottom),row=parseFloat(style.lineHeight);
+  const spoken=words.findLast(word=>Number(word.dataset['revealStart'])<=position)??words[0];
+  if(!spoken)return;
+  const reached=spoken.getBoundingClientRect().bottom-container.getBoundingClientRect().top;
+  container.style.height=`${Math.ceil(Math.max(top+2*row,reached)+bottom)}px`;
+ });
  const duration=audio.current?.duration??Infinity;
  const current=captions.findLastIndex(c=>c.start<=position);
  const visible=captions.filter((caption,index)=>index<=current&&captionOpacity(caption,captions[index+1],position,duration,minimumHold,fadeAfterHold)>0);
@@ -62,14 +75,12 @@ export default function SermonCaptions({captions,audio,time,playing,minimumHold=
    const outgoing=caption!==captions[current];
    const opacity=captionOpacity(caption,captions[caption.id+1],position,duration,minimumHold,fadeAfterHold);
    const finish=Number.isFinite(duration)&&duration>0?duration-.05:Infinity;
-   const chunks=compact?captionChunks(caption.words):[];
-   const chunk=chunks.findLast(([from])=>(caption.words[from]?.start??Infinity)<=position)??chunks[0];
    return <span key={caption.id} className={`prayer-animation-line ${outgoing?'sermon-caption-outgoing':'sermon-caption-current'}`}
     data-caption-id={caption.id} data-reveal-end={Math.min(caption.end,finish)} aria-label={caption.line} style={{opacity}}>
     {caption.words.map((word,index)=>{
      const start=Math.min(word.start,finish-.01),end=Math.min(word.end,finish);
      const progress=reduced?Number(position>=start):Math.min(1,Math.max(0,(position-start)/(end-start)));
-     return <span key={index} aria-hidden="true" hidden={chunk!==undefined&&(index<chunk[0]||index>=chunk[1])}>{index>0&&' '}<span className="prayer-animation-word"
+     return <span key={index} aria-hidden="true">{index>0&&' '}<span className="prayer-animation-word"
       data-reveal-start={start} data-reveal-end={end} style={{clipPath:`inset(0 ${(1-progress)*100}% 0 0)`}}>{word.text}</span></span>;
     })}
    </span>;

@@ -260,14 +260,18 @@
 .player.library-player:not(.expanded) :is(.back-to-top,.player-toggle,.main-play){order:1;width:38px;height:38px;margin:0;padding:0;border-radius:50%;box-shadow:0 2px 8px #0006}
 .player.library-player:not(.expanded) .player-toggle{order:2;background:#294e42;color:#f8e9cb}
 .player.library-player:not(.expanded) .back-to-top{background:#294e42;color:#f8e9cb}
-/* Captions lie over the foot of the picture. */
-.prayer-animation:has(>.sermon-captions){display:grid}
-.prayer-animation:has(>.sermon-captions)>*{grid-area:1/1}
-.prayer-animation>.caption-toggle{position:static;justify-self:end;align-self:start;margin:6px}
-.prayer-animation>.sermon-captions.sermon-captions-single,.prayer-animation>.sermon-captions{align-self:end;z-index:2;grid-template-rows:auto;row-gap:0;padding:1.4rem .7rem .45rem;font-size:14px;line-height:1.35;background:linear-gradient(transparent,#0e1a1dd9 40%);text-shadow:0 1px 3px #000}
+/* Captions start as two rows over the foot of the picture and grow downward. */
+.prayer-animation>.sermon-captions.sermon-captions-single,.prayer-animation>.sermon-captions{z-index:2;box-sizing:border-box;margin-top:calc(-2.7em - .8rem);min-height:calc(2.7em + .8rem);overflow:hidden;align-content:start;grid-template-rows:auto;row-gap:0;padding:.4rem .7rem;font-size:14px;line-height:1.35;background:linear-gradient(transparent,#0e1a1dd9 .5rem);text-shadow:0 1px 3px #000}
 .prayer-animation>.sermon-captions[hidden]{display:none}
-.prayer-animation>.sermon-captions .sermon-caption-outgoing,.prayer-animation>.sermon-captions .sermon-caption-current{grid-area:1/1}
+.prayer-animation>.sermon-captions .sermon-caption-current{grid-area:1/1}
 .prayer-animation>.sermon-captions .sermon-caption-measure{display:none}
+
+
+.prayer-animation.jewels-remake>.caption-toggle{position:static;justify-self:end;align-self:start;margin:6px}
+
+
+
+
 }
 .sermon-captions[hidden]{display:none}
 @media(max-width:760px){.prayer-animation>.sermon-captions .sermon-caption-outgoing{display:none}}
