@@ -136,5 +136,17 @@
     "MP3": 23245080,
     "PDF": 135148,
     "Word": 50752
+  },
+  "test-sermon.m4a": {
+    "M4A": 78560
+  },
+  "test-sermon-2.m4a": {
+    "M4A": 123085
+  },
+  "test-sermon-3.m4a": {
+    "M4A": 123140
+  },
+  "test-sermon-4.m4a": {
+    "M4A": 119697
   }
 }

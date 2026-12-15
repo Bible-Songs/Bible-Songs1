@@ -4,11 +4,18 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.187 |
+| Release | 1.0.189 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | The Dying Thief in a New Light by C. H. Spurgeon |
-| Previous release | 1.0.186 / 28a0c4f |
+| Latest change | Four playback diagnostic clips |
+| Previous release | 1.0.188 / ea44d23 |
+
+## 1.0.189 Playback diagnostics
+
+- Added four M4A-only test entries and a direct four-player page at test-sermons.html. Tests 1 and 2 share the same new ten-second tone and the same simple Watch visualization. Tests 3 and 4 share the same ten-second Holy Spirit extract and its existing Watch visualization.
+- Tests 1 and 3 are Apple afconvert AAC/M4A. Tests 2 and 4 are FFmpeg AAC/M4A. All four use the same audio-1.0.189 GitHub Release for controlled delivery.
+- Verified four audio checksums and byte ranges, strict build, full Chrome regression, Play and Watch for all four entries, and playback from all four controls on the direct page.
+
 
 ## 1.0.188 The Tomb of Jesus
 

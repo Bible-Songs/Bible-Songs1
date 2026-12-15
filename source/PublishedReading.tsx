@@ -26,9 +26,9 @@ export default function PublishedReading({cues,title,author,time,onPlay,speed,on
   <p>{author}</p>
   <div className="document-actions"><button className="document-reading-play" onClick={onToggle} aria-label={`${playing?'Pause':'Play'} ${title}`}>{playing?<Pause size={16}/>:<Play size={16}/>} {playing?'Pause':'Play'}</button><PlaybackSpeed speed={speed} onChange={onSpeed}/>{downloads.map(file=><a key={file.format} className="document-upload" href={file.url} download={file.name}>Download {file.format} · {file.size}</a>)}</div>
   {children}
-  <div ref={transcript} className={followAnimation?'document-preview animation-transcript':'document-preview'} aria-label={`${title} transcript`}>
+  {cues.length>0&&<div ref={transcript} className={followAnimation?'document-preview animation-transcript':'document-preview'} aria-label={`${title} transcript`}>
    {cues.map((cue,index)=><button key={cue.start} ref={index===active?current:undefined}
     aria-current={index===active?'true':undefined} onClick={()=>onPlay(cue.start)}>{cue.text}</button>)}
-  </div>
+  </div>}
  </article>;
 }
