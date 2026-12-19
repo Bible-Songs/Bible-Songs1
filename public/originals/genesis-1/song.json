@@ -173,6 +173,66 @@
   "warmVocalPreview": "originals/genesis-1/warm-vocal-preview.wav",
   "recordings": [
     {
+      "id": "sheila",
+      "name": "Sheila · Pop",
+      "badge": "AI singing",
+      "audio": "originals/genesis-1/bible-singing-sheila.m4a",
+      "preview": "originals/genesis-1/bible-singing-sheila.m4a",
+      "description": "AI-generated pop song of Genesis 1:1–19.",
+      "creation": "AI-generated pop song made locally with DiffRhythm. AI voice, not a real singer. No paid service was used.",
+      "credits": "originals/genesis-1/voice-updates.md"
+    },
+    {
+      "id": "mfour",
+      "name": "M-Four · Barbershop Quartet",
+      "badge": "AI singing",
+      "audio": "originals/genesis-1/bible-singing-mfour.m4a",
+      "preview": "originals/genesis-1/bible-singing-mfour.m4a",
+      "description": "AI-generated barbershop quartet song of Genesis 1:1–19.",
+      "creation": "AI-generated barbershop quartet song made locally with DiffRhythm. AI voice, not a real singer. No paid service was used.",
+      "credits": "originals/genesis-1/voice-updates.md"
+    },
+    {
+      "id": "finn",
+      "name": "Finn · Sea Shanty",
+      "badge": "AI singing",
+      "audio": "originals/genesis-1/bible-singing-finn.m4a",
+      "preview": "originals/genesis-1/bible-singing-finn.m4a",
+      "description": "AI-generated sea shanty song of Genesis 1:1–19.",
+      "creation": "AI-generated sea shanty song made locally with DiffRhythm. AI voice, not a real singer. No paid service was used.",
+      "credits": "originals/genesis-1/voice-updates.md"
+    },
+    {
+      "id": "hank",
+      "name": "Hank · Country",
+      "badge": "AI singing",
+      "audio": "originals/genesis-1/bible-singing-hank.m4a",
+      "preview": "originals/genesis-1/bible-singing-hank.m4a",
+      "description": "AI-generated country song of Genesis 1:1–19.",
+      "creation": "AI-generated country song made locally with YuE. AI voice, not a real singer. No paid service was used.",
+      "credits": "originals/genesis-1/voice-updates.md"
+    },
+    {
+      "id": "liz",
+      "name": "Liz · Praise",
+      "badge": "AI singing",
+      "audio": "originals/genesis-1/bible-singing-liz.m4a",
+      "preview": "originals/genesis-1/bible-singing-liz.m4a",
+      "description": "AI-generated praise song of Genesis 1:1–19.",
+      "creation": "AI-generated praise song made locally with YuE. AI voice, not a real singer. No paid service was used.",
+      "credits": "originals/genesis-1/voice-updates.md"
+    },
+    {
+      "id": "chris",
+      "name": "Chris · Adult Choir",
+      "badge": "AI singing",
+      "audio": "originals/genesis-1/bible-singing-chris.m4a",
+      "preview": "originals/genesis-1/bible-singing-chris.m4a",
+      "description": "AI-generated adult choir song of Genesis 1:1–19.",
+      "creation": "AI-generated adult choir song made locally with YuE. AI voice, not a real singer. No paid service was used.",
+      "credits": "originals/genesis-1/voice-updates.md"
+    },
+    {
       "id": "classic",
       "name": "Voice 1 · Male",
       "badge": "New neural voice",

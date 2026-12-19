@@ -3,608 +3,6 @@
   "defaultMode": "reading",
   "recordings": [
     {
-      "voiceId": "voice3",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice3-kokoro.m4a",
-      "duration": 360.1436281179138,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.043174603174603
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.4931519274376415,
-          "end": 19.541451247165533,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.769
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.99142857142857,
-          "end": 23.963129251700682
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.41310657596372,
-          "end": 31.62253968253968
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 32.07251700680272,
-          "end": 42.139274376417234,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.1555
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.58925170068027,
-          "end": 51.5843537414966
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 52.03433106575964,
-          "end": 61.76807256235828,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.3566
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.218049886621316,
-          "end": 70.09886621315192,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.7547
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.54884353741497,
-          "end": 81.69823129251701,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.2784
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 82.14820861678004,
-          "end": 91.50299319727891,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 89.0169
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.95297052154196,
-          "end": 104.54598639455783,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.1324
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.99596371882086,
-          "end": 118.97138321995465,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.4862
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 119.42136054421769,
-          "end": 124.4645351473923
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.91451247165533,
-          "end": 138.97156462585033
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 139.42154195011338,
-          "end": 147.7302947845805,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 146.2903
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 148.18027210884352,
-          "end": 159.33945578231294,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.8597
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 159.78943310657596,
-          "end": 165.88462585034014
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 166.3346031746032,
-          "end": 176.37238095238095,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 173.8926
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 176.822358276644,
-          "end": 181.86544217687074
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 182.3154195011338,
-          "end": 193.4839455782313
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 193.93392290249434,
-          "end": 212.26195011337867,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.7635
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 212.71192743764172,
-          "end": 223.8322902494331
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 224.28226757369615,
-          "end": 229.32521541950112
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 229.77519274376417,
-          "end": 244.13192743764174,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 242.7227
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 244.58190476190475,
-          "end": 261.4641723356009,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 258.9866
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 261.91414965986394,
-          "end": 282.70997732426304
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 283.1599546485261,
-          "end": 293.99210884353744
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 294.4420861678004,
-          "end": 311.99609977324263
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 312.4460770975057,
-          "end": 326.80263038548753,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 324.6756
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 327.2526077097506,
-          "end": 347.36562358276643,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 345.9394
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 347.8156009070295,
-          "end": 359.6936507936508,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 354.7093
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro am_fenrir male speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
-    },
-    {
-      "voiceId": "composite",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice4-kokoro.m4a",
-      "duration": 361.8024489795918,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.191020408163265
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.640997732426304,
-          "end": 19.646031746031746,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.8742
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 20.096009070294784,
-          "end": 24.16625850340136
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.6162358276644,
-          "end": 31.86140589569161
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 32.31138321995465,
-          "end": 42.414739229024946,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.398
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.864716553287984,
-          "end": 51.885986394557825
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 52.335963718820864,
-          "end": 62.1665306122449,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.6406
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.61650793650794,
-          "end": 70.58585034013605,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 65.2032
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 71.0358276643991,
-          "end": 82.22934240362812,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.7654
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 82.67931972789115,
-          "end": 92.07655328798187,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 89.5517
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 92.5265306122449,
-          "end": 105.12303854875283,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.6633
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 105.57301587301588,
-          "end": 119.5760544217687,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 117.0669
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 120.02603174603175,
-          "end": 125.24204081632654
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 125.69201814058957,
-          "end": 139.67809523809524
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 140.12807256235828,
-          "end": 148.6041723356009,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 147.0005
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 149.05414965986395,
-          "end": 160.17678004535148,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 157.6909
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 160.62675736961452,
-          "end": 166.8412244897959
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 167.29120181405895,
-          "end": 177.39079365079365,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 174.8779
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 177.8407709750567,
-          "end": 183.03909297052155
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 183.48907029478457,
-          "end": 194.8093424036281
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 195.25931972789115,
-          "end": 213.55986394557823,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 211.0639
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 214.00984126984127,
-          "end": 225.16172335600908
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 225.61170068027212,
-          "end": 230.82839002267573
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 231.27836734693878,
-          "end": 245.6375963718821,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 244.2008
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 246.0875736961451,
-          "end": 262.9719727891156,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 260.4386
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 263.42195011337867,
-          "end": 284.21106575963717
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 284.6610430839002,
-          "end": 295.48394557823127
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 295.9339229024943,
-          "end": 313.66285714285715
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 314.1128344671202,
-          "end": 328.4734693877551,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 326.321
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 328.9234467120181,
-          "end": 349.01605442176873,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 347.5602
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 349.4660317460318,
-          "end": 361.35247165532877,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 356.3538
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro am_onyx male speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
-    },
-    {
       "voiceId": "classic",
       "content": "bible",
       "mode": "reading",
@@ -905,307 +303,6 @@
       "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
       "sentence_pause_seconds": 0.65,
       "creation": "Free Kokoro am_michael male neural profile, replacing the older formant engine; originals retained. Plain speech with clear full-stop pauses (including after seas in Genesis 1:10), without music. Complete Berean Standard Bible Genesis 1, verses 1–31. No paid service or new local model training."
-    },
-    {
-      "voiceId": "classic",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice1.m4a",
-      "duration": 357.8778684807256,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.0
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.449977324263038,
-          "end": 19.37854875283447,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 13.3118
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.828526077097507,
-          "end": 23.757097505668934
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.207074829931972,
-          "end": 31.349931972789115
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 31.799909297052153,
-          "end": 41.79990929705215,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.2239
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.24988662131519,
-          "end": 51.17845804988662
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 51.62843537414966,
-          "end": 61.271292517006806,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.3064
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 61.721269841269844,
-          "end": 69.57841269841269,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.5126
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.02839002267574,
-          "end": 81.0998185941043,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.3652
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 81.54979591836735,
-          "end": 90.83551020408163,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 88.8218
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.28548752834467,
-          "end": 103.78548752834467,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.3206
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.2354648526077,
-          "end": 118.16403628117914,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.3614
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 118.61401360544218,
-          "end": 123.61401360544218
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.06399092970521,
-          "end": 137.99256235827664
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 138.4425396825397,
-          "end": 146.65682539682538,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 145.7786
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 147.10680272108843,
-          "end": 158.178231292517,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.3836
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 158.62820861678006,
-          "end": 164.6996371882086
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 165.14961451247166,
-          "end": 175.14961451247166,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 173.0809
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 175.5995918367347,
-          "end": 180.5995918367347
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 181.04956916099772,
-          "end": 192.1209977324263
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 192.57097505668935,
-          "end": 210.78526077097504,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.2213
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 211.2352380952381,
-          "end": 222.30666666666667
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 222.75664399092972,
-          "end": 227.75664399092972
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 228.20662131519273,
-          "end": 242.49233560090704,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 242.1441
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 242.94231292517006,
-          "end": 259.72802721088436,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 258.0694
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 260.1780045351474,
-          "end": 280.89229024943313
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 281.3422675736961,
-          "end": 292.05655328798184
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 292.5065306122449,
-          "end": 310.0065306122449
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 310.45650793650793,
-          "end": 324.7422222222222,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 323.6234
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 325.19219954648526,
-          "end": 345.19219954648526,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 345.149
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 345.6421768707483,
-          "end": 357.4278911564626,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 352.9769
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Free Kokoro am_michael male neural profile, replacing the older formant engine; originals retained. Original melodic setting with local Praat processing and original accompaniment. Complete Berean Standard Bible Genesis 1, verses 1–31. No paid service or new local model training."
     },
     {
       "voiceId": "classic",
@@ -1968,307 +1065,6 @@
       "sourceTextSha256": "ec98eb16e05b64358fd323b436411272127366f83878e8ddc520232e8afe1e3b",
       "sentence_pause_seconds": 0.65,
       "creation": "The same preferred Kokoro af_heart reading identity. Plain speech with clear full-stop pauses (including after seas in Genesis 1:10), without music. Original adapted song lyrics. No paid service or new local model training."
-    },
-    {
-      "voiceId": "warm",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-warm.m4a",
-      "duration": 357.8778684807256,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.0
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.449977324263038,
-          "end": 19.37854875283447,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 13.0555
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.828526077097507,
-          "end": 23.757097505668934
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.207074829931972,
-          "end": 31.349931972789115
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 31.799909297052153,
-          "end": 41.79990929705215,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.0739
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.24988662131519,
-          "end": 51.17845804988662
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 51.62843537414966,
-          "end": 61.271292517006806,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.2067
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 61.721269841269844,
-          "end": 69.57841269841269,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.3839
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.02839002267574,
-          "end": 81.0998185941043,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.2002
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 81.54979591836735,
-          "end": 90.83551020408163,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 88.6582
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.28548752834467,
-          "end": 103.78548752834467,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.0609
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.2354648526077,
-          "end": 118.16403628117914,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.313
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 118.61401360544218,
-          "end": 123.61401360544218
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.06399092970521,
-          "end": 137.99256235827664
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 138.4425396825397,
-          "end": 146.65682539682538,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 145.6286
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 147.10680272108843,
-          "end": 158.178231292517,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.1172
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 158.62820861678006,
-          "end": 164.6996371882086
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 165.14961451247166,
-          "end": 175.14961451247166,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 172.9236
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 175.5995918367347,
-          "end": 180.5995918367347
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 181.04956916099772,
-          "end": 192.1209977324263
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 192.57097505668935,
-          "end": 210.78526077097504,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.0143
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 211.2352380952381,
-          "end": 222.30666666666667
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 222.75664399092972,
-          "end": 227.75664399092972
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 228.20662131519273,
-          "end": 242.49233560090704,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 241.7678
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 242.94231292517006,
-          "end": 259.72802721088436,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 257.867
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 260.1780045351474,
-          "end": 280.89229024943313
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 281.3422675736961,
-          "end": 292.05655328798184
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 292.5065306122449,
-          "end": 310.0065306122449
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 310.45650793650793,
-          "end": 324.7422222222222,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 323.3234
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 325.19219954648526,
-          "end": 345.19219954648526,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 344.764
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 345.6421768707483,
-          "end": 357.4278911564626,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 352.7369
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "The same preferred Kokoro af_heart reading identity. Original melodic setting with local Praat processing and original accompaniment. Complete Berean Standard Bible Genesis 1, verses 1–31. No paid service or new local model training."
     },
     {
       "voiceId": "voice3",
@@ -3634,307 +2430,6 @@
     },
     {
       "voiceId": "voice5",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice5.m4a",
-      "duration": 357.8778684807256,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.0
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.449977324263038,
-          "end": 19.37854875283447,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 13.0675
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.828526077097507,
-          "end": 23.757097505668934
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.207074829931972,
-          "end": 31.349931972789115
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 31.799909297052153,
-          "end": 41.79990929705215,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.0459
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.24988662131519,
-          "end": 51.17845804988662
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 51.62843537414966,
-          "end": 61.271292517006806,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.2251
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 61.721269841269844,
-          "end": 69.57841269841269,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.4273
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.02839002267574,
-          "end": 81.0998185941043,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.0896
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 81.54979591836735,
-          "end": 90.83551020408163,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 88.6765
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.28548752834467,
-          "end": 103.78548752834467,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.1829
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.2354648526077,
-          "end": 118.16403628117914,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.26
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 118.61401360544218,
-          "end": 123.61401360544218
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.06399092970521,
-          "end": 137.99256235827664
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 138.4425396825397,
-          "end": 146.65682539682538,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 145.5729
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 147.10680272108843,
-          "end": 158.178231292517,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.1842
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 158.62820861678006,
-          "end": 164.6996371882086
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 165.14961451247166,
-          "end": 175.14961451247166,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 172.9456
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 175.5995918367347,
-          "end": 180.5995918367347
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 181.04956916099772,
-          "end": 192.1209977324263
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 192.57097505668935,
-          "end": 210.78526077097504,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.0426
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 211.2352380952381,
-          "end": 222.30666666666667
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 222.75664399092972,
-          "end": 227.75664399092972
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 228.20662131519273,
-          "end": 242.49233560090704,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 241.7534
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 242.94231292517006,
-          "end": 259.72802721088436,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 257.864
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 260.1780045351474,
-          "end": 280.89229024943313
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 281.3422675736961,
-          "end": 292.05655328798184
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 292.5065306122449,
-          "end": 310.0065306122449
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 310.45650793650793,
-          "end": 324.7422222222222,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 323.314
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 325.19219954648526,
-          "end": 345.19219954648526,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 344.7183
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 345.6421768707483,
-          "end": 357.4278911564626,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 352.7276
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Free Kokoro af_bella female neural profile. Original melodic setting with local Praat processing and original accompaniment. Complete Berean Standard Bible Genesis 1, verses 1–31. No paid service or new local model training."
-    },
-    {
-      "voiceId": "voice5",
       "content": "lyrics",
       "mode": "reading",
       "audio": "originals/genesis-1/lyrics-reading-voice5.m4a",
@@ -4477,321 +2972,6 @@
       "method": "Unpitched local speech synthesis, no music",
       "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
       "creation": "Rendered locally with the pretrained Kokoro af_nova speech profile. Reading uses whole sentences with punctuation and an explicit pause after “seas.”"
-    },
-    {
-      "voiceId": "voice10",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice10.m4a",
-      "duration": 361.50009070294783,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.133696145124716,
-          "sentenceCues": []
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.583673469387755,
-          "end": 19.588390022675735,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.816863945578191
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 20.038367346938774,
-          "end": 24.101950113378685,
-          "sentenceCues": []
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.551927437641723,
-          "end": 31.825532879818596,
-          "sentenceCues": []
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 32.275510204081634,
-          "end": 42.38385487528345,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.38351020408164
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.833832199546485,
-          "end": 51.83469387755102,
-          "sentenceCues": []
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 52.28467120181406,
-          "end": 62.055238095238096,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.61062358276642
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.505215419501134,
-          "end": 70.49002267573697,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 65.11321541950112
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.94,
-          "end": 82.09242630385488,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.66952380952371
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 82.54240362811791,
-          "end": 91.94698412698413,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 89.41478458049882
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 92.39696145124717,
-          "end": 104.95233560090703,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.53372335600908
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 105.40231292517007,
-          "end": 119.39224489795919,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.87121768707482
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 119.84222222222222,
-          "end": 124.97655328798186,
-          "sentenceCues": []
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 125.4265306122449,
-          "end": 139.40689342403627,
-          "sentenceCues": []
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 139.85687074829931,
-          "end": 148.44916099773243,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 146.72925170068024
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 148.89913832199545,
-          "end": 160.04308390022675,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 157.55723356009062
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 160.4930612244898,
-          "end": 166.70448979591836,
-          "sentenceCues": []
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 167.1544671201814,
-          "end": 177.26430839002268,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 174.74113378684802
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 177.71428571428572,
-          "end": 182.85596371882087,
-          "sentenceCues": []
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 183.3059410430839,
-          "end": 194.70766439909298,
-          "sentenceCues": []
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 195.15764172335602,
-          "end": 213.47895691609978,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 210.96226077097492
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 213.92893424036282,
-          "end": 225.12,
-          "sentenceCues": []
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 225.56997732426305,
-          "end": 230.7049886621315,
-          "sentenceCues": []
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 231.15496598639456,
-          "end": 245.4922902494331,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 244.0774421768706
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 245.94226757369614,
-          "end": 262.8208616780045,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 260.29331519274365
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 263.27083900226756,
-          "end": 284.0584580498866,
-          "sentenceCues": []
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 284.50843537414966,
-          "end": 295.3201814058957,
-          "sentenceCues": []
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 295.77015873015876,
-          "end": 313.3568253968254,
-          "sentenceCues": []
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 313.80680272108845,
-          "end": 328.18367346938777,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 326.01499319727884
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 328.6336507936508,
-          "end": 348.7284353741497,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 347.2704126984125
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 349.17841269841267,
-          "end": 361.0501133786848,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 356.0507936507936
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro af_nova speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
     },
     {
       "voiceId": "voice10",
@@ -5375,321 +3555,6 @@
     },
     {
       "voiceId": "voice7",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice7.m4a",
-      "duration": 360.9627664399093,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.0180045351473925,
-          "sentenceCues": []
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.467981859410431,
-          "end": 19.516825396825396,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.743839002267563
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.966802721088435,
-          "end": 23.93859410430839,
-          "sentenceCues": []
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.388571428571428,
-          "end": 31.573333333333334,
-          "sentenceCues": []
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 32.02331065759637,
-          "end": 42.09133786848073,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.106310657596346
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.54131519274377,
-          "end": 51.53886621315193,
-          "sentenceCues": []
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 51.988843537414965,
-          "end": 61.72362811791383,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.3111292517007
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.17360544217687,
-          "end": 70.07419501133786,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.73160544217687
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.52417233560091,
-          "end": 81.6841723356009,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.27502947845797
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 82.13414965986395,
-          "end": 91.4633560090703,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 88.97786394557824
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.91333333333333,
-          "end": 104.53369614512472,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.09276190476174
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.98367346938775,
-          "end": 119.00625850340136,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.4952448979592
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 119.4562358276644,
-          "end": 124.4995918367347,
-          "sentenceCues": []
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.94956916099773,
-          "end": 139.01809523809524,
-          "sentenceCues": []
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 139.4680725623583,
-          "end": 147.96648526077098,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 146.31178684807256
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 148.41646258503403,
-          "end": 159.57256235827666,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 157.09222448979594
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 160.02253968253967,
-          "end": 166.13555555555556,
-          "sentenceCues": []
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 166.5855328798186,
-          "end": 176.6265306122449,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 174.14353287981857
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 177.07650793650794,
-          "end": 182.1194557823129,
-          "sentenceCues": []
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 182.56943310657596,
-          "end": 193.88263038548752,
-          "sentenceCues": []
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 194.33260770975056,
-          "end": 212.70621315192744,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 210.18356009070283
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 213.1561904761905,
-          "end": 224.29492063492063,
-          "sentenceCues": []
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 224.74489795918367,
-          "end": 229.78825396825397,
-          "sentenceCues": []
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 230.238231292517,
-          "end": 244.66766439909298,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 243.22837414965966
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 245.117641723356,
-          "end": 262.04861678004534,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 259.53635600907023
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 262.4985941043084,
-          "end": 283.35356009070296,
-          "sentenceCues": []
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 283.803537414966,
-          "end": 294.6357823129252,
-          "sentenceCues": []
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 295.08575963718823,
-          "end": 312.74408163265304,
-          "sentenceCues": []
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 313.1940589569161,
-          "end": 327.6089795918367,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 325.444916099773
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 328.05895691609976,
-          "end": 348.208798185941,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 346.7633854875281
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 348.65877551020407,
-          "end": 360.5127891156463,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 355.5274897959183
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro am_puck speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
-    },
-    {
-      "voiceId": "voice7",
       "content": "lyrics",
       "mode": "reading",
       "audio": "originals/genesis-1/lyrics-reading-voice7.m4a",
@@ -6267,321 +4132,6 @@
       "method": "Unpitched local speech synthesis, no music",
       "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
       "creation": "Rendered locally with the pretrained Kokoro am_adam speech profile. Reading uses whole sentences with punctuation and an explicit pause after “seas.”"
-    },
-    {
-      "voiceId": "voice9",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice9.m4a",
-      "duration": 358.9751927437642,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.03265306122449,
-          "sentenceCues": []
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.4826303854875285,
-          "end": 19.443673469387754,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.673154195011296
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.893650793650792,
-          "end": 23.87609977324263,
-          "sentenceCues": []
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.326077097505667,
-          "end": 31.501179138321994,
-          "sentenceCues": []
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 31.951156462585033,
-          "end": 41.98385487528345,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 36.99882312925169
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.43383219954649,
-          "end": 51.395056689342404,
-          "sentenceCues": []
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 51.84503401360544,
-          "end": 61.5621768707483,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.15331972789117
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.01215419501134,
-          "end": 69.9019954648526,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.55982086167799
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.35197278911565,
-          "end": 81.45492063492064,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.04249659863939
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 81.90489795918367,
-          "end": 91.22331065759637,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 88.7382789115646
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.67328798185942,
-          "end": 104.20598639455783,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 102.79238321995453
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.65596371882086,
-          "end": 118.59614512471656,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.11086848072566
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 119.04612244897959,
-          "end": 124.07895691609977,
-          "sentenceCues": []
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.52893424036282,
-          "end": 138.49020408163264,
-          "sentenceCues": []
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 138.9401814058957,
-          "end": 147.18757369614514,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 145.77356235827656
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 147.63755102040815,
-          "end": 158.73809523809524,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.25664625850337
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 159.1880725623583,
-          "end": 165.29215419501134,
-          "sentenceCues": []
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 165.74213151927438,
-          "end": 175.77401360544218,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 173.28979818594104
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 176.22399092970522,
-          "end": 181.25678004535146,
-          "sentenceCues": []
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 181.7067573696145,
-          "end": 192.81142857142856,
-          "sentenceCues": []
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 193.2614058956916,
-          "end": 211.53297052154196,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.04835827664388
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 211.982947845805,
-          "end": 223.08639455782313,
-          "sentenceCues": []
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 223.53637188208617,
-          "end": 228.56907029478458,
-          "sentenceCues": []
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 229.01904761904763,
-          "end": 243.33755102040817,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 241.92385714285697
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 243.78752834467122,
-          "end": 260.60539682539684,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 258.12090929705187
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 261.0553741496599,
-          "end": 281.8019954648526,
-          "sentenceCues": []
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 282.25197278911565,
-          "end": 293.0445804988662,
-          "sentenceCues": []
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 293.49455782312924,
-          "end": 311.0268934240363,
-          "sentenceCues": []
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 311.47687074829935,
-          "end": 325.77823129251703,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 323.64606122448976
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 326.22820861678,
-          "end": 346.25718820861675,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 344.84730385487524
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 346.7071655328798,
-          "end": 358.52521541950114,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 353.54054648526073
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro am_adam speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
     },
     {
       "voiceId": "voice9",
@@ -7165,321 +4715,6 @@
     },
     {
       "voiceId": "voice8",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice8.m4a",
-      "duration": 359.8694784580499,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.040997732426304,
-          "sentenceCues": []
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.490975056689343,
-          "end": 19.481179138321995,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.71449886621315
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.931156462585033,
-          "end": 23.922131519274377,
-          "sentenceCues": []
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.372108843537415,
-          "end": 31.578140589569163,
-          "sentenceCues": []
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 32.0281179138322,
-          "end": 42.06884353741496,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.08378458049887
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.518820861678,
-          "end": 51.53442176870748,
-          "sentenceCues": []
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 51.98439909297052,
-          "end": 61.733061224489795,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.32201814058957
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.18303854875283,
-          "end": 70.08090702947845,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.73870521541949
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.5308843537415,
-          "end": 81.68263038548753,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.25440816326518
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 82.13260770975057,
-          "end": 91.45977324263039,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 88.97398866213149
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.90975056689342,
-          "end": 104.47179138321995,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.05817913832195
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.921768707483,
-          "end": 118.8639455782313,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.38467346938789
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 119.31392290249433,
-          "end": 124.37600907029478,
-          "sentenceCues": []
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.82598639455782,
-          "end": 138.8205442176871,
-          "sentenceCues": []
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 139.2705215419501,
-          "end": 147.5655328798186,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 146.111902494331
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 148.01551020408164,
-          "end": 159.12775510204082,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.64260544217683
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 159.57773242630387,
-          "end": 165.68997732426303,
-          "sentenceCues": []
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 166.13995464852607,
-          "end": 176.17700680272108,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 173.69195464852606
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 176.62698412698413,
-          "end": 181.68902494331067,
-          "sentenceCues": []
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 182.1390022675737,
-          "end": 193.30739229024942,
-          "sentenceCues": []
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 193.75736961451247,
-          "end": 212.05909297052153,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.57365532879805
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 212.50907029478458,
-          "end": 223.64281179138322,
-          "sentenceCues": []
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 224.09278911564627,
-          "end": 229.15478458049887,
-          "sentenceCues": []
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 229.60476190476192,
-          "end": 243.97750566893424,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 242.56390476190464
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 244.4274829931973,
-          "end": 261.3027664399093,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 258.8151972789115
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 261.75274376417235,
-          "end": 282.5320634920635,
-          "sentenceCues": []
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 282.9820408163265,
-          "end": 293.8041723356009,
-          "sentenceCues": []
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 294.25414965986397,
-          "end": 311.7772335600907,
-          "sentenceCues": []
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 312.2272108843537,
-          "end": 326.5594557823129,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 324.42573469387753
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 327.00943310657595,
-          "end": 347.09678004535147,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 345.68286167800403
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 347.5467573696145,
-          "end": 359.41950113378687,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 354.4344716553288
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro af_sarah speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
-    },
-    {
-      "voiceId": "voice8",
       "content": "lyrics",
       "mode": "reading",
       "audio": "originals/genesis-1/lyrics-reading-voice8.m4a",
@@ -8060,321 +5295,6 @@
     },
     {
       "voiceId": "voice6",
-      "content": "bible",
-      "mode": "singing",
-      "audio": "originals/genesis-1/bible-singing-voice6.m4a",
-      "duration": 360.1112925170068,
-      "segments": [
-        {
-          "key": "1",
-          "verse": 1,
-          "start": 0.0,
-          "end": 5.050748299319728,
-          "sentenceCues": []
-        },
-        {
-          "key": "2",
-          "verse": 2,
-          "start": 5.500725623582767,
-          "end": 19.50018140589569,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 12.73391609977326
-            }
-          ]
-        },
-        {
-          "key": "3",
-          "verse": 3,
-          "start": 19.95015873015873,
-          "end": 23.924716553287983,
-          "sentenceCues": []
-        },
-        {
-          "key": "4",
-          "verse": 4,
-          "start": 24.37469387755102,
-          "end": 31.594240362811792,
-          "sentenceCues": []
-        },
-        {
-          "key": "5",
-          "verse": 5,
-          "start": 32.04421768707483,
-          "end": 42.12176870748299,
-          "sentenceCues": [
-            {
-              "offset": 64,
-              "start": 37.134551020408125
-            }
-          ]
-        },
-        {
-          "key": "6",
-          "verse": 6,
-          "start": 42.57174603174603,
-          "end": 51.55700680272109,
-          "sentenceCues": []
-        },
-        {
-          "key": "7",
-          "verse": 7,
-          "start": 52.00698412698413,
-          "end": 61.76975056689342,
-          "sentenceCues": [
-            {
-              "offset": 83,
-              "start": 60.35793650793639
-            }
-          ]
-        },
-        {
-          "key": "8",
-          "verse": 8,
-          "start": 62.21972789115646,
-          "end": 70.15251700680273,
-          "sentenceCues": [
-            {
-              "offset": 30,
-              "start": 64.81006122448976
-            }
-          ]
-        },
-        {
-          "key": "9",
-          "verse": 9,
-          "start": 70.60249433106576,
-          "end": 81.72834467120181,
-          "sentenceCues": [
-            {
-              "offset": 106,
-              "start": 80.31470861678015
-            }
-          ]
-        },
-        {
-          "key": "10",
-          "verse": 10,
-          "start": 82.17832199546486,
-          "end": 91.5352380952381,
-          "sentenceCues": [
-            {
-              "offset": 79,
-              "start": 89.05436961451244
-            }
-          ]
-        },
-        {
-          "key": "11",
-          "verse": 11,
-          "start": 91.98521541950113,
-          "end": 104.53183673469388,
-          "sentenceCues": [
-            {
-              "offset": 144,
-              "start": 103.12197732426299
-            }
-          ]
-        },
-        {
-          "key": "12",
-          "verse": 12,
-          "start": 104.98181405895691,
-          "end": 118.95215419501133,
-          "sentenceCues": [
-            {
-              "offset": 136,
-              "start": 116.47571882086162
-            }
-          ]
-        },
-        {
-          "key": "13",
-          "verse": 13,
-          "start": 119.40213151927438,
-          "end": 124.4730612244898,
-          "sentenceCues": []
-        },
-        {
-          "key": "14",
-          "verse": 14,
-          "start": 124.92303854875283,
-          "end": 138.91151927437642,
-          "sentenceCues": []
-        },
-        {
-          "key": "15",
-          "verse": 15,
-          "start": 139.36149659863946,
-          "end": 147.70222222222222,
-          "sentenceCues": [
-            {
-              "offset": 81,
-              "start": 146.25415136054434
-            }
-          ]
-        },
-        {
-          "key": "16",
-          "verse": 16,
-          "start": 148.15219954648526,
-          "end": 159.29922902494332,
-          "sentenceCues": [
-            {
-              "offset": 101,
-              "start": 156.81396145124722
-            }
-          ]
-        },
-        {
-          "key": "17",
-          "verse": 17,
-          "start": 159.74920634920636,
-          "end": 165.89478458049888,
-          "sentenceCues": []
-        },
-        {
-          "key": "18",
-          "verse": 18,
-          "start": 166.3447619047619,
-          "end": 176.41496598639455,
-          "sentenceCues": [
-            {
-              "offset": 84,
-              "start": 173.93142857142854
-            }
-          ]
-        },
-        {
-          "key": "19",
-          "verse": 19,
-          "start": 176.8649433106576,
-          "end": 181.93582766439908,
-          "sentenceCues": []
-        },
-        {
-          "key": "20",
-          "verse": 20,
-          "start": 182.38580498866213,
-          "end": 193.59909297052155,
-          "sentenceCues": []
-        },
-        {
-          "key": "21",
-          "verse": 21,
-          "start": 194.04907029478457,
-          "end": 212.36866213151927,
-          "sentenceCues": [
-            {
-              "offset": 170,
-              "start": 209.88235600907063
-            }
-          ]
-        },
-        {
-          "key": "22",
-          "verse": 22,
-          "start": 212.81863945578232,
-          "end": 223.93256235827664,
-          "sentenceCues": []
-        },
-        {
-          "key": "23",
-          "verse": 23,
-          "start": 224.3825396825397,
-          "end": 229.45365079365078,
-          "sentenceCues": []
-        },
-        {
-          "key": "24",
-          "verse": 24,
-          "start": 229.90362811791383,
-          "end": 244.25328798185942,
-          "sentenceCues": [
-            {
-              "offset": 161,
-              "start": 242.82977097505682
-            }
-          ]
-        },
-        {
-          "key": "25",
-          "verse": 25,
-          "start": 244.70326530612246,
-          "end": 261.5562358276644,
-          "sentenceCues": [
-            {
-              "offset": 164,
-              "start": 259.0793129251698
-            }
-          ]
-        },
-        {
-          "key": "26",
-          "verse": 26,
-          "start": 262.00621315192745,
-          "end": 282.77297052154194,
-          "sentenceCues": []
-        },
-        {
-          "key": "27",
-          "verse": 27,
-          "start": 283.222947845805,
-          "end": 294.0584126984127,
-          "sentenceCues": []
-        },
-        {
-          "key": "28",
-          "verse": 28,
-          "start": 294.5083900226757,
-          "end": 312.0627664399093,
-          "sentenceCues": []
-        },
-        {
-          "key": "29",
-          "verse": 29,
-          "start": 312.51274376417234,
-          "end": 326.8459410430839,
-          "sentenceCues": [
-            {
-              "offset": 138,
-              "start": 324.7209342403627
-            }
-          ]
-        },
-        {
-          "key": "30",
-          "verse": 30,
-          "start": 327.2959183673469,
-          "end": 347.36208616780044,
-          "sentenceCues": [
-            {
-              "offset": 191,
-              "start": 345.93634693877567
-            }
-          ]
-        },
-        {
-          "key": "31",
-          "verse": 31,
-          "start": 347.8120634920635,
-          "end": 359.66131519274376,
-          "sentenceCues": [
-            {
-              "offset": 72,
-              "start": 354.66677777777784
-            }
-          ]
-        }
-      ],
-      "textSource": "Berean Standard Bible — public domain",
-      "method": "Original melodic setting of the complete BSB text; Praat processing and original accompaniment",
-      "sourceTextSha256": "0c0ede7704df90f5212c7f135f663e0b40852af3cf1ebfd6e31e0fb7ff939c5c",
-      "creation": "Rendered locally with the pretrained Kokoro af_nicole speech profile. The same speech profile is fitted to the original melody using local Praat pitch and timing processing, with consonant protection and original accompaniment."
-    },
-    {
-      "voiceId": "voice6",
       "content": "lyrics",
       "mode": "reading",
       "audio": "originals/genesis-1/lyrics-reading-voice6.m4a",
@@ -8637,6 +5557,762 @@
       "method": "Unpitched local speech synthesis, no music",
       "sourceTextSha256": "ec98eb16e05b64358fd323b436411272127366f83878e8ddc520232e8afe1e3b",
       "creation": "Rendered locally with the pretrained Kokoro af_nicole speech profile. Reading preserves the phrasing and punctuation of the adapted lyrics."
+    },
+    {
+      "voiceId": "mfour",
+      "content": "bible",
+      "mode": "singing",
+      "audio": "originals/genesis-1/bible-singing-mfour.m4a",
+      "duration": 220.05551,
+      "segments": [
+        {
+          "key": "1",
+          "verse": 1,
+          "start": 0.0,
+          "end": 14.4
+        },
+        {
+          "key": "2",
+          "verse": 2,
+          "start": 14.4,
+          "end": 30.16
+        },
+        {
+          "key": "3",
+          "verse": 3,
+          "start": 30.16,
+          "end": 36.12
+        },
+        {
+          "key": "4",
+          "verse": 4,
+          "start": 36.12,
+          "end": 45.76
+        },
+        {
+          "key": "5",
+          "verse": 5,
+          "start": 45.76,
+          "end": 57.72
+        },
+        {
+          "key": "6",
+          "verse": 6,
+          "start": 57.72,
+          "end": 67.16
+        },
+        {
+          "key": "7",
+          "verse": 7,
+          "start": 67.16,
+          "end": 78.47
+        },
+        {
+          "key": "8",
+          "verse": 8,
+          "start": 78.47,
+          "end": 87.68
+        },
+        {
+          "key": "9",
+          "verse": 9,
+          "start": 87.68,
+          "end": 99.81
+        },
+        {
+          "key": "10",
+          "verse": 10,
+          "start": 99.81,
+          "end": 111.06
+        },
+        {
+          "key": "11",
+          "verse": 11,
+          "start": 111.06,
+          "end": 127.32
+        },
+        {
+          "key": "12",
+          "verse": 12,
+          "start": 127.32,
+          "end": 144.61
+        },
+        {
+          "key": "13",
+          "verse": 13,
+          "start": 144.61,
+          "end": 150.72
+        },
+        {
+          "key": "14",
+          "verse": 14,
+          "start": 150.72,
+          "end": 166.92
+        },
+        {
+          "key": "15",
+          "verse": 15,
+          "start": 166.92,
+          "end": 178.35
+        },
+        {
+          "key": "16",
+          "verse": 16,
+          "start": 178.35,
+          "end": 191.92
+        },
+        {
+          "key": "17",
+          "verse": 17,
+          "start": 191.92,
+          "end": 198.92
+        },
+        {
+          "key": "18",
+          "verse": 18,
+          "start": 198.92,
+          "end": 212.39
+        },
+        {
+          "key": "19",
+          "verse": 19,
+          "start": 212.39,
+          "end": 220.06
+        }
+      ],
+      "textSource": "Berean Standard Bible — public domain",
+      "method": "AI-generated song (DiffRhythm), Genesis 1:1–19",
+      "creation": "AI-generated barbershop quartet song made locally with DiffRhythm, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+    },
+    {
+      "voiceId": "sheila",
+      "content": "bible",
+      "mode": "singing",
+      "audio": "originals/genesis-1/bible-singing-sheila.m4a",
+      "duration": 230.040091,
+      "segments": [
+        {
+          "key": "1",
+          "verse": 1,
+          "start": 0.0,
+          "end": 8.92
+        },
+        {
+          "key": "2",
+          "verse": 2,
+          "start": 8.92,
+          "end": 29.25
+        },
+        {
+          "key": "3",
+          "verse": 3,
+          "start": 29.25,
+          "end": 34.67
+        },
+        {
+          "key": "4",
+          "verse": 4,
+          "start": 34.67,
+          "end": 42.31
+        },
+        {
+          "key": "5",
+          "verse": 5,
+          "start": 42.31,
+          "end": 56.06
+        },
+        {
+          "key": "6",
+          "verse": 6,
+          "start": 56.06,
+          "end": 66.8
+        },
+        {
+          "key": "7",
+          "verse": 7,
+          "start": 66.8,
+          "end": 77.82
+        },
+        {
+          "key": "8",
+          "verse": 8,
+          "start": 77.82,
+          "end": 84.9
+        },
+        {
+          "key": "9",
+          "verse": 9,
+          "start": 84.9,
+          "end": 99.42
+        },
+        {
+          "key": "10",
+          "verse": 10,
+          "start": 99.42,
+          "end": 111.38
+        },
+        {
+          "key": "11",
+          "verse": 11,
+          "start": 111.38,
+          "end": 127.19
+        },
+        {
+          "key": "12",
+          "verse": 12,
+          "start": 127.19,
+          "end": 143.84
+        },
+        {
+          "key": "13",
+          "verse": 13,
+          "start": 143.84,
+          "end": 149.92
+        },
+        {
+          "key": "14",
+          "verse": 14,
+          "start": 149.92,
+          "end": 168.56
+        },
+        {
+          "key": "15",
+          "verse": 15,
+          "start": 168.56,
+          "end": 178.48
+        },
+        {
+          "key": "16",
+          "verse": 16,
+          "start": 178.48,
+          "end": 191.25
+        },
+        {
+          "key": "17",
+          "verse": 17,
+          "start": 191.25,
+          "end": 197.86
+        },
+        {
+          "key": "18",
+          "verse": 18,
+          "start": 197.86,
+          "end": 211.2
+        },
+        {
+          "key": "19",
+          "verse": 19,
+          "start": 211.2,
+          "end": 230.04
+        }
+      ],
+      "textSource": "Berean Standard Bible — public domain",
+      "method": "AI-generated song (DiffRhythm), Genesis 1:1–19",
+      "creation": "AI-generated pop song made locally with DiffRhythm, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+    },
+    {
+      "voiceId": "finn",
+      "content": "bible",
+      "mode": "singing",
+      "audio": "originals/genesis-1/bible-singing-finn.m4a",
+      "duration": 230.040091,
+      "segments": [
+        {
+          "key": "1",
+          "verse": 1,
+          "start": 0.0,
+          "end": 13.44
+        },
+        {
+          "key": "2",
+          "verse": 2,
+          "start": 13.44,
+          "end": 29.48
+        },
+        {
+          "key": "3",
+          "verse": 3,
+          "start": 29.48,
+          "end": 34.76
+        },
+        {
+          "key": "4",
+          "verse": 4,
+          "start": 34.76,
+          "end": 44.44
+        },
+        {
+          "key": "5",
+          "verse": 5,
+          "start": 44.44,
+          "end": 56.84
+        },
+        {
+          "key": "6",
+          "verse": 6,
+          "start": 56.84,
+          "end": 66.42
+        },
+        {
+          "key": "7",
+          "verse": 7,
+          "start": 66.42,
+          "end": 77.96
+        },
+        {
+          "key": "8",
+          "verse": 8,
+          "start": 77.96,
+          "end": 85.7
+        },
+        {
+          "key": "9",
+          "verse": 9,
+          "start": 85.7,
+          "end": 99.4
+        },
+        {
+          "key": "10",
+          "verse": 10,
+          "start": 99.4,
+          "end": 110.28
+        },
+        {
+          "key": "11",
+          "verse": 11,
+          "start": 110.28,
+          "end": 126.77
+        },
+        {
+          "key": "12",
+          "verse": 12,
+          "start": 126.77,
+          "end": 144.45
+        },
+        {
+          "key": "13",
+          "verse": 13,
+          "start": 144.45,
+          "end": 150.12
+        },
+        {
+          "key": "14",
+          "verse": 14,
+          "start": 150.12,
+          "end": 167.96
+        },
+        {
+          "key": "15",
+          "verse": 15,
+          "start": 167.96,
+          "end": 178.2
+        },
+        {
+          "key": "16",
+          "verse": 16,
+          "start": 178.2,
+          "end": 191.6
+        },
+        {
+          "key": "17",
+          "verse": 17,
+          "start": 191.6,
+          "end": 197.87
+        },
+        {
+          "key": "18",
+          "verse": 18,
+          "start": 197.87,
+          "end": 210.36
+        },
+        {
+          "key": "19",
+          "verse": 19,
+          "start": 210.36,
+          "end": 230.04
+        }
+      ],
+      "textSource": "Berean Standard Bible — public domain",
+      "method": "AI-generated song (DiffRhythm), Genesis 1:1–19",
+      "creation": "AI-generated sea shanty song made locally with DiffRhythm, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+    },
+    {
+      "voiceId": "chris",
+      "content": "bible",
+      "mode": "singing",
+      "audio": "originals/genesis-1/bible-singing-chris.m4a",
+      "duration": 243.066485,
+      "segments": [
+        {
+          "key": "1",
+          "verse": 1,
+          "start": 0.0,
+          "end": 9.72
+        },
+        {
+          "key": "2",
+          "verse": 2,
+          "start": 9.72,
+          "end": 19.28
+        },
+        {
+          "key": "3",
+          "verse": 3,
+          "start": 19.28,
+          "end": 26.64
+        },
+        {
+          "key": "4",
+          "verse": 4,
+          "start": 26.64,
+          "end": 35.12
+        },
+        {
+          "key": "5",
+          "verse": 5,
+          "start": 35.12,
+          "end": 48.54
+        },
+        {
+          "key": "6",
+          "verse": 6,
+          "start": 48.54,
+          "end": 60.88
+        },
+        {
+          "key": "7",
+          "verse": 7,
+          "start": 60.88,
+          "end": 70.48
+        },
+        {
+          "key": "8",
+          "verse": 8,
+          "start": 70.48,
+          "end": 85.12
+        },
+        {
+          "key": "9",
+          "verse": 9,
+          "start": 85.12,
+          "end": 96.6
+        },
+        {
+          "key": "10",
+          "verse": 10,
+          "start": 96.6,
+          "end": 109.4
+        },
+        {
+          "key": "11",
+          "verse": 11,
+          "start": 109.4,
+          "end": 125.67
+        },
+        {
+          "key": "12",
+          "verse": 12,
+          "start": 125.67,
+          "end": 129.43
+        },
+        {
+          "key": "13",
+          "verse": 13,
+          "start": 129.43,
+          "end": 186.24
+        },
+        {
+          "key": "14",
+          "verse": 14,
+          "start": 186.24,
+          "end": 205.01
+        },
+        {
+          "key": "15",
+          "verse": 15,
+          "start": 205.01,
+          "end": 215.82
+        },
+        {
+          "key": "16",
+          "verse": 16,
+          "start": 215.82,
+          "end": 225.44
+        },
+        {
+          "key": "17",
+          "verse": 17,
+          "start": 225.44,
+          "end": 234.25
+        },
+        {
+          "key": "18",
+          "verse": 18,
+          "start": 234.25,
+          "end": 236.6
+        },
+        {
+          "key": "19",
+          "verse": 19,
+          "start": 236.6,
+          "end": 243.07
+        }
+      ],
+      "textSource": "Berean Standard Bible — public domain",
+      "method": "AI-generated song (YuE), Genesis 1:1–19",
+      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+    },
+    {
+      "voiceId": "hank",
+      "content": "bible",
+      "mode": "singing",
+      "audio": "originals/genesis-1/bible-singing-hank.m4a",
+      "duration": 219.660771,
+      "segments": [
+        {
+          "key": "1",
+          "verse": 1,
+          "start": 0.0,
+          "end": 18.6
+        },
+        {
+          "key": "2",
+          "verse": 2,
+          "start": 18.6,
+          "end": 30.36
+        },
+        {
+          "key": "3",
+          "verse": 3,
+          "start": 30.36,
+          "end": 35.24
+        },
+        {
+          "key": "4",
+          "verse": 4,
+          "start": 35.24,
+          "end": 44.36
+        },
+        {
+          "key": "5",
+          "verse": 5,
+          "start": 44.36,
+          "end": 61.24
+        },
+        {
+          "key": "6",
+          "verse": 6,
+          "start": 61.24,
+          "end": 71.24
+        },
+        {
+          "key": "7",
+          "verse": 7,
+          "start": 71.24,
+          "end": 82.52
+        },
+        {
+          "key": "8",
+          "verse": 8,
+          "start": 82.52,
+          "end": 94.64
+        },
+        {
+          "key": "9",
+          "verse": 9,
+          "start": 94.64,
+          "end": 106.4
+        },
+        {
+          "key": "10",
+          "verse": 10,
+          "start": 106.4,
+          "end": 117.36
+        },
+        {
+          "key": "11",
+          "verse": 11,
+          "start": 117.36,
+          "end": 130.2
+        },
+        {
+          "key": "12",
+          "verse": 12,
+          "start": 130.2,
+          "end": 143.37
+        },
+        {
+          "key": "13",
+          "verse": 13,
+          "start": 143.37,
+          "end": 149.12
+        },
+        {
+          "key": "14",
+          "verse": 14,
+          "start": 149.12,
+          "end": 163.28
+        },
+        {
+          "key": "15",
+          "verse": 15,
+          "start": 163.28,
+          "end": 172.42
+        },
+        {
+          "key": "16",
+          "verse": 16,
+          "start": 172.42,
+          "end": 184.16
+        },
+        {
+          "key": "17",
+          "verse": 17,
+          "start": 184.16,
+          "end": 195.96
+        },
+        {
+          "key": "18",
+          "verse": 18,
+          "start": 195.96,
+          "end": 209.89
+        },
+        {
+          "key": "19",
+          "verse": 19,
+          "start": 209.89,
+          "end": 219.66
+        }
+      ],
+      "textSource": "Berean Standard Bible — public domain",
+      "method": "AI-generated song (YuE), Genesis 1:1–19",
+      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+    },
+    {
+      "voiceId": "liz",
+      "content": "bible",
+      "mode": "singing",
+      "audio": "originals/genesis-1/bible-singing-liz.m4a",
+      "duration": 237.493696,
+      "segments": [
+        {
+          "key": "1",
+          "verse": 1,
+          "start": 0.0,
+          "end": 14.24
+        },
+        {
+          "key": "2",
+          "verse": 2,
+          "start": 14.24,
+          "end": 32.52
+        },
+        {
+          "key": "3",
+          "verse": 3,
+          "start": 32.52,
+          "end": 39.12
+        },
+        {
+          "key": "4",
+          "verse": 4,
+          "start": 39.12,
+          "end": 46.92
+        },
+        {
+          "key": "5",
+          "verse": 5,
+          "start": 46.92,
+          "end": 59.92
+        },
+        {
+          "key": "6",
+          "verse": 6,
+          "start": 59.92,
+          "end": 69.8
+        },
+        {
+          "key": "7",
+          "verse": 7,
+          "start": 69.8,
+          "end": 82.2
+        },
+        {
+          "key": "8",
+          "verse": 8,
+          "start": 82.2,
+          "end": 94.76
+        },
+        {
+          "key": "9",
+          "verse": 9,
+          "start": 94.76,
+          "end": 106.16
+        },
+        {
+          "key": "10",
+          "verse": 10,
+          "start": 106.16,
+          "end": 121.14
+        },
+        {
+          "key": "11",
+          "verse": 11,
+          "start": 121.14,
+          "end": 140.76
+        },
+        {
+          "key": "12",
+          "verse": 12,
+          "start": 140.76,
+          "end": 144.0
+        },
+        {
+          "key": "13",
+          "verse": 13,
+          "start": 144.0,
+          "end": 148.4
+        },
+        {
+          "key": "14",
+          "verse": 14,
+          "start": 148.4,
+          "end": 177.47
+        },
+        {
+          "key": "15",
+          "verse": 15,
+          "start": 177.47,
+          "end": 188.26
+        },
+        {
+          "key": "16",
+          "verse": 16,
+          "start": 188.26,
+          "end": 200.72
+        },
+        {
+          "key": "17",
+          "verse": 17,
+          "start": 200.72,
+          "end": 211.22
+        },
+        {
+          "key": "18",
+          "verse": 18,
+          "start": 211.22,
+          "end": 227.58
+        },
+        {
+          "key": "19",
+          "verse": 19,
+          "start": 227.58,
+          "end": 237.49
+        }
+      ],
+      "textSource": "Berean Standard Bible — public domain",
+      "method": "AI-generated song (YuE), Genesis 1:1–19",
+      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
     }
   ]
 }
