@@ -5563,7 +5563,7 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-mfour.m4a",
-      "duration": 220.05551,
+      "duration": 489.844535,
       "segments": [
         {
           "key": "1",
@@ -5677,19 +5677,91 @@
           "key": "19",
           "verse": 19,
           "start": 212.39,
-          "end": 220.06
+          "end": 221.56
+        },
+        {
+          "key": "20",
+          "verse": 20,
+          "start": 221.56,
+          "end": 245.48
+        },
+        {
+          "key": "21",
+          "verse": 21,
+          "start": 245.48,
+          "end": 265.04
+        },
+        {
+          "key": "22",
+          "verse": 22,
+          "start": 265.04,
+          "end": 283.28
+        },
+        {
+          "key": "23",
+          "verse": 23,
+          "start": 283.28,
+          "end": 294.04
+        },
+        {
+          "key": "24",
+          "verse": 24,
+          "start": 294.04,
+          "end": 315.28
+        },
+        {
+          "key": "25",
+          "verse": 25,
+          "start": 315.28,
+          "end": 329.48
+        },
+        {
+          "key": "26",
+          "verse": 26,
+          "start": 329.48,
+          "end": 358.32
+        },
+        {
+          "key": "27",
+          "verse": 27,
+          "start": 358.32,
+          "end": 369.88
+        },
+        {
+          "key": "28",
+          "verse": 28,
+          "start": 369.88,
+          "end": 388.72
+        },
+        {
+          "key": "29",
+          "verse": 29,
+          "start": 388.72,
+          "end": 404.24
+        },
+        {
+          "key": "30",
+          "verse": 30,
+          "start": 404.24,
+          "end": 428.72
+        },
+        {
+          "key": "31",
+          "verse": 31,
+          "start": 428.72,
+          "end": 450.4
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (DiffRhythm), Genesis 1:1–19",
-      "creation": "AI-generated barbershop quartet song made locally with DiffRhythm, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+      "method": "AI-generated song (DiffRhythm), Genesis 1:1–2:3",
+      "creation": "AI-generated barbershop quartet song made locally with DiffRhythm, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
     },
     {
       "voiceId": "sheila",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-sheila.m4a",
-      "duration": 230.040091,
+      "duration": 419.189116,
       "segments": [
         {
           "key": "1",
@@ -5803,19 +5875,91 @@
           "key": "19",
           "verse": 19,
           "start": 211.2,
-          "end": 230.04
+          "end": 231.54
+        },
+        {
+          "key": "20",
+          "verse": 20,
+          "start": 231.54,
+          "end": 243.54
+        },
+        {
+          "key": "21",
+          "verse": 21,
+          "start": 243.54,
+          "end": 262.54
+        },
+        {
+          "key": "22",
+          "verse": 22,
+          "start": 262.54,
+          "end": 278.54
+        },
+        {
+          "key": "23",
+          "verse": 23,
+          "start": 278.54,
+          "end": 284.54
+        },
+        {
+          "key": "24",
+          "verse": 24,
+          "start": 284.54,
+          "end": 293.54
+        },
+        {
+          "key": "25",
+          "verse": 25,
+          "start": 293.54,
+          "end": 306.54
+        },
+        {
+          "key": "26",
+          "verse": 26,
+          "start": 306.54,
+          "end": 318.54
+        },
+        {
+          "key": "27",
+          "verse": 27,
+          "start": 318.54,
+          "end": 326.54
+        },
+        {
+          "key": "28",
+          "verse": 28,
+          "start": 326.54,
+          "end": 339.54
+        },
+        {
+          "key": "29",
+          "verse": 29,
+          "start": 339.54,
+          "end": 348.54
+        },
+        {
+          "key": "30",
+          "verse": 30,
+          "start": 348.54,
+          "end": 361.54
+        },
+        {
+          "key": "31",
+          "verse": 31,
+          "start": 361.54,
+          "end": 372.54
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (DiffRhythm), Genesis 1:1–19",
-      "creation": "AI-generated pop song made locally with DiffRhythm, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+      "method": "AI-generated song (DiffRhythm), Genesis 1:1–2:3",
+      "creation": "AI-generated pop song made locally with DiffRhythm, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
     },
     {
       "voiceId": "finn",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-finn.m4a",
-      "duration": 230.040091,
+      "duration": 521.269116,
       "segments": [
         {
           "key": "1",
@@ -5929,19 +6073,91 @@
           "key": "19",
           "verse": 19,
           "start": 210.36,
-          "end": 230.04
+          "end": 231.54
+        },
+        {
+          "key": "20",
+          "verse": 20,
+          "start": 231.54,
+          "end": 266.8
+        },
+        {
+          "key": "21",
+          "verse": 21,
+          "start": 266.8,
+          "end": 291.4
+        },
+        {
+          "key": "22",
+          "verse": 22,
+          "start": 291.4,
+          "end": 299.4
+        },
+        {
+          "key": "23",
+          "verse": 23,
+          "start": 299.4,
+          "end": 314.4
+        },
+        {
+          "key": "24",
+          "verse": 24,
+          "start": 314.4,
+          "end": 326.4
+        },
+        {
+          "key": "25",
+          "verse": 25,
+          "start": 326.4,
+          "end": 346.4
+        },
+        {
+          "key": "26",
+          "verse": 26,
+          "start": 346.4,
+          "end": 370.4
+        },
+        {
+          "key": "27",
+          "verse": 27,
+          "start": 370.4,
+          "end": 379.4
+        },
+        {
+          "key": "28",
+          "verse": 28,
+          "start": 379.4,
+          "end": 412.4
+        },
+        {
+          "key": "29",
+          "verse": 29,
+          "start": 412.4,
+          "end": 431.4
+        },
+        {
+          "key": "30",
+          "verse": 30,
+          "start": 431.4,
+          "end": 450.4
+        },
+        {
+          "key": "31",
+          "verse": 31,
+          "start": 450.4,
+          "end": 472.4
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (DiffRhythm), Genesis 1:1–19",
-      "creation": "AI-generated sea shanty song made locally with DiffRhythm, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+      "method": "AI-generated song (DiffRhythm), Genesis 1:1–2:3",
+      "creation": "AI-generated sea shanty song made locally with DiffRhythm, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
     },
     {
       "voiceId": "chris",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-chris.m4a",
-      "duration": 243.066485,
+      "duration": 566.138685,
       "segments": [
         {
           "key": "1",
@@ -6055,19 +6271,91 @@
           "key": "19",
           "verse": 19,
           "start": 236.6,
-          "end": 243.07
+          "end": 244.57
+        },
+        {
+          "key": "20",
+          "verse": 20,
+          "start": 244.57,
+          "end": 277.69
+        },
+        {
+          "key": "21",
+          "verse": 21,
+          "start": 277.69,
+          "end": 304.69
+        },
+        {
+          "key": "22",
+          "verse": 22,
+          "start": 304.69,
+          "end": 316.69
+        },
+        {
+          "key": "23",
+          "verse": 23,
+          "start": 316.69,
+          "end": 328.69
+        },
+        {
+          "key": "24",
+          "verse": 24,
+          "start": 328.69,
+          "end": 349.69
+        },
+        {
+          "key": "25",
+          "verse": 25,
+          "start": 349.69,
+          "end": 375.69
+        },
+        {
+          "key": "26",
+          "verse": 26,
+          "start": 375.69,
+          "end": 403.69
+        },
+        {
+          "key": "27",
+          "verse": 27,
+          "start": 403.69,
+          "end": 421.69
+        },
+        {
+          "key": "28",
+          "verse": 28,
+          "start": 421.69,
+          "end": 444.69
+        },
+        {
+          "key": "29",
+          "verse": 29,
+          "start": 444.69,
+          "end": 461.69
+        },
+        {
+          "key": "30",
+          "verse": 30,
+          "start": 461.69,
+          "end": 486.69
+        },
+        {
+          "key": "31",
+          "verse": 31,
+          "start": 486.69,
+          "end": 511.69
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–19",
-      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:3",
+      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
     },
     {
       "voiceId": "hank",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-hank.m4a",
-      "duration": 219.660771,
+      "duration": 495.858707,
       "segments": [
         {
           "key": "1",
@@ -6181,19 +6469,91 @@
           "key": "19",
           "verse": 19,
           "start": 209.89,
-          "end": 219.66
+          "end": 221.16
+        },
+        {
+          "key": "20",
+          "verse": 20,
+          "start": 221.16,
+          "end": 245.16
+        },
+        {
+          "key": "21",
+          "verse": 21,
+          "start": 245.16,
+          "end": 268.16
+        },
+        {
+          "key": "22",
+          "verse": 22,
+          "start": 268.16,
+          "end": 280.16
+        },
+        {
+          "key": "23",
+          "verse": 23,
+          "start": 280.16,
+          "end": 291.16
+        },
+        {
+          "key": "24",
+          "verse": 24,
+          "start": 291.16,
+          "end": 312.16
+        },
+        {
+          "key": "25",
+          "verse": 25,
+          "start": 312.16,
+          "end": 332.16
+        },
+        {
+          "key": "26",
+          "verse": 26,
+          "start": 332.16,
+          "end": 354.16
+        },
+        {
+          "key": "27",
+          "verse": 27,
+          "start": 354.16,
+          "end": 371.16
+        },
+        {
+          "key": "28",
+          "verse": 28,
+          "start": 371.16,
+          "end": 393.16
+        },
+        {
+          "key": "29",
+          "verse": 29,
+          "start": 393.16,
+          "end": 411.16
+        },
+        {
+          "key": "30",
+          "verse": 30,
+          "start": 411.16,
+          "end": 434.16
+        },
+        {
+          "key": "31",
+          "verse": 31,
+          "start": 434.16,
+          "end": 454.16
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–19",
-      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:3",
+      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
     },
     {
       "voiceId": "liz",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-liz.m4a",
-      "duration": 237.493696,
+      "duration": 573.340227,
       "segments": [
         {
           "key": "1",
@@ -6307,12 +6667,84 @@
           "key": "19",
           "verse": 19,
           "start": 227.58,
-          "end": 237.49
+          "end": 238.99
+        },
+        {
+          "key": "20",
+          "verse": 20,
+          "start": 238.99,
+          "end": 267.99
+        },
+        {
+          "key": "21",
+          "verse": 21,
+          "start": 267.99,
+          "end": 290.99
+        },
+        {
+          "key": "22",
+          "verse": 22,
+          "start": 290.99,
+          "end": 307.99
+        },
+        {
+          "key": "23",
+          "verse": 23,
+          "start": 307.99,
+          "end": 319.99
+        },
+        {
+          "key": "24",
+          "verse": 24,
+          "start": 319.99,
+          "end": 336.99
+        },
+        {
+          "key": "25",
+          "verse": 25,
+          "start": 336.99,
+          "end": 363.99
+        },
+        {
+          "key": "26",
+          "verse": 26,
+          "start": 363.99,
+          "end": 390.99
+        },
+        {
+          "key": "27",
+          "verse": 27,
+          "start": 390.99,
+          "end": 414.99
+        },
+        {
+          "key": "28",
+          "verse": 28,
+          "start": 414.99,
+          "end": 445.99
+        },
+        {
+          "key": "29",
+          "verse": 29,
+          "start": 445.99,
+          "end": 467.99
+        },
+        {
+          "key": "30",
+          "verse": 30,
+          "start": 467.99,
+          "end": 487.99
+        },
+        {
+          "key": "31",
+          "verse": 31,
+          "start": 487.99,
+          "end": 512.99
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–19",
-      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–19 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:3",
+      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
     }
   ]
 }

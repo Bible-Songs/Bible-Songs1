@@ -4,11 +4,17 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.201 |
+| Release | 1.0.202 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 1 singing replaced by 6 approved AI songs (Gen 1:1–19) |
-| Previous release | 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 1 songs extended to Gen 1:1–2:3 (Part 2, YuE) |
+| Previous release | 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.202 Genesis 1 songs, Part 2
+
+- Each of the 6 songs now continues with Gen 1:20–2:3 (YuE takes chosen by Mike, 94–100% word check), joined after a 1.5 s pause.
+- Verse highlighting for verses 20–31 from Asus Whisper timing; Gen 2:1–3 sung at the end without highlighting.
+- Encoded with FFmpeg AAC 128k (Mac was off).
 
 ## 1.0.201 Genesis 1 songs
 
