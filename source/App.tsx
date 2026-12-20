@@ -279,6 +279,19 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   setVoiceChange(null);
   if(!next.includes(selectedRecording.id))setRecording(first);
  }
+ function chooseRecording(voiceId:string){
+  // A new singer while playing: carry on from the same verse in the new voice.
+  const track=audio.current;
+  const voice=availableRecordings.find(option=>option.id===voiceId);
+  if(!track||track.paused||track.ended||!voice||voiceId===selectedRecording.id){setRecording(voiceId);return;}
+  const now=track.currentTime;
+  const target=getTrack(voiceId);
+  const from=selectedEntry?.segments.find(segment=>now>=segment.start&&now<segment.end);
+  const to=from&&target?.segments.find(segment=>segment.verse===from.verse);
+  resume.current={audio:trackAudio(voice),start:to?to.start:target?.segments.length?target.segments[0]?.start??0:now};
+  setVoiceChange(null);
+  setRecording(voiceId);
+ }
  function toggleVoice(voiceId:string){
   const track=audio.current;
   if(voicePool.length===1&&!voicePool.includes(voiceId)&&track&&!track.paused&&!track.ended){
@@ -484,7 +497,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
    return <label className={'voice-option '+(chosen?'chosen':'')} key={option.id}>
     <div className="voice-option-heading">
      <input type={bibleReading?'checkbox':'radio'} name="recording" value={option.id} checked={chosen}
-      onChange={()=>bibleReading?toggleVoice(option.id):setRecording(option.id)}/>
+      onChange={()=>bibleReading?toggleVoice(option.id):chooseRecording(option.id)}/>
      <strong>{option.name}</strong><span>{option.badge}</span>
     </div>
     <p>{isReading?'Hear '+option.name.replace(/^Voice [0-9]+ · /,'')+' as a spoken reading, without music.':isBible?'Hear the complete Bible chapter set to an original melody in this synthetic voice.':option.description}</p>
