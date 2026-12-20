@@ -16,14 +16,14 @@ import scripture from '../public/originals/genesis-1/scripture.json';
 import listening from '../public/originals/genesis-1/listening.json';
 import singingChapterTimes from '../public/originals/genesis-1/singing-chapters.json';
 import {nextReadingVoice,readingBoundaries,type SentenceCue,type VoiceOrder} from './reading-cues';
-type Segment={key:string;verse?:number;section?:string;text?:string;start:number;end:number;sentenceCues?:SentenceCue[]};
+type Segment={key:string;verse?:number;section?:string;text?:string;start:number;end:number;sentenceCues?:SentenceCue[];lines?:([number,number|null]|null)[]};
 type ReadingTrack={voiceId:string;content:string;mode:string;audio:string;duration:number;segments:Segment[];creation:string};
 type Chapter={number:number;chapter:string;source:string;verses:{verse:number;text:string}[];recordings:ReadingTrack[]};
 type VoiceChange={voiceId:string;audio:string;at:number|null;start:number};
 const listeningTracks:ReadingTrack[]=listening.recordings;
 const books=['Genesis','Luke','Romans'] as const;
 // The Bible songs are single Genesis 1:1–3:13 files; each chapter plays its own part of the same file.
-const singingTimes=singingChapterTimes as Record<string,Record<string,Segment[]>>;
+const singingTimes=singingChapterTimes as unknown as Record<string,Record<string,Segment[]>>;
 const isBibleSinging=(track:ReadingTrack)=>track.mode==='singing'&&track.content==='bible';
 const singingFor=(number:number)=>listeningTracks.filter(isBibleSinging).flatMap(track=>{
  const segments=singingTimes[String(number)]?.[track.voiceId];
@@ -120,10 +120,15 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  const trackTitle=isBible?chapter.chapter:song.title;
  const cueTime=time+.001;
  const currentSegment=selectedEntry?.segments.find(s=>cueTime>=s.start&&cueTime<s.end);
+ // The last verse reached, kept during breaks so earlier verses stay hidden.
+ const reachedSegment=selectedEntry?.segments.findLast(s=>cueTime>=s.start);
  // In singing, each chapter is a part of one long file: play only that part.
  const chapterPart=isBible&&!isReading&&selectedEntry?.segments.length?selectedEntry.segments:undefined;
  const rangeStart=chapterPart&&chapterId(chapter)!=='1'?chapterPart[0]?.start??0:0;
- const rangeEnd=chapterPart?Math.min(chapterPart.at(-1)?.end??duration,duration):duration;
+ const loadedAudio=useRef('');
+ // Right after a singer change the duration state still belongs to the old file.
+ const fileLength=loadedAudio.current===selectedAudio?duration:selectedEntry?.duration||duration;
+ const rangeEnd=chapterPart?Math.min(chapterPart.at(-1)?.end??fileLength,fileLength):duration;
  const rangeLimited=!!chapterPart;
  const vocal=selectedRecording.id!=='instrumental';
  const audio=useRef<HTMLAudioElement>(null),chapterControls=useRef<HTMLElement>(null);
@@ -142,7 +147,6 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  },[playing,time,selectedAudio]);
  useEffect(()=>{try{const saved=localStorage.getItem(key+':voice');if(saved&&song.recordings.some(r=>r.id===saved))setRecording(saved)}catch{}},[key]);
  useEffect(()=>{if(audio.current)audio.current.volume=volume},[volume]);
- const loadedAudio=useRef('');
  useEffect(()=>{
   const track=audio.current;
   const transition=resume.current?.audio===selectedAudio?resume.current:null;
@@ -283,12 +287,52 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   // A new singer while playing: carry on from the same verse in the new voice.
   const track=audio.current;
   const voice=availableRecordings.find(option=>option.id===voiceId);
-  if(!track||track.paused||track.ended||!voice||voiceId===selectedRecording.id){setRecording(voiceId);return;}
+  if(voiceId===selectedRecording.id){setVoiceChange(null);return;}
+  if(!track||track.paused||track.ended||!voice){setVoiceChange(null);setRecording(voiceId);return;}
   const now=track.currentTime;
   const target=getTrack(voiceId);
   const from=selectedEntry?.segments.find(segment=>now>=segment.start&&now<segment.end);
-  const to=from&&target?.segments.find(segment=>segment.verse===from.verse);
-  resume.current={audio:trackAudio(voice),start:to?to.start:target?.segments.length?target.segments[0]?.start??0:now};
+  const match=(segment?:Segment)=>segment&&(target?.segments.find(item=>item.key===segment.key)??target?.segments.find(item=>item.verse===segment.verse));
+  // Let the current singer finish this line; the new singer starts on the next line.
+  if(from){
+   const here=match(from);
+   // Genesis 2 and 3: switch at the end of the line inside the verse.
+   if(from.lines&&here?.lines){
+    const old=from.lines,mine=here.lines;
+    let i=-1;
+    old.forEach((line,index)=>{if(line&&line[0]<=now)i=index;});
+    const cur=i>=0?old[i]:null;
+    let j=i+1;
+    while(j<old.length&&!(old[j]&&mine[j]))j++;
+    const oldNext=old[j],newNext=mine[j];
+    const sungEnd=cur?.[1]??null;
+    if(oldNext&&newNext){
+     const at=sungEnd!==null?Math.min(oldNext[0]-.1,sungEnd+.8):oldNext[0]-.1;
+     if(at<=now+.2){track.pause();resume.current={audio:trackAudio(voice),start:Math.max(newNext[0]-.1,0)};setVoiceChange(null);setRecording(voiceId);return;}
+     setVoiceChange({voiceId,audio:trackAudio(voice),at,start:Math.max(newNext[0]-.1,0)});
+     return;
+    }
+    // Last line of the verse: if it is already sung (repeat or interlude), switch now.
+    if(sungEnd!==null){
+     const list=selectedEntry?.segments??[];
+     const to=match(list[list.indexOf(from)+1]);
+     const start=to?.start??here.end;
+     if(now>=sungEnd+.3){track.pause();resume.current={audio:trackAudio(voice),start:Math.max(start-.3,0)};setVoiceChange(null);setRecording(voiceId);return;}
+     setVoiceChange({voiceId,audio:trackAudio(voice),at:Math.min(sungEnd+.8,from.end),start});
+     return;
+    }
+   }
+   const list=selectedEntry?.segments??[];
+   const next=list[list.indexOf(from)+1];
+   const to=match(next);
+   const start=to?.start??here?.end??0;
+   setVoiceChange({voiceId,audio:trackAudio(voice),at:from.end,start});
+   return;
+  }
+  // Between lines (intro or interlude): switch now, at the next line.
+  const upcoming=selectedEntry?.segments.find(segment=>segment.start>now);
+  const to=match(upcoming);
+  resume.current={audio:trackAudio(voice),start:to?Math.max(to.start-.3,0):target?.segments.length?target.segments[0]?.start??0:now};
   setVoiceChange(null);
   setRecording(voiceId);
  }
@@ -316,6 +360,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   track.currentTime=start;
   setTime(start);
   if(voiceOrder==='drama'&&bibleReading)queueFromPool(voicePool,start,voiceOrder);
+  else if(voiceChange&&!bibleReading)chooseRecording(voiceChange.voiceId);
   else if(voiceChange)queueVoice(voiceChange.voiceId,start);
  }
  function playFrom(start:number){
@@ -438,6 +483,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  }
  const visible=(tab!=='My favorites'||liked)&&[...chapters.map(item=>item.chapter),song.title].some(title=>title.toLowerCase().includes(query.trim().toLowerCase()));
  const currentSection=isBible?undefined:mode==='singing'?song.sections.find(s=>time>=s.start&&time<s.end):currentSegment?song.sections[Number(currentSegment.key.split('-')[0])]:undefined;
+ const reachedSection=isBible?undefined:mode==='singing'?song.sections.findLast(s=>time>=s.start):reachedSegment?song.sections[Number(reachedSegment.key.split('-')[0])]:undefined;
  return <div className={`shell original-library${activeAccountPage?' account-view':''}`} data-theme={appearance.dark?'dark':'light'} data-layout={appearance.layout?.toLowerCase()}><aside className="sidebar"><a className="brand" href={base}><span className="brand-icon"><Music2 size={25}/></span>Bible Songs</a><div className="tagline">SCRIPTURE. SET TO MUSIC.</div><nav>{([{name:'Bible',Icon:Compass},{name:'Listening Library',Icon:Headphones},{name:'My favorites',Icon:Heart}] as const).map(({name,Icon})=><button className={tab===name?'active':''} onClick={()=>navigate(name)} key={name}><Icon size={19}/>{name}</button>)}</nav><div className="side-label">BIBLE READINGS</div><button className="daily" onClick={read}><BookOpen size={20}/><span className="sidebar-reading-ranges">{readingRanges.map(range=><span key={range}>{range}</span>)}<small>Choose a chapter</small></span></button><div className="sidebar-account"><div className="side-label">ACCOUNT</div>
  <nav aria-label="Account pages">{accountPages.map(page=><button type="button" className={tab===page?'active':''} key={page} onClick={()=>navigate(page)}>{page}</button>)}</nav>
  <span className="sidebar-version">Version {APP_VERSION}</span></div></aside>
@@ -493,7 +539,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  <fieldset className="voice-choices" disabled={bibleReading&&voiceOrder==='drama'}>
   <legend className="visually-hidden">{bibleReading?'Choose reading voices':'Choose a vocal or instrumental recording'}</legend>
   {availableRecordings.map(option=>{
-   const chosen=bibleReading?voicePool.includes(option.id):selectedRecording.id===option.id;
+   const chosen=bibleReading?voicePool.includes(option.id):(voiceChange?.voiceId??selectedRecording.id)===option.id;
    return <label className={'voice-option '+(chosen?'chosen':'')} key={option.id}>
     <div className="voice-option-heading">
      <input type={bibleReading?'checkbox':'radio'} name="recording" value={option.id} checked={chosen}
@@ -504,8 +550,8 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
    </label>;
   })}
  </fieldset>
- {voiceChange&&voiceOrder!=='drama'&&voicePool.length===1&&<p className="queued-voice" role="status">
-  {song.recordings.find(option=>option.id===voiceChange.voiceId)?.name} will start after the current sentence.
+ {voiceChange&&(!bibleReading||voiceOrder!=='drama'&&voicePool.length===1)&&<p className="queued-voice" role="status">
+  {song.recordings.find(option=>option.id===voiceChange.voiceId)?.name} will start after the current {bibleReading?'sentence':'line'}.
  </p>}<details className="voice-creation-notes"><summary>How each voice was created</summary>{song.recordings.filter(r=>r.id!=='instrumental').map(option=><article key={option.id}><h3>{option.name}</h3><p>{!isBible&&!isReading?option.creation:getTrack(option.id)?.creation||option.creation}</p></article>)}<p className="voice-note">These are original synthetic options, not celebrity sound-alikes or artist-endorsed recordings. The neural voices are experimental and may still sound artificial.</p></details></section>
  {isBible&&<section className="listen-panel duration-panel"><div className="section-heading"><div><h2>Play by duration</h2><p>Plays {isReading?'the readings':'the songs'} chapter after chapter, then stops when the time is up.</p></div><Timer size={23}/></div>
   <div className="duration-controls"><label className="chapter-picker">Start from
@@ -528,16 +574,19 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
    <div className="scripture-text">{chapter.verses.map(verse=>{
     const segment=selectedEntry?.segments.find(item=>item.verse===verse.verse);
     const cues=segment?[{offset:0,start:segment.start},...(segment.sentenceCues??[])]:[];
+    // While playing, verses already sung or read are hidden so the controls stay close.
+    if(playing&&reachedSegment?.verse!==undefined&&verse.verse<reachedSegment.verse)return null;
     return <p key={verse.verse}><sup>{verse.verse}</sup>{cues.length?cues.map((cue,index)=>{
      const next=cues[index+1];
      const active=segment===currentSegment&&cueTime>=cue.start&&(!next||cueTime<next.start);
+     if(playing&&segment===currentSegment&&next&&cueTime>=next.start)return null;
      return <span key={cue.offset}><button type="button" className="text-cue" aria-current={active?'true':undefined}
       onClick={()=>playFrom(cue.start)}>{verse.text.slice(cue.offset,next?.offset).trimEnd()}</button>{next?' ':null}</span>;
     }):verse.text}</p>;
    })}</div>
    <a className="source-link" href={chapter.source} target="_blank" rel="noreferrer">View the Scripture source <ArrowUpRight size={14}/></a>
   </>:<><p className="reader-note">Tap or click a lyric line to play from there. These lyrics are an original adaptation of Genesis 1.</p>
-   <div className="lyric-sections">{song.sections.map((section,index)=>section.lines.length>0&&
+   <div className="lyric-sections">{song.sections.map((section,index)=>section.lines.length>0&&!(playing&&reachedSection&&index<song.sections.indexOf(reachedSection))&&
     <article key={index} className={playing&&currentSection===section?'current-section':''}>
      <span>{section.label}</span><small>{section.reference}</small>
      <p>{section.lines.map((line,lineIndex)=>{
@@ -546,6 +595,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
       const start=isReading?segment?.start:section.start+lineIndex*lineDuration;
       const end=isReading?segment?.end:section.start+(lineIndex+1)*lineDuration;
       const active=start!==undefined&&end!==undefined&&cueTime>=start&&cueTime<end;
+      if(playing&&reachedSection===section&&end!==undefined&&cueTime>=end)return null;
       return <span key={lineIndex}>{start===undefined?line:<button type="button" className="text-cue"
        aria-current={active?'true':undefined} onClick={()=>playFrom(start)}>{line}</button>}<br/></span>;
      })}</p>
