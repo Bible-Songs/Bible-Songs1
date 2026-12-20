@@ -290,3 +290,8 @@
 .caption-cc[aria-pressed=false]{background:#fcfdf9;color:#294e42;text-decoration:line-through;text-decoration-thickness:2px}
 .sermon-captions .prayer-animation-word{color:#fff}
 .sermon-captions .prayer-animation-word.caption-word-now{color:#ffd382}
+.duration-controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.duration-controls .continuous-reading{min-width:90px}
+.duration-controls .time-left{font-size:12px;color:#53684a;font-variant-numeric:tabular-nums}
+.transport .chapter-step:disabled{opacity:.35;cursor:default}
+@media(max-width:760px){.original-player .player-center{width:176px}.original-player .transport{gap:10px}}

@@ -10,12 +10,11 @@ import {mediaUrl} from './mediaUrl';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import BackToTop from './BackToTop';
 import {clearMediaSession,useMediaSession} from './media-session';
-import {Music2,Compass,Heart,BookOpen,Search,Play,Pause,Volume2,Repeat,ArrowUpRight,Headphones,Download} from 'lucide-react';
+import {Music2,Compass,Heart,BookOpen,Search,Play,Pause,Volume2,Repeat,ArrowUpRight,Headphones,Download,SkipBack,SkipForward,Timer} from 'lucide-react';
 import song from '../public/originals/genesis-1/song.json';
 import scripture from '../public/originals/genesis-1/scripture.json';
-import genesis2 from '../public/readings/genesis-2/chapter.json';
-import genesis3 from '../public/readings/genesis-3/chapter.json';
 import listening from '../public/originals/genesis-1/listening.json';
+import singingChapterTimes from '../public/originals/genesis-1/singing-chapters.json';
 import {nextReadingVoice,readingBoundaries,type SentenceCue,type VoiceOrder} from './reading-cues';
 type Segment={key:string;verse?:number;section?:string;text?:string;start:number;end:number;sentenceCues?:SentenceCue[]};
 type ReadingTrack={voiceId:string;content:string;mode:string;audio:string;duration:number;segments:Segment[];creation:string};
@@ -23,7 +22,16 @@ type Chapter={number:number;chapter:string;source:string;verses:{verse:number;te
 type VoiceChange={voiceId:string;audio:string;at:number|null;start:number};
 const listeningTracks:ReadingTrack[]=listening.recordings;
 const books=['Genesis','Luke','Romans'] as const;
-const firstChapter:Chapter={number:1,...scripture,recordings:listeningTracks};
+// The Bible songs are single Genesis 1:1–3:13 files; each chapter plays its own part of the same file.
+const singingTimes=singingChapterTimes as Record<string,Record<string,Segment[]>>;
+const isBibleSinging=(track:ReadingTrack)=>track.mode==='singing'&&track.content==='bible';
+const singingFor=(number:number)=>listeningTracks.filter(isBibleSinging).flatMap(track=>{
+ const segments=singingTimes[String(number)]?.[track.voiceId];
+ return segments?.length?[{...track,segments}]:[];
+});
+const firstChapter:Chapter={number:1,...scripture,recordings:[...listeningTracks.filter(track=>!isBibleSinging(track)),...singingFor(1)]};
+const hasSong=(chapter:Chapter)=>chapter.recordings.some(isBibleSinging);
+const durationChoices=[[10,'10 min'],[30,'30 min'],[60,'1 hour'],[120,'2 hours'],[180,'3 hours'],[300,'5 hours'],[420,'7 hours'],[600,'10 hours']] as const;
 const firstRecording=(()=>{
  const recording=song.recordings[0];
  if(!recording)throw new Error('Missing Genesis recording');
@@ -31,7 +39,8 @@ const firstRecording=(()=>{
 })();
 const chapters:Chapter[]=[
  firstChapter,
- ...Object.values(import.meta.glob<Chapter>('../public/readings/*/chapter.json',{eager:true,import:'default'})),
+ ...Object.values(import.meta.glob<Chapter>('../public/readings/*/chapter.json',{eager:true,import:'default'})).map(chapter=>
+  bookIndex(chapter)===0&&singingTimes[String(chapter.number)]?{...chapter,recordings:[...chapter.recordings,...singingFor(chapter.number)]}:chapter),
 ].sort((a,b)=>bookIndex(a)-bookIndex(b)||a.number-b.number);
 function bookIndex(chapter:Chapter){return books.findIndex(book=>chapter.chapter.startsWith(book+' '));}
 const chapterId=(chapter:Chapter)=>bookIndex(chapter)===0?String(chapter.number):chapter.chapter.toLowerCase().replace(' ','-');
@@ -70,7 +79,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   catch{}
  },[key,liked,speed,hiddenReadings]);
  function navigate(page:Tab){
-  if(page!=='Bible'&&page!=='My favorites'){audio.current?.pause();leaveBibleReading();}
+  if(page!=='Bible'&&page!=='My favorites'){audio.current?.pause();leaveBibleReading();setTimerLeft(null);}
   if(accountMenu.current)accountMenu.current.open=false;
   setTab(page);setQuery('');
  }
@@ -87,11 +96,16 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  const [readingVoices,setReadingVoices]=useState<string[]|null>(null);
  const [voiceOrder,setVoiceOrder]=useState<VoiceOrder>('rotating');
  const [continuing,setContinuing]=useState(false);
- const isReading=mode==='reading'||content!=='bible',isBible=content==='bible';
+ const [timerLeft,setTimerLeft]=useState<number|null>(null);
+ const [timerFrom,setTimerFrom]=useState(chapterId(firstChapter));
+ const [timerMinutes,setTimerMinutes]=useState(30);
+ const songMissing=content==='bible'&&mode==='singing'&&!hasSong(chapter);
+ const isReading=mode==='reading'||content!=='bible'||songMissing,isBible=content==='bible';
  const bibleReading=isBible&&isReading;
  const hasMusic=isBible&&chapterId(chapter)==='1';
  const tracks=isBible?chapter.recordings:listeningTracks;
- const getTrack=(voiceId:string)=>tracks.find(t=>t.voiceId===voiceId&&t.content===content&&t.mode===mode);
+ const playMode=isReading?'reading':'singing';
+ const getTrack=(voiceId:string)=>tracks.find(t=>t.voiceId===voiceId&&t.content===content&&t.mode===playMode);
  const availableRecordings=song.recordings.filter(r=>!isBible&&!isReading||r.id!=='instrumental'&&getTrack(r.id));
  const selectedRecording=availableRecordings.find(r=>r.id===recording)||availableRecordings[0]||firstRecording;
  const chapterVoices=readingVoices?.filter(id=>availableRecordings.some(voice=>voice.id===id));
@@ -106,39 +120,89 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  const trackTitle=isBible?chapter.chapter:song.title;
  const cueTime=time+.001;
  const currentSegment=selectedEntry?.segments.find(s=>cueTime>=s.start&&cueTime<s.end);
+ // In singing, each chapter is a part of one long file: play only that part.
+ const chapterPart=isBible&&!isReading&&selectedEntry?.segments.length?selectedEntry.segments:undefined;
+ const rangeStart=chapterPart&&chapterId(chapter)!=='1'?chapterPart[0]?.start??0:0;
+ const rangeEnd=chapterPart?Math.min(chapterPart.at(-1)?.end??duration,duration):duration;
+ const rangeLimited=!!chapterPart;
  const vocal=selectedRecording.id!=='instrumental';
  const audio=useRef<HTMLAudioElement>(null),chapterControls=useRef<HTMLElement>(null);
  const resume=useRef<{audio:string;start:number}|null>(null);
  const passageReader=useRef<HTMLElement>(null);
  const bottomPlayer=useRef<HTMLDivElement>(null);
+ const lastActive=useRef<Element|null>(null);
  useEffect(()=>{
-  if(!bibleReading||!playing)return;
-  const sentence=passageReader.current?.querySelector('[aria-current="true"]');
-  const player=bottomPlayer.current;
-  if(!sentence||!player)return;
-  const bounds=sentence.getBoundingClientRect();
-  const visibleBottom=player.getBoundingClientRect().top-16;
-  if(bounds.top<16||bounds.bottom>visibleBottom){
-   const top=bounds.top-(bounds.height<visibleBottom-32?(visibleBottom-bounds.height)/2:16);
-   if(Math.abs(top)>1)window.scrollBy({top,behavior:'instant'});
-  }
- },[bibleReading,playing,time,selectedAudio]);
+  // Each time a new line is reached, move it up to the top of the screen.
+  if(!playing){lastActive.current=null;return;}
+  const line=passageReader.current?.querySelector('[aria-current="true"]');
+  if(!line||line===lastActive.current)return;
+  lastActive.current=line;
+  const top=line.getBoundingClientRect().top-24;
+  if(Math.abs(top)>4)window.scrollBy({top,behavior:'smooth'});
+ },[playing,time,selectedAudio]);
  useEffect(()=>{try{const saved=localStorage.getItem(key+':voice');if(saved&&song.recordings.some(r=>r.id===saved))setRecording(saved)}catch{}},[key]);
  useEffect(()=>{if(audio.current)audio.current.volume=volume},[volume]);
+ const loadedAudio=useRef('');
  useEffect(()=>{
   const track=audio.current;
   const transition=resume.current?.audio===selectedAudio?resume.current:null;
   resume.current=null;
-  setTime(transition?.start??0);
-  setPlaying(false);
+  const start=transition?.start??rangeStart;
   setDuration(selectedEntry?.duration||song.duration);
-  if(track){
-   track.pause();
-   track.load();
-   if(transition){track.currentTime=transition.start;void play(track);}
-  }
   try{localStorage.setItem(key+':voice',selectedRecording.id)}catch{}
- },[selectedAudio,key]);
+  if(!track)return;
+  if(loadedAudio.current===selectedAudio){
+   // Same song file, another chapter: no reload, so the change is seamless.
+   if(Math.abs(track.currentTime-start)>.75){track.currentTime=start;setTime(start);}
+   if(transition){if(track.paused)void play(track);}
+   else track.pause();
+   return;
+  }
+  loadedAudio.current=selectedAudio;
+  setTime(start);
+  setPlaying(false);
+  track.pause();
+  track.load();
+  track.currentTime=start;
+  if(transition)void play(track);
+ },[selectedAudio,chapterId(chapter),playMode,key]);
+ const finishRef=useRef<()=>void>(()=>{});
+ const rangeDone=useRef(false);
+ useEffect(()=>{
+  const track=audio.current;
+  rangeDone.current=false;
+  if(!track||!rangeLimited)return;
+  let timer:number|undefined;
+  function check(){
+   window.clearTimeout(timer);
+   if(!track||track.paused||track.seeking||track.ended)return;
+   const remaining=rangeEnd-track.currentTime;
+   if(remaining>.02){
+    rangeDone.current=false;
+    timer=window.setTimeout(check,Math.min(250,Math.max(8,1000*remaining/track.playbackRate)));
+    return;
+   }
+   if(!rangeDone.current){rangeDone.current=true;finishRef.current();}
+  }
+  const events=['playing','timeupdate','seeked','ratechange'];
+  events.forEach(event=>track.addEventListener(event,check));
+  check();
+  return ()=>{
+   window.clearTimeout(timer);
+   events.forEach(event=>track.removeEventListener(event,check));
+  };
+ },[rangeLimited,rangeEnd,selectedAudio]);
+ useEffect(()=>{
+  if(timerLeft===null||!playing)return;
+  const id=window.setInterval(()=>setTimerLeft(left=>left===null?null:Math.max(0,left-1)),1000);
+  return ()=>window.clearInterval(id);
+ },[timerLeft===null,playing]);
+ useEffect(()=>{
+  if(timerLeft!==0)return;
+  audio.current?.pause();
+  setTimerLeft(null);
+  setMessage('Play by duration has finished.');
+ },[timerLeft]);
  useEffect(()=>{
   const track=audio.current;
   if(!track||!voiceChange||voiceChange.at===null)return;
@@ -170,7 +234,13 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
    if(!(error instanceof DOMException&&error.name==='AbortError'))setMessage('The audio could not start. Please try again.');
   }
  }
- function toggle(){const track=audio.current;if(track){if(playing)track.pause();else void play(track);}}
+ function toggle(){
+  const track=audio.current;
+  if(!track)return;
+  if(playing){track.pause();return;}
+  if(rangeLimited&&(track.currentTime>=rangeEnd-.1||track.currentTime<rangeStart-.5)){track.currentTime=rangeStart;setTime(rangeStart);}
+  void play(track);
+ }
  useMediaSession(audio,{title:trackTitle,artist:isBible?'Berean Standard Bible':'Original lyrics',album:'Bible Songs'},{play:()=>{const track=audio.current;if(track)void play(track);},stop:()=>{audio.current?.pause();clearMediaSession();}},playing);
  useEffect(()=>{
   if(audio.current)audio.current.playbackRate=speed;
@@ -267,53 +337,79 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   setContinuing(true);
   if(track.paused)void play(track);
  }
+ function entryFor(next:Chapter,voiceId:string){
+  const sing=mode==='singing'&&hasSong(next);
+  const options=next.recordings.filter(track=>track.content==='bible'&&track.mode===(sing?'singing':'reading'));
+  return options.find(track=>track.voiceId===voiceId)??options.find(track=>readingVoices?.includes(track.voiceId))
+   ??song.recordings.filter(r=>r.id!=='instrumental').map(r=>options.find(track=>track.voiceId===r.id)).find(Boolean);
+ }
+ const startFor=(next:Chapter,entry:ReadingTrack)=>entry.mode==='singing'&&chapterId(next)!=='1'?entry.segments[0]?.start??0:0;
+ function switchChapter(next:Chapter,autoplay:boolean,voiceId=selectedRecording.id){
+  setVoiceChange(null);
+  const entry=entryFor(next,voiceId);
+  const track=audio.current;
+  if(entry&&next===chapter&&entry.audio===selectedAudio&&track){
+   const start=startFor(next,entry);
+   track.currentTime=start;
+   setTime(start);
+   if(autoplay)void play(track);
+   return;
+  }
+  if(entry){
+   if(autoplay)resume.current={audio:entry.audio,start:startFor(next,entry)};
+   if(entry.mode===mode)setRecording(entry.voiceId);
+  }
+  setChapter(next);
+  setQuery('');
+ }
+ function chapterStep(current:Chapter,step:number){
+  return chapters[(chapters.indexOf(current)+step+chapters.length)%chapters.length]??current;
+ }
+ function followingChapter(current:Chapter){
+  const next=chapterStep(current,1);
+  // Singing: after the last song, go back to the chosen chapter.
+  if(mode==='singing'&&hasSong(current)&&!hasSong(next))
+   return chapters.find(item=>chapterId(item)===timerFrom&&hasSong(item))??chapters.find(hasSong)??next;
+  return next;
+ }
  function finishTrack(){
+  const track=audio.current;
+  if(repeat&&rangeLimited&&track){track.currentTime=rangeStart;setTime(rangeStart);void play(track);return;}
+  if(isBible&&(continuing||timerLeft!==null)){
+   const voiceId=bibleReading&&voiceOrder==='drama'?'warm':voiceChange?.voiceId??selectedRecording.id;
+   switchChapter(followingChapter(chapter),true,voiceId);
+   return;
+  }
   setPlaying(false);
+  if(rangeLimited)track?.pause();
   if(!bibleReading)return;
   const voiceId=voiceOrder==='drama'?'warm':voiceChange?.voiceId??selectedRecording.id;
   setVoiceChange(null);
-  const next=continuing?chapters[(chapters.indexOf(chapter)+1)%chapters.length]:undefined;
-  if(next){
-   const readings=next.recordings.filter(track=>track.mode==='reading'&&track.content==='bible');
-   const entry=readings.find(track=>track.voiceId===voiceId)??readings.find(track=>readingVoices?.includes(track.voiceId))??readings[0];
-   if(entry){
-    const track=audio.current;
-    if(entry.audio===selectedAudio&&track){
-     track.currentTime=0;
-     setTime(0);
-     void play(track);
-     return;
-    }
-    resume.current={audio:entry.audio,start:0};
-    setRecording(entry.voiceId);
-    setChapter(next);
-    setQuery('');
-    return;
-   }
-  }
   setContinuing(false);
   if(voiceChange){
    if(repeat)resume.current={audio:voiceChange.audio,start:0};
    setRecording(voiceId);
   }
  }
+ finishRef.current=finishTrack;
+ function startTimer(){
+  const target=chapters.find(item=>chapterId(item)===timerFrom)??chapter;
+  setRepeat(false);
+  setContinuing(false);
+  setTimerLeft(timerMinutes*60);
+  switchChapter(target,true);
+ }
+ function stopTimer(){setTimerLeft(null);audio.current?.pause();}
+ const clock=(seconds:number)=>`${Math.floor(seconds/3600)}:${String(Math.floor(seconds%3600/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`;
  function favorite(){setLiked(!liked);}
  function read(){setContent('bible');setMode('reading');setTab('Bible');setQuery('');requestAnimationFrame(()=>chapterControls.current?.scrollIntoView({behavior:'smooth',block:'start'}))}
  function chooseChapter(id:string){
   const next=chapters.find(item=>chapterId(item)===id);
   if(!next||next===chapter)return;
-  setVoiceChange(null);
-  if(continuing){
-   const readings=next.recordings.filter(track=>track.mode==='reading'&&track.content==='bible');
-   const entry=readings.find(track=>track.voiceId===selectedRecording.id)??readings.find(track=>readingVoices?.includes(track.voiceId))??readings[0];
-   if(entry&&audio.current&&!audio.current.paused)resume.current={audio:entry.audio,start:0};
-  }
-  setChapter(next);
-  if(chapterId(next)!=='1')setMode('reading');
+  switchChapter(next,!!audio.current&&!audio.current.paused);
  }
  function chooseBible(){
   setContent('bible');
-  if(chapterId(chapter)!=='1')setMode('reading');
  }
  function leaveBibleReading(){
   resume.current=null;
@@ -360,8 +456,8 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
 
  {tab==='Listening Library'&&<ListeningLibrary speed={speed} onSpeed={setSpeed} hiddenReadings={hiddenReadings} onRemove={id=>setHiddenReadings(current=>Array.from(new Set([...current,id])).sort())}/>}
  {!activeAccountPage&&tab!=='Listening Library'&&<div className="content"><div className="page-heading"><div><div className="eyebrow"><span/> BIBLE SONGS ORIGINALS</div><h1>{tab==='My favorites'?'Keep the music close.':'A new beginning, in song.'}</h1><p>Hear {readingRange}, then explore the original musical setting of Genesis 1.</p></div><span className="edition">ORIGINAL COLLECTION <Music2 size={15}/></span></div>
- {visible?<><section className="hero" style={{backgroundImage:`linear-gradient(90deg,rgba(15,37,31,.79),rgba(15,37,31,.08)),url(${photo})`}}><div className="hero-content"><span className="hero-label"><span/> {isBible?chapter.chapter.toUpperCase():'GENESIS 1'} · {isBible?'BEREAN STANDARD BIBLE':'ORIGINAL SONG LYRICS'}</span><h2>{isBible?(chapterId(chapter)==='1'?<>The story<br/>of creation.</>:chapter.chapter):<>Let There<br/>Be Light.</>}</h2><p>{vocal?selectedRecording.name:'Instrumental only'} <span>·</span> {isReading?'Spoken reading':'Sung setting · Genesis 1:1–2:3'}</p><button className="cream-button" onClick={toggle}>{playing?<Pause size={17}/>:<Play size={17} fill="currentColor"/>}{playing?'Pause':isReading?'Play reading':vocal?'Play singing':'Play instrumental'}</button></div><div className="hero-caption">{isBible?`${chapter.chapter.toUpperCase()} · COMPLETE CHAPTER`:'OUR ORIGINAL ADAPTATION'}</div></section>
- <section className="original-status"><Music2 size={22}/><div><strong>Choose the voice for your listening moment</strong><p>{isBible?`Hear the complete ${chapter.chapter} chapter in the Berean Standard Bible. ${hasMusic?'Choose reading or singing.':'Choose a reading voice.'}`:'These original song lyrics adapt Genesis 1; they are not the complete chapter word for word.'} All voices are synthetic and made with free local tools.</p></div><button className={liked?'liked':''} onClick={favorite} aria-label={liked?'Remove favorite':'Save favorite'}><Heart size={21} fill={liked?'currentColor':'none'}/></button></section>
+ {visible?<><section className="hero" style={{backgroundImage:`linear-gradient(90deg,rgba(15,37,31,.79),rgba(15,37,31,.08)),url(${photo})`}}><div className="hero-content"><span className="hero-label"><span/> {isBible?chapter.chapter.toUpperCase():'GENESIS 1'} · {isBible?'BEREAN STANDARD BIBLE':'ORIGINAL SONG LYRICS'}</span><h2>{isBible?(chapterId(chapter)==='1'?<>The story<br/>of creation.</>:chapter.chapter):<>Let There<br/>Be Light.</>}</h2><p>{vocal?selectedRecording.name:'Instrumental only'} <span>·</span> {isReading?'Spoken reading':'Sung setting · Genesis 1:1–3:13'}</p><button className="cream-button" onClick={toggle}>{playing?<Pause size={17}/>:<Play size={17} fill="currentColor"/>}{playing?'Pause':isReading?'Play reading':vocal?'Play singing':'Play instrumental'}</button></div><div className="hero-caption">{isBible?`${chapter.chapter.toUpperCase()} · COMPLETE CHAPTER`:'OUR ORIGINAL ADAPTATION'}</div></section>
+ <section className="original-status"><Music2 size={22}/><div><strong>Choose the voice for your listening moment</strong><p>{isBible?`Hear the complete ${chapter.chapter} chapter in the Berean Standard Bible. Choose reading or singing.`:'These original song lyrics adapt Genesis 1; they are not the complete chapter word for word.'} All voices are synthetic and made with free local tools.</p></div><button className={liked?'liked':''} onClick={favorite} aria-label={liked?'Remove favorite':'Save favorite'}><Heart size={21} fill={liked?'currentColor':'none'}/></button></section>
  <section className="listen-panel vocal-choice-panel" ref={chapterControls}><div className="section-heading"><div><h2>Your choice of vocal</h2><p>Select the words, choose reading or singing, then choose a voice.</p></div><div className="listening-controls">
   {isBible&&<div className="chapter-actions"><label className="chapter-picker">Chapter
    <select value={chapterId(chapter)} onChange={event=>{setQuery('');chooseChapter(event.target.value);}}>
@@ -369,7 +465,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
    </select>
   </label>{bibleReading&&<button type="button" className="continuous-reading" aria-pressed={continuing}
    onClick={continueChapters}>Continuous reading</button>}</div>}
-  <div className="listening-toggle content-toggle" role="group" aria-label="Choose text"><button type="button" aria-pressed={isBible} onClick={chooseBible}>Bible (Berean Standard Bible)</button><button type="button" aria-pressed={!isBible} onClick={()=>{if(isBible)leaveBibleReading();setContent('lyrics');}}>Song lyrics</button></div><div className="listening-toggle" role="group" aria-label="Choose reading or singing"><button type="button" aria-pressed={isReading} onClick={()=>setMode('reading')}>Reading</button><button type="button" aria-pressed={!isReading} disabled={!hasMusic} onClick={()=>{if(isReading)leaveBibleReading();setMode('singing');}}>Singing</button></div>{!hasMusic&&<small className="chapter-mode-note">Singing is available for Genesis 1 (Bible text).</small>}{hasMusic&&!isReading&&<small className="chapter-mode-note">Songs cover Genesis 1:1–2:3, all seven days of creation.</small>}</div></div>{bibleReading&&<div className="reading-voice-options">
+  <div className="listening-toggle content-toggle" role="group" aria-label="Choose text"><button type="button" aria-pressed={isBible} onClick={chooseBible}>Bible (Berean Standard Bible)</button><button type="button" aria-pressed={!isBible} onClick={()=>{if(isBible)leaveBibleReading();setTimerLeft(null);setContent('lyrics');}}>Song lyrics</button></div><div className="listening-toggle" role="group" aria-label="Choose reading or singing"><button type="button" aria-pressed={mode==='reading'||!isBible} onClick={()=>setMode('reading')}>Reading</button><button type="button" aria-pressed={isBible&&mode==='singing'} disabled={!isBible} onClick={()=>{if(mode!=='singing')leaveBibleReading();setMode('singing');}}>Singing</button></div>{songMissing&&<small className="chapter-mode-note">Song coming soon for {chapter.chapter}. Playing the reading for now.</small>}{isBible&&!isReading&&<small className="chapter-mode-note">Songs cover Genesis 1:1–3:13; each chapter plays its own part.</small>}</div></div>{bibleReading&&<div className="reading-voice-options">
   <p>{voiceOrder==='drama'?'Drama assigns voices to the narrator and characters at sentence boundaries.':'Choose several voices before playing to change voices after each sentence. With one selected, choosing another during playback switches to it.'}</p>
   <div className="voice-order" role="group" aria-label="Reading voice order">
    <button type="button" aria-pressed={voiceOrder==='rotating'} onClick={()=>chooseVoiceOrder('rotating')}>Rotating voices</button>
@@ -398,10 +494,22 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  {voiceChange&&voiceOrder!=='drama'&&voicePool.length===1&&<p className="queued-voice" role="status">
   {song.recordings.find(option=>option.id===voiceChange.voiceId)?.name} will start after the current sentence.
  </p>}<details className="voice-creation-notes"><summary>How each voice was created</summary>{song.recordings.filter(r=>r.id!=='instrumental').map(option=><article key={option.id}><h3>{option.name}</h3><p>{!isBible&&!isReading?option.creation:getTrack(option.id)?.creation||option.creation}</p></article>)}<p className="voice-note">These are original synthetic options, not celebrity sound-alikes or artist-endorsed recordings. The neural voices are experimental and may still sound artificial.</p></details></section>
+ {isBible&&<section className="listen-panel duration-panel"><div className="section-heading"><div><h2>Play by duration</h2><p>Plays {isReading?'the readings':'the songs'} chapter after chapter, then stops when the time is up.</p></div><Timer size={23}/></div>
+  <div className="duration-controls"><label className="chapter-picker">Start from
+   <select value={timerFrom} onChange={event=>setTimerFrom(event.target.value)}>
+    {chapters.map(item=><option key={chapterId(item)} value={chapterId(item)}>{item.chapter}</option>)}
+   </select></label>
+  <label className="chapter-picker">Duration
+   <select value={timerMinutes} onChange={event=>setTimerMinutes(Number(event.target.value))}>
+    {durationChoices.map(([minutes,label])=><option key={minutes} value={minutes}>{label}</option>)}
+   </select></label>
+  <button type="button" className="continuous-reading" aria-pressed={timerLeft!==null} onClick={timerLeft===null?startTimer:stopTimer}>{timerLeft===null?'Start':'Stop'}</button>
+  {timerLeft!==null&&<span className="time-left" role="status">Time left {clock(timerLeft)}</span>}</div>
+ </section>}
  <section className="listen-panel original-reader" ref={passageReader}>
   <div className="section-heading"><div>
    <h2>{isBible?`${chapter.chapter} — Berean Standard Bible`:'The song lyrics'}</h2>
-   <p>{isBible?chapter===firstChapter?'Genesis 1:1–3:13 · public-domain text':`Complete chapter · verses 1–${chapter.verses.length} · public-domain text`:'An original adaptation of Genesis 1'}</p>
+   <p>{isBible?`Complete chapter · verses 1–${chapter.verses.length} · public-domain text`:'An original adaptation of Genesis 1'}</p>
   </div><Headphones size={23}/></div>
   {isBible?<><p className="reader-note">Tap or click a sentence to play from there.</p>
    <div className="scripture-text">{chapter.verses.map(verse=>{
@@ -414,10 +522,6 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
       onClick={()=>playFrom(cue.start)}>{verse.text.slice(cue.offset,next?.offset).trimEnd()}</button>{next?' ':null}</span>;
     }):verse.text}</p>;
    })}</div>
-   {chapter===firstChapter&&<><h3 className="extra-chapter">Genesis 2</h3>
-   <div className="scripture-text">{genesis2.verses.map(verse=><p key={verse.verse}><sup>{verse.verse}</sup>{verse.text}</p>)}</div>
-   <h3 className="extra-chapter">Genesis 3</h3><p className="reader-note">Songs cover verses 1–13 so far.</p>
-   <div className="scripture-text">{genesis3.verses.filter(verse=>verse.verse<=13).map(verse=><p key={verse.verse}><sup>{verse.verse}</sup>{verse.text}</p>)}</div></>}
    <a className="source-link" href={chapter.source} target="_blank" rel="noreferrer">View the Scripture source <ArrowUpRight size={14}/></a>
   </>:<><p className="reader-note">Tap or click a lyric line to play from there. These lyrics are an original adaptation of Genesis 1.</p>
    <div className="lyric-sections">{song.sections.map((section,index)=>section.lines.length>0&&
@@ -437,7 +541,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
   </>}
  </section><section className="listen-panel"><div className="section-heading"><div><h2>{isBible?'About this chapter':'From composition to song'}</h2><p>{isBible?'The complete Berean Standard Bible text, in your chosen voice.':'The starting point for our own recording.'}</p></div></div><div className="production-grid"><div><span className="step-number">01</span><h3>{isBible?'Public-domain Scripture':'Words & melody'}</h3><p>{isBible?`${chapter.chapter}, verses 1–${chapter.verses.length}, using the complete Berean Standard Bible text.`:'Original adapted lyrics and melody prepared, with Genesis 1 as the source.'}</p></div><div><span className="step-number">02</span><h3>{hasMusic?'Instrumental demo':'Sentence navigation'}</h3><p>{hasMusic?'A synthesized melody and accompaniment, created here without external recordings or samples.':'Select any sentence to play from that point and continue through the chapter.'}</p></div><div><span className="step-number">03</span><h3>Choose a vocal</h3><p>{hasMusic?'Try the different synthetic vocal styles, each fitted to the original melody with free local processing.':'Listen to the complete chapter in any of the synthetic reading voices.'} Read how each was created above.</p></div></div><div className="original-downloads">{availableRecordings.filter(r=>r.id!=='instrumental').map(r=><a key={r.id} href={mediaUrl(trackAudio(r))} download><Download size={15}/>{r.name} · {isReading?'reading':'singing'}</a>)}{hasMusic&&<><a href={mediaUrl(song.audio)} download><Download size={15}/>Instrumental WAV</a><a href={base+song.midi} download><Download size={15}/>Editable MIDI</a><a href={base+song.lyrics} download><Download size={15}/>Song lyrics</a></>}</div></section><div className="original-rights"><strong>Source & credits</strong><p>Scripture reference: <a href="https://berean.bible/terms.htm" target="_blank" rel="noreferrer">Berean Standard Bible (BSB) (public domain)</a>. {isBible?'This recording uses the complete Berean Standard Bible chapter.':'Song lyrics are an original adaptation, not a verbatim Bible translation.'} New melody, arrangement and free local synthetic vocal prepared for Bible Songs. No third-party song recordings or paid generation services are used. The current voices use pretrained Kokoro speech profiles.</p><p>Earlier Voice 3 and Voice 4 composite speech sources: <a href="https://www.openslr.org/141/" target="_blank" rel="noreferrer">LibriTTS-R (Koizumi et al., 2023)</a> and <a href="https://doi.org/10.7488/ds/2645" target="_blank" rel="noreferrer">VCTK (Yamagishi, Veaux &amp; MacDonald, 2019)</a>, both <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Changes include subset selection, local speech-model or speaker-profile adaptation, and synthetic singing processing. <a href={base+'originals/genesis-1/listening-credits.md'} target="_blank" rel="noreferrer">Reading and singing credits</a>. {song.recordings.filter(r=>r.credits).map(r=><span key={r.id}><a href={base+r.credits} target="_blank" rel="noreferrer">{r.name} credits</a>. </span>)}</p></div></>:<section className="listen-panel"><h2>{tab==='My favorites'?'No original favorites yet.':'No matching original songs.'}</h2><p>{tab==='My favorites'?'Save “Let There Be Light” using the heart beside the demo.':'Try “Genesis” or “Light”.'}</p><button className="cream-button" onClick={()=>{setTab('Bible');setQuery('')}}>Explore Genesis 1</button></section>}
  <footer><span>Slow down. Listen deeply. Carry the Word with you.</span><span>Bible Songs <Music2 size={14}/></span></footer><p className="copyright-notice app-copyright">© 2026 Bible Songs. Public-domain Scripture is excluded from this copyright notice. Third-party assets belong to their respective owners.<span className="app-version">Version {APP_VERSION}</span></p></div>}</main>
- <audio ref={audio} src={selectedAudio?mediaUrl(selectedAudio):undefined} preload="metadata" loop={repeat&&!(bibleReading&&(continuing||voiceChange?.at===null))} onPlaying={event=>startTrack(event.currentTarget)} onSeeked={event=>{if(!event.currentTarget.paused&&bibleReading&&!voiceChange)startTrack(event.currentTarget);}} onPause={()=>setPlaying(false)} onEnded={finishTrack} onLoadedMetadata={()=>setDuration(audio.current?.duration||selectedEntry?.duration||song.duration)} onTimeUpdate={()=>setTime(audio.current?.currentTime||0)} onError={()=>setMessage('The audio could not load. Please refresh and try again.')}/>
- {!activeAccountPage&&tab!=='Listening Library'&&<div className="player original-player" ref={bottomPlayer}><div className="now-playing"><img src={photo} alt="Peaceful mountain lake"/><div><strong>{trackTitle}</strong><span>{isBible?'Berean Standard Bible':'Original lyrics'} · {isReading?'Reading':'Singing'} · {vocal?selectedRecording.name:'Instrumental'}</span></div><div className="favorite-version"><button className={liked?'liked':''} aria-label={liked?'Remove original favorite':'Save original favorite'} onClick={favorite}><Heart size={19} fill={liked?'currentColor':'none'}/></button><span className="player-version">Version {APP_VERSION}</span><BackToTop/></div></div><div className="player-center"><div className="transport"><button className="original-repeat" aria-label="Repeat audio" aria-pressed={repeat} disabled={continuing} onClick={()=>setRepeat(!repeat)}><Repeat size={16} className={repeat?'selected':''}/></button><button className="main-play" aria-label={playing?'Pause audio':'Play audio'} onClick={toggle}>{playing?<Pause size={20} fill="currentColor"/>:<Play size={20} fill="currentColor"/>}</button><PlaybackSpeed speed={speed} onChange={setSpeed}/><span className="original-format">{isReading?'READING':'SINGING'}</span></div><div className="progress"><span>{fmt(time)}</span><input aria-label="Seek original audio" type="range" min="0" max={duration} step=".1" value={time} onChange={e=>seekTo(+e.target.value)}/><span>{fmt(duration)}</span></div></div><div className="player-right"><Volume2 size={18}/><input aria-label="Volume" type="range" min="0" max="1" step=".01" value={volume} onChange={e=>setVolume(+e.target.value)}/><span className="quality">ORIGINAL</span></div></div>}
+ <audio ref={audio} src={selectedAudio?mediaUrl(selectedAudio):undefined} preload="metadata" loop={repeat&&!rangeLimited&&timerLeft===null&&!(bibleReading&&(continuing||voiceChange?.at===null))} onPlaying={event=>startTrack(event.currentTarget)} onSeeked={event=>{if(!event.currentTarget.paused&&bibleReading&&!voiceChange)startTrack(event.currentTarget);}} onPause={()=>setPlaying(false)} onEnded={()=>{if(!rangeLimited||!rangeDone.current)finishTrack();}} onLoadedMetadata={()=>setDuration(audio.current?.duration||selectedEntry?.duration||song.duration)} onTimeUpdate={()=>setTime(audio.current?.currentTime||0)} onError={()=>setMessage('The audio could not load. Please refresh and try again.')}/>
+ {!activeAccountPage&&tab!=='Listening Library'&&<div className="player original-player" ref={bottomPlayer}><div className="now-playing"><img src={photo} alt="Peaceful mountain lake"/><div><strong>{trackTitle}</strong><span>{isBible?'Berean Standard Bible':'Original lyrics'} · {isReading?'Reading':'Singing'} · {vocal?selectedRecording.name:'Instrumental'}</span></div><div className="favorite-version"><button className={liked?'liked':''} aria-label={liked?'Remove original favorite':'Save original favorite'} onClick={favorite}><Heart size={19} fill={liked?'currentColor':'none'}/></button><span className="player-version">Version {APP_VERSION}</span><BackToTop/></div></div><div className="player-center"><div className="transport"><button className="original-repeat" aria-label="Repeat audio" aria-pressed={repeat} disabled={continuing} onClick={()=>setRepeat(!repeat)}><Repeat size={16} className={repeat?'selected':''}/></button><button className="chapter-step" aria-label="Previous chapter" disabled={!isBible} onClick={()=>switchChapter(chapterStep(chapter,-1),playing)}><SkipBack size={18}/></button><button className="main-play" aria-label={playing?'Pause audio':'Play audio'} onClick={toggle}>{playing?<Pause size={20} fill="currentColor"/>:<Play size={20} fill="currentColor"/>}</button><button className="chapter-step" aria-label="Next chapter" disabled={!isBible} onClick={()=>switchChapter(chapterStep(chapter,1),playing)}><SkipForward size={18}/></button><PlaybackSpeed speed={speed} onChange={setSpeed}/><span className="original-format">{isReading?'READING':'SINGING'}</span></div><div className="progress"><span>{fmt(Math.max(0,time-rangeStart))}</span><input aria-label="Seek original audio" type="range" min={rangeStart} max={rangeEnd} step=".1" value={Math.min(Math.max(time,rangeStart),rangeEnd)} onChange={e=>seekTo(+e.target.value)}/><span>{fmt(Math.max(0,rangeEnd-rangeStart))}</span></div></div><div className="player-right"><Volume2 size={18}/><input aria-label="Volume" type="range" min="0" max="1" step=".01" value={volume} onChange={e=>setVolume(+e.target.value)}/><span className="quality">ORIGINAL</span></div></div>}
  {message&&<div className="toast" role="status">{message}<button aria-label="Dismiss" onClick={()=>setMessage('')}>×</button></div>}</div>
 }
