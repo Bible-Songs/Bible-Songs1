@@ -5563,601 +5563,601 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-mfour.m4a",
-      "duration": 489.844535,
+      "duration": 753.859048,
       "segments": [
         {
           "key": "1",
           "verse": 1,
           "start": 0.0,
-          "end": 14.4
+          "end": 15.7
         },
         {
           "key": "2",
           "verse": 2,
-          "start": 14.4,
-          "end": 30.16
+          "start": 15.7,
+          "end": 32.92
         },
         {
           "key": "3",
           "verse": 3,
-          "start": 30.16,
-          "end": 36.12
+          "start": 32.92,
+          "end": 39.8
         },
         {
           "key": "4",
           "verse": 4,
-          "start": 36.12,
-          "end": 45.76
+          "start": 39.8,
+          "end": 47.78
         },
         {
           "key": "5",
           "verse": 5,
-          "start": 45.76,
-          "end": 57.72
+          "start": 47.78,
+          "end": 60.6
         },
         {
           "key": "6",
           "verse": 6,
-          "start": 57.72,
-          "end": 67.16
+          "start": 60.6,
+          "end": 70.02
         },
         {
           "key": "7",
           "verse": 7,
-          "start": 67.16,
-          "end": 78.47
+          "start": 70.02,
+          "end": 81.02
         },
         {
           "key": "8",
           "verse": 8,
-          "start": 78.47,
-          "end": 87.68
+          "start": 81.02,
+          "end": 98.5
         },
         {
           "key": "9",
           "verse": 9,
-          "start": 87.68,
-          "end": 99.81
+          "start": 98.5,
+          "end": 110.44
         },
         {
           "key": "10",
           "verse": 10,
-          "start": 99.81,
-          "end": 111.06
+          "start": 110.44,
+          "end": 120.82
         },
         {
           "key": "11",
           "verse": 11,
-          "start": 111.06,
-          "end": 127.32
+          "start": 120.82,
+          "end": 135.18
         },
         {
           "key": "12",
           "verse": 12,
-          "start": 127.32,
-          "end": 144.61
+          "start": 135.18,
+          "end": 152.54
         },
         {
           "key": "13",
           "verse": 13,
-          "start": 144.61,
-          "end": 150.72
+          "start": 152.54,
+          "end": 159.86
         },
         {
           "key": "14",
           "verse": 14,
-          "start": 150.72,
-          "end": 166.92
+          "start": 159.86,
+          "end": 175.94
         },
         {
           "key": "15",
           "verse": 15,
-          "start": 166.92,
-          "end": 178.35
+          "start": 175.94,
+          "end": 187.62
         },
         {
           "key": "16",
           "verse": 16,
-          "start": 178.35,
-          "end": 191.92
+          "start": 187.62,
+          "end": 200.18
         },
         {
           "key": "17",
           "verse": 17,
-          "start": 191.92,
-          "end": 198.92
+          "start": 200.18,
+          "end": 210.96
         },
         {
           "key": "18",
           "verse": 18,
-          "start": 198.92,
-          "end": 212.39
+          "start": 210.96,
+          "end": 227.18
         },
         {
           "key": "19",
           "verse": 19,
-          "start": 212.39,
-          "end": 221.56
+          "start": 227.18,
+          "end": 245.42
         },
         {
           "key": "20",
           "verse": 20,
-          "start": 221.56,
-          "end": 245.48
+          "start": 245.42,
+          "end": 269.34
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 245.48,
-          "end": 265.04
+          "start": 269.34,
+          "end": 288.9
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 265.04,
-          "end": 283.28
+          "start": 288.9,
+          "end": 307.14
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 283.28,
-          "end": 294.04
+          "start": 307.14,
+          "end": 317.9
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 294.04,
-          "end": 315.28
+          "start": 317.9,
+          "end": 339.14
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 315.28,
-          "end": 329.48
+          "start": 339.14,
+          "end": 353.34
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 329.48,
-          "end": 358.32
+          "start": 353.34,
+          "end": 382.18
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 358.32,
-          "end": 369.88
+          "start": 382.18,
+          "end": 393.74
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 369.88,
-          "end": 388.72
+          "start": 393.74,
+          "end": 412.58
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 388.72,
-          "end": 404.24
+          "start": 412.58,
+          "end": 428.1
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 404.24,
-          "end": 428.72
+          "start": 428.1,
+          "end": 452.58
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 428.72,
-          "end": 450.4
+          "start": 452.58,
+          "end": 474.26
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (DiffRhythm), Genesis 1:1–2:3",
-      "creation": "AI-generated barbershop quartet song made locally with DiffRhythm, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:17",
+      "creation": "AI-generated barbershop quartet song made locally with YuE, singing Genesis 1:1–2:17 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
     },
     {
       "voiceId": "sheila",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-sheila.m4a",
-      "duration": 419.189116,
+      "duration": 586.698594,
       "segments": [
         {
           "key": "1",
           "verse": 1,
           "start": 0.0,
-          "end": 8.92
+          "end": 5.58
         },
         {
           "key": "2",
           "verse": 2,
-          "start": 8.92,
-          "end": 29.25
+          "start": 5.58,
+          "end": 19.78
         },
         {
           "key": "3",
           "verse": 3,
-          "start": 29.25,
-          "end": 34.67
+          "start": 19.78,
+          "end": 25.9
         },
         {
           "key": "4",
           "verse": 4,
-          "start": 34.67,
-          "end": 42.31
+          "start": 25.9,
+          "end": 30.98
         },
         {
           "key": "5",
           "verse": 5,
-          "start": 42.31,
-          "end": 56.06
+          "start": 30.98,
+          "end": 41.26
         },
         {
           "key": "6",
           "verse": 6,
-          "start": 56.06,
-          "end": 66.8
+          "start": 41.26,
+          "end": 50.86
         },
         {
           "key": "7",
           "verse": 7,
-          "start": 66.8,
-          "end": 77.82
+          "start": 50.86,
+          "end": 61.56
         },
         {
           "key": "8",
           "verse": 8,
-          "start": 77.82,
-          "end": 84.9
+          "start": 61.56,
+          "end": 72.2
         },
         {
           "key": "9",
           "verse": 9,
-          "start": 84.9,
-          "end": 99.42
+          "start": 72.2,
+          "end": 83.08
         },
         {
           "key": "10",
           "verse": 10,
-          "start": 99.42,
-          "end": 111.38
+          "start": 83.08,
+          "end": 97.66
         },
         {
           "key": "11",
           "verse": 11,
-          "start": 111.38,
-          "end": 127.19
+          "start": 97.66,
+          "end": 114.54
         },
         {
           "key": "12",
           "verse": 12,
-          "start": 127.19,
-          "end": 143.84
+          "start": 114.54,
+          "end": 134.32
         },
         {
           "key": "13",
           "verse": 13,
-          "start": 143.84,
-          "end": 149.92
+          "start": 134.32,
+          "end": 139.32
         },
         {
           "key": "14",
           "verse": 14,
-          "start": 149.92,
-          "end": 168.56
+          "start": 139.32,
+          "end": 158.7
         },
         {
           "key": "15",
           "verse": 15,
-          "start": 168.56,
-          "end": 178.48
+          "start": 158.7,
+          "end": 171.18
         },
         {
           "key": "16",
           "verse": 16,
-          "start": 178.48,
-          "end": 191.25
+          "start": 171.18,
+          "end": 179.94
         },
         {
           "key": "17",
           "verse": 17,
-          "start": 191.25,
-          "end": 197.86
+          "start": 179.94,
+          "end": 188.84
         },
         {
           "key": "18",
           "verse": 18,
-          "start": 197.86,
-          "end": 211.2
+          "start": 188.84,
+          "end": 206.4
         },
         {
           "key": "19",
           "verse": 19,
-          "start": 211.2,
-          "end": 231.54
+          "start": 206.4,
+          "end": 213.46
         },
         {
           "key": "20",
           "verse": 20,
-          "start": 231.54,
-          "end": 243.54
+          "start": 213.46,
+          "end": 225.46
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 243.54,
-          "end": 262.54
+          "start": 225.46,
+          "end": 244.46
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 262.54,
-          "end": 278.54
+          "start": 244.46,
+          "end": 260.46
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 278.54,
-          "end": 284.54
+          "start": 260.46,
+          "end": 266.46
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 284.54,
-          "end": 293.54
+          "start": 266.46,
+          "end": 275.46
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 293.54,
-          "end": 306.54
+          "start": 275.46,
+          "end": 288.46
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 306.54,
-          "end": 318.54
+          "start": 288.46,
+          "end": 300.46
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 318.54,
-          "end": 326.54
+          "start": 300.46,
+          "end": 308.46
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 326.54,
-          "end": 339.54
+          "start": 308.46,
+          "end": 321.46
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 339.54,
-          "end": 348.54
+          "start": 321.46,
+          "end": 330.46
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 348.54,
-          "end": 361.54
+          "start": 330.46,
+          "end": 343.46
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 361.54,
-          "end": 372.54
+          "start": 343.46,
+          "end": 354.46
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (DiffRhythm), Genesis 1:1–2:3",
-      "creation": "AI-generated pop song made locally with DiffRhythm, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:17",
+      "creation": "AI-generated pop song made locally with YuE, singing Genesis 1:1–2:17 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
     },
     {
       "voiceId": "finn",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-finn.m4a",
-      "duration": 521.269116,
+      "duration": 722.860408,
       "segments": [
         {
           "key": "1",
           "verse": 1,
           "start": 0.0,
-          "end": 13.44
+          "end": 5.36
         },
         {
           "key": "2",
           "verse": 2,
-          "start": 13.44,
-          "end": 29.48
+          "start": 5.36,
+          "end": 17.76
         },
         {
           "key": "3",
           "verse": 3,
-          "start": 29.48,
-          "end": 34.76
+          "start": 17.76,
+          "end": 23.38
         },
         {
           "key": "4",
           "verse": 4,
-          "start": 34.76,
-          "end": 44.44
+          "start": 23.38,
+          "end": 29.32
         },
         {
           "key": "5",
           "verse": 5,
-          "start": 44.44,
-          "end": 56.84
+          "start": 29.32,
+          "end": 40.2
         },
         {
           "key": "6",
           "verse": 6,
-          "start": 56.84,
-          "end": 66.42
+          "start": 40.2,
+          "end": 51.84
         },
         {
           "key": "7",
           "verse": 7,
-          "start": 66.42,
-          "end": 77.96
+          "start": 51.84,
+          "end": 58.64
         },
         {
           "key": "8",
           "verse": 8,
-          "start": 77.96,
-          "end": 85.7
+          "start": 58.64,
+          "end": 68.6
         },
         {
           "key": "9",
           "verse": 9,
-          "start": 85.7,
-          "end": 99.4
+          "start": 68.6,
+          "end": 80.54
         },
         {
           "key": "10",
           "verse": 10,
-          "start": 99.4,
-          "end": 110.28
+          "start": 80.54,
+          "end": 91.88
         },
         {
           "key": "11",
           "verse": 11,
-          "start": 110.28,
-          "end": 126.77
+          "start": 91.88,
+          "end": 103.82
         },
         {
           "key": "12",
           "verse": 12,
-          "start": 126.77,
-          "end": 144.45
+          "start": 103.82,
+          "end": 119.44
         },
         {
           "key": "13",
           "verse": 13,
-          "start": 144.45,
-          "end": 150.12
+          "start": 119.44,
+          "end": 130.56
         },
         {
           "key": "14",
           "verse": 14,
-          "start": 150.12,
-          "end": 167.96
+          "start": 130.56,
+          "end": 144.94
         },
         {
           "key": "15",
           "verse": 15,
-          "start": 167.96,
-          "end": 178.2
+          "start": 144.94,
+          "end": 154.66
         },
         {
           "key": "16",
           "verse": 16,
-          "start": 178.2,
-          "end": 191.6
+          "start": 154.66,
+          "end": 164.78
         },
         {
           "key": "17",
           "verse": 17,
-          "start": 191.6,
-          "end": 197.87
+          "start": 164.78,
+          "end": 170.9
         },
         {
           "key": "18",
           "verse": 18,
-          "start": 197.87,
-          "end": 210.36
+          "start": 170.9,
+          "end": 181.46
         },
         {
           "key": "19",
           "verse": 19,
-          "start": 210.36,
-          "end": 231.54
+          "start": 181.46,
+          "end": 211.5
         },
         {
           "key": "20",
           "verse": 20,
-          "start": 231.54,
-          "end": 266.8
+          "start": 211.5,
+          "end": 246.76
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 266.8,
-          "end": 291.4
+          "start": 246.76,
+          "end": 271.36
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 291.4,
-          "end": 299.4
+          "start": 271.36,
+          "end": 279.36
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 299.4,
-          "end": 314.4
+          "start": 279.36,
+          "end": 294.36
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 314.4,
-          "end": 326.4
+          "start": 294.36,
+          "end": 306.36
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 326.4,
-          "end": 346.4
+          "start": 306.36,
+          "end": 326.36
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 346.4,
-          "end": 370.4
+          "start": 326.36,
+          "end": 350.36
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 370.4,
-          "end": 379.4
+          "start": 350.36,
+          "end": 359.36
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 379.4,
-          "end": 412.4
+          "start": 359.36,
+          "end": 392.36
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 412.4,
-          "end": 431.4
+          "start": 392.36,
+          "end": 411.36
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 431.4,
-          "end": 450.4
+          "start": 411.36,
+          "end": 430.36
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 450.4,
-          "end": 472.4
+          "start": 430.36,
+          "end": 452.36
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (DiffRhythm), Genesis 1:1–2:3",
-      "creation": "AI-generated sea shanty song made locally with DiffRhythm, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:17",
+      "creation": "AI-generated sea shanty song made locally with YuE, singing Genesis 1:1–2:17 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text."
     },
     {
       "voiceId": "chris",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-chris.m4a",
-      "duration": 566.138685,
+      "duration": 804.664308,
       "segments": [
         {
           "key": "1",
@@ -6347,15 +6347,15 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–2:3",
-      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:17",
+      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–2:17 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3)."
     },
     {
       "voiceId": "hank",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-hank.m4a",
-      "duration": 495.858707,
+      "duration": 753.208889,
       "segments": [
         {
           "key": "1",
@@ -6545,15 +6545,15 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–2:3",
-      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:17",
+      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–2:17 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3)."
     },
     {
       "voiceId": "liz",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-liz.m4a",
-      "duration": 573.340227,
+      "duration": 818.735601,
       "segments": [
         {
           "key": "1",
@@ -6743,8 +6743,8 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–2:3",
-      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–2:3 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2)."
+      "method": "AI-generated song (YuE), Genesis 1:1–2:17",
+      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–2:17 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3)."
     }
   ]
 }
