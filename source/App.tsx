@@ -13,6 +13,7 @@ import {clearMediaSession,useMediaSession} from './media-session';
 import {Music2,Compass,Heart,BookOpen,Search,Play,Pause,Volume2,Repeat,ArrowUpRight,Headphones,Download} from 'lucide-react';
 import song from '../public/originals/genesis-1/song.json';
 import scripture from '../public/originals/genesis-1/scripture.json';
+import genesis2 from '../public/readings/genesis-2/chapter.json';
 import listening from '../public/originals/genesis-1/listening.json';
 import {nextReadingVoice,readingBoundaries,type SentenceCue,type VoiceOrder} from './reading-cues';
 type Segment={key:string;verse?:number;section?:string;text?:string;start:number;end:number;sentenceCues?:SentenceCue[]};
@@ -399,7 +400,7 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
  <section className="listen-panel original-reader" ref={passageReader}>
   <div className="section-heading"><div>
    <h2>{isBible?`${chapter.chapter} — Berean Standard Bible`:'The song lyrics'}</h2>
-   <p>{isBible?`Complete chapter · verses 1–${chapter.verses.length} · public-domain text`:'An original adaptation of Genesis 1'}</p>
+   <p>{isBible?chapter===firstChapter?'Genesis 1:1–2:25 · public-domain text':`Complete chapter · verses 1–${chapter.verses.length} · public-domain text`:'An original adaptation of Genesis 1'}</p>
   </div><Headphones size={23}/></div>
   {isBible?<><p className="reader-note">Tap or click a sentence to play from there.</p>
    <div className="scripture-text">{chapter.verses.map(verse=>{
@@ -412,6 +413,8 @@ export default function Home({user,onSignOut,signingOut=false}:{user:{id:string;
       onClick={()=>playFrom(cue.start)}>{verse.text.slice(cue.offset,next?.offset).trimEnd()}</button>{next?' ':null}</span>;
     }):verse.text}</p>;
    })}</div>
+   {chapter===firstChapter&&<><h3 className="extra-chapter">Genesis 2</h3><p className="reader-note">Songs cover verses 1–17 so far; verses 18–25 are text only for now.</p>
+   <div className="scripture-text">{genesis2.verses.map(verse=><p key={verse.verse}><sup>{verse.verse}</sup>{verse.text}</p>)}</div></>}
    <a className="source-link" href={chapter.source} target="_blank" rel="noreferrer">View the Scripture source <ArrowUpRight size={14}/></a>
   </>:<><p className="reader-note">Tap or click a lyric line to play from there. These lyrics are an original adaptation of Genesis 1.</p>
    <div className="lyric-sections">{song.sections.map((section,index)=>section.lines.length>0&&
