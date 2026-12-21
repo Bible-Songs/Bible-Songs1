@@ -4,11 +4,29 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.202 |
+| Release | 1.0.210 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 1 songs extended to Gen 1:1–2:3 (Part 2, YuE) |
-| Previous release | 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 4:13–26 sung (Part 8, YuE) |
+| Previous release | 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.210 Genesis 4:13–26 songs, Part 8
+
+- Each of the 6 songs now continues with Gen 4:13–26 (YuE takes chosen by the owner: Sheila 1, M-Four 2, Finn 1, Hank 2, Team-L 2, Choir-C 2).
+- Genesis 3:14–4:12 (Parts 6 and 7) is not sung yet. In the files, 4:13 follows 3:13 after 0.5 s; adding Parts 6 and 7 means rebuilding the six files with them in the middle. The page says singing starts at verse 13.
+- Encoded with afconvert AAC 128k on the Mac. Line timings for Genesis 4 are in `public/originals/genesis-1/singing-chapters.json`.
+- package-lock.json version brought back in step (it had stayed at 1.0.202).
+- Local browser test, 1.0.210: all 6 singers start at 4:13, follow the verses, switch singer during verse 19 and stop at 4:26. With the listening timer on, 3:13 continues at 4:13 and 4:26 goes back to Genesis 1.
+
+## 1.0.203 to 1.0.209 in short
+
+- 1.0.203: Part 1 redone with YuE; songs cover Gen 1:1–2:17 (Part 3).
+- 1.0.204: full Genesis 2 text shown.
+- 1.0.205: Gen 2:18–25 (Part 4); Team-L and Choir-C labels.
+- 1.0.206: Gen 3:1–13 (Part 5).
+- 1.0.207: singing offered on all chapters, highlighting for Genesis 2–3, chapter buttons, play by duration.
+- 1.0.208: playback continues when the singer or reading voice changes.
+- 1.0.209: singer switches at the next line in Genesis 2–3; lines already sung are hidden.
 
 ## 1.0.202 Genesis 1 songs, Part 2
 
