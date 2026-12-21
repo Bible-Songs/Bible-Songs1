@@ -4,11 +4,20 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.210 |
+| Release | 1.0.211 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 4:13–26 sung (Part 8, YuE) |
-| Previous release | 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 3:14–4:12 sung (Parts 6 and 7, YuE) |
+| Previous release | 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.211 Genesis 3:14–4:12 songs, Parts 6 and 7
+
+- The 6 songs now run without a gap from Gen 1:1 to 4:26. Parts 6 and 7 sit between 3:13 and 4:13 (YuE takes chosen by the owner).
+- Part 6 (3:14–24): Sheila 1, M-Four 2, Finn 2, Hank 1, Team-L 1, Choir-C 2.
+- Part 7 (4:1–12): Sheila 1, M-Four 1, Finn 3, Hank 2, Team-L 2, Choir-C 2.
+- Known, accepted by the owner: Finn sings 3:17 "And to Adam He said" unclearly, and leaves out "And the LORD looked" in 4:4.
+- Encoded with afconvert AAC 128k on the Mac. Line timings are in `public/originals/genesis-1/singing-chapters.json`.
+- Local browser test, 1.0.211: all 6 singers start at 4:1, follow the verses, switch singer and stop at 4:26. The joins 3:13–14 and 4:12–13 are fine. With the listening timer on, 3:24 continues at 4:1 and 4:26 goes back to Genesis 1.
 
 ## 1.0.210 Genesis 4:13–26 songs, Part 8
 
