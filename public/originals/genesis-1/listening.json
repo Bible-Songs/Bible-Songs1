@@ -5563,7 +5563,7 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-mfour.m4a",
-      "duration": 1689.019501,
+      "duration": 1646.480544,
       "segments": [
         {
           "key": "1",
@@ -5761,193 +5761,193 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-sheila.m4a",
-      "duration": 1452.965442,
+      "duration": 1489.002812,
       "segments": [
         {
           "key": "1",
           "verse": 1,
           "start": 0.0,
-          "end": 5.58
+          "end": 6.24
         },
         {
           "key": "2",
           "verse": 2,
-          "start": 5.58,
-          "end": 19.78
+          "start": 6.24,
+          "end": 20.78
         },
         {
           "key": "3",
           "verse": 3,
-          "start": 19.78,
-          "end": 25.9
+          "start": 20.78,
+          "end": 27.44
         },
         {
           "key": "4",
           "verse": 4,
-          "start": 25.9,
-          "end": 30.98
+          "start": 27.44,
+          "end": 32.78
         },
         {
           "key": "5",
           "verse": 5,
-          "start": 30.98,
-          "end": 41.26
+          "start": 32.78,
+          "end": 46.9
         },
         {
           "key": "6",
           "verse": 6,
-          "start": 41.26,
-          "end": 50.86
+          "start": 46.9,
+          "end": 57.52
         },
         {
           "key": "7",
           "verse": 7,
-          "start": 50.86,
-          "end": 61.56
+          "start": 57.52,
+          "end": 66.92
         },
         {
           "key": "8",
           "verse": 8,
-          "start": 61.56,
-          "end": 72.2
+          "start": 66.92,
+          "end": 81.1
         },
         {
           "key": "9",
           "verse": 9,
-          "start": 72.2,
-          "end": 83.08
+          "start": 81.1,
+          "end": 93.06
         },
         {
           "key": "10",
           "verse": 10,
-          "start": 83.08,
-          "end": 97.66
+          "start": 93.06,
+          "end": 102.06
         },
         {
           "key": "11",
           "verse": 11,
-          "start": 97.66,
-          "end": 114.54
+          "start": 102.06,
+          "end": 115.96
         },
         {
           "key": "12",
           "verse": 12,
-          "start": 114.54,
-          "end": 134.32
+          "start": 115.96,
+          "end": 135.92
         },
         {
           "key": "13",
           "verse": 13,
-          "start": 134.32,
-          "end": 139.32
+          "start": 135.92,
+          "end": 143.8
         },
         {
           "key": "14",
           "verse": 14,
-          "start": 139.32,
-          "end": 158.7
+          "start": 143.8,
+          "end": 161.37
         },
         {
           "key": "15",
           "verse": 15,
-          "start": 158.7,
-          "end": 171.18
+          "start": 161.37,
+          "end": 173.89
         },
         {
           "key": "16",
           "verse": 16,
-          "start": 171.18,
-          "end": 179.94
+          "start": 173.89,
+          "end": 187.44
         },
         {
           "key": "17",
           "verse": 17,
-          "start": 179.94,
-          "end": 188.84
+          "start": 187.44,
+          "end": 195.4
         },
         {
           "key": "18",
           "verse": 18,
-          "start": 188.84,
-          "end": 206.4
+          "start": 195.4,
+          "end": 208.94
         },
         {
           "key": "19",
           "verse": 19,
-          "start": 206.4,
-          "end": 213.46
+          "start": 208.94,
+          "end": 217.58
         },
         {
           "key": "20",
           "verse": 20,
-          "start": 213.46,
-          "end": 225.46
+          "start": 218.08,
+          "end": 229.96
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 225.46,
-          "end": 244.46
+          "start": 229.96,
+          "end": 249.34
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 244.46,
-          "end": 260.46
+          "start": 249.34,
+          "end": 264.54
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 260.46,
-          "end": 266.46
+          "start": 264.54,
+          "end": 279.18
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 266.46,
-          "end": 275.46
+          "start": 279.18,
+          "end": 296.34
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 275.46,
-          "end": 288.46
+          "start": 296.34,
+          "end": 315.72
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 288.46,
-          "end": 300.46
+          "start": 315.72,
+          "end": 336.76
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 300.46,
-          "end": 308.46
+          "start": 336.76,
+          "end": 350.8
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 308.46,
-          "end": 321.46
+          "start": 350.8,
+          "end": 373.93
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 321.46,
-          "end": 330.46
+          "start": 373.93,
+          "end": 390.67
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 330.46,
-          "end": 343.46
+          "start": 390.67,
+          "end": 411.61
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 343.46,
-          "end": 354.46
+          "start": 411.61,
+          "end": 438.45
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
@@ -5959,7 +5959,7 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-finn.m4a",
-      "duration": 1599.390476,
+      "duration": 1511.619048,
       "segments": [
         {
           "key": "1",
@@ -6073,79 +6073,79 @@
           "key": "19",
           "verse": 19,
           "start": 181.46,
-          "end": 211.5
+          "end": 211.0
         },
         {
           "key": "20",
           "verse": 20,
           "start": 211.5,
-          "end": 246.76
+          "end": 239.92
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 246.76,
-          "end": 271.36
+          "start": 239.92,
+          "end": 258.22
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 271.36,
-          "end": 279.36
+          "start": 258.22,
+          "end": 270.64
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 279.36,
-          "end": 294.36
+          "start": 270.64,
+          "end": 278.34
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 294.36,
-          "end": 306.36
+          "start": 278.34,
+          "end": 291.92
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 306.36,
-          "end": 326.36
+          "start": 291.92,
+          "end": 306.6
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 326.36,
-          "end": 350.36
+          "start": 306.6,
+          "end": 327.14
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 350.36,
-          "end": 359.36
+          "start": 327.14,
+          "end": 338.32
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 359.36,
-          "end": 392.36
+          "start": 338.32,
+          "end": 358.02
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 392.36,
-          "end": 411.36
+          "start": 358.02,
+          "end": 371.62
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 411.36,
-          "end": 430.36
+          "start": 371.62,
+          "end": 391.08
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 430.36,
-          "end": 452.36
+          "start": 391.08,
+          "end": 407.31
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
@@ -6157,193 +6157,193 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-chris.m4a",
-      "duration": 1840.134966,
+      "duration": 1813.826757,
       "segments": [
         {
           "key": "1",
           "verse": 1,
           "start": 0.0,
-          "end": 9.72
+          "end": 15.78
         },
         {
           "key": "2",
           "verse": 2,
-          "start": 9.72,
-          "end": 19.28
+          "start": 15.78,
+          "end": 34.88
         },
         {
           "key": "3",
           "verse": 3,
-          "start": 19.28,
-          "end": 26.64
+          "start": 34.88,
+          "end": 39.56
         },
         {
           "key": "4",
           "verse": 4,
-          "start": 26.64,
-          "end": 35.12
+          "start": 39.56,
+          "end": 49.52
         },
         {
           "key": "5",
           "verse": 5,
-          "start": 35.12,
-          "end": 48.54
+          "start": 49.52,
+          "end": 60.42
         },
         {
           "key": "6",
           "verse": 6,
-          "start": 48.54,
-          "end": 60.88
+          "start": 60.42,
+          "end": 70.72
         },
         {
           "key": "7",
           "verse": 7,
-          "start": 60.88,
-          "end": 70.48
+          "start": 70.72,
+          "end": 83.64
         },
         {
           "key": "8",
           "verse": 8,
-          "start": 70.48,
-          "end": 85.12
+          "start": 83.64,
+          "end": 93.74
         },
         {
           "key": "9",
           "verse": 9,
-          "start": 85.12,
-          "end": 96.6
+          "start": 93.74,
+          "end": 105.7
         },
         {
           "key": "10",
           "verse": 10,
-          "start": 96.6,
-          "end": 109.4
+          "start": 105.7,
+          "end": 120.3
         },
         {
           "key": "11",
           "verse": 11,
-          "start": 109.4,
-          "end": 125.67
+          "start": 120.3,
+          "end": 138.74
         },
         {
           "key": "12",
           "verse": 12,
-          "start": 125.67,
-          "end": 129.43
+          "start": 138.74,
+          "end": 158.96
         },
         {
           "key": "13",
           "verse": 13,
-          "start": 129.43,
-          "end": 186.24
+          "start": 158.96,
+          "end": 165.36
         },
         {
           "key": "14",
           "verse": 14,
-          "start": 186.24,
-          "end": 205.01
+          "start": 165.36,
+          "end": 181.36
         },
         {
           "key": "15",
           "verse": 15,
-          "start": 205.01,
-          "end": 215.82
+          "start": 181.36,
+          "end": 193.98
         },
         {
           "key": "16",
           "verse": 16,
-          "start": 215.82,
-          "end": 225.44
+          "start": 193.98,
+          "end": 214.0
         },
         {
           "key": "17",
           "verse": 17,
-          "start": 225.44,
-          "end": 234.25
+          "start": 214.0,
+          "end": 222.18
         },
         {
           "key": "18",
           "verse": 18,
-          "start": 234.25,
-          "end": 236.6
+          "start": 222.18,
+          "end": 237.9
         },
         {
           "key": "19",
           "verse": 19,
-          "start": 236.6,
-          "end": 244.57
+          "start": 237.9,
+          "end": 247.3
         },
         {
           "key": "20",
           "verse": 20,
-          "start": 244.57,
-          "end": 277.69
+          "start": 247.87,
+          "end": 280.99
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 277.69,
-          "end": 304.69
+          "start": 280.99,
+          "end": 307.99
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 304.69,
-          "end": 316.69
+          "start": 307.99,
+          "end": 319.99
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 316.69,
-          "end": 328.69
+          "start": 319.99,
+          "end": 331.99
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 328.69,
-          "end": 349.69
+          "start": 331.99,
+          "end": 352.99
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 349.69,
-          "end": 375.69
+          "start": 352.99,
+          "end": 378.99
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 375.69,
-          "end": 403.69
+          "start": 378.99,
+          "end": 406.99
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 403.69,
-          "end": 421.69
+          "start": 406.99,
+          "end": 424.99
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 421.69,
-          "end": 444.69
+          "start": 424.99,
+          "end": 447.99
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 444.69,
-          "end": 461.69
+          "start": 447.99,
+          "end": 464.99
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 461.69,
-          "end": 486.69
+          "start": 464.99,
+          "end": 489.99
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 486.69,
-          "end": 511.69
+          "start": 489.99,
+          "end": 514.99
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
@@ -6355,7 +6355,7 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-hank.m4a",
-      "duration": 1771.009161,
+      "duration": 1758.725805,
       "segments": [
         {
           "key": "1",
@@ -6553,193 +6553,193 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-liz.m4a",
-      "duration": 1937.264036,
+      "duration": 1948.920454,
       "segments": [
         {
           "key": "1",
           "verse": 1,
           "start": 0.0,
-          "end": 14.24
+          "end": 18.64
         },
         {
           "key": "2",
           "verse": 2,
-          "start": 14.24,
-          "end": 32.52
+          "start": 18.64,
+          "end": 41.76
         },
         {
           "key": "3",
           "verse": 3,
-          "start": 32.52,
-          "end": 39.12
+          "start": 41.76,
+          "end": 50.88
         },
         {
           "key": "4",
           "verse": 4,
-          "start": 39.12,
-          "end": 46.92
+          "start": 50.88,
+          "end": 58.48
         },
         {
           "key": "5",
           "verse": 5,
-          "start": 46.92,
-          "end": 59.92
+          "start": 58.48,
+          "end": 75.08
         },
         {
           "key": "6",
           "verse": 6,
-          "start": 59.92,
-          "end": 69.8
+          "start": 75.08,
+          "end": 86.58
         },
         {
           "key": "7",
           "verse": 7,
-          "start": 69.8,
-          "end": 82.2
+          "start": 86.58,
+          "end": 101.38
         },
         {
           "key": "8",
           "verse": 8,
-          "start": 82.2,
-          "end": 94.76
+          "start": 101.38,
+          "end": 116.78
         },
         {
           "key": "9",
           "verse": 9,
-          "start": 94.76,
-          "end": 106.16
+          "start": 116.78,
+          "end": 131.28
         },
         {
           "key": "10",
           "verse": 10,
-          "start": 106.16,
-          "end": 121.14
+          "start": 131.28,
+          "end": 143.46
         },
         {
           "key": "11",
           "verse": 11,
-          "start": 121.14,
-          "end": 140.76
+          "start": 143.46,
+          "end": 161.56
         },
         {
           "key": "12",
           "verse": 12,
-          "start": 140.76,
-          "end": 144.0
+          "start": 161.56,
+          "end": 180.12
         },
         {
           "key": "13",
           "verse": 13,
-          "start": 144.0,
-          "end": 148.4
+          "start": 180.12,
+          "end": 192.38
         },
         {
           "key": "14",
           "verse": 14,
-          "start": 148.4,
-          "end": 177.47
+          "start": 192.38,
+          "end": 210.96
         },
         {
           "key": "15",
           "verse": 15,
-          "start": 177.47,
-          "end": 188.26
+          "start": 210.96,
+          "end": 221.68
         },
         {
           "key": "16",
           "verse": 16,
-          "start": 188.26,
-          "end": 200.72
+          "start": 221.68,
+          "end": 234.76
         },
         {
           "key": "17",
           "verse": 17,
-          "start": 200.72,
-          "end": 211.22
+          "start": 234.76,
+          "end": 245.58
         },
         {
           "key": "18",
           "verse": 18,
-          "start": 211.22,
-          "end": 227.58
+          "start": 245.58,
+          "end": 261.08
         },
         {
           "key": "19",
           "verse": 19,
-          "start": 227.58,
-          "end": 238.99
+          "start": 261.08,
+          "end": 275.98
         },
         {
           "key": "20",
           "verse": 20,
-          "start": 238.99,
-          "end": 267.99
+          "start": 276.48,
+          "end": 302.38
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 267.99,
-          "end": 290.99
+          "start": 302.38,
+          "end": 329.6
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 290.99,
-          "end": 307.99
+          "start": 329.6,
+          "end": 346.6
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 307.99,
-          "end": 319.99
+          "start": 346.6,
+          "end": 357.9
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 319.99,
-          "end": 336.99
+          "start": 357.9,
+          "end": 376.78
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 336.99,
-          "end": 363.99
+          "start": 376.78,
+          "end": 398.92
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 363.99,
-          "end": 390.99
+          "start": 398.92,
+          "end": 422.54
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 390.99,
-          "end": 414.99
+          "start": 422.54,
+          "end": 438.64
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 414.99,
-          "end": 445.99
+          "start": 438.64,
+          "end": 458.7
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 445.99,
-          "end": 467.99
+          "start": 458.7,
+          "end": 472.76
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 467.99,
-          "end": 487.99
+          "start": 472.76,
+          "end": 495.6
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 487.99,
-          "end": 512.99
+          "start": 495.6,
+          "end": 524.84
         }
       ],
       "textSource": "Berean Standard Bible — public domain",

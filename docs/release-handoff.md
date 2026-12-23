@@ -4,11 +4,21 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.211 |
+| Release | 1.0.212 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 3:14–4:12 sung (Parts 6 and 7, YuE) |
-| Previous release | 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 1–4 redo picks, Rounds 1–3 (YuE) |
+| Previous release | 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.212 Genesis 1–4 redo picks, Rounds 1–3
+
+- Redone parts swapped into the 6 songs (YuE takes chosen by the owner, pick report Rounds 1–3 v7). The rest of each song is unchanged.
+- Part 1 (1:1–19): Choir-C 7, Sheila 7, Team-L 7.
+- Part 2 (1:20–2:3): Sheila 6, Team-L 6, Finn 5.
+- Part 3 (2:4–17): Choir-C 5, Sheila 6, Team-L 5, Finn 6, Hank 6, M-Four 6.
+- Part 7 (4:1–12): Finn 6. Part 8 (4:13–26): Hank 6, M-Four 6.
+- Each new part is cut 2 s after its last word with a 2 s fade, joined with 0.5 s gaps. Encoded with afconvert AAC 128k on the Mac. Line timings are in `public/originals/genesis-1/singing-chapters.json`.
+- Check, 1.0.212: build passes; on the local preview all 6 files load at their new lengths (Choir-C 30:13, Finn 25:11, Hank 29:18, Team-L 32:28, M-Four 27:26, Sheila 24:49), every verse of Gen 1:1–4:26 has a time, in order, ending before the file ends.
 
 ## 1.0.211 Genesis 3:14–4:12 songs, Parts 6 and 7
 
