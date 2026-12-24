@@ -4,11 +4,20 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.212 |
+| Release | 1.0.213 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 1–4 redo picks, Rounds 1–3 (YuE) |
-| Previous release | 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 5 sung (Parts 9 and 10, YuE); Finn Part 2 redone (2a + 2b) |
+| Previous release | 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.213 Genesis 5 songs, Parts 9 and 10; Finn Part 2 redo
+
+- Each of the 6 songs now continues with Gen 5:1–32, so they run without a gap from Gen 1:1 to 5:32 (YuE takes chosen by the owner).
+- Part 9 (5:1–16): Sheila 2, M-Four 2, Finn 2, Choir-C 2; Hank: 9a take 1 (5:1–8), 9b-1 take 3, 9b-2 studio take; Team-L: 9a-1 studio take, 9a-2 take 5, 9b-1 take 3, 9b-2 studio take.
+- Part 10 (5:17–32): Sheila 2, M-Four 2, Finn 1, Hank 1; Choir-C: 10a-1 studio take, 10a-2 take 2, 10b-1 take 4, 10b-2 studio take; Team-L: 10a-1 take 4, 10a-2 take 2, 10b-1 take 2, 10b-2 take 1.
+- Finn Part 2 (1:20–2:3): the old take 5 (2 known problems) is replaced by 2a take 1 (1:20–27) and 2b take 1 (1:28–2:3). The rest of Finn's song is unchanged.
+- Each new part is cut 2 s after its last word with a 2 s fade, joined with 0.5 s gaps. Encoded with afconvert AAC 128k on the Mac. Line timings are in `public/originals/genesis-1/singing-chapters.json`.
+- Check, 1.0.213: build passes; on the local preview all 6 files load at their new lengths (Choir-C 38:01, Finn 30:59, Hank 37:24, Team-L 41:23, M-Four 33:26, Sheila 29:41), every verse of Gen 1:1–5:32 has a time, in order, ending before the file ends. Song info text and lengths in `listening.json` updated to Genesis 1:1–5:32.
 
 ## 1.0.212 Genesis 1–4 redo picks, Rounds 1–3
 

@@ -5563,7 +5563,7 @@
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-mfour.m4a",
-      "duration": 1646.480544,
+      "duration": 2006.296961,
       "segments": [
         {
           "key": "1",
@@ -5753,15 +5753,15 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–4:26",
-      "creation": "AI-generated barbershop quartet song made locally with YuE, singing Genesis 1:1–4:26 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
+      "method": "AI-generated song (YuE), Genesis 1:1–5:32",
+      "creation": "AI-generated barbershop quartet song made locally with YuE, singing Genesis 1:1–5:32 (Berean Standard Bible). The voice \"M-Four\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
     },
     {
       "voiceId": "sheila",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-sheila.m4a",
-      "duration": 1489.002812,
+      "duration": 1781.295601,
       "segments": [
         {
           "key": "1",
@@ -5951,15 +5951,15 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–4:26",
-      "creation": "AI-generated pop song made locally with YuE, singing Genesis 1:1–4:26 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
+      "method": "AI-generated song (YuE), Genesis 1:1–5:32",
+      "creation": "AI-generated pop song made locally with YuE, singing Genesis 1:1–5:32 (Berean Standard Bible). The voice \"Sheila\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
     },
     {
       "voiceId": "finn",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-finn.m4a",
-      "duration": 1511.619048,
+      "duration": 1859.268209,
       "segments": [
         {
           "key": "1",
@@ -6079,85 +6079,85 @@
           "key": "20",
           "verse": 20,
           "start": 211.5,
-          "end": 239.92
+          "end": 239.5
         },
         {
           "key": "21",
           "verse": 21,
-          "start": 239.92,
-          "end": 258.22
+          "start": 239.5,
+          "end": 258.26
         },
         {
           "key": "22",
           "verse": 22,
-          "start": 258.22,
-          "end": 270.64
+          "start": 258.26,
+          "end": 266.54
         },
         {
           "key": "23",
           "verse": 23,
-          "start": 270.64,
-          "end": 278.34
+          "start": 266.54,
+          "end": 275.98
         },
         {
           "key": "24",
           "verse": 24,
-          "start": 278.34,
-          "end": 291.92
+          "start": 275.98,
+          "end": 296.06
         },
         {
           "key": "25",
           "verse": 25,
-          "start": 291.92,
-          "end": 306.6
+          "start": 296.06,
+          "end": 327.08
         },
         {
           "key": "26",
           "verse": 26,
-          "start": 306.6,
-          "end": 327.14
+          "start": 327.08,
+          "end": 346.88
         },
         {
           "key": "27",
           "verse": 27,
-          "start": 327.14,
-          "end": 338.32
+          "start": 346.88,
+          "end": 364.86
         },
         {
           "key": "28",
           "verse": 28,
-          "start": 338.32,
-          "end": 358.02
+          "start": 365.36,
+          "end": 390.74
         },
         {
           "key": "29",
           "verse": 29,
-          "start": 358.02,
-          "end": 371.62
+          "start": 390.74,
+          "end": 404.6
         },
         {
           "key": "30",
           "verse": 30,
-          "start": 371.62,
-          "end": 391.08
+          "start": 404.6,
+          "end": 424.98
         },
         {
           "key": "31",
           "verse": 31,
-          "start": 391.08,
-          "end": 407.31
+          "start": 424.98,
+          "end": 443.2
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–4:26",
-      "creation": "AI-generated sea shanty song made locally with YuE, singing Genesis 1:1–4:26 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
+      "method": "AI-generated song (YuE), Genesis 1:1–5:32",
+      "creation": "AI-generated sea shanty song made locally with YuE, singing Genesis 1:1–5:32 (Berean Standard Bible). The voice \"Finn\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
     },
     {
       "voiceId": "chris",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-chris.m4a",
-      "duration": 1813.826757,
+      "duration": 2280.826485,
       "segments": [
         {
           "key": "1",
@@ -6347,15 +6347,15 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–4:26",
-      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–4:26 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3). Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
+      "method": "AI-generated song (YuE), Genesis 1:1–5:32",
+      "creation": "AI-generated adult choir song made locally with YuE, singing Genesis 1:1–5:32 (Berean Standard Bible). The voice \"Chris\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3). Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
     },
     {
       "voiceId": "hank",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-hank.m4a",
-      "duration": 1758.725805,
+      "duration": 2243.512018,
       "segments": [
         {
           "key": "1",
@@ -6545,15 +6545,15 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–4:26",
-      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–4:26 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3). Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
+      "method": "AI-generated song (YuE), Genesis 1:1–5:32",
+      "creation": "AI-generated country song made locally with YuE, singing Genesis 1:1–5:32 (Berean Standard Bible). The voice \"Hank\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3). Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
     },
     {
       "voiceId": "liz",
       "content": "bible",
       "mode": "singing",
       "audio": "originals/genesis-1/bible-singing-liz.m4a",
-      "duration": 1948.920454,
+      "duration": 2482.909751,
       "segments": [
         {
           "key": "1",
@@ -6743,8 +6743,8 @@
         }
       ],
       "textSource": "Berean Standard Bible — public domain",
-      "method": "AI-generated song (YuE), Genesis 1:1–4:26",
-      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–4:26 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3). Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
+      "method": "AI-generated song (YuE), Genesis 1:1–5:32",
+      "creation": "AI-generated praise song made locally with YuE, singing Genesis 1:1–5:32 (Berean Standard Bible). The voice \"Liz\" is an AI voice, not a real singer. Chosen by ear and checked word by word against the text. Verses 20 to 2:3 sung with YuE (Part 2). Verses 2:4 to 2:17 sung with YuE (Part 3). Verses 2:18 to 2:25 sung with YuE (Part 4). Verses 3:1 to 3:13 sung with YuE (Part 5). Verses 3:14 to 3:24 sung with YuE (Part 6). Verses 4:1 to 4:12 sung with YuE (Part 7). Verses 4:13 to 4:26 sung with YuE (Part 8)."
     }
   ]
 }
