@@ -4,11 +4,19 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.213 |
+| Release | 1.0.214 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 5 sung (Parts 9 and 10, YuE); Finn Part 2 redone (2a + 2b) |
-| Previous release | 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 6 sung (Parts 11a and 11b, YuE) |
+| Previous release | 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.214 Genesis 6 songs, Parts 11a and 11b
+
+- Each of the 6 songs now continues with Gen 6:1–22, so they run without a gap from Gen 1:1 to 6:22 (YuE Studio takes with the Fidelity choice checkpoint, chosen by the owner).
+- Part 11a (6:1–11): Choir-C take 1, Finn take 2, Hank take 2, M-Four take 2, Sheila take 2, Team-L take 2.
+- Part 11b (6:12–22): Choir-C take 2, Finn take 2, Hank take 1, M-Four take 2, Sheila take 2, Team-L take 2.
+- Each new part is cut 2 s after its last word with a 2 s fade, joined with 0.5 s gaps. Encoded with afconvert AAC 128k on the Mac. Line timings are in `public/originals/genesis-1/singing-chapters.json`.
+- Check, 1.0.214: build passes; on the local preview all 6 files load at their new lengths (Choir-C 43:31, Finn 35:35, Hank 42:25, Team-L 46:41, M-Four 38:30, Sheila 34:46), every verse of Gen 1:1–6:22 has a time, in order, ending before the file ends. Song info text and lengths in `listening.json` updated to Genesis 1:1–6:22.
 
 ## 1.0.213 Genesis 5 songs, Parts 9 and 10; Finn Part 2 redo
 
