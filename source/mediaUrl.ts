@@ -51,6 +51,9 @@ const libraryVideoReleases:ReadonlyMap<string,string>=new Map([
 ]);
 
 export function mediaUrl(path:string){
+ if(path==='originals/genesis-1/bible-singing-liz.m4a'){
+  return 'https://archive.org/download/bible-songs-team-l-praise/team-l-praise-genesis-1-9-v1.0.216.m4a';
+ }
  const videoRelease=libraryVideoReleases.get(path);
  const libraryAudio=/^library\/[^/]+\.(m4a|mp3)$/.test(path);
  const bibleAudio=/^readings\/(luke|romans)-\d+\/[^/]+\.m4a$/.test(path);
