@@ -50,10 +50,19 @@ const libraryVideoReleases:ReadonlyMap<string,string>=new Map([
  ['library/excellency-of-christ-edwards.mp4','video-1.0.161'],
 ]);
 
+// Genesis 1-9 songs: one permanent Archive.org item per singer. The files are not in this repository.
+const archiveSongs:ReadonlyMap<string,string>=new Map([
+ ['chris','choir-c-adult-choir'],
+ ['sheila','sheila-pop','sheila2-pop'], // her item has a different name from her file
+ ['finn','finn-sea-shanty'],
+ ['hank','hank-country'],
+ ['mfour','m-four-barbershop-quartet'],
+ ['liz','team-l-praise']
+].map(([voice,name,item=name])=>[`originals/genesis-1/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-1-9-v1.0.216.m4a`] as const));
+
 export function mediaUrl(path:string){
- if(path==='originals/genesis-1/bible-singing-liz.m4a'){
-  return 'https://archive.org/download/bible-songs-team-l-praise/team-l-praise-genesis-1-9-v1.0.216.m4a';
- }
+ const archived=archiveSongs.get(path);
+ if(archived)return archived;
  const videoRelease=libraryVideoReleases.get(path);
  const libraryAudio=/^library\/[^/]+\.(m4a|mp3)$/.test(path);
  const bibleAudio=/^readings\/(luke|romans)-\d+\/[^/]+\.m4a$/.test(path);
