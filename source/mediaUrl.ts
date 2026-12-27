@@ -50,7 +50,8 @@ const libraryVideoReleases:ReadonlyMap<string,string>=new Map([
  ['library/excellency-of-christ-edwards.mp4','video-1.0.161'],
 ]);
 
-// Genesis 1-9 songs: one permanent Archive.org item per singer. The files are not in this repository.
+// Bible songs: one permanent Archive.org item per singer, with one file per block (Genesis 1-9, then Genesis 10 onwards).
+// The files are not in this repository.
 const archiveSongs:ReadonlyMap<string,string>=new Map([
  ['chris','choir-c-adult-choir'],
  ['sheila','sheila-pop','sheila2-pop'], // her item has a different name from her file
@@ -58,7 +59,10 @@ const archiveSongs:ReadonlyMap<string,string>=new Map([
  ['hank','hank-country'],
  ['mfour','m-four-barbershop-quartet'],
  ['liz','team-l-praise']
-].map(([voice,name,item=name])=>[`originals/genesis-1/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-1-9-v1.0.216.m4a`] as const));
+].flatMap(([voice,name,item=name])=>[
+ [`originals/genesis-1/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-1-9-v1.0.216.m4a`],
+ [`originals/genesis-10/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-10-v1.0.219.m4a`]
+] as const));
 
 export function mediaUrl(path:string){
  const archived=archiveSongs.get(path);

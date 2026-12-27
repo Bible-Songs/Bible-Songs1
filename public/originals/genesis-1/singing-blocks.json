@@ -1,0 +1,16 @@
+{
+ "blocks": [
+  {
+   "fromChapter": 10,
+   "audio": "originals/genesis-10/bible-singing-{voice}.m4a",
+   "durations": {
+    "liz": 353.36127,
+    "chris": 355.265306,
+    "sheila": 285.048163,
+    "finn": 280.218413,
+    "hank": 369.127619,
+    "mfour": 315.141224
+   }
+  }
+ ]
+}

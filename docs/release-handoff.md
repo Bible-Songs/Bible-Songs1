@@ -4,11 +4,20 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.218 |
+| Release | 1.0.219 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | All six singers stream from permanent Internet Archive items |
-| Previous release | 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 10 sung by all six singers: the first file of song block 2 |
+| Previous release | 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.219 Genesis 10 songs, block 2 begins
+
+- Songs now run from Gen 1:1 to 10:32. Genesis 1–9 stays as it was (block 1, `genesis-1-9-v1.0.216` files). Genesis 10 is the first chapter of block 2: a new file per singer in the same permanent Archive.org item, named `<singer>-genesis-10-v1.0.219.m4a`. Later chapters of block 2 will be added as a new versioned file; earlier files stay.
+- Picks (Part 15, chosen by the owner): Team-L 15a joined clip (take 1 + take 2 + take 1) and 15b take 1; Choir-C 15a-1 joined clip (take 7 + take 3 + take 2 + take 7), 15a-2 take 6, 15b take 2; Sheila 15a-1 joined clip (take 24 + take 11), 15a-2 take 6, 15b take 1; Finn 15a-1 joined clip (take 27 + take 19), 15a-2 take 9, 15b take 1; Hank 15a-1 take 13, 15a-2 take 9, 15b joined clip (take 3 + take 2 + take 3); M-Four 15a-1 joined clip (take 7 + take 22 + take 7), 15a-2 take 5, 15b joined clip (take 11 verse 1 + take 4 verses 2–3).
+- Each part cut 2 s after its last word with a fade (shorter where a repeat follows), joined with 0.5 s gaps. Encoded with afconvert AAC 128k on the Mac.
+- App: `public/originals/genesis-1/singing-blocks.json` gives each later block's file and lengths; `App.tsx` uses it for chapters from 10; `mediaUrl.ts` maps `originals/genesis-10/bible-singing-*.m4a` to Archive.org. Verse and line timings for Genesis 10 are in `singing-chapters.json`. Song info text says Genesis 1:1–10:32.
+- Check, 1.0.219: build passes; lengths Choir-C 5:55, Finn 4:40, Hank 6:09, Team-L 5:53, M-Four 5:15, Sheila 4:45; every verse of Gen 10:1–32 has a time, in order, ending before the file ends. Each Archive.org file matched size and SHA-1 and answers range requests. Local browser check: all six singers play Genesis 10 from the new files with the verse highlighted, seeking works, Genesis 9 still uses the block 1 file, and with the listening timer on Genesis 9 carries on into Genesis 10.
+- Known: `npm run test:browser` stops at the Listening Library step that expects The Excellency of Christ (it finds The Tomb of Jesus). It fails the same way on the live 1.0.218 site, so the test is out of date; the steps before it pass.
 
 ## 1.0.218 All singers on Archive.org
 
