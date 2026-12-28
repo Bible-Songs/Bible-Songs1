@@ -1,6 +1,6 @@
 // Painterly atmosphere for the God's Jewels video scenes. Everything is a pure function of the
 // sermon clock, so pausing, seeking and speed changes always paint the same frame.
-// No flicker or flashing (Mike, 1 December 2026: blinking light can cause headaches). Glows are steady or
+// No flicker or flashing (the Owner, 1 December 2026: blinking light can cause headaches). Glows are steady or
 // change over many seconds, and dust motes fade in and out slowly.
 export type Atmosphere={kind:'candle'|'sun'|'night'|'water'|'sky';x:number;y:number};
 

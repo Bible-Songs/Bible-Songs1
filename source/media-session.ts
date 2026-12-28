@@ -1,7 +1,7 @@
 import {useEffect,useRef} from 'react';
 import type {RefObject} from 'react';
 
-// Phone media panel (Android notification / lock screen) for sound-only playback (Mike, 2 December 2026).
+// Phone media panel (Android notification / lock screen) for sound-only playback (the Owner, 2 December 2026).
 // Tapping the panel returns to the app; Stop or swiping it away closes playback completely.
 export type SessionTrack={title:string;artist:string;album:string};
 export type SessionActions={play:()=>void;stop:()=>void};

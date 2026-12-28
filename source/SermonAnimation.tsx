@@ -17,7 +17,7 @@ type Cue={readonly start:number;readonly text:string};
 export const width=960,height=480;
 
 // captionGap: keep each completed caption until 1.5 s before the next (at least captionHold after its last word),
-// then fade over 0.5 s, leaving 1 s caption-free before the next caption (Mike's 1-second target, 22 Nov 2026).
+// then fade over 0.5 s, leaving 1 s caption-free before the next caption (the Owner's 1-second target, 22 Nov 2026).
 // gentleReducedMotion: on devices asking for reduced motion (e.g. Android "Remove animations" or some battery
 // savers), keep slow, gentle subject motion at a third of the speed instead of a single still frame.
 export default function SermonAnimation({audio,time,playing,label,cues,scenes,timing,paint,visualCuts,captionHold=3,captionGap=false,gentleReducedMotion=false}:{

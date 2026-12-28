@@ -27,7 +27,7 @@ export function revealEnd(caption:TimedCaption,duration:number):number{
 export const CAPTION_GAP=1;
 // By default a completed caption stays until the next one starts (approved Prayer/Excellency/Jewels behaviour).
 // With fadeAfterHold, it stays until CAPTION_FADE + CAPTION_GAP before the next caption (never less than its hold),
-// so the old caption has fully gone CAPTION_GAP seconds before the next one appears (Mike, 22 Nov 2026).
+// so the old caption has fully gone CAPTION_GAP seconds before the next one appears (the Owner, 22 Nov 2026).
 export function captionOpacity(caption:TimedCaption,next:TimedCaption|undefined,position:number,duration:number,minimumHold:number=CAPTION_HOLD,fadeAfterHold=false):number{
  if(position<caption.start)return 0;
  if(!next)return 1;

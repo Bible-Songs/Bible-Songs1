@@ -1,7 +1,7 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
 import type {RefObject} from 'react';
 
-// Mini video window for sermon animations (Mike, 2 December 2026). The animation on the page is copied into a
+// Mini video window for sermon animations (the Owner, 2 December 2026). The animation on the page is copied into a
 // small picture-in-picture window that stays on screen when the app is left. The window's own buttons expand back
 // to the app or close it; closing it while away from the app stops the sermon completely.
 

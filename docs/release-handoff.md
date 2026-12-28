@@ -4,11 +4,26 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.220 |
+| Release | 1.0.221 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 11 sung by all six singers; Team-L, Choir-C and Hank now play at 1.2x speed |
-| Previous release | 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 12 sung by all six singers |
+| Previous release | 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.221 Genesis 12 songs
+
+- Songs now run from Gen 1:1 to 12:20. Song text in `App.tsx` and `listening.json` says Genesis 1:1–12:20.
+- Speed: as in 1.0.220. Team-L, Choir-C and Hank are 1.2x, built into the audio files with the pitch unchanged; M-Four, Sheila and Finn are 1.0x.
+- Block 1 (Genesis 1–9): no change; the files and names are those of 1.0.220.
+- Block 2 (Genesis 10–12): one new file per singer, `<singer>-genesis-10-12-v1.0.221.m4a`, in place of the Genesis 10–11 file. The app path stays `originals/genesis-10/bible-singing-{voice}.m4a`. Earlier Archive.org files stay in their items for older clients.
+- Picks (Part 17, chosen by the owner; a is 12:1–9, b is 12:10–20): Team-L 17a take 1, 17b take 2; Choir-C 17a take 2, 17b joined clip (take 2 with the middle nonsense and repeats cut out); Sheila 17a take 1, 17b take 5; Finn 17a take 1, 17b take 1; Hank 17a take 1, 17b take 3; M-Four 17a take 2, 17b take 2.
+- App: `singing-blocks.json` has the new block 2 lengths, `singing-chapters.json` the Genesis 12 timings. Genesis 1–11 timings are unchanged.
+- Block 2 lengths: Team-L 17:23, Choir-C 14:34, Hank 14:20, M-Four 17:02, Sheila 15:42, Finn 15:02.
+- Highlight starts that may be a little off: Hank 12:8 line 2 (about 0.7 s early), Sheila 12:15 line 3 (about 0.5 s late), Hank 12:5 and Finn 12:16 line 4 (not confirmed).
+- Check, 1.0.221: type check and build pass; every verse of Gen 12:1–20 has a time, in order, ending before its file ends, for all six singers. Local browser check with the Archive.org files at desktop and phone width: all six singers play Genesis 1, 9, 10, 11 and 12 from the right file, seeking to 12:1, 12:10 and 12:20 highlights that verse, Genesis 11 runs on into 12, and Genesis 13 shows “Song coming soon”. Not checked: by ear, and on a real iPhone.
+- Archive.org: six new files uploaded to the singers' existing items; size and SHA-1 match and range requests are answered for each.
+- Repository text: a personal first name in older notes and code comments was replaced by “the Owner”; the built app is unchanged by this.
+- Known: `npm run test:browser` stops at its chapter picker step, because three pickers now match its selector. It stops at the same step on 1.0.220, so the test is out of date; the steps before it pass.
 
 ## 1.0.220 Genesis 11 songs, three singers at 1.2x
 
@@ -115,7 +130,7 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 
 ## 1.0.202 Genesis 1 songs, Part 2
 
-- Each of the 6 songs now continues with Gen 1:20–2:3 (YuE takes chosen by Mike, 94–100% word check), joined after a 1.5 s pause.
+- Each of the 6 songs now continues with Gen 1:20–2:3 (YuE takes chosen by the Owner, 94–100% word check), joined after a 1.5 s pause.
 - Verse highlighting for verses 20–31 from Asus Whisper timing; Gen 2:1–3 sung at the end without highlighting.
 - Encoded with FFmpeg AAC 128k (Mac was off).
 
@@ -376,26 +391,26 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 
 ## 1.0.155 God’s Jewels without flashing light (PC Claude, 1 December)
 
-- Mike asked for blinking light to be removed because it can cause headaches. The candle glow no longer flickers (it was changing several times a second). It's now steady, with a swell of a few percent over about 25 s. Sun rays, sky glow and night glow change only slightly over about 30 s, and water glints and dust motes fade slowly instead of sparkling.
+- The Owner asked for blinking light to be removed because it can cause headaches. The candle glow no longer flickers (it was changing several times a second). It's now steady, with a swell of a few percent over about 25 s. Sun rays, sky glow and night glow change only slightly over about 30 s, and water glints and dust motes fade slowly instead of sparkling.
 - The shared kinetic timeline pulsed the light layer every 4.1 s. God's Jewels now passes it a detached element, and the vignette layer is fixed at half strength.
 - Measured in Chrome screencasts of all 42 scenes: whole-picture brightness changes by at most 0.14/255 within any half second in painting scenes, and at most 1.2/255 in video scenes, where only the moving subjects change. The 12 clip files themselves change by at most 1.5/255 per half second.
 - Checks: strict check, build, the full Chrome suite and the Pixel 7 reduced-motion check passed.
 
 ## 1.0.154 God’s Jewels animation on Android (PC Claude, 1 December)
 
-- Mike reported the 1.0.153 animation showed on the Mac but not on his Android phone. That phone asks apps for reduced motion, and 1.0.153 then held still frames (clips jumped to their last frame, no camera, depth or atmosphere). It now follows the project's gentle reduced-motion rule: clips, depth parallax and atmosphere keep playing, and only the camera move is halved.
+- The Owner reported the 1.0.153 animation showed on the Mac but not on his Android phone. That phone asks apps for reduced motion, and 1.0.153 then held still frames (clips jumped to their last frame, no camera, depth or atmosphere). It now follows the project's gentle reduced-motion rule: clips, depth parallax and atmosphere keep playing, and only the camera move is halved.
 - Removed two late compositing changes that can hide video on some Android GPUs: `will-change`/`backface-visibility` on the camera layer and the soft-light blend on the vignette (now a normal overlay). The hidden second video element now pauses instead of decoding in the background.
 - Checks: strict check, build and the full Chrome suite passed. The suite now expects WebGL2 depth under reduced motion. Pixel 7 emulation with reduced motion showed the garden clip advancing, the camera moving and the dig-site depth painting animating.
 
 ## 1.0.153 God’s Jewels painterly AI animation (PC Claude, 1 December)
 
-- Mike asked for cohesive, lifelike artwork with no flat vector figures. All Canvas/SVG character, hand and prop overlays were removed (`jewels-remake-ab/cde/fghi.ts` deleted), and the 1.0.152 scenery plates were replaced.
+- The Owner asked for cohesive, lifelike artwork with no flat vector figures. All Canvas/SVG character, hand and prop overlays were removed (`jewels-remake-ab/cde/fghi.ts` deleted), and the 1.0.152 scenery plates were replaced.
 - Each of the 42 picture cuts now has its own painting with the subject painted in. 12 key people and hand scenes are AI video clips: the gathering, the remembrance book, the garden prayer, the lapidary's wheel, the stool, the preacher, the miners, the sieve, the night road, the prayer, the shore and the welcome. Each clip plays once at 0.25x (about 12 s, motion-interpolated to 24 fps), then holds its final frame. The other 30 scenes are depth-animated paintings.
 - All scenes get a per-scene camera move (zoom of about 1.06→1.18 plus a pan whose direction varies; gentler on most video scenes), WebGL2 depth parallax with a Canvas fallback, and screen-blended atmosphere (candle halos, dust, light rays, water glints, vignette). Everything follows the audio clock; reduced motion shows a still frame. The 31 captions, their word timings and the recording are unchanged.
 - New files: `source/jewels-video.json` (schedule), `source/jewels-atmosphere.ts`, `public/animation/jewels/video/` (12 H.264 clips plus posters) and `public/animation/jewels/paint/` (30 WebP paintings plus soft depth maps). Total 16 MB.
 - Free local models only: FLUX.1-schnell (Apache-2.0) for paintings, Depth Anything V2 Small (Apache-2.0, via the Kijai ComfyUI extension and its CC BY 4.0 weight repack) for depth, and Wan 2.1 Fun InP 1.3B (Apache-2.0) with UMT5-XXL and OpenCLIP ViT-H for image-to-video. The site contains optimized outputs only. Model references: [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell), [Wan2.1-Fun-1.3B-InP](https://huggingface.co/alibaba-pai/Wan2.1-Fun-1.3B-InP), [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2).
 - Checks: npm ci, strict check, build and the full Chrome suite passed. The suite now asserts the opening clip plays once and holds, that the depth painting renders in WebGL2, and that no vector overlay layer exists. A scripted pass confirmed all 12 clips load and hold, and all 30 paintings draw in WebGL2 depth mode.
-- Known limitations (accepted by Mike): the 1.3B video model does not keep people perfectly consistent. In the stool scene one figure splits into two; the night-road walker comes toward the viewer rather than up to the wanderer; the shore figure's gesture is livelier than the mournful caption. No MP4 export of this version yet: video scenes need frame-accurate capture work in the export tool.
+- Known limitations (accepted by the Owner): the 1.3B video model does not keep people perfectly consistent. In the stool scene one figure splits into two; the night-road walker comes toward the viewer rather than up to the wanderer; the shore figure's gesture is livelier than the mournful caption. No MP4 export of this version yet: video scenes need frame-accurate capture work in the export tool.
 
 ## 1.0.152 God’s Jewels browser animation (1 December)
 
@@ -414,7 +429,7 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 
 - Added the downloadable 91:23 animation at 1920 x 1080 and 24 fps (1,483,905,793 bytes) as the immutable GitHub Release asset `video-1.0.150`. It was rendered from the 1.0.149 source (`c06662d`) with the corrected caption spacing, using Codex's export tool with six Chrome capture lanes, JPEG frames and NVIDIA h264_nvenc, in about 88 minutes.
 - Verified 131,600 frames, the source fingerprint, a full decode, the original published AAC stream, and stills at the opening, the three parts and the close. The local release-asset archive is `GitHub History/Release Assets/2026-11-30_video-1.0.150`.
-- At Mike's request, the Listening Library summary table now has a Download MP4 column and shows each file's size under MP3, PDF and MP4. Word and M4A stay in each sermon's card. Sermons without a video show a dash.
+- At the Owner's request, the Listening Library summary table now has a Download MP4 column and shows each file's size under MP3, PDF and MP4. Word and M4A stay in each sermon's card. Sermons without a video show a dash.
 
 ## 1.0.149 The Excellency of Christ caption spacing (Codex, 30 November)
 
@@ -440,7 +455,7 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 
 ## 1.0.145 Immeasurable Love (PC Claude, 28 November)
 
-- Added C. H. Spurgeon’s sermon No. 1850 on John 3:16, preached on the evening of 7 June 1885 at the Metropolitan Tabernacle. Mike’s romans45.org text was compared word for word with CCEL (*Metropolitan Tabernacle Pulpit* vol. 31) and the Spurgeon Center edition. Nine scanning errors are corrected, each confirmed by the Spurgeon Center text. CCEL’s three missing sentences after “The first is the GIFT” are kept. Details are in `improved/immeasurable-love-spurgeon/corrections.md`.
+- Added C. H. Spurgeon’s sermon No. 1850 on John 3:16, preached on the evening of 7 June 1885 at the Metropolitan Tabernacle. The Owner’s romans45.org text was compared word for word with CCEL (*Metropolitan Tabernacle Pulpit* vol. 31) and the Spurgeon Center edition. Nine scanning errors are corrected, each confirmed by the Spurgeon Center text. CCEL’s three missing sentences after “The first is the GIFT” are kept. Details are in `improved/immeasurable-love-spurgeon/corrections.md`.
 - The recording runs 40 minutes 31 seconds, with 207 timed passages from 207 Windows-rendered chunks. One narrator; the imagined father (voice3), the accusers (composite) and the Lord’s three replies (classic) use their own voices. Sections IV and V are read as Four and Five, and verb live/lives were checked by eye.
 - Rendering used a new GPU narration environment, `voice-tools/windows-sermon-gpu-venv` (onnxruntime-gpu with CUDA 13), alongside the CPU environment. `render-improved.py` accepts `KOKORO_GPU=1` and `RENDER_REVERSE=1` so a GPU run and a CPU run can share one sermon. On this GTX 1660 Super the GPU renders Kokoro more slowly than 9 CPU workers, so use both or CPU alone.
 - Audio checks: no clipping (peak 0.66), longest pause 0.9 seconds, and a GPU Whisper small.en pass matched 99% of the 7,460 words. The differences are spelling variants and archaic words (`asr-report.txt`).
@@ -480,22 +495,22 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 
 ## 1.0.139 Listening Library opening page (Codex, 24 November)
 
-- Mike requested Listening Library as the opening page after sign-in, with publication when done. Home now initializes its active tab to Listening Library, including restored sessions. Bible remains available in navigation.
+- The Owner requested Listening Library as the opening page after sign-in, with publication when done. Home now initializes its active tab to Listening Library, including restored sessions. Bible remains available in navigation.
 - Added a browser assertion that authenticated entry displays the Listening Library heading and active navigation button.
 - Validation: clean npm ci, strict checks and production build passed. Full local account/library browser suite passed, including the opening-page assertion, account recovery, sermon playback/downloads and continuous Bible chapter transitions.
 - Based on Claude's 1.0.138; existing animation, audio and downloads retained. Pre-push archive hook remains enabled; skip routine Pages/live checks.
 
 ## 1.0.138 Bruised Reed caption placement and motion (Claude, 22 November)
 
-- Mike, on Android and desktop: a big gap between the picture and the caption, and no visible moving parts on the phone.
+- The Owner, on Android and desktop: a big gap between the picture and the caption, and no visible moving parts on the phone.
 - Gap: the caption box reserved two rows (outgoing above incoming), each as tall as the longest caption in the book. With `captionGap` only one caption shows at a time, so `SermonCaptions` now uses one row (class `sermon-captions-single`), aligned to the top, sized for the 75th-percentile caption; longer captions grow it. Measured gap from picture to caption: 13 px on a phone, 14 px on desktop. Other animations keep the two-row layout.
-- Phone motion: Mike's Android evidently requests reduced motion (an accessibility or battery setting), which painted one still frame at time 0, with the soldier's arrows still off-screen. New opt-in `gentleReducedMotion` on `SermonAnimation` (Bruised Reed only): on such devices, motion continues at a third of the speed, about 12 fps, with one-off actions shown complete. Other animations keep the still frame.
+- Phone motion: the Owner's Android evidently requests reduced motion (an accessibility or battery setting), which painted one still frame at time 0, with the soldier's arrows still off-screen. New opt-in `gentleReducedMotion` on `SermonAnimation` (Bruised Reed only): on such devices, motion continues at a third of the speed, about 12 fps, with one-off actions shown complete. Other animations keep the still frame.
 - Motion level: the care scenes (130 of 255) finished their single action in 6–12 s and then hardly moved for the rest of a roughly one-minute scene. Tending hands (reed, lamp, bandage) now ease back and return every 11 s; growth runs across the whole scene; setting down the burden and giving the jewel run more slowly (never reversed); wind, sway and breathing are stronger. The measured share of changing pixels 25 s into a scene is now 1–4% for every frequently used theme, up from 0.4–0.7%. Tool: `video-previews/bruised-reed-revision/motion-measure.mts`; phone and desktop screenshots: `phone-shots.mjs` and `art-review/phone-*.png`.
 - Checks: npm run check/build, test:browser, excellency/check.mjs, and the focused Bruised Reed check (desktop; mobile with reduced motion) passed.
 
 ## 1.0.137 Bruised Reed artwork fixes (Claude, 22 November)
 
-- Four weaknesses from the 1.0.136 review, at Mike's request. Artwork only; captions, timings and audio are unchanged.
+- Four weaknesses from the 1.0.136 review, at the Owner's request. Artwork only; captions, timings and audio are unchanged.
 - Sceptre of power (cue 659, "crushed in pieces by his sceptre of power"): the upright rod on a plinth read as a street lamp. It is now an iron rod, held from off-frame, that comes down on an earthen pot (the Psalm 2:9 picture), and the pot breaks into pieces as the man turns from the open door.
 - Fragile glass: the fingertips now hold the bowl, then open once it is set down.
 - Arms entering from the frame edge (reed, lamp, jewel, blacksmith) now run off-frame instead of ending as floating forearms. The reed and blacksmith hands enter from the right.
@@ -505,16 +520,16 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 ## 1.0.136 The Bruised Reed: animation revision and reference corrections (Claude, continuing Codex's work, 22 November)
 
 - Codex built the editorial revision (whole-book outline, 255 captions chosen from Sibbes's argument, independent caption review, scene map, three moving-subject art modules, Whisper alignment of all 255) and ran out of usage at 18:13. Claude finished it. Work folder: `video-previews/bruised-reed-revision/`.
-- Player: opt-in `captionGap` on `SermonAnimation` (`fadeAfterHold` in `SermonCaptions`/`captionOpacity`). By default the old caption only began fading when the next began, so a blank interval was impossible. With it a caption stays until 1.5 s before the next (at least 4 s after its last word), fades over 0.5 s and leaves exactly 1 s caption-free; all 254 gaps measure 1.0 s. Mike chose this over fading straight after the hold, which left the screen caption-free 80% of the time. Bruised Reed uses `captionHold={4} captionGap`; Prayer, Excellency and Jewels are unchanged.
+- Player: opt-in `captionGap` on `SermonAnimation` (`fadeAfterHold` in `SermonCaptions`/`captionOpacity`). By default the old caption only began fading when the next began, so a blank interval was impossible. With it a caption stays until 1.5 s before the next (at least 4 s after its last word), fades over 0.5 s and leaves exactly 1 s caption-free; all 254 gaps measure 1.0 s. The Owner chose this over fading straight after the hold, which left the screen caption-free 80% of the time. Bruised Reed uses `captionHold={4} captionGap`; Prayer, Excellency and Jewels are unchanged.
 - Artwork: `reed-care-motion.ts`, `reed-meaning-motion.ts`, `reed-government-motion.ts` replace `bruised-reed-paint.ts` (removed). All 26 themes inspected at two moments for subject motion; the prayer scene was re-posed (kneeler faces the open book, companion's hand on his back) because the companion's arm across his face read as a scuffle.
-- Audio corrections (Mike heard "Revelation 2210"): the reference converter had left 17 references broken. Fixed in `improved/bruised-reed-sibbes/prepare.py`: Revelation 22:17; Revelation 2 and 3 (twice); Matthew 12 and 13; Matthew 26.; Galatians 2.; Matthew 18:6; Matthew 23:15; Matthew 23:37, 38; Isaiah 50:4 (twice), 50:11; Psalm 50:15, 50:21; Psalm 110:1, 110:3 (scan read l as 1 and cx as ex); Romans 14:1; Proverbs 27:19; Matthew 4:6. Also "commandmg" → commanding, two paragraphs the scan split were rejoined, and one paragraph's reversed quotation marks corrected. A search of all twelve transcripts found no other lost colon.
+- Audio corrections (the Owner heard "Revelation 2210"): the reference converter had left 17 references broken. Fixed in `improved/bruised-reed-sibbes/prepare.py`: Revelation 22:17; Revelation 2 and 3 (twice); Matthew 12 and 13; Matthew 26.; Galatians 2.; Matthew 18:6; Matthew 23:15; Matthew 23:37, 38; Isaiah 50:4 (twice), 50:11; Psalm 50:15, 50:21; Psalm 110:1, 110:3 (scan read l as 1 and cx as ex); Romans 14:1; Proverbs 27:19; Matthew 4:6. Also "commandmg" → commanding, two paragraphs the scan split were rejoined, and one paragraph's reversed quotation marks corrected. A search of all twelve transcripts found no other lost colon.
 - Re-rendered only the changed chunks (the rest reused by text); every new chunk was checked with Whisper. Release `audio-1.0.136` replaces `audio-1.0.133` for The Bruised Reed; the older release is left in place. Caption timings were remapped by passage text and start offset, and the two captions in changed passages were re-aligned.
 - Skills: shared `.agents/skills/sermon-animation/SKILL.md` gained the player-gap and caption-component rules; a Claude copy was prepared.
 
 ## 1.0.135 The Nature of True Virtue (Claude, 22 November)
 
 - New Listening Library item: Jonathan Edwards, The Nature of True Virtue (written about 1755, published 1765), all eight chapters with Edwards's four footnotes read as "Footnote." after the citing paragraph. The transcript uses Edwards's own "Chapter N." headings.
-- Mike's Word file was a modernised printing with a repeated block in Chapter 4, a lost Corollary at the end of Chapter 2, a skipped passage on pity in Chapter 6 and about 40 OCR errors, so Mike chose the public-domain text: Hickman's 1834 *Works*, vol. 1, via CCEL. It was word-diffed against Mike's file, and every non-modernising difference was decided by the 1765 Boston first edition (archive.org `twodissertations00edwa`). 29 CCEL errors were corrected; the 1834 editor's notes [227]/[231] and the contents list are removed. Details: `improved/nature-of-true-virtue-edwards/corrections.md`.
+- The Owner's Word file was a modernised printing with a repeated block in Chapter 4, a lost Corollary at the end of Chapter 2, a skipped passage on pity in Chapter 6 and about 40 OCR errors, so the Owner chose the public-domain text: Hickman's 1834 *Works*, vol. 1, via CCEL. It was word-diffed against the Owner's file, and every non-modernising difference was decided by the 1765 Boston first edition (archive.org `twodissertations00edwa`). 29 CCEL errors were corrected; the 1834 editor's notes [227]/[231] and the contents list are removed. Details: `improved/nature-of-true-virtue-edwards/corrections.md`.
 - `plan.mjs`: `speakEdwardsVirtue` for this slug only (&c., viz., i.e., Chap./sect., (1.)/(2.), cæteris, Mr. → Mister, Wollaston → Wooleston; quotation marks not spoken). General fixes: `fixNumbers` moves `(1.)` like `1.`, and `(Chap.` is an abbreviation. All ten other sermons re-plan to byte-identical plan.json, so no published audio changes.
 - Audio: 2:48:01.8, 806 chunks, 791 transcript passages, narrator warm throughout. Audit: peak 0.747, no clipping, no pause of 0.9 s or more, speech-rate range 12–19 chars/s (titles and comma lists). Release `audio-1.0.135`: MP3 120,981,629 bytes and M4A 120,563,646 bytes, archived in `GitHub History/Release Assets/2026-11-22_audio-1.0.135`.
 - `tests/account-library.mts` expects 12 table rows (11 after a removal). `improved/check.mjs` and `excellency/check.mjs` expect 48 downloads.
@@ -526,14 +541,14 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 - Adds Watch with animation on the card and quick-action table for the complete 4:01:39 recording, including both introductory sections and all 28 chapters. 296 scenes use exact contiguous spoken excerpts. Original recording, transcript and downloads are retained.
 - Reuses appropriate Excellency painter primitives and adds a title-specific painter: bent reed with intact fibres, smouldering wick, seed/growth imagery, lock, anchor, clock and other subjects from Sibbes. Representative artwork contact sheets were inspected and refined, including distinct mustard seed/acorn and fire/water subjects.
 - New per-word timing support in SermonAnimation is optional; existing animations keep their previous phrase timings and holds. This book explicitly uses captionHold=4 and a 12-intervening-word planning target. Final audit: all 296 caption starts aligned to the active recording; 1,776 caption words, with six internal word positions interpolated between measured neighbours. Every complete caption holds at least four seconds; actual minimum spacing is 23 spoken words and no overlap exception is needed. Audit: video-previews/bruised-reed/timing-audit.json in the parent workspace.
-- Work/checkpoints: /Users/mike/Documents/ChatGPT/Bible Song/video-previews/bruised-reed/. Two local Whisper small.en workers, four CPU threads each; separate checkpoints and selective stronger-decoding retries. 296-scene plan, raw recognized word times, source choices, audit and artwork review sheets are retained locally. No MP4 export requested.
+- Work/checkpoints: ~/Documents/ChatGPT/Bible Song/video-previews/bruised-reed/. Two local Whisper small.en workers, four CPU threads each; separate checkpoints and selective stronger-decoding retries. 296-scene plan, raw recognized word times, source choices, audit and artwork review sheets are retained locally. No MP4 export requested.
 - Verification: clean npm ci, strict checks, production build, strict local tooling check, representative artwork/contact-sheet inspection, focused Chrome checks of all 296 caption holds, partial reveal, pause, 1.5x, deep seeking/transcript following, mobile/reduced motion and all three preceding animations passed. Full account/library browser suite passed, including actual sermon playback/download and continuous Bible transitions. The final tests reject provisional timing markers. The final check caught a 29 ms pre-cue repaired-word boundary; assembly now clamps that measured-word repair to the authoritative cue start.
-- Mike explicitly authorized publishing when done. Keep pre-push archive hook enabled, verify remote commit and confirm its archive. Skip Pages deployment/live checks.
+- The Owner explicitly authorized publishing when done. Keep pre-push archive hook enabled, verify remote commit and confirm its archive. Skip Pages deployment/live checks.
 
 ## 1.0.133 The Bruised Reed (Claude, 22 November)
 
 - New Listening Library item: Richard Sibbes, The Bruised Reed (1630). It's a whole book: the Epistle Dedicatory, To the General Reader and 28 chapters, about 41,500 words. Its transcript uses the book's own chapter headings.
-- Mike's supplied PDF was Monergism Books' copyrighted 2018 edition, so Mike chose the public-domain text: Grosart, Complete Works of Richard Sibbes, vol. 1 (1862), which reprints the 1635 fifth edition. It was rebuilt by a word vote across three archive.org scans, then checked with an independent macOS Vision OCR and the page images. Grosart's footnotes and endnote letters are removed, and his reference misprints are corrected. Details are in `improved/bruised-reed-sibbes/corrections.md`, and the tools are in its `source/`.
+- The Owner's supplied PDF was Monergism Books' copyrighted 2018 edition, so the Owner chose the public-domain text: Grosart, Complete Works of Richard Sibbes, vol. 1 (1862), which reprints the 1635 fifth edition. It was rebuilt by a word vote across three archive.org scans, then checked with an independent macOS Vision OCR and the page images. Grosart's footnotes and endnote letters are removed, and his reference misprints are corrected. Details are in `improved/bruised-reed-sibbes/corrections.md`, and the tools are in its `source/`.
 - Scripture references are written in modern form. Audio-only forms for this book: Ans./Obs./Quest./Doct./Object., "&c." and "breeches". Quotation marks are not spoken, so transcript quote fixes never force a re-render.
 - `tests/account-library.mts` now expects 11 table rows (10 after a removal). `improved/check.mjs` and `excellency/check.mjs` expect 44 downloads.
 - Audio: 4:01:39.4, 1,171 chunks, 1,165 transcript passages, narrator warm throughout, rendered with 6 workers. Audit: peak 0.713, no clipping, longest pause 0.82 s. Release `audio-1.0.133`: MP3 173,993,691 bytes and M4A 173,246,078 bytes. Sizes and checksums are verified, and the files are archived in `GitHub History/Release Assets/2026-11-22_audio-1.0.133`.
@@ -547,7 +562,7 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 - Title focuses and scrolls to the matching sermon. Audio, animation and MP3/PDF actions jump there and use existing media and controls. Unavailable animations show a dash. Delete uses confirmed, recoverable library removal, without deleting media.
 - Horizontal scrolling keeps the table within mobile screens. All ten sermons remain intact.
 - Clean npm ci, strict checks and production build passed. Full Chrome browser suite passed twice, including new sorting/filtering, card focus, animation launch, PDF download, removal/recovery and mobile overflow checks, plus existing sermon seeking/download and continuous Bible playback. BIBLE_TEST_URL can select a local preview port.
-- Mike authorized publication. Preserve the pre-push archive hook and confirm remote commit/archive. Skip routine Pages/live checks.
+- The Owner authorized publication. Preserve the pre-push archive hook and confirm remote commit/archive. Skip routine Pages/live checks.
 
 ## 1.0.131 The Way of Salvation (Claude, 22 November)
 
@@ -563,16 +578,16 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 - Rendered in Claude's locked session with `published-library/render-threads.py`, which uses threads instead of the process pool because the sandbox blocks semaphores. The model, voices and speed are unchanged. The M4A was encoded outside the sandbox with the `finish.sh` settings.
 - Audio release `audio-1.0.130`: `free-grace-wesley.mp3` 24,008,934 bytes and `free-grace-wesley.m4a` 23,909,109 bytes. Sizes and checksums are verified, and the files are archived in `GitHub History/Release Assets/2026-11-21_audio-1.0.130`. PDF and Word are in `public/library/`.
 - The player falls back to the MP3 when a sermon has no M4A size entry. Free Grace has both.
-- Checks: strict check and build. `npm run test:browser` passed. `improved/check.mjs` passed on port 5190: 36 sized downloads, Free Grace on 1.0.130. Its playing-audio regex now includes 1.0.130. Whisper checked the six review passages against the text. Mike approved publication.
+- Checks: strict check and build. `npm run test:browser` passed. `improved/check.mjs` passed on port 5190: 36 sized downloads, Free Grace on 1.0.130. Its playing-audio regex now includes 1.0.130. Whisper checked the six review passages against the text. The Owner approved publication.
 
 ## 1.0.129 caption retention (Codex, 21 November)
 
-- Mike authorized applying a three-second completed-caption hold across Prayer, Excellency and God's Jewels. Shared caption timing is now independent of illustration changes. The outgoing caption finishes revealing above the incoming caption, stays fully visible for at least three media seconds at 1x, then fades. Two reserved rows prevent collisions. Original words, phrase onsets, illustration timing and recordings are unchanged. The 19 short word-spacing cases are approved exceptions; the actual three-second overlap interval is needed in 17 of them.
+- The Owner authorized applying a three-second completed-caption hold across Prayer, Excellency and God's Jewels. Shared caption timing is now independent of illustration changes. The outgoing caption finishes revealing above the incoming caption, stays fully visible for at least three media seconds at 1x, then fades. Two reserved rows prevent collisions. Original words, phrase onsets, illustration timing and recordings are unchanged. The 19 short word-spacing cases are approved exceptions; the actual three-second overlap interval is needed in 17 of them.
 - New shared files: source/SermonCaptions.tsx and source/caption-timeline.ts. PrayerAnimation and SermonAnimation use them. A captionHold override supports future integrations; these existing three animations retain three seconds.
 - All 35 flagged transitions passed desktop/mobile browser checks. The updated retained audit covers all 343 captions / 340 transitions and reports zero holds below three seconds, with unchanged wording and the 19 approved spacing warnings. Evidence: ../video-previews/caption-audit-2026-11-21/retained-audit.json and ../video-previews/caption-retention-2026-11-21/browser-checks.json.
 - All 35 local MP4 review clips are complete and decode with audio and video; index: ../video-previews/caption-retention-2026-11-21/index.html. They use actual components and the active .124 Prayer/Jewels and .114 Excellency recordings. No full-sermon MP4 was regenerated or uploaded.
-- Clean install, strict checks, production build and the full account/library browser suite passed. Existing chromiumSandbox:true and Luke metadata-readiness fixes are preserved. Mike approved publication on 21 November after reviewing the local candidate. Publication uses the normal pre-push archive hook; confirm the matching archive after remote commit verification.
-- Mike separately confirmed four seconds of completed-caption hold and a 12-word spacing target for future videos. The project skill records that future rule without changing this existing three-second trial.
+- Clean install, strict checks, production build and the full account/library browser suite passed. Existing chromiumSandbox:true and Luke metadata-readiness fixes are preserved. The Owner approved publication on 21 November after reviewing the local candidate. Publication uses the normal pre-push archive hook; confirm the matching archive after remote commit verification.
+- The Owner separately confirmed four seconds of completed-caption hold and a 12-word spacing target for future videos. The project skill records that future rule without changing this existing three-second trial.
 
 ## 1.0.128 wheel caption hold (Codex)
 
@@ -606,7 +621,7 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 - Prayer’s recording is 1.684 s shorter after its header, so every Prayer caption timing for cue 2 onward was shifted by −1.684 s in `source/prayer-caption-timing.json` (Whisper re-check: “How often Luther…” and “Look, mamma…” keep the same small lead as before).
 - `SermonAnimation` clamps the caption wipe to the end of the recording (the final Excellency caption ends 0.75 s before the audio does).
 - Checks: strict check, build, `npm run test:browser` (first run after build timed out as before, rerun passed), `improved/check.mjs` (8 sermons, 32 downloads, release routing), `excellency/check.mjs`, `video-previews/excellency-canvas/check-animation.mjs` (198 verbatim captions, 8 seeks, mid-phrase wipe, 1.5× speed, hide, Prayer still opens, 390 px mobile with reduced motion).
-- Superseded audio (audio-1.0.117 Prayer, audio-1.0.118 God’s Jewels, Immutability, Compel, Christ Crucified) is to be deleted after deploy per Mike’s standing instruction; local copies remain in `GitHub History/Release Assets/`.
+- Superseded audio (audio-1.0.117 Prayer, audio-1.0.118 God’s Jewels, Immutability, Compel, Christ Crucified) is to be deleted after deploy per the Owner’s standing instruction; local copies remain in `GitHub History/Release Assets/`.
 
 ## 1.0.123 verbatim captions (Codex)
 
@@ -634,32 +649,32 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 
 ## 1.0.119 history cleanup (Claude) — every other checkout must re-clone
 
-- With Mike’s explicit approval, every commit was rewritten to drop `public/library/*.mp3`, `public/library/*.m4a`, `public/readings/luke-*/*.m4a` and `public/readings/romans-*/*.m4a`. Those files are no longer part of the site (served from GitHub Releases since 1.0.114). The current file tree of 1.0.118 was verified identical before and after; all 136 commits kept with new IDs; release tags audio-1.0.114/115/117/118 moved to the rewritten commits.
+- With the Owner’s explicit approval, every commit was rewritten to drop `public/library/*.mp3`, `public/library/*.m4a`, `public/readings/luke-*/*.m4a` and `public/readings/romans-*/*.m4a`. Those files are no longer part of the site (served from GitHub Releases since 1.0.114). The current file tree of 1.0.118 was verified identical before and after; all 136 commits kept with new IDs; release tags audio-1.0.114/115/117/118 moved to the rewritten commits.
 - Pushed with a force-push (one-time exception to the normal fast-forward rule) from a separate checkout; the dated source snapshot was made with `GitHub History/tools/snapshot.py`.
 - **ChatGPT/Codex: do not pull into an old checkout.** Re-clone, or `git fetch origin && git reset --hard origin/main` on a clean main, and delete old local branches. Old commit IDs in earlier notes and archives refer to the pre-rewrite history.
 - Full pre-rewrite backup: `GitHub History/Repository backups/2026-11-17_before-history-rewrite.git` (git mirror; can be pushed back if ever needed).
 
 ## 1.0.118 initials and audio cleanup (Claude)
 
-- Mike found the pauses in “C. H. Spurgeon” too long. The header chunk of God’s Jewels, Immutability, Compel, Christ Crucified and Payday (“R. G. Lee”) re-rendered with the initials rule (one chunk each; cue timings rebuilt). Sinners and Excellency have no initials.
+- The Owner found the pauses in “C. H. Spurgeon” too long. The header chunk of God’s Jewels, Immutability, Compel, Christ Crucified and Payday (“R. G. Lee”) re-rendered with the initials rule (one chunk each; cue timings rebuilt). Sinners and Excellency have no initials.
 - Current audio: audio-1.0.118 (God’s Jewels, Immutability, Compel, Payday, Christ Crucified), audio-1.0.117 (Prayer, the Cure for Care), audio-1.0.115 (Sinners), audio-1.0.114 (Excellency, Luke, Romans).
-- With Mike’s instruction (“no need to keep old copies”), superseded assets were deleted after the 1.0.118 deploy: the whole audio-1.0.116 release and Payday on audio-1.0.117. Local copies remain under `GitHub History/Release Assets/`.
+- With the Owner’s instruction (“no need to keep old copies”), superseded assets were deleted after the 1.0.118 deploy: the whole audio-1.0.116 release and Payday on audio-1.0.117. Local copies remain under `GitHub History/Release Assets/`.
 - Checks: build, `improved/check.mjs` (8 sermons, 32 downloads, release routing, wording, seeking), `excellency/check.mjs`; `npm run test:browser` again timed out once on the first run right after a build and passed on the next runs — looks like a cold-start timing issue in the test, not an app fault.
 
 ## 1.0.117 Prayer, the Cure for Care (Claude)
 
 - New sermon: Prayer, the Cure for Care (C. H. Spurgeon, No. 2351, delivered January 12, 1888; MTP vol. 40), 27.9 min, 137 transcript passages. Supplied text matched spurgeon.org; CCEL vol. 40 is a modernised edition, so only 4 corrections (stray quote before “whom the master”, stray full stop, run-together header, reference). Table: `improved/prayer-the-cure-for-care-spurgeon/corrections.md`.
 - New audio-only rules in `improved/plan.mjs`: “Dr.” → “Doctor” (Kokoro paused after “Doctor.”), drachm → dram, two or more initials read without full stops (“C H Spurgeon”, “R G Lee”). Payday’s four “Dr. Lee” chunks re-rendered.
-- Physical iPhone playback verified by Mike on 1.0.116.
+- Physical iPhone playback verified by the Owner on 1.0.116.
 - Checks: strict check, build, `improved/check.mjs` (8 sermons, 32 sized downloads, release routing, wording, seeking), `excellency/check.mjs`, `npm run test:browser` passed 4 of 5 runs (one TimeoutError, not reproduced in 4 reruns — known flaky).
-- Claude now has a project skill `/new-sermon` (`.claude/skills/new-sermon/SKILL.md` in Mike’s workspace) mirroring the checklist in `docs/shared-project-workflow.md`.
+- Claude now has a project skill `/new-sermon` (`.claude/skills/new-sermon/SKILL.md` in the Owner’s workspace) mirroring the checklist in `docs/shared-project-workflow.md`.
 
 ## 1.0.116 Christ Crucified (Claude)
 
 - New sermon: Christ Crucified (C. H. Spurgeon, Nos. 7–8), 46.3 min, 220 transcript passages. Supplied text matched spurgeon.org; 26 corrections from a comparison with CCEL vol. 1, including a dropped line (“everything might be a god, but not forsooth the God of heaven; vice might be…”), “hut”→“but” ×3, “ire same”→“are some”, “balls”→“halls”, “snail”→“shall”. Table: `improved/christ-crucified-spurgeon/corrections.md`.
 - Payday Someday: “as long as our mother lives” now short i (Codex’s open correction). Root cause: the noun-lookbehind matched “mot*her* lives”; fixed with word boundaries and every live/lives/liveth occurrence reviewed by eye.
 - Section numbers I./II./III. were read “Roman two/three”; now “One/Two/Three” (Christ Crucified, God’s Jewels, Immutability, Compel).
-- “ · Drama” removed from sermon cards and the library player (Mike: all sermons use the same style). The Bible reader’s Drama option is unchanged.
+- “ · Drama” removed from sermon cards and the library player (the Owner: all sermons use the same style). The Bible reader’s Drama option is unchanged.
 - Audio routing: `source/mediaUrl.ts` maps each sermon to its current release — audio-1.0.116 (God’s Jewels, Immutability, Compel, Payday, Christ Crucified), audio-1.0.115 (Sinners), audio-1.0.114 (Excellency, Luke, Romans). The superseded 1.0.115 files for God’s Jewels, Immutability, Compel and Payday remain for review.
 - New-sermon checklist added to `docs/shared-project-workflow.md`.
 - Checks: strict check, build, `npm run test:browser` (failed once without a captured message, then passed twice in a row — watch for flakiness), `improved/check.mjs` (7 sermons, 28 sized downloads, release routing, corrected wording, seeking, no Drama label), `excellency/check.mjs`.
@@ -669,19 +684,19 @@ Team-L uses the versioned Community Audio file for Genesis 1–9. The recording 
 - Texts checked against CCEL (Spurgeon vols. 1, 5, 52; Edwards) and spurgeon.org. Immutability: restored three dropped passages (“secondly, the persons…”, “he has promised… He varies not in the goodness”, “Jacob have I loved…”), fixed “sons of Jacob”, quotes. God’s Jewels: 13 scanning errors (crown, Kidderminster, living soul, great ocean, sits, ones, were, jeweller…). Compel: opening quotes. Sinners: 18 Roman-numeral references to modern form, Isaiah 33:12-14, Meshach, etc. Payday: removed a third-person summary that was not part of the sermon, rebuilt 542 PDF-wrapped lines into 129 paragraphs, one run-on fixed.
 - Audio: verb live/lives/liveth spoken with short i (all 44 occurrences in six sermons verified with the Kokoro phonemizer); Isaiah’s words in Immutability now a male voice (was female); headers read with pauses and “Number”, “Reverend”; list numbers start their own sentence; long sentences split at clause punctuation; chunks no longer cross paragraphs.
 - Word/PDF: sermon details in the heading area instead of repeated under Chapter 1 (all six sermons, Excellency included); hymn line breaks kept.
-- Revised MP3/M4A are on [audio-1.0.115](https://github.com/Bible-Songs/Bible-Songs1/releases/tag/audio-1.0.115) via `source/mediaUrl.ts`. The superseded 1.0.114 files for these five remain (left for ChatGPT/Mike to review and decide); Excellency audio stays on audio-1.0.114 and is still in use.
+- Revised MP3/M4A are on [audio-1.0.115](https://github.com/Bible-Songs/Bible-Songs1/releases/tag/audio-1.0.115) via `source/mediaUrl.ts`. The superseded 1.0.114 files for these five remain (left for ChatGPT/the Owner to review and decide); Excellency audio stays on audio-1.0.114 and is still in use.
 - Local work: `voice-training/listening/published-library/improved/` (prepare.py, plan.mjs, finish.sh, check.mjs, upload-release.py) and `render-improved.py` (reuses identical chunks). Archive of release audio: `GitHub History/Release Assets/2026-11-16_audio-1.0.115/`.
 - Checks: strict check, build, `npm run test:browser`, improved/check.mjs (5 sermons: release audio, corrected wording, seeking; 24 sized downloads), excellency/check.mjs.
 
 ## 1.0.114 audio migration
 
-- [Hosted audio](https://github.com/Bible-Songs/Bible-Songs1/releases/tag/audio-1.0.114) contains 412 assets. The exact audio, download URLs, byte counts and GitHub-verified SHA-256 checksums are in `GitHub History/Release Assets/2026-11-16_audio-1.0.114/` on Mike’s Mac.
+- [Hosted audio](https://github.com/Bible-Songs/Bible-Songs1/releases/tag/audio-1.0.114) contains 412 assets. The exact audio, download URLs, byte counts and GitHub-verified SHA-256 checksums are in `GitHub History/Release Assets/2026-11-16_audio-1.0.114/` on the Owner’s Mac.
 - The clean production build is 508,178,006 bytes. Checks covered strict TypeScript, the production build, every migrated asset name, and the size labels for all 24 sermon downloads. Chrome and WebKit with iPhone emulation verified release asset seeking and playback speed on M4A and an MP3 download. A physical iPhone was unavailable.
 - The local Chrome app suite passed account and recovery flows, seeking and download for The Excellency of Christ, Luke and Romans sentence seeking, and continuous playback from Luke 1 to Luke 2.
 
 ## 1.0.113 notes (Claude)
 
-- Source: Mike’s `06 The Excellency of Christ - Jonathan Edwards.docx`, identical to the CCEL online text. Checked against *Works of President Edwards*, Worcester ed. reprint, vol. 4 (1852; confirmed in 1855 reprint) on archive.org. 19 corrections applied (e.g. “divine dignity”, Psalm 65:7, Psalm 89:8–9, Matthew 11:28–30, “he embraced them”, “committed himself to God”); the modern editor’s bracketed summaries in Parts Two and Three were removed. Editorial headings (Introduction, Part One–Three, A–E) kept as chapter markers. Book abbreviations spelled out.
+- Source: the Owner’s `06 The Excellency of Christ - Jonathan Edwards.docx`, identical to the CCEL online text. Checked against *Works of President Edwards*, Worcester ed. reprint, vol. 4 (1852; confirmed in 1855 reprint) on archive.org. 19 corrections applied (e.g. “divine dignity”, Psalm 65:7, Psalm 89:8–9, Matthew 11:28–30, “he embraced them”, “committed himself to God”); the modern editor’s bracketed summaries in Parts Two and Three were removed. Editorial headings (Introduction, Part One–Three, A–E) kept as chapter markers. Book abbreviations spelled out.
 - Drama: narrator `warm` throughout; Christ’s quoted words `classic` (24 passages); crowd/enemies `voice3` (2). Audio-only spoken forms: verse ranges read “to”, section letters “A.”, Sion read Zion. Transcript keeps written text.
 - Local render folder: `voice-training/listening/published-library/excellency/` (supplied.docx/txt, corrections.md, prepare.py, plan.mjs, plan.json, 466 PCM chunks, render.log, final.wav, finish.sh, check.mjs). Renderer `render-excellency.py`; transcripts via `transcripts.py excellency-of-christ-edwards` then LibreOffice PDF export. To correct a passage, edit text.txt, rerun plan.mjs, delete only affected chunk files, rerun the renderer and finish.sh.
 

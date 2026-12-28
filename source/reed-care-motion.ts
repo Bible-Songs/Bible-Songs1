@@ -186,7 +186,7 @@ function receive(c:C,t:number,elapsed:number){
  if(take<.98)hand(c,565+ease((take-.72)/.28)*97,lower-23,1.20,2.73,mix(.67,.04,take),'#c4b69b',false,true);
  jewel(c,519,lower,t);glow(c,519,lower,130,'rgba(229,231,172,.12)');
 }
-// Scenes last about a minute, but each action used to finish in 6–12 s and then hold almost still (Mike, 22 Nov:
+// Scenes last about a minute, but each action used to finish in 6–12 s and then hold almost still (the Owner, 22 Nov:
 // "no moving parts"). Tending actions now keep going: after arriving, the hand eases back part-way and returns
 // every 11 s. Actions that must not reverse (growing, setting a burden down, giving the jewel) run more slowly.
 function tending(e:number){return e<8.5?e:8.5-4*(1-Math.cos(2*Math.PI*(e-8.5)/11))/2;}
