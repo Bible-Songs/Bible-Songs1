@@ -4,11 +4,25 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.221 |
+| Release | 1.0.222 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 12 sung by all six singers |
-| Previous release | 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 13 sung by all six singers |
+| Previous release | 1.0.221 / 6be487e; before it 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.222 Genesis 13 songs
+
+- Songs now run from Gen 1:1 to 13:18. Song text in `App.tsx` and `listening.json` says Genesis 1:1–13:18.
+- Speed: as in 1.0.221. Team-L, Choir-C and Hank are 1.2x, built into the audio files with the pitch unchanged; M-Four, Sheila and Finn are 1.0x.
+- Block 1 (Genesis 1–9): no change; the files and names are those of 1.0.220.
+- Block 2 (Genesis 10–13): one new file per singer, `<singer>-genesis-10-13-v1.0.222.m4a`, in place of the Genesis 10–12 file. The app path stays `originals/genesis-10/bible-singing-{voice}.m4a`. Earlier Archive.org files stay in their items for older clients.
+- Picks (Part 18, chosen by the owner; a is 13:1–9, b is 13:10–18): Team-L 18a take 2, 18b take 1; Choir-C 18a take 1, 18b take 1; Sheila 18a take 2, 18b take 2; Finn 18a take 2 (repeat of the last words after the last line cut off), 18b take 2 (three extra words before the first line cut off); Hank 18a take 3, 18b take 2; M-Four 18a take 2, 18b take 2.
+- App: `singing-blocks.json` has the new block 2 lengths, `singing-chapters.json` the Genesis 13 timings. Genesis 1–12 timings are unchanged.
+- Block 2 lengths: Team-L 22:24, Choir-C 18:43, Hank 18:28, M-Four 21:56, Sheila 19:53, Finn 19:01.
+- Highlight starts that may be a little off (up to about 0.5 s): Sheila 13:3, 13:5 and 13:8 line 3; Finn 13:8; Hank 13:8 and 13:11; M-Four 13:9 line 4; Team-L 13:17 line 3 and 13:18 line 2; Choir-C 13:11.
+- Check, 1.0.222: type check and build pass; every verse of Gen 13:1–18 has a time, in order, ending before its file ends, for all six singers. Local browser check with the Archive.org files at desktop and phone width: all six singers play Genesis 1, 9, 10, 11, 12 and 13 from the right file, seeking to 13:1, 13:10 and 13:18 highlights that verse, Genesis 12 runs on into 13, and Genesis 14 shows “Song coming soon”. Not checked: by ear, and on a real iPhone.
+- Archive.org: six new files uploaded to the singers' existing items; size and SHA-1 match and range requests are answered for each.
+- Known: `npm run test:browser` now stops earlier than described under 1.0.221, at the document library step that expects the audio of “The Excellency of Christ” (it finds another reading). Version 1.0.221 stops at the same step when tested at the same time, so this release does not cause it. The steps after it were not run.
 
 ## 1.0.221 Genesis 12 songs
 
