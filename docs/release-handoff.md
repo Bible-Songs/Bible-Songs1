@@ -4,11 +4,21 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.223 |
+| Release | 1.0.224 |
 | Bible catalog | Genesis 1–15, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 14 sung by all six singers |
-| Previous release | 1.0.222 / 234b628; before it 1.0.221 / 6be487e; before it 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Team-L songs at 1.3x and M-Four songs at 1.1x |
+| Previous release | 1.0.223 / aa7872a; before it 1.0.222 / 234b628; before it 1.0.221 / 6be487e; before it 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.224 New speeds for Team-L and M-Four
+
+- Speeds built into the song files, pitch unchanged: Team-L 1.3x (was 1.2x), M-Four 1.1x (was 1.0x), for both blocks. Choir-C and Hank stay at 1.2x, Sheila and Finn at 1.0x. These speeds count for new parts too.
+- The songs themselves are the same. The new files are made from the lossless 1.0x audio, not from the earlier published files.
+- New files: `<singer>-genesis-1-9-v1.0.224.m4a` and `<singer>-genesis-10-14-v1.0.224.m4a` for `team-l-praise` and `m-four-barbershop-quartet`. The other four singers keep their files. `block1Version` and `block2Version` in `mediaUrl.ts` name the version per singer. Earlier Archive.org files stay in their items for older clients.
+- Lengths: Team-L 50:44 and 27:07; M-Four 49:44 and 26:28.
+- App: the timings of Team-L and M-Four in `listening.json`, `singing-chapters.json` and `singing-blocks.json` are recalculated for the new speeds; those of the other singers are unchanged.
+- Check, 1.0.224: type check and build pass. The loudness curves of the new files match the earlier ones at the recalculated times within 0.03 s (40 places in each file). Local browser check with the Archive.org files at desktop and phone width for all six singers, as in 1.0.223. Not checked: by ear, and on a real iPhone.
+- Archive.org: four new files; size and SHA-1 match for each.
 
 ## 1.0.223 Genesis 14 songs
 

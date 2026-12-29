@@ -51,9 +51,10 @@ const libraryVideoReleases:ReadonlyMap<string,string>=new Map([
 ]);
 
 // Bible songs: one permanent Archive.org item per singer, with one file per block (Genesis 1-9, then Genesis 10 onwards).
-// Team-L, Choir-C and Hank are 1.2x speed files from 1.0.220; the other singers keep their 1.0.216 Genesis 1-9 files.
+// Speeds built into the files: Team-L 1.3x and M-Four 1.1x (from 1.0.224), Choir-C and Hank 1.2x (from 1.0.220), Sheila and Finn 1.0x.
 // The files are not in this repository.
-const block1Revised:ReadonlySet<string|undefined>=new Set(['liz','chris','hank']);
+const block1Version:ReadonlyMap<string|undefined,string>=new Map([['liz','1.0.224'],['mfour','1.0.224'],['chris','1.0.220'],['hank','1.0.220'],['sheila','1.0.216'],['finn','1.0.216']]);
+const block2Version:ReadonlyMap<string|undefined,string>=new Map([['liz','1.0.224'],['mfour','1.0.224']]);
 const archiveSongs:ReadonlyMap<string,string>=new Map([
  ['chris','choir-c-adult-choir'],
  ['sheila','sheila-pop','sheila2-pop'], // her item has a different name from her file
@@ -62,8 +63,8 @@ const archiveSongs:ReadonlyMap<string,string>=new Map([
  ['mfour','m-four-barbershop-quartet'],
  ['liz','team-l-praise']
 ].flatMap(([voice,name,item=name])=>[
- [`originals/genesis-1/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-1-9-v${block1Revised.has(voice)?'1.0.220':'1.0.216'}.m4a`],
- [`originals/genesis-10/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-10-14-v1.0.223.m4a`]
+ [`originals/genesis-1/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-1-9-v${block1Version.get(voice)}.m4a`],
+ [`originals/genesis-10/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-10-14-v${block2Version.get(voice)??'1.0.223'}.m4a`]
 ] as const));
 
 export function mediaUrl(path:string){
