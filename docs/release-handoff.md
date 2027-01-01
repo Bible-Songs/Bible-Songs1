@@ -4,11 +4,20 @@ Check GitHub main for the actual latest commit and version before acting.
 
 | Item | Baseline |
 | --- | --- |
-| Release | 1.0.226 |
+| Release | 1.0.227 |
 | Bible catalog | Genesis 1–16, Luke 1–24, Romans 1–16 |
 | Listening Library | God’s Jewels, The Immutability of God, Compel Them to Come In, Payday Someday, Sinners in the Hands of an Angry God, The Excellency of Christ, Christ Crucified, Prayer, the Cure for Care, Free Grace, The Way of Salvation, The Bruised Reed, The Nature of True Virtue, The Work of the Holy Spirit, Immeasurable Love, Jesus and the Children, The Prodigal’s Return, How to Become Fishers of Men, The Dying Thief in a New Light, The Source of Power for Christian Missions, The Bruised Reed — Summarized, The Nature of True Virtue — Summarized |
-| Latest change | Genesis 16:1–8 sung by all six singers |
-| Previous release | 1.0.225 / 1229cf2; before it 1.0.224 / b90b8f8; before it 1.0.223 / aa7872a; before it 1.0.222 / 234b628; before it 1.0.221 / 6be487e; before it 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+| Latest change | Genesis 16 completed for all six singers |
+| Previous release | 1.0.226 / 19c3c10; before it 1.0.225 / 1229cf2; before it 1.0.224 / b90b8f8; before it 1.0.223 / aa7872a; before it 1.0.222 / 234b628; before it 1.0.221 / 6be487e; before it 1.0.220 / 9e3d6c0; before it 1.0.219 / f1238ce; before it 1.0.218 / a35994c; before it 1.0.217 / ccd96f5; before it 1.0.216 / 0d7cfdf; before it 1.0.215 / 2635cad; before it 1.0.214 / 728db0b; before it 1.0.213 / e179460; before it 1.0.212 / 9faa9ab; before it 1.0.211 / e24a87d; before it 1.0.210 / 38ec3e0; before it 1.0.209 / 17c9b16; before it 1.0.208 / 13b83f8; before it 1.0.207 / 074a50b; before it 1.0.206 / beaf10f; before it 1.0.205 / 30fbfc7; before it 1.0.204 / 4225cc6; before it 1.0.203 / 0a852a1; before it 1.0.202 / 5d053b5; before it 1.0.201 / e55ae14; before it 1.0.200 / b5a3b46; before it 1.0.199 / 25518b2; before it 1.0.198 / a560b5d; before it 1.0.197 / 1124ed1; before it 1.0.196 / b6d7f41; before it 1.0.195 / bac3e7c; before it 1.0.194 / 96e0f14 |
+
+## 1.0.227 Genesis 16 completed
+
+- All six singing voices cover Genesis 1:1–16:16 in the Berean Standard Bible.
+- Part 22 uses Team-L take 2, Choir-C take 2, Sheila take 1, Finn take 2, Hank take 3, and the selected M-Four take 1 tail trim.
+- Block 2 extends through Genesis 16:16 with a new versioned audio file for each voice. The previous audio remains available to earlier app versions. The pre-16:9 PCM and cue timings were preserved.
+- Block 2 lengths are Team-L 35:14, Choir-C 33:19, Sheila 33:44, Finn 32:11, Hank 32:44, and M-Four 34:59.
+- Cut tests covered all 120 added verse and line cue starts. Six start times remain approximate. Team-L 16:12 line 1, Finn 16:16 line 1, Hank 16:13 line 3, and M-Four 16:9 line 1, 16:13 line 3 and 16:15 line 1.
+- Release checks include the production build and type check, AAC decoding and duration, verification of the Archive.org files by size, SHA-1 and byte-range response, and playback and cue checks with all six hosted voices at desktop and phone widths. Playback on a physical iPhone was outside these checks.
 
 ## 1.0.226 Genesis 16:1–8 songs
 

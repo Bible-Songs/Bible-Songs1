@@ -63,7 +63,7 @@ const archiveSongs:ReadonlyMap<string,string>=new Map([
  ['liz','team-l-praise']
 ].flatMap(([voice,name,item=name])=>[
  [`originals/genesis-1/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-1-9-v${block1Version.get(voice)}.m4a`],
- [`originals/genesis-10/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-10-16-v1.0.226.m4a`]
+ [`originals/genesis-10/bible-singing-${voice}.m4a`,`https://archive.org/download/bible-songs-${item}/${name}-genesis-10-16-v1.0.227.m4a`]
 ] as const));
 
 export function mediaUrl(path:string){
